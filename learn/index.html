@@ -169,6 +169,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 // ---------- Spotify (controls the Spotify app; music plays there, in the background) ----------
 const SPK='curio-spotify';let SP;try{SP=JSON.parse(localStorage.getItem(SPK)||'{}')}catch(e){SP={}}
 if(SP.auto===undefined)SP.auto=true;
+const DEFAULT_CLIENT_ID='76cfe93570594d5ab6784ae80f2c99e7';if(!SP.clientId)SP.clientId=DEFAULT_CLIENT_ID;
 const spSave=()=>{try{localStorage.setItem(SPK,JSON.stringify(SP))}catch(e){}};
 const REDIRECT=location.origin+location.pathname.replace(/index\.html$/,'');
 const SCOPES='user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative';
@@ -281,7 +282,7 @@ const ACT={
  copyRedirect:async()=>{try{await navigator.clipboard.writeText(REDIRECT);toast('Copied')}catch(e){toast('Copy failed: select it instead')}},
  saveCid:()=>{const v=($('#cid')||{}).value||'';const id=v.trim();if(!/^[0-9a-f]{32}$/i.test(id)){toast('That doesn\'t look like a Client ID (32 letters and numbers)');return}SP.clientId=id;spSave();spLogin()},
  spConnect:()=>spLogin(),
- spForget:()=>{SP={auto:true};spSave();render()},
+ spForget:()=>{SP={auto:true,clientId:''};spSave();render()},
  spOff:()=>{SP={clientId:SP.clientId,auto:SP.auto,playlist:SP.playlist};NP=null;PLS=null;spSave();render();toast('Disconnected')},
  loadPl:async()=>{try{const j=await api('/me/playlists?limit=50');PLS=(j.items||[]).filter(Boolean).map(p=>({id:p.id,name:p.name,uri:p.uri}));if(!PLS.length)toast('No playlists found');render()}catch(e){toast(e.code==='auth'?'Reconnect Spotify first':'Couldn\'t load playlists')}},
  pickPl:b=>{const p=(PLS||[]).find(x=>x.id===b.dataset.id);if(!p)return;SP.playlist=p;spSave();render();toast('Study playlist: '+p.name)},
