@@ -89,6 +89,15 @@ textarea{width:100%;min-height:110px;background:rgba(0,0,0,.25);border:1px solid
 .toast{position:fixed;left:50%;top:calc(16px + var(--st));transform:translate(-50%,-20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:600;z-index:50;transition:.25s;pointer-events:none;max-width:90vw;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .empty{text-align:center;padding:24px 10px;color:var(--mut)}
+.music{display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;border-radius:16px;background:rgba(30,215,96,.08);border:1px solid rgba(30,215,96,.3);margin-bottom:14px}
+.music .nm{flex:1;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.music .nm b{font-weight:600}
+.mb{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(30,215,96,.16);color:#1ed760;font-size:16px;flex:none}
+.steps{margin:6px 0 0;padding-left:20px;font-size:14px}.steps li{margin:0 0 8px}
+.code{display:block;padding:8px 10px;border-radius:10px;background:rgba(0,0,0,.3);font:13px ui-monospace,Menlo,monospace;word-break:break-all;margin-top:4px}
+.inp{width:100%;background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px;margin-top:8px}
+.pl{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);margin-top:6px;font-size:14px}
+.pl.on{border-color:#1ed760;background:rgba(30,215,96,.12)}
 </style>
 </head>
 <body>
@@ -156,6 +165,50 @@ function finishLesson(v){clearInterval(timer);const l=BYID[CUR.id];const r=ST.se
  save()}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){const h=+sessionStorage.getItem('curio-h')||0;if(h&&Date.now()-h>10*60e3){day().opens++;save()}}else{sessionStorage.setItem('curio-h',Date.now());save()}});
 
+
+// ---------- Spotify (controls the Spotify app; music plays there, in the background) ----------
+const SPK='curio-spotify';let SP;try{SP=JSON.parse(localStorage.getItem(SPK)||'{}')}catch(e){SP={}}
+if(SP.auto===undefined)SP.auto=true;
+const spSave=()=>{try{localStorage.setItem(SPK,JSON.stringify(SP))}catch(e){}};
+const REDIRECT=location.origin+location.pathname.replace(/index\.html$/,'');
+const SCOPES='user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative';
+const spOn=()=>!!(SP.clientId&&SP.refresh);
+let NP=null,PLS=null,spBusy=false;
+const b64u=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+async function spLogin(){if(!SP.clientId)return;const v=b64u(crypto.getRandomValues(new Uint8Array(48)));const ch=b64u(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)));const st=b64u(crypto.getRandomValues(new Uint8Array(12)));
+ try{localStorage.setItem('curio-pkce',JSON.stringify({v,st}))}catch(e){}
+ location.href='https://accounts.spotify.com/authorize?'+new URLSearchParams({client_id:SP.clientId,response_type:'code',redirect_uri:REDIRECT,code_challenge_method:'S256',code_challenge:ch,scope:SCOPES,state:st})}
+async function tokenCall(params){const r=await fetch('https://accounts.spotify.com/api/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(params)});return r.json()}
+async function spCallback(){const p=new URLSearchParams(location.search);if(!p.has('code')&&!p.has('error'))return false;history.replaceState(null,'',REDIRECT);
+ if(p.get('error')){toast('Spotify connection cancelled');return true}
+ let pk=null;try{pk=JSON.parse(localStorage.getItem('curio-pkce')||'null')}catch(e){}
+ if(!pk||pk.st!==p.get('state')){toast('Login came back to a different window. Open Curio from your Home Screen and tap Connect again.');return true}
+ try{const j=await tokenCall({grant_type:'authorization_code',code:p.get('code'),redirect_uri:REDIRECT,client_id:SP.clientId,code_verifier:pk.v});
+  if(!j.access_token)throw j;SP.access=j.access_token;SP.refresh=j.refresh_token;SP.exp=Date.now()+(j.expires_in-60)*1000;spSave();localStorage.removeItem('curio-pkce');toast('Spotify connected 🎧');tab='progress'}
+ catch(e){toast('Spotify login failed: check the Client ID and redirect URI')}return true}
+async function spToken(){if(SP.access&&Date.now()<SP.exp)return SP.access;if(!SP.refresh)return null;
+ try{const j=await tokenCall({grant_type:'refresh_token',refresh_token:SP.refresh,client_id:SP.clientId});if(!j.access_token){if(j.error==='invalid_grant'){SP.refresh=null;SP.access=null;spSave()}return null}
+  SP.access=j.access_token;if(j.refresh_token)SP.refresh=j.refresh_token;SP.exp=Date.now()+(j.expires_in-60)*1000;spSave();return SP.access}catch(e){return null}}
+async function api(path,opt={},retry=true){const t=await spToken();if(!t)throw{code:'auth'};
+ const r=await fetch('https://api.spotify.com/v1'+path,{method:opt.method||'GET',headers:Object.assign({Authorization:'Bearer '+t},opt.body?{'Content-Type':'application/json'}:{}),body:opt.body?JSON.stringify(opt.body):undefined});
+ if(r.status===401&&retry){SP.exp=0;return api(path,opt,false)}
+ if(r.status===204||r.status===202)return null;let j=null;try{j=await r.json()}catch(e){}
+ if(!r.ok)throw{status:r.status,reason:j&&j.error&&j.error.reason,message:j&&j.error&&j.error.message};return j}
+async function spPoll(){if(!spOn()||document.visibilityState!=='visible')return;try{const j=await api('/me/player/currently-playing');
+ NP=j&&j.item?{name:j.item.name,artist:(j.item.artists||j.item.show&&[j.item.show]||[]).map(a=>a.name).join(', '),playing:!!j.is_playing}:null}catch(e){if(e.code==='auth')NP=null}drawBar()}
+function barHtml(){if(!spOn())return '';const pl=SP.playlist;
+ return `<div class="music" id="mbar"><span style="color:#1ed760">♪</span><span class="nm">${NP?`<b>${esc(NP.name)}</b> · ${esc(NP.artist)}`:pl?esc(pl.name):'Pick a playlist in Progress → Music'}</span><button class="mb" data-a="mPlay" aria-label="Play or pause">${NP&&NP.playing?'❚❚':'▶'}</button><button class="mb" data-a="mNext" aria-label="Next song">⏭</button></div>`}
+function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml()}
+async function spStartPlaylist(quiet){const pl=SP.playlist;if(!pl){if(!quiet)toast('Pick a playlist in Progress → Music');return}
+ try{await api('/me/player/play',{method:'PUT',body:{context_uri:pl.uri}})}
+ catch(e){if(e.status===404){try{const d=await api('/me/player/devices');const dev=(d.devices||[]).find(x=>!x.is_restricted);
+   if(dev){await api('/me/player/play?device_id='+encodeURIComponent(dev.id),{method:'PUT',body:{context_uri:pl.uri}})}
+   else{if(!quiet)openSpotifyHint();return}}catch(e2){if(!quiet)openSpotifyHint();return}}
+  else if(e.status===403){if(!quiet)toast('Spotify says this needs Premium');return}else{if(!quiet)toast('Spotify didn\'t respond. Try again.');return}}
+ try{await api('/me/player/shuffle?state=true',{method:'PUT'})}catch(e){}setTimeout(spPoll,900)}
+function openSpotifyHint(){toast('Open Spotify for a second so your phone shows up, then tap ▶');const pl=SP.playlist;if(pl&&pl.id)setTimeout(()=>{location.href='https://open.spotify.com/playlist/'+encodeURIComponent(pl.id)},900)}
+setInterval(spPoll,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')spPoll()});
+
 // ---------- views ----------
 const V={};
 function streak(){let n=0,k=dkey();if(!(ST.days[k]&&ST.days[k].secs>=60))k=addDays(k,-1);while(ST.days[k]&&ST.days[k].secs>=60){n++;k=addDays(k,-1)}return n}
@@ -164,14 +217,14 @@ const mins=s=>Math.round(s/60);
 const topTopics=n=>Object.entries(ST.score).filter(([t,s])=>s>0&&(DATA.topics||{})[t]).sort((a,b)=>b[1]-a[1]).slice(0,n).map(([t])=>t);
 function sugsFor(l){return [`Explain "${l.title}" more simply`,`Give me a real-life example`,`What do most people get wrong about this?`]}
 V.learn=()=>{
- if(!CUR){const td=day();return `<div class="start"><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button><p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
+ if(!CUR){const td=day();return barHtml()+`<div class="start"><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button><p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
  const l=BYID[CUR.id];
  if(CUR.kind==='quiz'){const q=l.quiz,ans=CUR.ans;
-  return `<article class="lesson ${ans!=null?'still':''}" style="--c:${col(l.topic)}"><span class="tag">Remember this? · ${esc(tname(l.topic))}</span><h3 style="font-size:23px">${esc(q.q)}</h3>
+  return barHtml()+`<article class="lesson ${ans!=null?'still':''}" style="--c:${col(l.topic)}"><span class="tag">Remember this? · ${esc(tname(l.topic))}</span><h3 style="font-size:23px">${esc(q.q)}</h3>
   ${q.opts.map((o,i)=>`<button class="opt ${ans!=null?(i===q.a?'right':i===ans?'wrong':''):''}" data-a="qans" data-i="${i}" ${ans!=null?'disabled':''}>${esc(o)}</button>`).join('')}
   ${ans!=null?`<p style="margin:14px 0 0"><b style="color:${ans===q.a?'var(--ok)':'var(--bad)'}">${ans===q.a?'Locked in.':'Not quite.'}</b> ${esc(q.why)}</p>`:''}</article>`}
  const saved=ST.saved.includes(l.id);
- return `<article class="lesson" style="--c:${col(l.topic)}"><div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
+ return barHtml()+`<article class="lesson" style="--c:${col(l.topic)}"><div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
  <h3>${esc(l.title)}</h3><p class="hook">${esc(l.hook)}</p>
  <div class="body">${String(l.body||'').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>
  ${l.fact?`<div class="fact"><b>Huh, cool</b>${esc(l.fact)}</div>`:''}
@@ -192,16 +245,30 @@ V.progress=()=>{const ds=[];for(let i=6;i>=0;i--){const k=addDays(dkey(),-i);ds.
  return `<h1>Progress</h1><div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${mins(weekSecs())}</b><span>min this week</span></div><div class="stat"><b>${les}</b><span>learned this week</span></div></div>
  <section class="panel" style="margin-top:12px"><b>Minutes learning, last 7 days</b><div class="week">${ds.map(([k,s])=>`<div class="${k===dkey()?'t':''}"><span>${mins(s)}</span><i style="height:${s/mx*100}%"></i>${['Su','Mo','Tu','We','Th','Fr','Sa'][new Date(k+'T12:00').getDay()]}</div>`).join('')}</div>
  <p class="mut small" style="margin:10px 0 0">Opened ${opens} time${opens===1?'':'s'} this week instead of scrolling.</p></section>
+ <h2>Music</h2><section class="panel">${musicPanel()}</section>
  <h2>Backup</h2><section class="panel"><p class="small mut" style="margin:0 0 8px">Your progress lives on this device. Copy a backup to move it or keep it safe.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-a="export">Copy backup</button><button class="btn" data-a="importShow">Restore</button><button class="btn" data-a="reset" style="color:var(--bad)">Reset</button></div><div id="imp"></div></section>`};
+
+function musicPanel(){
+ if(!SP.clientId)return `<p style="margin:0 0 6px">Control Spotify from Curio: it can start your study playlist when you tap Surprise me, with play, pause and skip at the top. One-off setup, about 5 minutes (needs Premium):</p>
+ <ol class="steps"><li>On your laptop, go to <a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener">developer.spotify.com/dashboard</a> and log in with your Spotify account.</li>
+ <li>Click <b>Create app</b>. Name: Curio. Description: anything. Redirect URI: paste this exactly and click Add:<span class="code">${esc(REDIRECT)}</span><button class="btn" data-a="copyRedirect" style="margin-top:6px">Copy redirect URI</button></li>
+ <li>Tick <b>Web API</b>, agree to the terms and Save.</li><li>Open the app's <b>Settings</b>, copy the <b>Client ID</b> and paste it below.</li></ol>
+ <input class="inp" id="cid" placeholder="Paste Client ID" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn" data-a="saveCid" style="margin-top:8px">Save and connect</button>`;
+ if(!spOn())return `<p style="margin:0 0 8px">Client ID saved. Now connect your Spotify account.</p><button class="btn" data-a="spConnect" style="background:#1ed760;color:#05210f;border-color:#1ed760">Connect Spotify</button> <button class="btn" data-a="spForget">Change Client ID</button>`;
+ return `<p style="margin:0 0 6px"><b style="color:#1ed760">Connected.</b> Study playlist: <b>${SP.playlist?esc(SP.playlist.name):'not chosen yet'}</b></p>
+ <label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="auto" ${SP.auto?'checked':''} style="width:20px;height:20px;accent-color:#1ed760"> Start it when I tap Surprise me</label>
+ <button class="btn" data-a="loadPl">${PLS?'Refresh playlists':'Choose playlist'}</button> <button class="btn" data-a="spOff">Disconnect</button>
+ <div id="pls">${PLS?PLS.map(p=>`<button class="pl ${SP.playlist&&SP.playlist.id===p.id?'on':''}" data-a="pickPl" data-id="${esc(p.id)}">${esc(p.name)}</button>`).join(''):''}</div>`}
+V.progress_after=()=>{const a=$('#auto');if(a)a.onchange=()=>{SP.auto=a.checked;spSave()}};
 const TABS=[['learn','✦','Learn'],['interests','◎','Interests'],['saved','★','Saved'],['progress','▲','Progress']];
 function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML=''}
  $('#nav').innerHTML=TABS.map(([k,i,l])=>`<button class="${tab===k?'on':''}" data-a="tab" data-t="${k}"><span class="i">${i}</span>${l}</button>`).join('');
- $('#main').innerHTML=V[tab]();if(V[tab].after)V[tab].after()}
+ $('#main').innerHTML=V[tab]();if(V[tab].after)V[tab].after();if(tab==='progress')V.progress_after()}
 
 // ---------- actions ----------
 const ACT={
  tab:b=>{if(tab==='learn'&&CUR&&CUR.kind==='lesson'){clearInterval(timer);const r=ST.seen[CUR.id]||(ST.seen[CUR.id]={t:Date.now(),secs:0});r.secs=(r.secs||0)+secs;save()}if(b.dataset.t==='learn'&&tab==='learn'){CUR=null}tab=b.dataset.t;render();window.scrollTo(0,0)},
- go:()=>nextCard(),
+ go:()=>{nextCard();if(spOn()&&SP.auto&&SP.playlist&&!(NP&&NP.playing))spStartPlaylist(true)},
  y:()=>{finishLesson(1);nextCard()},
  x:()=>{finishLesson(-1);nextCard()},
  next:()=>nextCard(),
@@ -210,6 +277,16 @@ const ACT={
   bump(l.topic,4);save();window.open(claudeLink(`I'm reading a short lesson called "${l.title}" (${tname(l.topic)}): ${l.hook}\n\n${q}\n\nKeep it short and direct, British English.`),'_blank')},
  qans:b=>{if(CUR.ans!=null)return;const l=BYID[CUR.id];CUR.ans=+b.dataset.i;const ok=CUR.ans===l.quiz.a;const q=ST.quiz[l.id]||{step:0};const g=[1,3,7,21,60];
   if(ok){q.step=Math.min(q.step+1,g.length-1);q.due=addDays(dkey(),g[q.step]);bump(l.topic,1)}else{q.step=0;q.due=addDays(dkey(),1)}ST.quiz[l.id]=q;save();render()},
+
+ copyRedirect:async()=>{try{await navigator.clipboard.writeText(REDIRECT);toast('Copied')}catch(e){toast('Copy failed: select it instead')}},
+ saveCid:()=>{const v=($('#cid')||{}).value||'';const id=v.trim();if(!/^[0-9a-f]{32}$/i.test(id)){toast('That doesn\'t look like a Client ID (32 letters and numbers)');return}SP.clientId=id;spSave();spLogin()},
+ spConnect:()=>spLogin(),
+ spForget:()=>{SP={auto:true};spSave();render()},
+ spOff:()=>{SP={clientId:SP.clientId,auto:SP.auto,playlist:SP.playlist};NP=null;PLS=null;spSave();render();toast('Disconnected')},
+ loadPl:async()=>{try{const j=await api('/me/playlists?limit=50');PLS=(j.items||[]).filter(Boolean).map(p=>({id:p.id,name:p.name,uri:p.uri}));if(!PLS.length)toast('No playlists found');render()}catch(e){toast(e.code==='auth'?'Reconnect Spotify first':'Couldn\'t load playlists')}},
+ pickPl:b=>{const p=(PLS||[]).find(x=>x.id===b.dataset.id);if(!p)return;SP.playlist=p;spSave();render();toast('Study playlist: '+p.name)},
+ mPlay:async()=>{if(spBusy)return;spBusy=true;try{if(NP&&NP.playing){await api('/me/player/pause',{method:'PUT'});NP.playing=false;drawBar()}else if(NP){try{await api('/me/player/play',{method:'PUT'});NP.playing=true;drawBar()}catch(e){await spStartPlaylist(false)}}else await spStartPlaylist(false)}catch(e){toast(e.status===404?'Open Spotify for a second, then try again':'Spotify didn\'t respond')}spBusy=false;setTimeout(spPoll,800)},
+ mNext:async()=>{try{await api('/me/player/next',{method:'POST'});setTimeout(spPoll,700)}catch(e){toast(e.status===404?'Nothing is playing yet: tap ▶':'Spotify didn\'t respond')}},
  reread:b=>{CUR={kind:'lesson',id:b.dataset.id};tab='learn';render();window.scrollTo(0,0)},
  unsave:b=>{ST.saved=ST.saved.filter(x=>x!==b.dataset.id);save();render()},
  export:async()=>{try{await navigator.clipboard.writeText(JSON.stringify(ST));toast('Backup copied')}catch(e){toast('Copy failed')}},
@@ -219,7 +296,7 @@ const ACT={
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[b.dataset.a];if(f){e.preventDefault();f(b)}});
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
-load();
+(async()=>{try{await spCallback()}catch(e){}load();spPoll()})();
 }
 </script>
 </body>
