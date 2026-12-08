@@ -117,6 +117,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .big{width:100%;margin-top:16px}
 .nav{display:flex;justify-content:space-between;gap:8px;margin-top:10px}
 .nav button{background:none;border:0;color:var(--mut);min-height:44px;padding:0 6px;font-size:15px}
+#cancelm,#abandon{color:#ff9b96;font-weight:600}
 .done{text-align:center;padding:40px 20px}.done h2{font-size:28px;margin:0 0 6px}
 </style>
 
@@ -1268,7 +1269,7 @@ function runTimer(){clearInterval(tick);const el=$('timer');const up=()=>{if(!MO
 VIEWS.mock=({m})=>{setTitle(MODS[m].short+' mock');const c=MOCKS[m],h=(st.mocks||{})[m]||[],active=MOCK&&MOCK.m===m&&!MOCK.done;
   V.innerHTML=`<div class="qcard"><div class="top"><span>${MODS[m].code}</span><span>${c.mins} minutes</span></div><div class="qtext">${c.label}</div><p style="color:var(--pmut);margin:8px 0 0">${c.desc}</p>
    <ul class="rules"><li>The timer keeps running if you leave the app; your typed answers are saved as you go.</li><li>Photos of written work are kept until the app is closed, so take them near the end.</li><li>${SAMPLE?'Written answers are marked by Claude at the end.':'At the end, multiple-choice answers mark automatically and you mark written answers against the mark scheme.'}</li></ul></div>
-   ${active?`<button class="big" id="resume">Resume mock (${fmtT(timeLeft())} left)</button><div class="nav"><button id="abandon">Abandon this mock</button></div>`:`<button class="big" id="startm">Start the ${c.mins}-minute mock</button>`}
+   ${active?`<button class="big" id="resume">Resume mock (${fmtT(timeLeft())} left)</button><div class="nav"><button id="abandon">Cancel exam</button></div>`:`<button class="big" id="startm">Start the ${c.mins}-minute mock</button>`}
    ${h.length?`<div class="panel" style="margin-top:16px"><h2>Past mocks</h2><div class="hist">${h.slice(0,6).map(x=>`<div><span>${esc(x.d)}</span><span>${x.s}/${x.max} (${Math.round(x.s/x.max*100)}%, ${bandOf(x.s/x.max)})</span></div>`).join('')}</div></div>`:''}`;
   if(active){$('resume').addEventListener('click',()=>go('mockrun',{m}));$('abandon').addEventListener('click',e=>{if(!confirm2(e.target))return;MOCK=null;MPH={};saveMock();runTimer();render()})}
   else $('startm').addEventListener('click',()=>{if(MOCK&&!MOCK.done&&MOCK.m!==m){if(!confirm2($('startm')))return}MOCK={m,start:Date.now(),mins:c.mins,items:c.build(),ans:{},i:0};MPH={};saveMock();runTimer();go('mockrun',{m})})};
@@ -1277,7 +1278,7 @@ VIEWS.mockrun=({m})=>{if(!MOCK||MOCK.m!==m){back();return}const it=MOCK.items[MO
   V.innerHTML=`${MOCK.timeup?'<div class="warn">Time is up. Finish and mark when you\'re ready.</div>':''}<div class="qnav">${MOCK.items.map((_,k)=>`<button class="${k===MOCK.i?'cur':''} ${answered(k)?'done':''}" data-k="${k}">${k+1}</button>`).join('')}</div>
    <div class="qcard"><div class="top"><span>Question ${MOCK.i+1} · ${esc(it.q.topic)}</span><span>${it.type==='mcq'?'1 mark':it.q.max+' marks'}</span></div><div id="body"></div></div>
    <div class="ctrl"><button class="again" id="pq" ${MOCK.i?'':'disabled'}>‹ Previous</button><button class="got" id="nq">${MOCK.i<n-1?'Next ›':'Review'}</button></div>
-   <button class="big fin" id="finish">Finish and mark</button>`;
+   <button class="big fin" id="finish">Finish and mark</button><div class="nav"><button id="cancelm">Cancel exam</button></div>`;
   const body=$('body');
   if(it.type==='mcq'){body.innerHTML=`<div class="qtext">${it.q.q}</div><div class="opts">${it.q.opts.map((o,i)=>`<button class="opt ${MOCK.ans[MOCK.i]===i?'sel':''}" data-i="${i}"><span class="l">${L[i]}</span><span>${o}</span></button>`).join('')}</div>`;
     body.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{MOCK.ans[MOCK.i]=+b.dataset.i;saveMock();body.querySelectorAll('.opt').forEach(x=>x.classList.toggle('sel',x===b));V.querySelector(`.qnav [data-k="${MOCK.i}"]`).classList.add('done')}))}
@@ -1286,7 +1287,9 @@ VIEWS.mockrun=({m})=>{if(!MOCK||MOCK.m!==m){back();return}const it=MOCK.items[MO
   $('pq').addEventListener('click',()=>{MOCK.i--;saveMock();go('mockrun',{m},true)});
   $('nq').addEventListener('click',()=>{if(MOCK.i<n-1){MOCK.i++;saveMock();go('mockrun',{m},true)}else $('finish').scrollIntoView({behavior:'smooth'})});
   $('finish').addEventListener('click',e=>{const left=MOCK.items.filter((_,k)=>!answered(k)).length;if(!e.target.dataset.sure){e.target.dataset.sure=1;e.target.textContent=left?`${left} unanswered. Tap again to finish`:'Tap again to finish and mark';return}
-    MOCK.done=1;MOCK.end=Date.now();saveMock();runTimer();go('mockres',{m},true)})};
+    MOCK.done=1;MOCK.end=Date.now();saveMock();runTimer();go('mockres',{m},true)});
+  $('cancelm').addEventListener('click',e=>{if(!e.target.dataset.sure){e.target.dataset.sure=1;e.target.textContent='Tap again to cancel. Your answers will be deleted';setTimeout(()=>{delete e.target.dataset.sure;e.target.textContent='Cancel exam'},3500);return}
+    MOCK=null;MPH={};saveMock();runTimer();stack.pop();render()})};
 VIEWS.mockres=({m})=>{if(!MOCK||MOCK.m!==m){back();return}setTitle('Mock results');
   const longs=MOCK.items.map((it,k)=>[it,k]).filter(([it])=>it.type==='long');MOCK.res=MOCK.res||{};
   const pending=longs.filter(([,k])=>!MOCK.res[k]);
