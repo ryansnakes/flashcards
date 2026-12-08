@@ -7,14 +7,14 @@
 <meta name="apple-mobile-web-app-title" content="Revision">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#1d3557">
+<meta name="theme-color" content="#070b16">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
 <title>Uni Revision</title>
 <meta name="claude:search" content="A phone-friendly university revision app for four modules: operations management, maths for data science, business analytics and applied AI. A home screen leads to flashcards, randomly generated practice tests with worked answers, exam guides, cheat sheets and formula sheets, and full lecture notes. Styled like ruled index cards on a deep blue desk, similar to Anki, Quizlet or a revision guide.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: calm, quick, a study tool you open on the bus.
    IDEA: a box of ruled index cards with a coloured tab per module.
@@ -194,6 +194,135 @@ details summary{cursor:pointer;color:var(--pmut);font-weight:600;font-size:14px;
 .sbox{width:100%;min-height:50px;border-radius:14px;border:0;padding:0 16px;font-size:16px;font-family:inherit;background:var(--card);color:var(--cink)}
 mark{background:#ffe27a;color:#18202b;border-radius:3px;padding:0 1px}
 .sc summary{list-style:none;color:var(--cink);font-weight:400;margin:0}.sc summary .top{display:block;font-size:13px;color:var(--pmut);font-weight:600;margin-bottom:4px}.sc summary b{font-size:16px}
+</style>
+<style>
+/* ===== Night-study theme =====
+   VOICE: confident and energetic, like a good revision playlist.
+   IDEA: a late-night desk lit by your four module colours: aurora light behind glass cards.
+   PICTURE: the home hero (greeting, progress ring, countdown), then glowing glass tiles.
+   COLOUR and TYPE: ink-blue night, four module hues as light, Unbounded for display, Schibsted Grotesk for text.
+   LAYOUT: one column on phones, generous cards, big numbers where they matter. */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#070b16;--ink:#eef2ff;--card:rgba(255,255,255,.055);--card2:rgba(255,255,255,.09);--cink:#eef2ff;--rule:rgba(255,255,255,.11);--margin:rgba(255,120,120,.55);--mut:#9aa6c4;--pmut:#9aa6c4;--ok:#35d49a;--bad:#ff6b6b;--line:rgba(255,255,255,.12);--disp:"Unbounded","Schibsted Grotesk",system-ui,sans-serif}
+body{background:var(--bg)}
+body::before{content:"";position:fixed;inset:-20vmax;z-index:-1;pointer-events:none;
+ background:radial-gradient(38vmax 32vmax at 12% 8%,rgba(239,111,60,.30),transparent 65%),radial-gradient(34vmax 30vmax at 92% 18%,rgba(43,179,163,.26),transparent 65%),radial-gradient(36vmax 34vmax at 80% 88%,rgba(122,167,255,.26),transparent 65%),radial-gradient(30vmax 28vmax at 8% 92%,rgba(242,177,52,.18),transparent 65%);
+ animation:drift 28s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(3vmax,-2vmax,0) rotate(8deg)}}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(7,11,22,0),rgba(7,11,22,.55));}
+/* glass surfaces */
+.tile,.mod,.list,.doc,.qcard,.face,.panel,.next,.sbox,.searchbtn{background:var(--card);border:1px solid var(--line);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);box-shadow:0 10px 30px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06)}
+button{transition:transform .12s ease,box-shadow .2s ease,background .2s ease}
+button:active{transform:scale(.97)}
+/* top bar */
+.bar{background:rgba(7,11,22,.62);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar h1{font-family:var(--disp);font-weight:700;font-size:17px;letter-spacing:.01em}
+.backbtn{background:var(--card2);border:1px solid var(--line)}
+.timer{background:linear-gradient(135deg,var(--c),#ffffff22);color:#0b1020}
+.timer.low{background:var(--bad);color:#fff;animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.6}}
+/* home hero */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;margin:6px 0 14px}
+.eyebrow{margin:0;color:var(--mut);font-size:14px;font-weight:600}
+.hero h2{font-family:var(--disp);font-weight:800;font-size:clamp(30px,8.4vw,46px);line-height:1.02;margin:4px 0 8px;letter-spacing:-.01em;
+ background:linear-gradient(100deg,#fff 30%,#ffd2b8 55%,#a9ffef 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{margin:0;color:var(--mut);font-size:15px}
+.ring{position:relative;width:108px;height:108px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .rv{position:absolute;inset:0;display:grid;place-items:center;text-align:center;line-height:1.1}
+.ring .rv b{font-family:var(--disp);font-size:24px;font-weight:700}.ring .rv small{display:block;color:var(--mut);font-size:11px;font-weight:600}
+.ring circle.prog{transition:stroke-dashoffset 1.2s cubic-bezier(.2,.8,.2,1)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.stat{border-radius:16px;padding:12px 12px 10px;background:var(--card);border:1px solid var(--line)}
+.stat b{display:flex;align-items:center;gap:6px;font-family:var(--disp);font-size:22px;font-weight:700;line-height:1}
+.stat b svg{width:20px;height:20px;flex:none}
+.stat span{display:block;margin-top:6px;color:var(--mut);font-size:12px;font-weight:600}
+.count{position:relative;overflow:hidden;display:flex;align-items:center;gap:16px;border-radius:20px;padding:16px 18px;margin:0 0 12px;
+ background:linear-gradient(120deg,rgba(122,167,255,.28),rgba(239,111,60,.22));border:1px solid rgba(255,255,255,.16)}
+.count .big3{font-family:var(--disp);font-weight:800;font-size:54px;line-height:.9;background:linear-gradient(180deg,#fff,#c9d6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.count .cl b{display:block;font-size:17px}.count .cl span{color:#d5ddf3;font-size:14px}
+.searchbtn{border-radius:16px;color:var(--mut);min-height:52px}
+.resume{background:linear-gradient(120deg,var(--om),#ff9e6b);box-shadow:0 10px 30px rgba(239,111,60,.35)}
+/* tiles */
+.tiles{gap:12px;margin-top:4px}
+.tile{background-image:none;border-radius:20px;color:var(--cink);min-height:150px;padding:16px 14px 14px;overflow:hidden;animation:rise .5s both}
+.tile::before{content:"";position:absolute;inset:auto -30% -55% auto;width:150px;height:150px;border-radius:50%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.35;left:auto;top:auto;bottom:-60px;right:-50px}
+.tile svg{width:44px;height:44px;padding:9px;border-radius:14px;background:linear-gradient(135deg,var(--c),rgba(255,255,255,.15));color:#0b1020;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.tile svg *{stroke:#0b1020}.tile svg [fill="var(--c)"]{fill:#0b1020}
+.tile b{font-family:var(--disp);font-weight:700;font-size:16px;line-height:1.2;margin-top:12px}
+.tile span{color:var(--mut)}
+.tile:nth-child(2){animation-delay:.05s}.tile:nth-child(3){animation-delay:.1s}.tile:nth-child(4){animation-delay:.15s}.tile:nth-child(5){animation-delay:.2s}.tile:nth-child(6){animation-delay:.25s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.next{border-radius:20px}
+.next h2{font-family:var(--disp);font-weight:600;font-size:14px;color:var(--ink);letter-spacing:.02em}
+/* module picker and lists */
+.mod{border-radius:20px;color:var(--cink);min-height:84px;padding:16px 16px 16px 24px;animation:rise .45s both}
+.mod::before{width:6px;top:14px;bottom:14px;left:10px;border-radius:6px;background:linear-gradient(180deg,var(--c),rgba(255,255,255,.2));box-shadow:0 0 18px var(--c)}
+.mod b{font-family:var(--disp);font-weight:600;font-size:16px}
+.mod:nth-child(2){animation-delay:.05s}.mod:nth-child(3){animation-delay:.1s}.mod:nth-child(4){animation-delay:.15s}
+.mod i{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:var(--ink)}
+.list{border-radius:20px}
+.row{color:var(--cink);border-top:1px solid var(--line)}
+.row .n{background:linear-gradient(135deg,var(--c),rgba(255,255,255,.25));color:#0b1020;border-radius:10px;width:32px;height:32px}
+.sect{font-family:var(--disp);font-weight:600;font-size:13px;color:var(--ink);letter-spacing:.03em;margin:22px 4px 10px}
+.lede{color:var(--mut)}
+/* documents */
+.doc{border-radius:20px;border-top:1px solid var(--line);position:relative;overflow:hidden;color:#e7ecfb}
+.doc::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--c),transparent)}
+.doc h2{font-family:var(--disp);font-weight:700;font-size:19px;color:#fff}
+.doc h3{color:#fff}
+.doc th{background:rgba(255,255,255,.08);color:#fff}
+.doc th,.doc td{border-color:var(--line)}
+.doc b{color:#fff}
+.dnav button{background:var(--card);border:1px solid var(--line);border-radius:14px}
+/* chips and segmented controls */
+.chip{border-color:var(--line);background:var(--card)}
+.chip[aria-pressed=true],.seg button[aria-pressed=true]{background:linear-gradient(135deg,var(--c),#fff);color:#0b1020;border-color:transparent;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+.seg{background:var(--card);border:1px solid var(--line)}
+/* flashcards */
+.face{border-radius:22px;background-image:none;padding:24px 22px;background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03))}
+.face.front::after{content:"";position:absolute;inset:0;border-radius:22px;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 -60px 80px -60px var(--c)}
+.face.back{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 26%,transparent),rgba(255,255,255,.04));border-color:color-mix(in srgb,var(--c) 45%,transparent)}
+.q{font-family:var(--disp);font-weight:700;font-size:clamp(20px,5.4vw,26px);line-height:1.25}
+.a{font-size:18px;line-height:1.6}
+.face .top{color:var(--mut)}
+.hint{color:var(--mut)}
+.bar2{background:rgba(255,255,255,.1)}.bar2 i{background:linear-gradient(90deg,var(--c),#fff);box-shadow:0 0 12px var(--c)}
+.again{background:var(--card);border:1px solid var(--line)!important}
+.got,.big{background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 55%,#fff));color:#0b1020;box-shadow:0 10px 26px color-mix(in srgb,var(--c) 40%,transparent);border-radius:16px}
+.big{font-family:var(--disp);font-weight:700;font-size:16px;letter-spacing:.01em}
+.big.fin{background:var(--card);color:var(--ink);box-shadow:none;border:1px solid var(--line)}
+/* tests and marking */
+.qcard{border-radius:20px;border-top:1px solid var(--line);position:relative;overflow:hidden}
+.qcard::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--c),transparent)}
+.qtext{color:#fff}
+.qtext th,.pq th{background:rgba(255,255,255,.08)}.qtext th,.qtext td,.pq th,.pq td{border-color:var(--line)}
+.opt{border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--cink);border-radius:16px}
+.opt .l{background:rgba(255,255,255,.1);color:#fff}
+.opt.ok{border-color:var(--ok);background:rgba(53,212,154,.14)}.opt.ok .l{background:var(--ok);color:#06281c}
+.opt.no{border-color:var(--bad);background:rgba(255,107,107,.13)}.opt.no .l{background:var(--bad)}
+.opt.sel{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,transparent)}.opt.sel .l{background:var(--c);color:#0b1020}
+.ex{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:14px}
+.score .big2{font-family:var(--disp);font-weight:800;font-size:60px;background:linear-gradient(180deg,#fff,#c9d6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.scorering{width:150px;height:150px;margin:6px auto 0;position:relative}
+.scorering svg{width:100%;height:100%;transform:rotate(-90deg)}
+.scorering .rv{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:34px}
+.panel{border-radius:18px}
+.panel h2{font-family:var(--disp);font-weight:600;font-size:13px;color:var(--ink)}
+textarea{background:rgba(0,0,0,.25);border:1px solid var(--line);color:#fff;border-radius:14px}
+textarea:focus{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 30%,transparent)}
+.addph{border-color:var(--line);color:var(--mut);border-radius:14px}
+.your{background:rgba(255,255,255,.05)}
+.scheme label{background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.qnav button{border-color:var(--line);background:var(--card)}
+.qnav button.done{background:color-mix(in srgb,var(--c) 30%,transparent)}
+.qnav button.cur{background:linear-gradient(135deg,var(--c),#fff);color:#0b1020}
+.sbox{color:#fff;border-radius:16px}
+.sbox::placeholder{color:var(--mut)}
+mark{background:linear-gradient(90deg,#ffe27a,#ffb86b)}
+.warn{border-radius:14px}
+.pb{background:rgba(255,255,255,.12)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:50}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
 </style>
 <script>
 {
@@ -621,7 +750,11 @@ const $=id=>document.getElementById(id), V=$('view');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let st={};try{st=JSON.parse(localStorage.getItem('uniflash')||'{}')}catch(e){}
 st.known=st.known||{};st.tests=st.tests||{};
-const save=()=>{try{localStorage.setItem('uniflash',JSON.stringify(st))}catch(e){}};
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const save=()=>{st.days=st.days||[];const t=today();if(!st.days.includes(t)){st.days.push(t);st.days=st.days.slice(-120)}try{localStorage.setItem('uniflash',JSON.stringify(st))}catch(e){}};
+function streak(){const s=new Set(st.days||[]);let n=0;const d=new Date();if(!s.has(today()))d.setDate(d.getDate()-1);for(;;){const k=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;if(!s.has(k))break;n++;d.setDate(d.getDate()-1)}return n}
+function ring(p,size,id){const r=size/2-9,c=2*Math.PI*r;return `<svg viewBox="0 0 ${size} ${size}"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ef6f3c"/><stop offset=".5" stop-color="#f2b134"/><stop offset="1" stop-color="#2bb3a3"/></linearGradient></defs><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="10"/><circle class="prog" cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="url(#${id})" stroke-width="10" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c}" data-off="${c*(1-Math.max(0,Math.min(1,p)))}"/></svg>`}
+function fillRings(){requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('circle.prog').forEach(c=>c.style.strokeDashoffset=c.dataset.off)))}
 const deck=id=>M.find(m=>m.id===id);
 /* content file (notes and summaries) */
 let DATA=null,dataP=null;
@@ -637,6 +770,10 @@ function go(view,arg,replace){if(replace)stack.pop();stack.push([view,arg]);rend
 function back(){if(stack.length>1){stack.pop();render()}}
 $('back').addEventListener('click',back);
 function render(){const [v,a]=stack[stack.length-1];$('back').hidden=stack.length<2;document.documentElement.style.setProperty('--c',a&&a.m?`var(--${a.m})`:'var(--om)');window.scrollTo(0,0);VIEWS[v](a||{})}
+function greet(){const h=new Date().getHours();return h<5?'Late one':h<12?'Morning':h<18?'Afternoon':'Evening'}
+function celebrate(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=document.createElement('canvas');c.id='confetti';document.body.append(c);const x=c.getContext('2d'),W=c.width=innerWidth*devicePixelRatio,H=c.height=innerHeight*devicePixelRatio,col=['#ef6f3c','#2bb3a3','#f2b134','#7aa7ff','#ffffff'];
+  const ps=Array.from({length:140},()=>({x:W/2,y:H*.35,vx:(Math.random()-.5)*W*.03,vy:-Math.random()*H*.025-H*.008,r:(4+Math.random()*6)*devicePixelRatio,c:col[Math.floor(Math.random()*5)],a:Math.random()*6,s:(Math.random()-.5)*.3}));let f=0;
+  (function tick(){x.clearRect(0,0,W,H);ps.forEach(p=>{p.vy+=H*.0009;p.x+=p.vx;p.y+=p.vy;p.vx*=.985;p.a+=p.s;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()});if(++f<150)requestAnimationFrame(tick);else c.remove()})()}
 function setTitle(t){$('title').textContent=t;document.title=t==='Uni Revision'?t:t+' · Uni Revision'}
 const ICON={
 fc:'<svg viewBox="0 0 40 40"><rect x="9" y="5" width="26" height="19" rx="3" fill="var(--c)" opacity=".5"/><rect x="4" y="13" width="28" height="21" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10 21h14M10 27h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
@@ -655,13 +792,18 @@ home(){setTitle('Uni Revision');
   const weak=Object.keys(MODS).flatMap(wsList).sort((a,b)=>a.p-b.p).slice(0,3),act=MOCK&&!MOCK.done;
   V.innerHTML=`<button class="searchbtn" id="sbtn"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Search cards, notes and sheets</button>
   ${act?`<button class="resume" id="rmock"><b>Mock in progress: ${MODS[MOCK.m].short}</b><span>${MOCK.timeup?'Time is up · finish and mark':fmtT(timeLeft())+' left'} · tap to resume</span></button>`:''}
-  <p class="hello">What are we revising?</p><p class="lede">${kn} of ${tot} flashcards known across your four modules.</p>
+  <section class="hero"><div><p class="eyebrow">${new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}</p><h2>${greet()}, Ryan.</h2><p class="sub">What are we revising?</p></div>
+   <div class="ring">${ring(kn/tot,108,'gh')}<div class="rv"><div><b>${Math.round(kn/tot*100)}%</b><small>cards known</small></div></div></div></section>
+  <div class="stats"><div class="stat"><b><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-3 0-7 1-9.5z" fill="#ff8a4c"/></svg>${streak()}</b><span>day streak</span></div>
+   <div class="stat"><b>${Object.values(st.tests).reduce((s,a)=>s+a.length,0)+Object.values(st.mocks||{}).reduce((s,a)=>s+a.length,0)+Object.values(st.eqh||{}).reduce((s,a)=>s+a.length,0)}</b><span>tests done</span></div>
+   <div class="stat"><b>${(()=>{const a=Object.values(st.tests).flat().slice(0,30);return a.length?Math.round(a.reduce((s,x)=>s+x.s/x.n,0)/a.length*100)+'%':'–'})()}</b><span>avg score</span></div></div>
+  ${(()=>{const d=DATES.find(x=>/^\d{4}-/.test(x[1]));if(!d)return '';const t=daysTo(d[1]),n=+((t.match(/\d+/)||[0])[0]);return t==='passed'?'':`<div class="count"><span class="big3">${t==='today'?'0':t==='tomorrow'?'1':n}</span><div class="cl"><b>${t==='today'?'Due today':t==='tomorrow'?'day to go':'days to go'}</b><span>${esc(d[0])}</span></div></div>`})()}
   <div class="tiles">${Object.entries(SECT).map(([k,[t,s]],i)=>`<button class="tile" data-s="${k}" style="--c:var(--${['om','ds','ba','ai','ds','om'][i]})">${ICON[k]}<div><b>${t}</b><span>${s}</span></div></button>`).join('')}</div>
   <div class="next"><h2>Weak spots</h2>${weak.length?weak.map(x=>`<button class="wrow wbtn" data-m="${x.m}" data-t="${esc(x.t)}"><span>${esc(x.t)} <small>${MODS[x.m].short}</small></span>${pctBar(x.p)}<em>${Math.round(x.p*100)}%</em></button>`).join('')+'<button class="more" id="allw">See all and practise ›</button>':'<p class="dl" style="color:var(--mut)">They\'ll appear here once you\'ve done a few tests or exam questions.</p>'}</div>
   <div class="next"><h2>Coming up</h2>${DATES.map(([n,d])=>`<div class="dl"><span>${esc(n)}</span><em>${esc(daysTo(d))}</em></div>`).join('')}</div>`;
   V.querySelectorAll('.tile').forEach(b=>b.addEventListener('click',()=>go('pick',{s:b.dataset.s})));
   $('sbtn').addEventListener('click',()=>go('search',{}));if(act)$('rmock').addEventListener('click',()=>{go('mock',{m:MOCK.m});go('mockrun',{m:MOCK.m})});
-  V.querySelectorAll('.wbtn').forEach(b=>b.addEventListener('click',()=>startTest(b.dataset.m,[b.dataset.t])));const aw=$('allw');if(aw)aw.addEventListener('click',()=>go('weak',{}))},
+  V.querySelectorAll('.wbtn').forEach(b=>b.addEventListener('click',()=>startTest(b.dataset.m,[b.dataset.t])));const aw=$('allw');if(aw)aw.addEventListener('click',()=>go('weak',{}));fillRings()},
 pick({s}){setTitle(SECT[s][0]);
   const info=m=>{const d=deck(m);if(s==='fc'){const k=d.cards.filter(c=>st.known[m+':'+c[1]]).length;return `${k}/${d.cards.length} known`}
     if(s==='pt'){const h=st.tests[m]||[];return h.length?`last ${h[0].s}/${h[0].n}`:'no tests yet'}
@@ -1018,10 +1160,11 @@ function testRun(m){if(!T||T.m!==m){back();return}const q=T.qs[T.i],L='ABCD';set
     const s=T.pick.filter((p,i)=>p===T.qs[i].ans).length,t=new Date();T.qs.forEach((q,i)=>wsAdd(m,q.topic,T.pick[i]===q.ans?1:0,1));(st.tests[m]=st.tests[m]||[]).unshift({d:t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+' '+t.toTimeString().slice(0,5),s,n:T.qs.length});st.tests[m]=st.tests[m].slice(0,10);save();go('res',{m},true)}})}
 function testResult(m){if(!T){back();return}const s=T.pick.filter((p,i)=>p===T.qs[i].ans).length,n=T.qs.length,pc=Math.round(s/n*100),L='ABCD';setTitle('Results');
   const miss=T.qs.map((q,i)=>[q,i]).filter(([q,i])=>T.pick[i]!==q.ans);
-  V.innerHTML=`<div class="qcard score"><div class="big2">${s}/${n}</div><p style="color:var(--pmut)">${pc}% · ${pc>=80?'Excellent work.':pc>=60?'Good. Review the ones you missed below.':pc>=40?'Getting there. Go over the worked answers below.':'Worth another look at the notes for these topics.'}</p></div>
+  V.innerHTML=`<div class="qcard score"><div class="scorering">${ring(s/n,150,'sr')}<div class="rv">${pc}%</div></div><div class="big2" style="font-size:34px;margin-top:6px">${s}/${n}</div><p style="color:var(--pmut)">${pc>=80?'Excellent work.':pc>=60?'Good. Review the ones you missed below.':pc>=40?'Getting there. Go over the worked answers below.':'Worth another look at the notes for these topics.'}</p></div>
   <button class="big" id="again2">New test, same settings</button>
   <div class="nav"><button id="chg">Change settings</button><button id="home">Home</button></div>
   ${miss.length?`<div class="sect">Questions to review</div><div class="rev">${miss.map(([q,i])=>`<div class="qcard"><div class="top"><span>${esc(q.topic)}</span><span>You chose ${L[T.pick[i]]}</span></div><div class="qtext">${q.q}</div><div class="ex"><b class="v">Answer ${L[q.ans]}: ${q.opts[q.ans]}</b>${q.ex}</div></div>`).join('')}</div>`:''}`;
+  fillRings();if(pc>=70)celebrate();
   $('again2').addEventListener('click',()=>{T={...T,qs:makeTest(m,T.n,T.kind,T.topics),i:0,pick:[]};go('run',{m},true)});
   $('chg').addEventListener('click',back);$('home').addEventListener('click',()=>{stack=[];go('home')})}
 
@@ -1228,7 +1371,7 @@ function selfMark(q,store,box,done){
   if(store.photos.length){const t=box.querySelector('.thumbs');store.photos.forEach(b=>{const im=document.createElement('img');im.src=URL.createObjectURL(b);im.className='big-th';t.append(im)})}
   box.querySelector('#savem').addEventListener('click',()=>done({by:'self',parts:tot().map(a=>({a,f:''}))}))}
 function showMarks(q,res,store){const got=res.parts.reduce((s,x)=>s+x.a,0);
-  return `<div class="qcard"><div class="score"><div class="big2">${got}/${q.max}</div><p style="color:var(--pmut)">${Math.round(got/q.max*100)}% · ${res.by==='claude'?'marked by Claude':'self-marked'}</p></div>
+  return `<div class="qcard"><div class="score"><div class="scorering">${ring(got/q.max,150,'q'+Math.random().toString(36).slice(2,7))}<div class="rv">${Math.round(got/q.max*100)}%</div></div><div class="big2" style="font-size:34px;margin-top:6px">${got}/${q.max}</div><p style="color:var(--pmut)">${Math.round(got/q.max*100)}% · ${res.by==='claude'?'marked by Claude':'self-marked'}</p></div>
    ${res.overall?`<div class="ex">${esc(res.overall)}</div>`:''}</div>`+
    q.parts.map((p,i)=>`<div class="qcard sm"><div class="pq"><b>(${String.fromCharCode(97+i)})</b> <span>${p.q}</span> <em class="mk ${res.parts[i].a===p.m?'full':res.parts[i].a?'part':'zero'}">${res.parts[i].a}/${p.m}</em></div>
     ${res.parts[i].f?`<div class="fb">${esc(res.parts[i].f)}</div>`:''}<details><summary>Model answer and mark scheme</summary><div class="ex">${p.model}<ul>${p.sc.map(s=>`<li>${esc(s[0])} [${s[1]}]</li>`).join('')}</ul></div></details></div>`).join('')}
@@ -1247,6 +1390,7 @@ VIEWS.eqm=({m})=>{setTitle(MODS[m].short+' exam questions');const h=(st.eqh||{})
 VIEWS.eqq=({m})=>{if(!CUR){back();return}const {q,store}=CUR;setTitle(q.title);
   if(CUR.res){V.innerHTML=showMarks(q,CUR.res,store)+`<button class="big" id="newq">Another one like this</button><div class="nav"><button id="tolist">All question types</button><button id="home2">Home</button></div>`;
     $('newq').addEventListener('click',()=>{const g=LONG[m].find(g=>g.t===q.topic&&g.name===q.title)||LONG[m].find(g=>g.t===q.topic)||P(LONG[m]);CUR={q:g.f(),store:{ans:[],photos:[]},res:null};go('eqq',{m},true)});
+    fillRings();if(CUR.res&&!CUR.cel&&CUR.res.parts.reduce((s,x)=>s+x.a,0)/q.max>=.7){CUR.cel=1;celebrate()}
     $('tolist').addEventListener('click',back);$('home2').addEventListener('click',()=>{stack=[];go('home')});return}
   V.innerHTML=`<div class="qcard"><div class="top"><span>${MODS[m].code} · ${esc(q.topic)}</span><span>${q.max} marks</span></div><div id="af"></div></div>
    <button class="big" id="markit">${SAMPLE?'Mark my answer with Claude':'Check my answer'}</button><p class="lede" style="margin-top:10px">${SAMPLE?'Claude reads your typed answers and photos and marks them against the mark scheme.':'You\'ll see the model answer and mark scheme to mark yourself; matching final answers are ticked automatically.'}</p>`;
@@ -1299,11 +1443,12 @@ VIEWS.mockres=({m})=>{if(!MOCK||MOCK.m!==m){back();return}setTitle('Mock results
   let got=0,max=0;const rows=MOCK.items.map((it,k)=>{if(it.type==='mcq'){const ok=MOCK.ans[k]===it.q.ans;got+=ok?1:0;max+=1;return {k,it,got:ok?1:0,max:1}}const g=MOCK.res[k].parts.reduce((s,x)=>s+x.a,0);got+=g;max+=it.q.max;return {k,it,got:g,max:it.q.max}});
   if(!MOCK.recorded){rows.forEach(r=>wsAdd(m,r.it.q.topic,r.got,r.max));const t=new Date(MOCK.start);(st.mocks=st.mocks||{})[m]=[{d:t.toLocaleDateString('en-GB',{day:'numeric',month:'short'}),s:got,max},...((st.mocks||{})[m]||[])].slice(0,20);MOCK.recorded=1;saveMock()}
   const used=Math.round(((MOCK.end||Date.now())-MOCK.start)/60000),p=got/max,byT={};rows.forEach(r=>{const t=r.it.q.topic,o=(byT[t]=byT[t]||{c:0,n:0});o.c+=r.got;o.n+=r.max});
-  V.innerHTML=`<div class="qcard score"><div class="big2">${got}/${max}</div><p style="color:var(--pmut)">${Math.round(p*100)}% · roughly ${bandOf(p)} · ${used} of ${MOCK.mins} minutes used</p></div>
+  V.innerHTML=`<div class="qcard score"><div class="scorering">${ring(p,150,'mr')}<div class="rv">${Math.round(p*100)}%</div></div><div class="big2" style="font-size:34px;margin-top:6px">${got}/${max}</div><p style="color:var(--pmut)">roughly ${bandOf(p)} · ${used} of ${MOCK.mins} minutes used</p></div>
    <div class="panel" style="margin-top:12px"><h2>By topic</h2>${Object.entries(byT).sort((a,b)=>a[1].c/a[1].n-b[1].c/b[1].n).map(([t,o])=>`<div class="wrow"><span>${esc(t)}</span>${pctBar(o.c/o.n)}<em>${o.c}/${o.n}</em></div>`).join('')}</div>
    <button class="big" id="again3">Start a new mock</button><div class="nav"><button id="home3">Home</button><button id="weak3">My weak spots</button></div>
    <div class="sect">Review</div>${rows.map(r=>r.it.type==='mcq'?`<div class="qcard sm"><div class="top"><span>Q${r.k+1} · ${esc(r.it.q.topic)}</span><span class="mk ${r.got?'full':'zero'}">${r.got}/1</span></div><div class="qtext">${r.it.q.q}</div><div class="ex"><b class="v">Answer ${'ABCD'[r.it.q.ans]}: ${r.it.q.opts[r.it.q.ans]}${MOCK.ans[r.k]!=null&&MOCK.ans[r.k]!==r.it.q.ans?` · you chose ${'ABCD'[MOCK.ans[r.k]]}`:MOCK.ans[r.k]==null?' · not answered':''}</b>${r.it.q.ex}</div></div>`
      :`<div class="sect">Question ${r.k+1}: ${esc(r.it.q.title)}</div>${showMarks(r.it.q,MOCK.res[r.k],{})}`).join('')}`;
+  fillRings();if(p>=.7&&!MOCK.cel){MOCK.cel=1;saveMock();celebrate()}
   $('again3').addEventListener('click',()=>{MOCK=null;MPH={};saveMock();stack.pop();render()});
   $('home3').addEventListener('click',()=>{stack=[];go('home')});$('weak3').addEventListener('click',()=>go('weak',{}))};
 
