@@ -1,5 +1,5 @@
 // Curio offline support: try the network first so new lessons appear, fall back to the cache offline.
-const CACHE = 'curio-v4';
+const CACHE = 'curio-v5';
 const CORE = ['./', './index.html', './lessons.json', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
@@ -9,7 +9,8 @@ self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   e.respondWith(caches.open(CACHE).then(async c => {
     try {
-      const r = await fetch(e.request);
+      const same = new URL(e.request.url).origin === location.origin;
+      const r = await fetch(e.request, same ? { cache: 'no-cache' } : undefined);
       if (r && (r.ok || r.type === 'opaque')) c.put(e.request, r.clone());
       return r;
     } catch (err) {
