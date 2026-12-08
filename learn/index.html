@@ -203,12 +203,12 @@ async function api(path,opt={},retry=true){const t=await spToken();if(!t)throw{c
  if(r.status===204||r.status===202)return null;let j=null;try{j=await r.json()}catch(e){}
  if(!r.ok)throw{status:r.status,reason:j&&j.error&&j.error.reason,message:j&&j.error&&j.error.message};return j}
 async function spPoll(){if(!spOn()||document.visibilityState!=='visible')return;try{const j=await api('/me/player');
- if(j&&j.device&&j.device.type==='Smartphone'&&j.device.id){SP.phoneId=j.device.id;SP.phoneName=j.device.name;spSave()}
+ if(j&&j.device&&j.device.type==='Smartphone'&&j.device.id){SP.phoneId=j.device.id;SP.phoneName=j.device.name;NOPHONE=false;spSave()}
  NP=j&&j.item?{name:j.item.name,artist:(j.item.artists||j.item.show&&[j.item.show]||[]).map(a=>a.name).join(', '),playing:!!j.is_playing,dev:j.device?{id:j.device.id,name:j.device.name,type:j.device.type}:null}:null}catch(e){if(e.code==='auth')NP=null}drawBar()}
 const isPhone=d=>!!d&&d.type==='Smartphone';
 let NOPHONE=false;
 async function phoneId(){try{const d=await api('/me/player/devices');const ok=(d.devices||[]).filter(x=>x.type==='Smartphone'&&x.id&&!x.is_restricted);const ph=ok.find(x=>x.id===SP.phoneId)||ok[0];
-  if(ph){SP.phoneId=ph.id;SP.phoneName=ph.name;spSave();return ph.id}}catch(e){}return SP.phoneId||null}
+  if(ph){SP.phoneId=ph.id;SP.phoneName=ph.name;NOPHONE=false;spSave();return ph.id}}catch(e){}return SP.phoneId||null}
 function barHtml(){if(!spOn())return '';const pl=SP.playlist;
  return `<div class="music" id="mbar"><span style="color:#1ed760">♪</span><span class="nm">${NP?`<b>${esc(NP.name)}</b> · ${esc(NP.artist)}${NOPHONE?`<br><span style="font-size:12px">Phone not available: <a href="https://open.spotify.com/" target="_blank" rel="noopener">open Spotify once</a></span>`:NP.dev&&!isPhone(NP.dev)?`<br><span class="mut" style="font-size:12px">on ${esc(NP.dev.name)} · tap ▶ to play on your phone</span>`:''}`:NOPHONE?'<b>Open Spotify once</b> so your phone can play<br><a href="https://open.spotify.com/" target="_blank" rel="noopener" style="font-size:12px">Open Spotify</a>':pl?esc(pl.name):'Pick a playlist in Progress → Music'}</span><button class="mb" data-a="mPlay" aria-label="Play or pause">${NP&&NP.playing&&isPhone(NP.dev)?'❚❚':'▶'}</button><button class="mb" data-a="mNext" aria-label="Next song">⏭</button></div>`}
 function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml()}
