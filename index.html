@@ -41,7 +41,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .lede{color:var(--mut);margin:0 0 16px;font-size:15px}
 .load{color:var(--mut);padding:40px 0;text-align:center}
 </style>
-<header class="bar"><button class="backbtn" id="back" aria-label="Back" hidden>‹</button><h1 id="title">Uni Revision</h1></header>
+<header class="bar"><button class="backbtn" id="back" aria-label="Back" hidden>‹</button><h1 id="title">Uni Revision</h1><span id="timer" class="timer" hidden></span></header>
 <main class="wrap" id="view"></main>
 
 <style>
@@ -149,6 +149,51 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .hist div{display:flex;justify-content:space-between;padding:4px 0}
 </style>
 
+<style>
+/* exam questions, mocks, weak spots, search */
+.timer{font-variant-numeric:tabular-nums;font-weight:700;background:rgba(255,255,255,.12);border-radius:10px;padding:8px 10px;font-size:15px}
+.timer.low{background:var(--bad)}
+.searchbtn{display:flex;align-items:center;gap:10px;width:100%;border:0;border-radius:14px;background:rgba(255,255,255,.1);color:var(--mut);min-height:50px;padding:0 16px;font-size:16px;text-align:left}
+.resume{display:block;width:100%;text-align:left;border:0;border-radius:14px;background:var(--om);color:#14202e;padding:12px 16px;margin-top:12px}
+.resume b{display:block;font-size:16px}.resume span{font-size:14px}
+.tiles .tile{min-height:136px}
+.wrow{display:flex;align-items:center;gap:10px;width:100%;padding:8px 0;border:0;border-top:1px solid rgba(255,255,255,.08);background:none;color:var(--ink);text-align:left;font-size:15px}
+.wrow:first-of-type{border-top:0}.wrow>span:first-child{flex:1}.wrow small{color:var(--mut)}.wrow em{font-style:normal;color:var(--mut);width:40px;text-align:right;font-size:14px}
+.pb{display:inline-block;width:90px;height:8px;border-radius:8px;background:rgba(127,140,160,.3);overflow:hidden;flex:none}.pb i{display:block;height:100%}
+.more{border:0;background:none;color:var(--ink);font-weight:600;padding:10px 0 2px;font-size:15px}
+.row.wr .wtx{flex:1}.row.wr::after{content:none}
+.lq{font-weight:400;font-size:16px;margin-bottom:6px}
+.pt{margin-top:16px}.pq{font-size:16px;line-height:1.45}.pq em{font-style:normal;color:var(--pmut);font-size:14px;white-space:nowrap}
+.pq .tw{overflow-x:auto}.pq table{border-collapse:collapse;font-size:14px;margin:8px 0}.pq th,.pq td{border:1px solid var(--rule);padding:5px 7px}
+textarea{display:block;width:100%;margin-top:8px;border:2px solid var(--rule);border-radius:10px;background:light-dark(#fff,#141d2c);color:var(--cink);font:16px/1.45 inherit;font-family:inherit;padding:10px 12px;resize:vertical}
+textarea:focus{outline:none;border-color:var(--c)}
+.photos{margin-top:16px}.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.th{position:relative}.th img{width:84px;height:84px;object-fit:cover;border-radius:8px;display:block}
+.th button{position:absolute;top:-8px;right:-8px;width:28px;height:28px;border-radius:50%;border:0;background:var(--bad);color:#fff;font-size:18px;line-height:1}
+.big-th{width:100%;border-radius:10px;margin:6px 0}
+.addph{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border:2px dashed var(--rule);border-radius:12px;color:var(--pmut);font-weight:600;cursor:pointer}
+.sm{margin-bottom:10px;padding:14px 16px}
+.your{margin:10px 0;font-size:15px;line-height:1.5;padding:10px 12px;border-left:3px solid var(--c);background:light-dark(#f7f9fc,#1a2436)}
+.scheme{margin-top:10px;display:grid;gap:6px}
+.scheme label{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4;padding:8px 10px;border-radius:8px;background:light-dark(#f3f6fa,#1a2436)}
+.scheme input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--ok)}.scheme span{flex:1}.scheme b{flex:none}
+.okt{font-style:normal;color:var(--ok);font-size:13px;font-weight:600}
+.tot{font-size:20px;font-weight:800;text-align:center;margin:16px 0 0}
+.mk{font-style:normal;font-weight:800;border-radius:8px;padding:2px 8px;color:#fff;white-space:nowrap}
+.pq em.mk,.top .mk{color:#fff;font-size:14px}.mk.full{background:var(--ok)}.mk.part{background:#e8a33d}.mk.zero{background:var(--bad)}
+.fb{margin-top:8px;font-size:15px;line-height:1.5}
+details summary{cursor:pointer;color:var(--pmut);font-weight:600;font-size:14px;margin-top:10px;min-height:32px}
+.rules{margin:12px 0 0;padding-left:20px;font-size:15px;color:var(--pmut)}
+.qnav{display:flex;gap:6px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.qnav button{flex:none;min-width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:none;font-weight:600;font-size:14px}
+.qnav button.done{background:rgba(255,255,255,.2)}.qnav button.cur{background:var(--ink);color:#14202e}
+.opt.sel{border-color:var(--c);background:light-dark(#eef4fb,#243148)}.opt.sel .l{background:var(--c);color:#14202e}
+.fin{background:rgba(255,255,255,.12);color:var(--ink)}
+.warn{background:var(--bad);color:#fff;border-radius:12px;padding:10px 14px;margin-bottom:12px;font-weight:600}
+.sbox{width:100%;min-height:50px;border-radius:14px;border:0;padding:0 16px;font-size:16px;font-family:inherit;background:var(--card);color:var(--cink)}
+mark{background:#ffe27a;color:#18202b;border-radius:3px;padding:0 1px}
+.sc summary{list-style:none;color:var(--cink);font-weight:400;margin:0}.sc summary .top{display:block;font-size:13px;color:var(--pmut);font-weight:600;margin-bottom:4px}.sc summary b{font-size:16px}
+</style>
 <script>
 {
 const M=[
@@ -597,22 +642,32 @@ fc:'<svg viewBox="0 0 40 40"><rect x="9" y="5" width="26" height="19" rx="3" fil
 pt:'<svg viewBox="0 0 40 40"><rect x="7" y="4" width="26" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 13l3 3 5-6M12 25l3 3 5-6" stroke="var(--c)" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 14h5M24 26h5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
 ts:'<svg viewBox="0 0 40 40"><rect x="5" y="6" width="30" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M11 13h18" stroke="var(--c)" stroke-width="3" stroke-linecap="round"/><path d="M11 20h18M11 26h11" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
 nt:'<svg viewBox="0 0 40 40"><path d="M8 6h18l6 6v22H8z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M26 6v6h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M13 19h14M13 25h14M13 31h8" stroke="var(--c)" stroke-width="2.6" stroke-linecap="round"/></svg>'};
-const SECT={fc:['Flashcards','Tap to turn, mark what you know'],pt:['Practice tests','New questions every time'],ts:['Topic summaries','Exam guides, cheat and formula sheets'],nt:['Notes','Every lecture, plus cheat sheets']};
+ICON.eq='<svg viewBox="0 0 40 40"><path d="M9 5h22v30H9z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M14 13h12M14 19h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M14 27l8-8 4 4-8 8h-4z" fill="var(--c)"/></svg>';
+ICON.mk='<svg viewBox="0 0 40 40"><circle cx="20" cy="22" r="13" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 22V14" stroke="var(--c)" stroke-width="3" stroke-linecap="round"/><path d="M16 5h8M20 5v4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+const SECT={fc:['Flashcards','Tap to turn, mark what you know'],pt:['Practice tests','Quick questions, new every time'],eq:['Exam questions','Full questions, typed or photographed, then marked'],mk:['Mock exams','Timed papers like the real thing'],ts:['Topic summaries','Exam guides, cheat and formula sheets'],nt:['Notes','Every lecture, plus cheat sheets']};
+const ROUTE={eq:'eqm',mk:'mock'};
 function daysTo(s){if(!/^\d{4}-/.test(s))return s;const [y,m,d]=s.split('-').map(Number),t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()),b=new Date(y,m-1,d),n=Math.round((b-a)/864e5);
   return n<0?'passed':n===0?'today':n===1?'tomorrow':`in ${n} days`}
 const VIEWS={
 home(){setTitle('Uni Revision');
   const tot=M.reduce((s,m)=>s+m.cards.length,0),kn=Object.keys(st.known).length;
-  V.innerHTML=`<p class="hello">What are we revising?</p><p class="lede">${kn} of ${tot} flashcards known across your four modules.</p>
-  <div class="tiles">${Object.entries(SECT).map(([k,[t,s]],i)=>`<button class="tile" data-s="${k}" style="--c:var(--${['om','ds','ba','ai'][i]})">${ICON[k]}<div><b>${t}</b><span>${s}</span></div></button>`).join('')}</div>
+  const weak=Object.keys(MODS).flatMap(wsList).sort((a,b)=>a.p-b.p).slice(0,3),act=MOCK&&!MOCK.done;
+  V.innerHTML=`<button class="searchbtn" id="sbtn"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Search cards, notes and sheets</button>
+  ${act?`<button class="resume" id="rmock"><b>Mock in progress: ${MODS[MOCK.m].short}</b><span>${MOCK.timeup?'Time is up · finish and mark':fmtT(timeLeft())+' left'} · tap to resume</span></button>`:''}
+  <p class="hello">What are we revising?</p><p class="lede">${kn} of ${tot} flashcards known across your four modules.</p>
+  <div class="tiles">${Object.entries(SECT).map(([k,[t,s]],i)=>`<button class="tile" data-s="${k}" style="--c:var(--${['om','ds','ba','ai','ds','om'][i]})">${ICON[k]}<div><b>${t}</b><span>${s}</span></div></button>`).join('')}</div>
+  <div class="next"><h2>Weak spots</h2>${weak.length?weak.map(x=>`<button class="wrow wbtn" data-m="${x.m}" data-t="${esc(x.t)}"><span>${esc(x.t)} <small>${MODS[x.m].short}</small></span>${pctBar(x.p)}<em>${Math.round(x.p*100)}%</em></button>`).join('')+'<button class="more" id="allw">See all and practise ›</button>':'<p class="dl" style="color:var(--mut)">They\'ll appear here once you\'ve done a few tests or exam questions.</p>'}</div>
   <div class="next"><h2>Coming up</h2>${DATES.map(([n,d])=>`<div class="dl"><span>${esc(n)}</span><em>${esc(daysTo(d))}</em></div>`).join('')}</div>`;
-  V.querySelectorAll('.tile').forEach(b=>b.addEventListener('click',()=>go('pick',{s:b.dataset.s})))},
+  V.querySelectorAll('.tile').forEach(b=>b.addEventListener('click',()=>go('pick',{s:b.dataset.s})));
+  $('sbtn').addEventListener('click',()=>go('search',{}));if(act)$('rmock').addEventListener('click',()=>{go('mock',{m:MOCK.m});go('mockrun',{m:MOCK.m})});
+  V.querySelectorAll('.wbtn').forEach(b=>b.addEventListener('click',()=>startTest(b.dataset.m,[b.dataset.t])));const aw=$('allw');if(aw)aw.addEventListener('click',()=>go('weak',{}))},
 pick({s}){setTitle(SECT[s][0]);
   const info=m=>{const d=deck(m);if(s==='fc'){const k=d.cards.filter(c=>st.known[m+':'+c[1]]).length;return `${k}/${d.cards.length} known`}
     if(s==='pt'){const h=st.tests[m]||[];return h.length?`last ${h[0].s}/${h[0].n}`:'no tests yet'}
-    if(s==='nt')return DATA?`${DATA[m].notes.length} notes`:'';if(s==='ts')return DATA?`${DATA[m].sums.length} sheets`:'';return ''};
+    if(s==='nt')return DATA?`${DATA[m].notes.length} notes`:'';if(s==='ts')return DATA?`${DATA[m].sums.length} sheets`:'';
+    if(s==='eq')return `${LONG[m].length} types`;if(s==='mk'){if(MOCK&&MOCK.m===m&&!MOCK.done)return 'in progress';const h=(st.mocks||{})[m]||[];return h.length?`last ${Math.round(h[0].s/h[0].max*100)}%`:MOCKS[m].mins+' min'}return ''};
   V.innerHTML=`<p class="lede">Choose a module.</p><div class="mods">${Object.entries(MODS).map(([m,o])=>`<button class="mod" data-m="${m}" style="--c:var(--${m})"><div><b>${o.name}</b><span>${o.code}</span></div><i>${info(m)}</i></button>`).join('')}</div>`;
-  V.querySelectorAll('.mod').forEach(b=>b.addEventListener('click',()=>go(s,{m:b.dataset.m})));
+  V.querySelectorAll('.mod').forEach(b=>b.addEventListener('click',()=>go(ROUTE[s]||s,{m:b.dataset.m})));
   if((s==='nt'||s==='ts')&&!DATA)getData().then(()=>{if(stack[stack.length-1][0]==='pick')render()}).catch(()=>{})},
 nt({m}){setTitle(MODS[m].short+' notes');V.innerHTML='<p class="load">Loading notes…</p>';
   getData().then(D=>{const d=D[m];
@@ -625,9 +680,9 @@ ts({m}){setTitle(MODS[m].short+' summaries');V.innerHTML='<p class="load">Loadin
     V.innerHTML=`<p class="lede">${esc(MODS[m].name)}</p><div class="list">${d.sums.map((x,i)=>`<button class="row" data-i="${i}"><span class="n">${['A','B','C'][i]}</span><span><b>${esc(x.t)}</b><small>${sub[x.k]}</small></span></button>`).join('')}</div>
     ${m==='ai'?'<p class="lede" style="margin-top:14px">Applied AI has no formulas, so there is no formula sheet for it.</p>':''}`;
     V.querySelectorAll('.row').forEach(b=>b.addEventListener('click',()=>go('doc',{m,k:'sums',i:+b.dataset.i})))}).catch(failLoad)},
-doc({m,k,i}){getData().then(D=>{const arr=D[m][k],x=arr[i];setTitle(x.t);
+doc({m,k,i,hl}){getData().then(D=>{const arr=D[m][k],x=arr[i];setTitle(x.t);
     V.innerHTML=`<article class="doc">${safe(x.h)}</article><div class="dnav"><button id="pv" ${i>0?'':'disabled'}>‹ ${i>0?esc(arr[i-1].t):''}</button><button id="nx" ${i<arr.length-1?'':'disabled'}>${i<arr.length-1?esc(arr[i+1].t):''} ›</button></div>`;
-    $('pv').addEventListener('click',()=>go('doc',{m,k,i:i-1},true));$('nx').addEventListener('click',()=>go('doc',{m,k,i:i+1},true))}).catch(failLoad)},
+    $('pv').addEventListener('click',()=>go('doc',{m,k,i:i-1},true));$('nx').addEventListener('click',()=>go('doc',{m,k,i:i+1},true));highlight(V.querySelector('.doc'),hl)}).catch(failLoad)},
 fc({m}){setTitle(MODS[m].short+' flashcards');flash(m)},
 pt({m}){setTitle(MODS[m].short+' tests');testSetup(m)},
 run({m}){testRun(m)},
@@ -942,13 +997,14 @@ function testSetup(m){const d=deck(m),calc=(GEN[m]||[]).length>0,seen=new Set(d.
   <div class="panel"><h2>Number of questions</h2><div class="seg" id="len">${[5,10,20].map(x=>`<button data-v="${x}" aria-pressed="${pref.n===x}">${x}</button>`).join('')}</div></div>
   ${calc?`<div class="panel"><h2>Question type</h2><div class="seg" id="kind">${[['mix','Mixed'],['calc','Calculations'],['concept','Concepts']].map(([k,t])=>`<button data-v="${k}" aria-pressed="${pref.kind===k}">${t}</button>`).join('')}</div></div>`:''}
   <div class="panel"><h2>Topics <span style="font-weight:400">(none selected = all)</span></h2><div class="chips" id="tops">${topics.map(t=>`<button class="chip" aria-pressed="false" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div></div>
-  <button class="big" id="start">Start test</button>
+  <button class="big" id="start">Start test</button>${wsList(m).length>=2?`<button class="big fin" id="weakt">Focus on my weak spots (${wsList(m).slice(0,3).map(x=>esc(x.t)).join(', ')})</button>`:''}
   ${h.length?`<div class="panel" style="margin-top:16px"><h2>Recent scores</h2><div class="hist">${h.map(x=>`<div><span>${esc(x.d)}</span><span>${x.s}/${x.n} (${Math.round(x.s/x.n*100)}%)</span></div>`).join('')}</div></div>`:''}`;
   const segs=id=>{const e=$(id);if(!e)return;e.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;e.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
     if(id==='len')pref.n=+b.dataset.v;else pref.kind=b.dataset.v})};segs('len');segs('kind');
   $('tops').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const t=b.dataset.t,on=sel.includes(t);sel=on?sel.filter(x=>x!==t):[...sel,t];b.setAttribute('aria-pressed',!on)});
   $('start').addEventListener('click',()=>{st.tpref=st.tpref||{};st.tpref[m]={n:pref.n,kind:pref.kind};save();
-    T={m,n:pref.n,kind:calc?pref.kind:'concept',topics:sel.slice(),qs:makeTest(m,pref.n,calc?pref.kind:'concept',sel),i:0,pick:[]};go('run',{m})})}
+    T={m,n:pref.n,kind:calc?pref.kind:'concept',topics:sel.slice(),qs:makeTest(m,pref.n,calc?pref.kind:'concept',sel),i:0,pick:[]};go('run',{m})});
+  const wt=$('weakt');if(wt)wt.addEventListener('click',()=>startTest(m,wsList(m).slice(0,3).map(x=>x.t)))}
 function testRun(m){if(!T||T.m!==m){back();return}const q=T.qs[T.i],L='ABCD';setTitle(`Question ${T.i+1} of ${T.qs.length}`);
   V.innerHTML=`<div class="meter"><span>${T.pick.filter((p,i)=>p===T.qs[i].ans).length} correct</span><div class="bar2"><i style="width:${T.i/T.qs.length*100}%"></i></div><span>${T.i+1}/${T.qs.length}</span></div>
   <div class="qcard"><div class="top"><span>${MODS[m].code} · ${esc(q.topic)}</span><span>${q.raw?'Concept':'Calculation'}</span></div><div class="qtext">${q.q}</div>
@@ -958,7 +1014,7 @@ function testRun(m){if(!T||T.m!==m){back();return}const q=T.qs[T.i],L='ABCD';set
     V.querySelectorAll('.opt').forEach((x,j)=>{x.disabled=true;if(j===q.ans)x.classList.add('ok');else if(j===i)x.classList.add('no')});
     $('fb').innerHTML=`<div class="ex"><b class="v">${i===q.ans?'Correct.':'Not quite. The answer is '+L[q.ans]+'.'}</b>${q.ex}</div>`;$('nextq').hidden=false;$('nextq').scrollIntoView({block:'nearest',behavior:'smooth'})}));
   $('nextq').addEventListener('click',()=>{if(T.i<T.qs.length-1){T.i++;go('run',{m},true)}else{
-    const s=T.pick.filter((p,i)=>p===T.qs[i].ans).length,t=new Date();(st.tests[m]=st.tests[m]||[]).unshift({d:t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+' '+t.toTimeString().slice(0,5),s,n:T.qs.length});st.tests[m]=st.tests[m].slice(0,10);save();go('res',{m},true)}})}
+    const s=T.pick.filter((p,i)=>p===T.qs[i].ans).length,t=new Date();T.qs.forEach((q,i)=>wsAdd(m,q.topic,T.pick[i]===q.ans?1:0,1));(st.tests[m]=st.tests[m]||[]).unshift({d:t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+' '+t.toTimeString().slice(0,5),s,n:T.qs.length});st.tests[m]=st.tests[m].slice(0,10);save();go('res',{m},true)}})}
 function testResult(m){if(!T){back();return}const s=T.pick.filter((p,i)=>p===T.qs[i].ans).length,n=T.qs.length,pc=Math.round(s/n*100),L='ABCD';setTitle('Results');
   const miss=T.qs.map((q,i)=>[q,i]).filter(([q,i])=>T.pick[i]!==q.ans);
   V.innerHTML=`<div class="qcard score"><div class="big2">${s}/${n}</div><p style="color:var(--pmut)">${pc}% · ${pc>=80?'Excellent work.':pc>=60?'Good. Review the ones you missed below.':pc>=40?'Getting there. Go over the worked answers below.':'Worth another look at the notes for these topics.'}</p></div>
@@ -968,8 +1024,323 @@ function testResult(m){if(!T){back();return}const s=T.pick.filter((p,i)=>p===T.q
   $('again2').addEventListener('click',()=>{T={...T,qs:makeTest(m,T.n,T.kind,T.topics),i:0,pick:[]};go('run',{m},true)});
   $('chg').addEventListener('click',back);$('home').addEventListener('click',()=>{stack=[];go('home')})}
 
+/* ---------- exam-style long questions: random numbers, marks, model answers, mark schemes ---------- */
+/* part: {q, m, model, sc:[[point, marks, numericValue?, tolerance?]]} */
+const part=(q,m,model,sc)=>({q,m,model,sc});
+const LQ=(mod,topic,title,intro,parts)=>({mod,topic,title,intro,parts,max:parts.reduce((s,p)=>s+p.m,0)});
+function crashPlan(a,target){const P=[['A','B','D','F'],['A','C','E','F']],cur={},left={};Object.keys(a).forEach(k=>{cur[k]=a[k].n;left[k]=a[k].n-a[k].c});
+  const len=p=>p.reduce((s,x)=>s+cur[x],0),steps=[];let total=0;
+  while(Math.max(...P.map(len))>target){const L=Math.max(...P.map(len)),cps=P.filter(p=>len(p)===L);let best=null;
+    const cand=Object.keys(a).filter(k=>left[k]>0),combos=[...cand.map(x=>[x]),...cand.flatMap((x,i)=>cand.slice(i+1).map(y=>[x,y]))];
+    combos.forEach(c=>{if(cps.every(p=>c.some(x=>p.includes(x)))){const cost=c.reduce((s,x)=>s+a[x].s,0);if(!best||cost<best[0]||(cost===best[0]&&c.length<best[1].length))best=[cost,c]}});
+    if(!best)break;best[1].forEach(x=>{cur[x]--;left[x]--});total+=best[0];steps.push([steps.length+1,best[1].join(' + '),...P.map(len),Math.max(...P.map(len)),gbp(best[0]),gbp(total)])}
+  return {steps,total,end:Math.max(...P.map(len))}}
+const LONG={
+om:[
+ {id:'crash',t:'Crashing',name:'Critical path and crashing',f(){let a,T,p1,p2;do{a={A:{n:R(3,6)},B:{n:R(5,9)},C:{n:R(3,8)},D:{n:R(4,8)},E:{n:R(3,7)},F:{n:R(2,5)}};p1=a.A.n+a.B.n+a.D.n+a.F.n;p2=a.A.n+a.C.n+a.E.n+a.F.n}while(p1-p2<2||p1-p2>5);
+   Object.values(a).forEach(x=>{x.c=Math.max(1,x.n-R(1,3));x.nc=R(5,20)*100;x.s=R(2,9)*50;x.cc=x.nc+x.s*(x.n-x.c)});T=p1;
+   const want=T-R(3,5),plan=crashPlan(a,want),target=plan.end;const pre={A:'–',B:'A',C:'A',D:'B',E:'C',F:'D, E'};
+   const intro='A project has the activities below (times in weeks).'+tbl([['Activity','Predecessor','Normal time','Crash time','Normal cost','Crash cost'],...Object.keys(a).map(k=>[k,pre[k],a[k].n,a[k].c,gbp(a[k].nc),gbp(a[k].cc)])]);
+   return LQ('om','Crashing','Critical path and crashing',intro,[
+    part('Identify every path through the network, the critical path and the normal project duration.',5,`Paths: A-B-D-F = ${p1} weeks; A-C-E-F = ${p2} weeks. Critical path <b>A-B-D-F</b>, normal duration <b>${T} weeks</b>.`,[['Both paths listed with correct lengths',2],['Critical path identified as A-B-D-F',1],[`Normal duration of ${T} weeks`,2,T,0]]),
+    part('Calculate the maximum crash time and the cost slope of each activity.',6,tbl([['Activity','Max crash','Cost slope'],...Object.keys(a).map(k=>[k,a[k].n-a[k].c,gbp(a[k].s)])]),[['Cost slope formula: (crash cost − normal cost) ÷ (normal time − crash time)',2],['All six cost slopes correct (deduct 1 per error)',4]]),
+    part(`The client wants the project finished in ${target} weeks. Find the cheapest way to achieve this and the total extra cost. Show the path lengths after each step.`,10,
+     tbl([['Step','Crash','A-B-D-F','A-C-E-F','Project','Added','Total'],[0,'None',p1,p2,T,'£0','£0'],...plan.steps])+`<p>Crash the cheapest activity on the critical path each time; once both paths are critical, shorten both together. Total extra cost <b>${gbp(plan.total)}</b>.</p>`,
+     [['Crashes only activities on the critical path, cheapest first',3],['Recalculates both paths after each step and shortens both once both are critical',3],['Correct sequence of crashes',2],[`Correct total extra cost of ${gbp(plan.total)}`,2,plan.total,1]]),
+    part('Give two reasons a firm might crash a project and one risk of doing so.',4,'Reasons: a deadline is brought forward; late penalties cost more than crashing; finishing early has commercial value. Risks: lower quality, coordination problems, rework, higher cost.',[['First valid reason',1],['Second valid reason',1],['A valid risk, explained',2]])])}},
+ {id:'inv',t:'Inventory',name:'Inventory and EOQ',f(){const D=R(20,150)*100,Co=R(15,60),Ch=R(2,8),days=P([250,300]),L=R(3,12),e=Math.sqrt(2*Co*D/Ch);
+   const p1=R(8,20),b1=Math.ceil(e/100)*100+100*R(1,2),b2=b1*2,p2=p1-0.5,p3=p1-1,tc=q=>Ch*q/2+Co*D/q,full=(q,p)=>p*D+tc(q);
+   const opts=[[e,p1,`EOQ ${nf(e)}`],[b1,p2,`${nf(b1)} (price break)`],[b2,p3,`${nf(b2)} (price break)`]],best=opts.reduce((x,y)=>full(y[0],y[1])<full(x[0],x[1])?y:x),u=D/days;
+   const intro=`A wholesaler sells ${nf(D)} units a year over ${days} working days. Each order costs £${Co} to place, holding one unit for a year costs £${Ch}, and the supplier's lead time is ${L} days. The supplier charges £${nf(p1,2)} per unit for orders under ${nf(b1)}, £${nf(p2,2)} for ${nf(b1)} to ${nf(b2-1)}, and £${nf(p3,2)} for ${nf(b2)} or more (on all units). Holding cost stays at £${Ch}.`;
+   return LQ('om','Inventory','Inventory and EOQ',intro,[
+    part('Calculate the economic order quantity.',4,`EOQ = √(2 × ${Co} × ${nf(D)} ÷ ${Ch}) = <b>${nf(e)} units</b>.`,[['Correct formula',2],[`EOQ ≈ ${nf(e)}`,2,e,1]]),
+    part('Calculate the annual holding cost, ordering cost and their total at the EOQ.',5,`Holding = ${Ch} × ${nf(e)}/2 = ${gbp(Ch*e/2)}; ordering = ${Co} × ${nf(D)}/${nf(e)} = ${gbp(Co*D/e)}; total <b>${gbp(tc(e))}</b>. They are equal at the EOQ.`,[['Holding cost correct',2],['Ordering cost correct',2],[`Total ≈ ${gbp(tc(e))}`,1,tc(e),2]]),
+    part('How many orders are placed a year, and how many working days are there between orders?',3,`${nf(D)} ÷ ${nf(e)} = <b>${nf(D/e,1)} orders</b>; ${days} ÷ ${nf(D/e,1)} = <b>${nf(days/(D/e),1)} days</b>.`,[['Orders per year',2,D/e,0.3],['Days between orders',1,days/(D/e),0.5]]),
+    part('Calculate the reorder point.',3,`Daily usage = ${nf(D)} ÷ ${days} = ${nf(u,1)}; reorder point = ${nf(u,1)} × ${L} = <b>${nf(u*L)} units</b>.`,[['Daily usage',1],[`Reorder point ≈ ${nf(u*L)}`,2,u*L,1]]),
+    part('Using the quantity discounts, find the order quantity that minimises total annual cost (including purchase cost).',7,
+     tbl([['Option','Price','Purchase','Holding + ordering','Total'],...opts.map(([q,p,lab])=>[lab,'£'+nf(p,2),gbp(p*D),gbp(tc(q)),gbp(full(q,p))])])+`<p>Order <b>${nf(best[0])} units</b> (total ${gbp(full(best[0],best[1]))}).</p>`,
+     [['Total cost at the EOQ including purchase cost',2],['Total cost at each price break',3],[`Chooses ${nf(best[0])} units`,2,best[0],1]]),
+    part('State three assumptions of the EOQ model.',3,'Any three: one product; known, constant demand; fixed lead time; no stock-outs; fixed cost per order; instant replenishment; holding cost proportional to average stock.',[['Assumption 1',1],['Assumption 2',1],['Assumption 3',1]])])}},
+ {id:'dec',t:'Decisions',name:'Decision making under uncertainty and risk',f(){let p;for(let k=0;k<80;k++){p=payoff();const mx=p.pay.map(r=>Math.max(...r)),mn=p.pay.map(r=>Math.min(...r)),lp=p.pay.map(r=>r.reduce((a,b)=>a+b));if(new Set(mx).size===3&&new Set(mn).size===3&&new Set(lp).size===3)break}
+   const a=P([0.3,0.4,0.6,0.7]),best=[0,1,2].map(j=>Math.max(...p.pay.map(r=>r[j]))),reg=p.pay.map(r=>r.map((v,j)=>best[j]-v)),mr=reg.map(r=>Math.max(...r)),
+   mx=p.pay.map(r=>Math.max(...r)),mn=p.pay.map(r=>Math.min(...r)),lp=p.pay.map(r=>r.reduce((x,y)=>x+y)/3),hu=p.pay.map((r,i)=>a*mx[i]+(1-a)*mn[i]),em=p.pay.map(r=>emv(p,r)),eppp=best.reduce((s,v,j)=>s+p.pr[j]*v,0),
+   pick=(v,f=Math.max)=>p.opts[v.indexOf(f(...v))];
+   return LQ('om','Decisions','Decision making',`A firm must choose one of three options. Annual profits (£000) depend on demand:`+p.t,[
+    part('Which option is chosen under the maximax, maximin and Laplace criteria? Show your working.',6,`Max: ${p.opts.map((o,i)=>o+' '+sg(mx[i])).join(', ')} → maximax <b>${pick(mx)}</b>. Min: ${p.opts.map((o,i)=>o+' '+sg(mn[i])).join(', ')} → maximin <b>${pick(mn)}</b>. Averages: ${p.opts.map((o,i)=>o+' '+nf(lp[i],2)).join(', ')} → Laplace <b>${pick(lp)}</b>.`,
+     [[`Maximax: ${pick(mx)}`,2],[`Maximin: ${pick(mn)}`,2],[`Laplace: ${pick(lp)}`,2]]),
+    part('Construct the regret table and find the minimax regret choice.',6,tbl([['Regret',...p.states],...p.opts.map((o,i)=>[o,...reg[i]])])+`<p>Largest regrets: ${p.opts.map((o,i)=>o+' '+mr[i]).join(', ')} → <b>${pick(mr,Math.min)}</b>.</p>`,[['Regret table correct',4],[`Minimax regret: ${pick(mr,Math.min)}`,2]]),
+    part(`Which option does the Hurwicz criterion choose with α = ${a}?`,3,`H = ${a} × max + ${nf(1-a,1)} × min: ${p.opts.map((o,i)=>o+' '+nf(hu[i],1)).join(', ')} → <b>${pick(hu)}</b>.`,[['Hurwicz values',2],[`Chooses ${pick(hu)}`,1]]),
+    part('Calculate the EMV of each option and state the best.',5,`${p.opts.map((o,i)=>`${o} = ${p.pay[i].map((v,j)=>`${p.pr[j]}(${sg(v)})`).join(' + ')} = ${nf(em[i],1)}`).join('; ')}. Best: <b>${pick(em)}</b> (${nf(Math.max(...em),1)}).`,
+     [['All three EMVs correct',3],[`Best EMV ${nf(Math.max(...em),1)} (${pick(em)})`,2,Math.max(...em),0.1]]),
+    part('Calculate the expected value of perfect information.',3,`EPPP = ${best.map((v,j)=>`${p.pr[j]}(${sg(v)})`).join(' + ')} = ${nf(eppp,1)}. EVPI = ${nf(eppp,1)} − ${nf(Math.max(...em),1)} = <b>${nf(eppp-Math.max(...em),1)}</b> (£000).`,[['EPPP correct',1],[`EVPI = ${nf(eppp-Math.max(...em),1)}`,2,eppp-Math.max(...em),0.1]]),
+    part('Give one limitation of using EMV for this decision.',2,'EMV is a long-run average over many repeats, but this is a one-off decision; a large possible loss may be unaffordable, so a risk-averse firm might reject the best-EMV option. Probabilities may also be unreliable.',[['Valid limitation, explained in context',2]])])}},
+ {id:'be',t:'Break-even',name:'Break-even analysis',f(){const F=R(20,90)*1000,S=R(15,60),V=R(4,S-6),c=S-V,b=Math.ceil(F/c),q=b+R(4,20)*50,T=R(5,30)*1000,tq=Math.ceil((F+T)/c);
+   const mix=[['Standard',R(10,30),0,R(500,3000)],['Premium',R(30,60),0,R(200,1500)],['Add-on',R(5,15),0,R(500,2500)]].map(x=>{x[2]=Math.round(x[1]*R(35,70)/100);return x});
+   const rev=mix.reduce((s,x)=>s+x[1]*x[3],0),con=mix.reduce((s,x)=>s+(x[1]-x[2])*x[3],0),F2=F+R(10,40)*1000,ber=F2/(con/rev);
+   const Fm=R(20,80)*1000,Vm=R(3,10),Vb=Vm+R(2,6),x=Fm/(Vb-Vm),vol=Math.round(x*P([0.6,0.8,1.3,1.6])/100)*100;
+   return LQ('om','Break-even','Break-even analysis',`A manufacturer has fixed costs of ${gbp(F)} a year. Its main product sells for £${S} with variable costs of £${V} per unit, and forecast sales are ${nf(q)} units.`,[
+    part('Calculate the break-even point in units and in revenue.',5,`Contribution = £${c}. Break-even = ${nf(F)} ÷ ${c} = ${nf(F/c,1)} → <b>${nf(b)} units</b>; revenue = ${nf(b)} × £${S} = <b>${gbp(b*S)}</b>.`,[['Contribution per unit',1],[`Break-even ${nf(b)} units`,2,b,1],[`Break-even revenue ${gbp(b*S)}`,2,b*S,S]]),
+    part('Calculate the forecast profit and the margin of safety.',4,`Profit = ${nf(q)} × ${c} − ${nf(F)} = <b>${gbp(q*c-F)}</b>. Margin of safety = ${nf(q)} − ${nf(b)} = <b>${nf(q-b)} units</b>.`,[[`Profit ${gbp(q*c-F)}`,2,q*c-F,1],[`Margin of safety ${nf(q-b)} units`,2,q-b,1]]),
+    part(`How many units must be sold to make a profit of ${gbp(T)}?`,3,`(${nf(F)} + ${nf(T)}) ÷ ${c} = ${nf((F+T)/c,1)} → <b>${nf(tq)} units</b>.`,[['Method (F + target) ÷ contribution',1],[`${nf(tq)} units`,2,tq,1]]),
+    part(`The firm expands to three products, with fixed costs rising to ${gbp(F2)}. Using the weighted contribution method, find the break-even revenue.`+tbl([['Product','Price','Variable cost','Forecast units'],...mix.map(x=>[x[0],'£'+x[1],'£'+x[2],nf(x[3])])]),8,
+     tbl([['Product','Revenue','Contribution'],...mix.map(x=>[x[0],gbp(x[1]*x[3]),gbp((x[1]-x[2])*x[3])]),['Total',gbp(rev),gbp(con)]])+`<p>Contribution ratio = ${nf(con)} ÷ ${nf(rev)} = ${nf(con/rev,4)}. Break-even revenue = ${nf(F2)} ÷ ${nf(con/rev,4)} = <b>${gbp(ber)}</b>.</p>`,
+     [['Total forecast revenue',2],['Total forecast contribution',2],['Contribution ratio',2],[`Break-even revenue ≈ ${gbp(ber)}`,2,ber,ber*0.01]]),
+    part(`A component can be bought for £${Vb} each, or made with extra fixed costs of ${gbp(Fm)} and £${Vm} per unit. The firm needs ${nf(vol)} a year. Find the indifference volume and recommend make or buy.`,5,`x = (${nf(Fm)} − 0) ÷ (${Vb} − ${Vm}) = <b>${nf(x)} units</b>. At ${nf(vol)} units the firm should <b>${vol>x?'make':'buy'}</b> (${vol>x?'above':'below'} the indifference volume).`,[[`Indifference volume ${nf(x)}`,3,x,1],[`Recommends ${vol>x?'make':'buy'} with reason`,2]])])}}
+],
+ds:[
+ {id:'prob',t:'Probability',name:'Probability and Bayes',f(){const n=[R(20,90),R(20,200),R(10,90),R(50,400)],[ab,anb,nab,nanb]=n,A=ab+anb,B=ab+nab,T=n.reduce((x,y)=>x+y),pr=R(1,8)/100,se=R(80,98)/100,fp=R(3,15)/100,pb=se*pr+fp*(1-pr);
+   return LQ('ds','Probability','Probability and Bayes',`A survey of ${T} people:`+tbl([['','Uses app (B)','Doesn\'t','Total'],['Under 25 (A)',ab,anb,A],['25 or over',nab,nanb,nab+nanb],['Total',B,anb+nanb,T]]),[
+    part('Find P(A).',2,`${A}/${T} = <b>${nf(A/T,3)}</b>`,[['P(A)',2,A/T,0.002]]),
+    part('Find P(A ∩ B).',2,`${ab}/${T} = <b>${nf(ab/T,3)}</b>`,[['P(A ∩ B)',2,ab/T,0.002]]),
+    part('Find P(A | B).',2,`${ab}/${B} = <b>${nf(ab/B,3)}</b>`,[['P(A | B)',2,ab/B,0.002]]),
+    part('Are A and B independent? Justify.',2,`P(A)P(B) = ${nf(A/T,3)} × ${nf(B/T,3)} = ${nf(A*B/T/T,4)} vs P(A ∩ B) = ${nf(ab/T,4)}: <b>${Math.abs(A*B/T/T-ab/T)<0.005?'approximately independent':'not independent'}</b>.`,[['Compares P(A ∩ B) with P(A)P(B)',1],['Correct conclusion',1]]),
+    part(`A screening test detects ${nf(se*100)}% of true cases and gives false positives ${nf(fp*100)}% of the time. ${nf(pr*100)}% of people have the condition. Find P(condition | positive).`,2,`P(+) = ${se} × ${pr} + ${fp} × ${nf(1-pr,2)} = ${nf(pb,4)}; P(C | +) = ${nf(se*pr,4)} ÷ ${nf(pb,4)} = <b>${nf(se*pr/pb,3)}</b>.`,[['Correct answer',2,se*pr/pb,0.003]])])}},
+ {id:'dist',t:'Distributions',name:'Random variables and distributions',f(){const n=R(6,12),p=P([0.2,0.25,0.3,0.4]),k=R(1,4),c=fact(n)/(fact(k)*fact(n-k)),bp=c*p**k*(1-p)**(n-k),l=P([2,2.5,3,4]),j=R(0,4),pp=Math.exp(-l)*l**j/fact(j),mu=R(40,80),s=R(4,10),x=mu+s*P([1.5,-1.5,2,-2,0.5]);
+   return LQ('ds','Distributions','Random variables and distributions',`Answer each part to 4 decimal places where needed.`,[
+    part(`X ~ Binomial(${n}, ${p}). Find P(X = ${k}).`,2,`${n}C${k} × ${p}^${k} × ${nf(1-p,2)}^${n-k} = <b>${nf(bp,4)}</b>`,[['Correct probability',2,bp,0.0005]]),
+    part(`Find E(X) and Var(X) for the same X.`,2,`E = np = <b>${nf(n*p,2)}</b>; Var = np(1 − p) = <b>${nf(n*p*(1-p),2)}</b>`,[['E(X)',1,n*p,0.01],['Var(X)',1,n*p*(1-p),0.01]]),
+    part(`Calls arrive at an average of ${l} per hour. Find P(exactly ${j} calls in an hour).`,2,`e^(−${l}) × ${l}^${j} ÷ ${j}! = <b>${nf(pp,4)}</b>`,[['Correct probability',2,pp,0.0005]]),
+    part(`Y ~ N(${mu}, ${s}²). Find the z-score of ${nf(x,1)}, and roughly what share of values lie within ${mu-2*s} to ${mu+2*s}.`,2,`z = (${nf(x,1)} − ${mu}) ÷ ${s} = <b>${nf((x-mu)/s,2)}</b>; μ ± 2σ holds about <b>95%</b>.`,[['z-score',1,(x-mu)/s,0.01],['About 95%',1]]),
+    part('Which distribution models the number of faulty items in a batch of 50 independently inspected items? Why?',2,'<b>Binomial</b>: a fixed number of independent trials (50), each faulty or not with the same probability.',[['Binomial',1],['Justification: fixed n, independent yes/no trials',1]])])}},
+ {id:'hyp',t:'Hypothesis tests',name:'Two-sample t-test',f(){const n1=R(10,20),n2=R(10,20),s1=R(3,9),s2=R(3,9),m1=R(40,70),m2=m1-R(2,9),df=n1+n2-2,sp=Math.sqrt(((n1-1)*s1*s1+(n2-1)*s2*s2)/df),t=(m1-m2)/(sp*Math.sqrt(1/n1+1/n2)),cv={18:2.101,19:2.093,20:2.086,21:2.080,22:2.074,23:2.069,24:2.064,25:2.060,26:2.056,27:2.052,28:2.048,29:2.045,30:2.042,31:2.040,32:2.037,33:2.035,34:2.032,35:2.030,36:2.028,37:2.026,38:2.024}[df]||2.05;
+   return LQ('ds','Hypothesis tests','Two-sample t-test',`Two training methods are compared. Method 1: n = ${n1}, mean ${m1}, SD ${s1}. Method 2: n = ${n2}, mean ${m2}, SD ${s2}. Use a two-sided test at the 5% level; the critical value for ${df} degrees of freedom is ${cv}.`,[
+    part('State the null and alternative hypotheses.',2,'H₀: μ₁ = μ₂; H₁: μ₁ ≠ μ₂.',[['H₀ correct',1],['Two-sided H₁',1]]),
+    part('Calculate the pooled standard deviation.',2,`sₚ = √((${n1-1} × ${s1*s1} + ${n2-1} × ${s2*s2}) ÷ ${df}) = <b>${nf(sp,3)}</b>`,[['Pooled SD',2,sp,0.005]]),
+    part('Calculate the t statistic.',2,`T = (${m1} − ${m2}) ÷ (${nf(sp,3)} × √(1/${n1} + 1/${n2})) = <b>${nf(t,3)}</b>`,[['t statistic',2,t,0.01]]),
+    part('State your conclusion.',2,`${nf(t,3)} ${t>cv?'&gt;':'&lt;'} ${cv}, so <b>${t>cv?'reject H₀: the mean scores differ':'do not reject H₀: no evidence of a difference'}</b> at the 5% level.`,[['Compares with the critical value',1],['Correct conclusion in context',1]]),
+    part('Explain what a Type I error would mean here.',2,'Concluding the methods differ when in fact they don\'t (rejecting a true H₀). Its probability is the significance level, 5%.',[['Rejecting a true H₀',1],['In context / probability α',1]])])}},
+ {id:'mat',t:'Vectors and matrices',name:'Vectors and matrices',f(){const [a,b,c,d]=[R(1,7),R(-4,5),R(-4,5),R(1,8)],det=a*d-b*c;if(!det)return LONG.ds[3].f();const [e,f,g,h]=[R(-3,5),R(-3,5),R(-3,5),R(-3,5)],u=[R(-4,6),R(-4,6),R(-4,6)],v=[R(-4,6),R(-4,6),R(-4,6)];
+   const M2=`[[${sg(a)}, ${sg(b)}], [${sg(c)}, ${sg(d)}]]`,N2=`[[${sg(e)}, ${sg(f)}], [${sg(g)}, ${sg(h)}]]`,dot=u[0]*v[0]+u[1]*v[1]+u[2]*v[2],mag=Math.sqrt(u.reduce((s,x)=>s+x*x,0));
+   return LQ('ds','Vectors and matrices','Vectors and matrices',`A = ${M2}, B = ${N2}, u = (${u.map(sg).join(', ')}), v = (${v.map(sg).join(', ')}).`,[
+    part('Find A + B.',2,`<b>[[${sg(a+e)}, ${sg(b+f)}], [${sg(c+g)}, ${sg(d+h)}]]</b>`,[['All four entries correct',2]]),
+    part('Find AB.',2,`<b>[[${sg(a*e+b*g)}, ${sg(a*f+b*h)}], [${sg(c*e+d*g)}, ${sg(c*f+d*h)}]]</b>`,[['Method: row × column',1],['All entries correct',1]]),
+    part('Find det(A).',2,`${sg(a)}×${sg(d)} − ${par(b)}×${par(c)} = <b>${sg(det)}</b>`,[['det(A)',2,det,0]]),
+    part('Find A⁻¹.',2,`(1/${sg(det)}) × [[${sg(d)}, ${sg(-b)}], [${sg(-c)}, ${sg(a)}]] = <b>[[${nf(d/det,3)}, ${nf(-b/det,3)}], [${nf(-c/det,3)}, ${nf(a/det,3)}]]</b>`,[['Swap/negate pattern',1],['Correct entries',1]]),
+    part('Find u · v and |u|.',2,`u · v = <b>${sg(dot)}</b>; |u| = √${u.reduce((s,x)=>s+x*x,0)} = <b>${nf(mag,3)}</b>`,[['Dot product',1,dot,0],['Magnitude',1,mag,0.005]])])}},
+ {id:'eq',t:'Equations',name:'Equations and functions',f(){let r1,r2;do{r1=R(-7,7);r2=R(-7,7)}while(r1===r2||!r1||!r2||r1===-r2);const s=r1+r2,p=r1*r2,x1=R(-5,2),x2=x1+R(1,6),y1=R(-6,6),y2=R(-6,8),m=(y2-y1)/(x2-x1),cc=y1-m*x1,q=R(1,3),x0=R(1,4)*P([1,-1]),bq=-2*q*x0,cq=R(-6,6),a=R(2,6),k=R(4,20);
+   return LQ('ds','Equations','Equations and functions','',[
+    part(`Solve x² ${s>0?'−':'+'} ${Math.abs(s)}x ${p<0?'−':'+'} ${Math.abs(p)} = 0.`,2,`(x ${r1<0?'+':'−'} ${Math.abs(r1)})(x ${r2<0?'+':'−'} ${Math.abs(r2)}) = 0 → <b>x = ${sg(Math.min(r1,r2))} or x = ${sg(Math.max(r1,r2))}</b>`,[['Both roots',2]]),
+    part(`Find the equation of the line through (${sg(x1)}, ${sg(y1)}) and (${sg(x2)}, ${sg(y2)}).`,2,`m = ${sg(y2-y1)} ÷ ${x2-x1} = ${nf(m,3)}; y = ${nf(m,3)}x ${cc<0?'−':'+'} ${nf(Math.abs(cc),3)}`,[['Gradient',1,m,0.005],['Intercept / equation',1]]),
+    part(`Find the turning point of y = ${q===1?'':q}x² ${bq<0?'−':'+'} ${Math.abs(bq)}x ${cq<0?'−':'+'} ${Math.abs(cq)} and state its type.`,2,`x = −b/2a = ${sg(x0)}, y = ${sg(q*x0*x0+bq*x0+cq)}: a <b>minimum</b> at (${sg(x0)}, ${sg(q*x0*x0+bq*x0+cq)}).`,[['Coordinates',1],['Minimum',1]]),
+    part(`Solve the inequality ${k} − ${a}x &gt; ${k-a*3}.`,2,`−${a}x &gt; ${sg(-a*3)} → <b>x &lt; 3</b> (flip the sign when dividing by −${a}).`,[['x < 3',2]]),
+    part(`How many real roots does x² + ${2*R(1,3)}x + 10 = 0 have? Explain.`,2,'b² − 4ac is at most 36 − 40 = −4 &lt; 0, so <b>no real roots</b>.',[['Uses discriminant',1],['No real roots',1]])])}}
+],
+ba:[
+ {id:'cov',t:'Covariance',name:'Covariance and correlation by hand',f(){const X=Array.from({length:5},(_,i)=>i*R(2,3)+R(1,4)),Y=X.map(x=>Math.round(x*R(8,25)/10+R(-3,4))),n=5,xb=X.reduce((a,b)=>a+b)/n,yb=Y.reduce((a,b)=>a+b)/n,dx=X.map(x=>x-xb),dy=Y.map(y=>y-yb),sxy=dx.reduce((s,v,i)=>s+v*dy[i],0),sxx=dx.reduce((s,v)=>s+v*v,0),syy=dy.reduce((s,v)=>s+v*v,0);
+   if(!syy)return LONG.ba[0].f();const cov=sxy/(n-1),r=sxy/Math.sqrt(sxx*syy);
+   return LQ('ba','Covariance','Covariance and correlation by hand','Monthly advertising (X, £000) and sales (Y, £000):'+tbl([['X',...X],['Y',...Y]]),[
+    part('Calculate the means of X and Y.',2,`x̄ = <b>${nf(xb,2)}</b>, ȳ = <b>${nf(yb,2)}</b>`,[['x̄',1,xb,0.01],['ȳ',1,yb,0.01]]),
+    part('Show a table of deviations, their products and squares.',4,tbl([['X','Y','X − x̄','Y − ȳ','Product','(X − x̄)²','(Y − ȳ)²'],...X.map((x,i)=>[x,Y[i],nf(dx[i],2),nf(dy[i],2),nf(dx[i]*dy[i],2),nf(dx[i]**2,2),nf(dy[i]**2,2)]),['Total','','','',nf(sxy,2),nf(sxx,2),nf(syy,2)]]),[['Deviations correct',2],['Products and squares with totals',2]]),
+    part('Calculate the sample covariance.',3,`${nf(sxy,2)} ÷ 4 = <b>${nf(cov,3)}</b>`,[['Divides by n − 1',1],['Covariance',2,cov,0.01]]),
+    part("Calculate Pearson's correlation coefficient.",3,`r = ${nf(sxy,2)} ÷ √(${nf(sxx,2)} × ${nf(syy,2)}) = <b>${nf(r,3)}</b>`,[['Method',1],['r',2,r,0.005]]),
+    part('Interpret the result for the business.',3,`A ${Math.abs(r)>=.7?'strong':Math.abs(r)>=.3?'moderate':'weak'} ${r>0?'positive':'negative'} linear relationship: months with more advertising tend to have ${r>0?'higher':'lower'} sales. Correlation doesn't prove that advertising causes sales; other factors (season, price) may drive both.`,[['Strength and direction',1],['Business meaning',1],['Correlation is not causation',1]])])}},
+ {id:'reg',t:'Regression',name:'Interpreting regression output',f(){const n=R(30,80),b0=R(40,120),b1=-R(15,45)/10,b2=R(10,30)/10,se1=Math.abs(b1)/R(2,5),se2=b2/P([1.2,2.5,3.5]),R2=R(55,90)/100,p=2,adj=1-(n-1)/(n-p-1)*(1-R2),t1=b1/se1,t2=b2/se2,sig2=Math.abs(t2)>2,x1=R(5,15),x2=R(2,10),pred=b0+b1*x1+b2*x2;
+   return LQ('ba','Regression','Interpreting regression output',`A firm models weekly sales (£000) on price (£) and advertising (£000) using ${n} weeks of data. R gives:`+tbl([['','Estimate','Std. Error','t value'],['(Intercept)',nf(b0,2),nf(b0/8,2),nf(8,2)],['Price',nf(b1,2),nf(se1,2),nf(t1,2)],['Advertising',nf(b2,2),nf(se2,2),nf(t2,2)]])+`<p>Multiple R-squared: ${R2}</p>`,[
+    part('Write out the fitted regression equation.',2,`Sales = ${nf(b0,2)} − ${nf(-b1,2)} Price + ${nf(b2,2)} Advertising`,[['Correct equation',2]]),
+    part('Interpret the price and advertising coefficients.',4,`Holding advertising constant, each £1 rise in price is associated with about £${nf(-b1*1000)} lower weekly sales; holding price constant, each extra £1,000 of advertising is associated with about £${nf(b2*1000)} more.`,[['Price interpretation with units',2],['Advertising interpretation with units',2]]),
+    part('Which coefficients are significant at the 5% level? (Use |t| > 2 as a guide.)',3,`Price: |t| = ${nf(Math.abs(t1),2)} → significant. Advertising: |t| = ${nf(Math.abs(t2),2)} → <b>${sig2?'significant':'not significant'}</b>.`,[['Price significant',1],[`Advertising ${sig2?'significant':'not significant'}`,1],['Uses t values or p-values correctly',1]]),
+    part('Calculate the adjusted R².',3,`1 − (${n-1} ÷ ${n-p-1}) × (1 − ${R2}) = <b>${nf(adj,4)}</b>`,[['Correct formula with p = 2',1],['Adjusted R²',2,adj,0.001]]),
+    part(`Predict sales when price is £${x1} and advertising is £${x2},000.`,3,`${nf(b0,2)} − ${nf(-b1,2)}(${x1}) + ${nf(b2,2)}(${x2}) = <b>${nf(pred,2)}</b> (£000)`,[['Substitution',1],['Prediction',2,pred,0.05]]),
+    part('State three assumptions to check on the residuals.',3,'Independent residuals; constant variance (homoscedasticity); Normally distributed residuals. (Also check multicollinearity.)',[['Independence',1],['Constant variance',1],['Normality',1]])])}},
+ {id:'ar',t:'Time series',name:'Autoregressive forecasting',f(){const c=R(5,40),phi=R(2,9)/10,y=R(30,120),f1=c+phi*y,f2=c+phi*f1,k=R(2,4);
+   return LQ('ba','Time series','Autoregressive forecasting',`Monthly Google Trends interest is modelled as Yₜ = ${c} + ${phi}Yₜ₋₁ + εₜ. The latest value is ${y}.`,[
+    part('Forecast the next two months.',4,`Ŷₜ₊₁ = ${c} + ${phi} × ${y} = <b>${nf(f1,2)}</b>; Ŷₜ₊₂ = ${c} + ${phi} × ${nf(f1,2)} = <b>${nf(f2,2)}</b>`,[['First forecast',2,f1,0.01],['Second forecast',2,f2,0.01]]),
+    part('What value do the forecasts approach in the long run?',2,`c ÷ (1 − φ) = ${c} ÷ ${nf(1-phi,1)} = <b>${nf(c/(1-phi),2)}</b>`,[['Long-run mean',2,c/(1-phi),0.01]]),
+    part('Is the process stationary? Explain.',2,`Yes: |φ| = ${phi} &lt; 1, so shocks die out.`,[['Stationary',1],['|φ| < 1',1]]),
+    part(`What is the autocorrelation at lag ${k}?`,2,`ρₖ = φᵏ = ${phi}^${k} = <b>${nf(phi**k,4)}</b>`,[['Correct value',2,phi**k,0.0005]]),
+    part('Describe what the PACF of this process should look like.',2,'A single significant spike at lag 1, then values near zero (it cuts off after lag p = 1).',[['Spike at lag 1',1],['Cuts off after',1]])])}},
+ {id:'eth',t:'Ethics',name:'Data ethics (short essay)',f(){const sc=P([['A retailer wants to combine loyalty-card purchases with customers\' social media posts to target personalised offers.','purpose limitation and consent for combining data sources'],
+   ['A bank wants to use an AI model trained on past loan decisions to approve loans automatically.','bias in historical data and fairness'],['An analyst is asked to present only the months where a campaign looked successful.','honesty: not torturing the data'],
+   ['A gym app plans to sell members\' location history to advertisers.','protecting personally identifiable information and consent']]);
+   return LQ('ba','Ethics','Data ethics',sc[0],[part('Discuss the ethical issues in this situation and what an analyst should do. (About 200 words.)',10,`Strong answers focus on ${sc[1]}, apply at least one principle (Golden Rule, Kant's categorical imperative, Descartes' rule of change), refer to data protection principles (lawful and fair, limited purpose, minimal, accurate, not kept too long, secure), and recommend concrete actions such as consent, transparency, documenting decisions and refusing to misrepresent data.`,
+    [['Identifies the main ethical issue',2],['Applies an ethical principle correctly',2],['Uses data protection principles',2],['Recommends concrete professional actions',2],['Clear, balanced and personal view',2]])])}}
+],
+ai:[]};
+const AIP=[
+ ['LLMs','Explain how a base language model is turned into a helpful chat assistant.',8,'Pretraining learns to predict the next token from huge amounts of text, producing a base model. Supervised fine-tuning trains it on example prompt-answer pairs showing assistant behaviour. RLHF has people rank responses; a reward model learns their preferences and the assistant is trained towards them. This shapes tone and helpfulness (and can encourage anthropomorphism).',[['Pretraining / next-token prediction',2],['Supervised fine-tuning described',2],['RLHF with human rankings and reward model',2],['Effect on behaviour (tone, helpfulness, human-like style)',2]]],
+ ['LLMs','What is a hallucination, why do LLMs produce them, and how can a user reduce the risk?',6,'A confident but false output (e.g. invented cases or citations). LLMs predict plausible next tokens rather than checking facts, so fluent text can be wrong. Reduce the risk by asking for sources and checking them, Chain of Verification in a new chat, comparing tools, and verifying important claims.',[['Definition with example',2],['Cause: plausible next-token prediction, not fact-checking',2],['Two mitigation strategies',2]]],
+ ['Bias','Describe how the module\'s workshop tested an LLM for bias, and explain why such bias arises.',6,'Fresh chats with memory off; stories about professions (recording gender) and a "typical wedding" (cultural assumptions); images of professionals. Bias arises because models learn from human text containing stereotypes, and fine-tuning choices can add more.',[['Method: fresh chats, profession stories',2],['Second test (wedding or images)',1],['Explains training data source of bias',2],['Example or consequence',1]]],
+ ['Anthropomorphism','What is anthropomorphism in AI, where does human-like behaviour come from, and why does it matter?',6,'Attributing human qualities such as feelings to AI. The human-like style comes from pretraining text plus SFT examples and RLHF raters preferring warm answers, not from feelings. It matters because it can lead people to over-trust and act on AI advice without checking.',[['Definition',2],['Source: training and tuning, not feelings',2],['Consequence: over-trust',2]]],
+ ['Prompting','Explain Chain of Verification and what the class found when testing older prompt techniques on current models.',5,'The model checks its answers with separate verification questions, ideally in a new chat so it can\'t repeat itself. The class found that with today\'s models a simple prompt was often already correct, so many older "tips" no longer help; test techniques yourself.',[['Describes CoV steps',2],['New chat / independent verification',1],['Finding: older techniques often unnecessary now',2]]],
+ ['Deskilling','What is cognitive deskilling, and what rule of thumb did the lecturer suggest?',5,'Losing a skill through repeatedly delegating it to AI. Rule of thumb: delegate tasks peripheral to the skills you want to build and use the time saved to develop your core skills.',[['Definition',2],['Rule of thumb',2],['Example from own subject',1]]],
+ ['Creativity','LLMs can generate endless options. How should you manage this, and why do people still want several alternatives?',5,'Ask for a sample (about five), use them to work out your criteria, then ask for many more filtered by those criteria, and choose yourself. People want options because choosing lets them own the decision, which matters for responsibility at work.',[['Sample first',1],['Identify criteria',1],['Filter then choose yourself',1],['Ownership of decisions',2]]],
+ ['Trust','What affects how much we trust an LLM\'s answer, and when is checking worth the time?',5,'Past experience with the tool and especially whether and how it cites external sources. Checking is worth it for important or high-stakes topics; for trivial ones the checking time may outweigh the benefit.',[['Experience with the tool',1],['Citations / sources',2],['Judgement about when to check',2]]],
+ ['Basics','Using the cats and dogs workshop, explain supervised learning, training and inference.',5,'Supervised learning uses labelled examples (cat or dog). Training builds the model from them; inference applies it to new unlabelled images, giving a probability. The group with more varied images (101 vs 8) usually got a more accurate model.',[['Supervised learning with labels',2],['Training vs inference',2],['Effect of training data size',1]]],
+ ['LLMs','What did the Little Language Machine show about how LLMs work?',5,'Text is tokenised into a vocabulary (characters here); the model trains to predict the next token; output improves with training. "Alice said" produced Alice-like text but "The capital of France is" gave nonsense, showing output reflects training data. Large LLMs are scaled-up next-token predictors.',[['Tokens and vocabulary',1],['Next-token training',2],['Output reflects training data, with example',2]]]
+];
+LONG.ai=AIP.map((x,i)=>({id:'ai'+i,t:x[0],name:x[1],f:()=>LQ('ai',x[0],'Short answer','',[part(x[1],x[2],x[3],x[4])])}));
 
-go('home');
+/* ---------- weak-spot tracking ---------- */
+st.ws=st.ws||{};
+function wsAdd(m,t,got,max){if(!t||!max)return;const a=(st.ws[m]=st.ws[m]||{}),r=(a[t]=a[t]||{c:0,n:0});r.c+=got;r.n+=max}
+function wsList(m){return Object.entries(st.ws[m]||{}).map(([t,r])=>({m,t,c:r.c,n:r.n,p:r.c/r.n})).filter(x=>x.n>=3).sort((a,b)=>a.p-b.p)}
+const pctBar=p=>`<span class="pb"><i style="width:${Math.round(p*100)}%;background:${p<.5?'var(--bad)':p<.7?'#e8a33d':'var(--ok)'}"></i></span>`;
+const bandOf=p=>p>=.7?'First-class level':p>=.6?'2:1 level':p>=.5?'2:2 level':p>=.4?'Third-class level':'below a pass';
+
+/* ---------- Claude marking (only where the page is allowed to ask Claude) ---------- */
+let SAMPLE=null,SAMPLE_IMG=false;
+(async()=>{try{if(window.claude&&typeof window.claude.use==='function'){const s=await window.claude.use('sample');if(s){SAMPLE=s;try{const l=await s.limits();SAMPLE_IMG=!!(l&&l.images)}catch(e){}}}}catch(e){}})();
+function h2t(html){const d=new DOMParser().parseFromString('<div>'+html+'</div>','text/html').body;d.querySelectorAll('tr').forEach(tr=>{tr.textContent=[...tr.children].map(c=>c.textContent.trim()).join(' | ')+'\n'});d.querySelectorAll('p,li,br,div').forEach(e=>e.append('\n'));return d.textContent.replace(/\n{3,}/g,'\n\n').trim()}
+async function shrink(file){try{const img=await createImageBitmap(file),k=Math.min(1,1600/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+  return await new Promise(r=>c.toBlob(b=>r(b||file),'image/jpeg',0.82))}catch(e){return file}}
+async function claudeMark(q,ans,photos){
+  const prompt=`You are an experienced university examiner marking a student's answer for ${MODS[q.mod].code} ${MODS[q.mod].name}.
+Mark each part against its mark scheme. Give integer marks from 0 to the part maximum. Award method marks for correct working even if the final answer is wrong (follow-through), and accept equivalent wording or rounding. If a part is blank and the photos show no working for it, award 0.
+${photos.length?`The student attached ${photos.length} photo(s) of handwritten working; read them carefully and use them alongside any typed answers.`:'There are no photos.'}
+
+QUESTION: ${q.title}
+${h2t(q.intro)}
+
+${q.parts.map((p,i)=>`PART ${String.fromCharCode(97+i)} (${p.m} marks): ${h2t(p.q)}
+Mark scheme: ${p.sc.map(s=>`${s[0]} [${s[1]}]`).join('; ')}
+Model answer: ${h2t(p.model)}
+Student's typed answer: ${(ans[i]||'').trim()||'(nothing typed)'}`).join('\n\n')}
+
+Reply with JSON only, in this exact shape: {"parts":[{"awarded":0,"feedback":"one or two sentences: what was right, what lost marks"}],"overall":"two sentences of advice"}. The parts array must have exactly ${q.parts.length} entries in order.`;
+  const opts={modelTier:'complex'};if(photos.length&&SAMPLE_IMG)opts.images=photos;
+  let r;try{r=await SAMPLE.json(prompt,opts)}catch(e){if(e&&e.code==='not_granted'||e&&e.code==='rate_limited')throw e;const t=(await SAMPLE(prompt,opts)).text;r=JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1))}
+  if(!r||!Array.isArray(r.parts)||r.parts.length!==q.parts.length)throw new Error('bad reply');
+  return {by:'claude',parts:r.parts.map((x,i)=>({a:Math.max(0,Math.min(q.parts[i].m,Math.round(+x.awarded||0))),f:String(x.feedback||'')})),overall:String(r.overall||'')}}
+/* numbers found in typed answers, for auto-checking final answers */
+function numsIn(s){return (String(s||'').replace(/[−–]/g,'-').replace(/(\d),(?=\d{3})/g,'$1').match(/-?\d+(\.\d+)?/g)||[]).map(Number)}
+const hit=(s,v,tol)=>numsIn(s).some(x=>Math.abs(x-v)<=Math.max(tol,Math.abs(v)*0.005));
+
+/* ---------- one exam-style question: answer, photos, marking ---------- */
+function qHead(q){return `${q.intro?`<div class="qtext lq">${q.intro}</div>`:''}`}
+function answerForm(q,box,store,onChange){
+  box.innerHTML=qHead(q)+q.parts.map((p,i)=>`<div class="pt"><div class="pq"><b>(${String.fromCharCode(97+i)})</b> <span>${p.q}</span> <em>[${p.m}]</em></div>
+   <textarea rows="${p.m>=6?5:3}" data-i="${i}" placeholder="Type your answer and working, or add photos below">${esc(store.ans[i]||'')}</textarea></div>`).join('')+
+   `<div class="photos"><div class="thumbs" id="thumbs"></div><label class="addph"><input type="file" accept="image/*" multiple hidden id="ph">📷 Add photos of written work</label></div>`;
+  box.querySelectorAll('textarea').forEach(t=>t.addEventListener('input',()=>{store.ans[+t.dataset.i]=t.value;onChange&&onChange()}));
+  const thumbs=()=>{const el=box.querySelector('#thumbs');el.innerHTML='';store.photos.forEach((b,i)=>{const w=document.createElement('span');w.className='th';const im=document.createElement('img');im.src=URL.createObjectURL(b);im.alt='Photo '+(i+1);
+    const x=document.createElement('button');x.textContent='×';x.setAttribute('aria-label','Remove photo');x.addEventListener('click',()=>{store.photos.splice(i,1);thumbs()});w.append(im,x);el.append(w)})};
+  box.querySelector('#ph').addEventListener('change',async e=>{for(const f of e.target.files)store.photos.push(await shrink(f));e.target.value='';thumbs();onChange&&onChange()});thumbs()}
+function selfMark(q,store,box,done){
+  box.innerHTML=`<p class="lede">${SAMPLE?'':'Claude marking only works in the Claude version of this app, so mark this yourself: '}Compare your answer with the model answer and tick each mark-scheme point you earned. Final answers that match are ticked for you.</p>`+
+   q.parts.map((p,i)=>`<div class="qcard sm"><div class="pq"><b>(${String.fromCharCode(97+i)})</b> <span>${p.q}</span> <em>[${p.m}]</em></div>
+    <div class="your"><b>Your answer:</b> ${store.ans[i]?esc(store.ans[i]).replace(/\n/g,'<br>'):'<i>(nothing typed)</i>'}</div>
+    <div class="ex"><b class="v">Model answer</b>${p.model}</div>
+    <div class="scheme">${p.sc.map((s,j)=>{const auto=s.length>2&&hit(store.ans[i],s[2],s[3]||0);return `<label><input type="checkbox" data-i="${i}" data-m="${s[1]}" ${auto?'checked':''}> <span>${esc(s[0])}${auto?' <em class="okt">✓ matches your answer</em>':''}</span><b>${s[1]}</b></label>`}).join('')}</div></div>`).join('')+
+   (store.photos.length?`<div class="thumbs">${store.photos.map(()=>'').join('')}</div>`:'')+`<div class="tot" id="tot"></div><button class="big" id="savem">Save marks</button>`;
+  const tot=()=>{const a=q.parts.map((p,i)=>[...box.querySelectorAll(`input[data-i="${i}"]:checked`)].reduce((s,x)=>s+ +x.dataset.m,0));box.querySelector('#tot').textContent=`Total: ${a.reduce((x,y)=>x+y,0)} / ${q.max}`;return a};
+  box.querySelectorAll('input').forEach(x=>x.addEventListener('change',tot));tot();
+  if(store.photos.length){const t=box.querySelector('.thumbs');store.photos.forEach(b=>{const im=document.createElement('img');im.src=URL.createObjectURL(b);im.className='big-th';t.append(im)})}
+  box.querySelector('#savem').addEventListener('click',()=>done({by:'self',parts:tot().map(a=>({a,f:''}))}))}
+function showMarks(q,res,store){const got=res.parts.reduce((s,x)=>s+x.a,0);
+  return `<div class="qcard"><div class="score"><div class="big2">${got}/${q.max}</div><p style="color:var(--pmut)">${Math.round(got/q.max*100)}% · ${res.by==='claude'?'marked by Claude':'self-marked'}</p></div>
+   ${res.overall?`<div class="ex">${esc(res.overall)}</div>`:''}</div>`+
+   q.parts.map((p,i)=>`<div class="qcard sm"><div class="pq"><b>(${String.fromCharCode(97+i)})</b> <span>${p.q}</span> <em class="mk ${res.parts[i].a===p.m?'full':res.parts[i].a?'part':'zero'}">${res.parts[i].a}/${p.m}</em></div>
+    ${res.parts[i].f?`<div class="fb">${esc(res.parts[i].f)}</div>`:''}<details><summary>Model answer and mark scheme</summary><div class="ex">${p.model}<ul>${p.sc.map(s=>`<li>${esc(s[0])} [${s[1]}]</li>`).join('')}</ul></div></details></div>`).join('')}
+async function markFlow(q,store,box,done){
+  if(SAMPLE){box.innerHTML='<div class="qcard"><p class="load" style="color:var(--pmut)">Claude is marking your answer…</p></div>';
+    try{const r=await claudeMark(q,store.ans,store.photos);done(r);return}catch(e){box.innerHTML=`<p class="lede">Claude couldn't mark this right now${e&&e.code==='rate_limited'?' (too many requests; try again in a minute)':''}, so you can mark it yourself.</p>`;const sub=document.createElement('div');box.append(sub);selfMark(q,store,sub,done);return}}
+  selfMark(q,store,box,done)}
+
+/* exam questions screens */
+let CUR=null;
+VIEWS.eqm=({m})=>{setTitle(MODS[m].short+' exam questions');const h=(st.eqh||{})[m]||[];
+  V.innerHTML=`<p class="lede">${m==='om'?'Full 25-mark questions like the final exam.':m==='ds'?'Multi-part fixed-answer problems like the exam.':m==='ba'?'Coursework-style problems to practise the methods. Your real coursework answers must be your own.':'Short-answer questions on the module themes, like CW2 needs.'} New numbers every time. Type your answers, add photos of written working, then get it marked.</p>
+  <div class="list">${LONG[m].map((g,i)=>`<button class="row" data-i="${i}"><span class="n">${i+1}</span><span><b>${esc(g.name)}</b><small>${esc(g.t)}</small></span></button>`).join('')}</div>
+  ${h.length?`<div class="panel" style="margin-top:16px"><h2>Recent marks</h2><div class="hist">${h.slice(0,6).map(x=>`<div><span>${esc(x.n)}</span><span>${x.s}/${x.max}</span></div>`).join('')}</div></div>`:''}`;
+  V.querySelectorAll('.row').forEach(b=>b.addEventListener('click',()=>{const g=LONG[m][+b.dataset.i];CUR={q:g.f(),store:{ans:[],photos:[]},res:null};go('eqq',{m})}))};
+VIEWS.eqq=({m})=>{if(!CUR){back();return}const {q,store}=CUR;setTitle(q.title);
+  if(CUR.res){V.innerHTML=showMarks(q,CUR.res,store)+`<button class="big" id="newq">Another one like this</button><div class="nav"><button id="tolist">All question types</button><button id="home2">Home</button></div>`;
+    $('newq').addEventListener('click',()=>{const g=LONG[m].find(g=>g.t===q.topic&&g.name===q.title)||LONG[m].find(g=>g.t===q.topic)||P(LONG[m]);CUR={q:g.f(),store:{ans:[],photos:[]},res:null};go('eqq',{m},true)});
+    $('tolist').addEventListener('click',back);$('home2').addEventListener('click',()=>{stack=[];go('home')});return}
+  V.innerHTML=`<div class="qcard"><div class="top"><span>${MODS[m].code} · ${esc(q.topic)}</span><span>${q.max} marks</span></div><div id="af"></div></div>
+   <button class="big" id="markit">${SAMPLE?'Mark my answer with Claude':'Check my answer'}</button><p class="lede" style="margin-top:10px">${SAMPLE?'Claude reads your typed answers and photos and marks them against the mark scheme.':'You\'ll see the model answer and mark scheme to mark yourself; matching final answers are ticked automatically.'}</p>`;
+  answerForm(q,$('af'),store);
+  $('markit').addEventListener('click',()=>{if(!store.ans.some(Boolean)&&!store.photos.length&&!confirm2($('markit')))return;
+    markFlow(q,store,V,r=>{CUR.res=r;const got=r.parts.reduce((s,x)=>s+x.a,0);wsAdd(m,q.topic,got,q.max);(st.eqh=st.eqh||{})[m]=[{n:q.title,s:got,max:q.max},...((st.eqh||{})[m]||[])].slice(0,20);save();go('eqq',{m},true)})})};
+function confirm2(b){if(b.dataset.sure)return true;b.dataset.sure=1;const t=b.textContent;b.textContent='Nothing entered yet. Tap again to see the answers anyway';setTimeout(()=>{delete b.dataset.sure;b.textContent=t},3500);return false}
+
+/* ---------- mock exams ---------- */
+const MOCKS={om:{label:'Final exam mock',mins:120,desc:'Four 25-mark questions on crashing, inventory, decision making and break-even, like the real 2-hour closed-book exam. No notes.',build:()=>LONG.om.map(g=>({type:'long',q:g.f()}))},
+ ds:{label:'Online exam mock',mins:120,desc:'30 questions across all eight weeks, in the quiz format of the real 2-hour online exam. No feedback until you finish. A calculator is allowed; AI tools are not.',build:()=>makeTest('ds',30,'mix',[]).map(q=>({type:'mcq',q}))},
+ ba:{label:'Practice paper',mins:90,desc:'This module is assessed by coursework, not an exam, so this is a timed skills paper: covariance and correlation by hand, regression output, AR forecasting, and a short ethics essay.',build:()=>LONG.ba.map(g=>({type:'long',q:g.f()}))},
+ ai:{label:'Short-answer paper',mins:45,desc:'This module has no exam. Three short-answer questions on the module themes, useful practice for writing CW2.',build:()=>shuf(LONG.ai).slice(0,3).map(g=>({type:'long',q:g.f()}))}};
+let MOCK=st.mock||null,MPH={},tick=null;
+const saveMock=()=>{st.mock=MOCK;save()};
+function timeLeft(){return MOCK?MOCK.start+MOCK.mins*60000-Date.now():0}
+function fmtT(ms){const s=Math.max(0,Math.round(ms/1000));return `${Math.floor(s/3600)}:${String(Math.floor(s%3600/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`}
+function runTimer(){clearInterval(tick);const el=$('timer');const up=()=>{if(!MOCK||MOCK.done){el.hidden=true;clearInterval(tick);return}el.hidden=false;const l=timeLeft();el.textContent=fmtT(l);el.classList.toggle('low',l<600000);
+  if(l<=0&&!MOCK.timeup){MOCK.timeup=1;saveMock();const [v]=stack[stack.length-1];if(v==='mockrun')render()}};up();tick=setInterval(up,1000)}
+VIEWS.mock=({m})=>{setTitle(MODS[m].short+' mock');const c=MOCKS[m],h=(st.mocks||{})[m]||[],active=MOCK&&MOCK.m===m&&!MOCK.done;
+  V.innerHTML=`<div class="qcard"><div class="top"><span>${MODS[m].code}</span><span>${c.mins} minutes</span></div><div class="qtext">${c.label}</div><p style="color:var(--pmut);margin:8px 0 0">${c.desc}</p>
+   <ul class="rules"><li>The timer keeps running if you leave the app; your typed answers are saved as you go.</li><li>Photos of written work are kept until the app is closed, so take them near the end.</li><li>${SAMPLE?'Written answers are marked by Claude at the end.':'At the end, multiple-choice answers mark automatically and you mark written answers against the mark scheme.'}</li></ul></div>
+   ${active?`<button class="big" id="resume">Resume mock (${fmtT(timeLeft())} left)</button><div class="nav"><button id="abandon">Abandon this mock</button></div>`:`<button class="big" id="startm">Start the ${c.mins}-minute mock</button>`}
+   ${h.length?`<div class="panel" style="margin-top:16px"><h2>Past mocks</h2><div class="hist">${h.slice(0,6).map(x=>`<div><span>${esc(x.d)}</span><span>${x.s}/${x.max} (${Math.round(x.s/x.max*100)}%, ${bandOf(x.s/x.max)})</span></div>`).join('')}</div></div>`:''}`;
+  if(active){$('resume').addEventListener('click',()=>go('mockrun',{m}));$('abandon').addEventListener('click',e=>{if(!confirm2(e.target))return;MOCK=null;MPH={};saveMock();runTimer();render()})}
+  else $('startm').addEventListener('click',()=>{if(MOCK&&!MOCK.done&&MOCK.m!==m){if(!confirm2($('startm')))return}MOCK={m,start:Date.now(),mins:c.mins,items:c.build(),ans:{},i:0};MPH={};saveMock();runTimer();go('mockrun',{m})})};
+VIEWS.mockrun=({m})=>{if(!MOCK||MOCK.m!==m){back();return}const it=MOCK.items[MOCK.i],n=MOCK.items.length,L='ABCD';setTitle(`${MODS[m].short} mock · Q${MOCK.i+1}/${n}`);
+  const answered=k=>{const a=MOCK.ans[k];return MOCK.items[k].type==='mcq'?a!=null:!!((a&&a.some&&a.some(Boolean))||(MPH[k]&&MPH[k].length))};
+  V.innerHTML=`${MOCK.timeup?'<div class="warn">Time is up. Finish and mark when you\'re ready.</div>':''}<div class="qnav">${MOCK.items.map((_,k)=>`<button class="${k===MOCK.i?'cur':''} ${answered(k)?'done':''}" data-k="${k}">${k+1}</button>`).join('')}</div>
+   <div class="qcard"><div class="top"><span>Question ${MOCK.i+1} · ${esc(it.q.topic)}</span><span>${it.type==='mcq'?'1 mark':it.q.max+' marks'}</span></div><div id="body"></div></div>
+   <div class="ctrl"><button class="again" id="pq" ${MOCK.i?'':'disabled'}>‹ Previous</button><button class="got" id="nq">${MOCK.i<n-1?'Next ›':'Review'}</button></div>
+   <button class="big fin" id="finish">Finish and mark</button>`;
+  const body=$('body');
+  if(it.type==='mcq'){body.innerHTML=`<div class="qtext">${it.q.q}</div><div class="opts">${it.q.opts.map((o,i)=>`<button class="opt ${MOCK.ans[MOCK.i]===i?'sel':''}" data-i="${i}"><span class="l">${L[i]}</span><span>${o}</span></button>`).join('')}</div>`;
+    body.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{MOCK.ans[MOCK.i]=+b.dataset.i;saveMock();body.querySelectorAll('.opt').forEach(x=>x.classList.toggle('sel',x===b));V.querySelector(`.qnav [data-k="${MOCK.i}"]`).classList.add('done')}))}
+  else{const store={ans:MOCK.ans[MOCK.i]||(MOCK.ans[MOCK.i]=[]),photos:MPH[MOCK.i]||(MPH[MOCK.i]=[])};let t;answerForm(it.q,body,store,()=>{clearTimeout(t);t=setTimeout(saveMock,400);V.querySelector(`.qnav [data-k="${MOCK.i}"]`).classList.toggle('done',answered(MOCK.i))})}
+  V.querySelectorAll('.qnav button').forEach(b=>b.addEventListener('click',()=>{MOCK.i=+b.dataset.k;saveMock();go('mockrun',{m},true)}));
+  $('pq').addEventListener('click',()=>{MOCK.i--;saveMock();go('mockrun',{m},true)});
+  $('nq').addEventListener('click',()=>{if(MOCK.i<n-1){MOCK.i++;saveMock();go('mockrun',{m},true)}else $('finish').scrollIntoView({behavior:'smooth'})});
+  $('finish').addEventListener('click',e=>{const left=MOCK.items.filter((_,k)=>!answered(k)).length;if(!e.target.dataset.sure){e.target.dataset.sure=1;e.target.textContent=left?`${left} unanswered. Tap again to finish`:'Tap again to finish and mark';return}
+    MOCK.done=1;MOCK.end=Date.now();saveMock();runTimer();go('mockres',{m},true)})};
+VIEWS.mockres=({m})=>{if(!MOCK||MOCK.m!==m){back();return}setTitle('Mock results');
+  const longs=MOCK.items.map((it,k)=>[it,k]).filter(([it])=>it.type==='long');MOCK.res=MOCK.res||{};
+  const pending=longs.filter(([,k])=>!MOCK.res[k]);
+  if(pending.length){const [it,k]=pending[0];const store={ans:MOCK.ans[k]||[],photos:MPH[k]||[]};
+    V.innerHTML=`<p class="lede">Marking question ${k+1} of ${MOCK.items.length} (${longs.length-pending.length+1} of ${longs.length} written questions).</p><div id="mk"></div>`;
+    markFlow(it.q,store,$('mk'),r=>{MOCK.res[k]=r;saveMock();go('mockres',{m},true)});return}
+  let got=0,max=0;const rows=MOCK.items.map((it,k)=>{if(it.type==='mcq'){const ok=MOCK.ans[k]===it.q.ans;got+=ok?1:0;max+=1;return {k,it,got:ok?1:0,max:1}}const g=MOCK.res[k].parts.reduce((s,x)=>s+x.a,0);got+=g;max+=it.q.max;return {k,it,got:g,max:it.q.max}});
+  if(!MOCK.recorded){rows.forEach(r=>wsAdd(m,r.it.q.topic,r.got,r.max));const t=new Date(MOCK.start);(st.mocks=st.mocks||{})[m]=[{d:t.toLocaleDateString('en-GB',{day:'numeric',month:'short'}),s:got,max},...((st.mocks||{})[m]||[])].slice(0,20);MOCK.recorded=1;saveMock()}
+  const used=Math.round(((MOCK.end||Date.now())-MOCK.start)/60000),p=got/max,byT={};rows.forEach(r=>{const t=r.it.q.topic,o=(byT[t]=byT[t]||{c:0,n:0});o.c+=r.got;o.n+=r.max});
+  V.innerHTML=`<div class="qcard score"><div class="big2">${got}/${max}</div><p style="color:var(--pmut)">${Math.round(p*100)}% · roughly ${bandOf(p)} · ${used} of ${MOCK.mins} minutes used</p></div>
+   <div class="panel" style="margin-top:12px"><h2>By topic</h2>${Object.entries(byT).sort((a,b)=>a[1].c/a[1].n-b[1].c/b[1].n).map(([t,o])=>`<div class="wrow"><span>${esc(t)}</span>${pctBar(o.c/o.n)}<em>${o.c}/${o.n}</em></div>`).join('')}</div>
+   <button class="big" id="again3">Start a new mock</button><div class="nav"><button id="home3">Home</button><button id="weak3">My weak spots</button></div>
+   <div class="sect">Review</div>${rows.map(r=>r.it.type==='mcq'?`<div class="qcard sm"><div class="top"><span>Q${r.k+1} · ${esc(r.it.q.topic)}</span><span class="mk ${r.got?'full':'zero'}">${r.got}/1</span></div><div class="qtext">${r.it.q.q}</div><div class="ex"><b class="v">Answer ${'ABCD'[r.it.q.ans]}: ${r.it.q.opts[r.it.q.ans]}${MOCK.ans[r.k]!=null&&MOCK.ans[r.k]!==r.it.q.ans?` · you chose ${'ABCD'[MOCK.ans[r.k]]}`:MOCK.ans[r.k]==null?' · not answered':''}</b>${r.it.q.ex}</div></div>`
+     :`<div class="sect">Question ${r.k+1}: ${esc(r.it.q.title)}</div>${showMarks(r.it.q,MOCK.res[r.k],{})}`).join('')}`;
+  $('again3').addEventListener('click',()=>{MOCK=null;MPH={};saveMock();stack.pop();render()});
+  $('home3').addEventListener('click',()=>{stack=[];go('home')});$('weak3').addEventListener('click',()=>go('weak',{}))};
+
+/* ---------- weak spots screen ---------- */
+VIEWS.weak=()=>{setTitle('Weak spots');const all=Object.keys(MODS).map(m=>[m,wsList(m)]);const any=all.some(([,l])=>l.length);
+  V.innerHTML=`<p class="lede">How you've scored on each topic across practice tests, exam questions and mocks, weakest first. A topic appears after 3 or more marks.</p>${any?'':'<div class="panel"><p style="margin:0">Nothing yet. Do a practice test or exam question and your results will build up here.</p></div>'}
+   ${all.filter(([,l])=>l.length).map(([m,l])=>`<div class="sect">${MODS[m].name}</div><div class="list">${l.map(x=>`<button class="row wr" data-m="${m}" data-t="${esc(x.t)}" style="--c:var(--${m})"><span class="wtx"><b>${esc(x.t)}</b><small>${x.c}/${x.n} marks · ${Math.round(x.p*100)}%</small></span>${pctBar(x.p)}</button>`).join('')}</div>
+   <button class="big" data-focus="${m}" style="--c:var(--${m})">Test my ${MODS[m].short} weak spots</button>`).join('')}
+   ${any?'<div class="nav"><button id="clrw">Reset weak-spot data</button></div>':''}`;
+  V.querySelectorAll('.wr').forEach(b=>b.addEventListener('click',()=>startTest(b.dataset.m,[b.dataset.t])));
+  V.querySelectorAll('[data-focus]').forEach(b=>b.addEventListener('click',()=>{const m=b.dataset.focus;startTest(m,wsList(m).slice(0,3).map(x=>x.t))}));
+  const c=$('clrw');if(c)c.addEventListener('click',e=>{if(!confirm2(e.target))return;st.ws={};save();render()})};
+function startTest(m,topics){T={m,n:10,kind:(GEN[m]||[]).length?'mix':'concept',topics,qs:makeTest(m,10,(GEN[m]||[]).length?'mix':'concept',topics),i:0,pick:[]};go('run',{m})}
+
+/* ---------- search ---------- */
+let SQ='';
+function snip(text,q){const lt=text.toLowerCase(),i=lt.indexOf(q);if(i<0)return '';const a=Math.max(0,i-50),b=Math.min(text.length,i+q.length+70);
+  return (a?'…':'')+esc(text.slice(a,i))+'<mark>'+esc(text.slice(i,i+q.length))+'</mark>'+esc(text.slice(i+q.length,b))+(b<text.length?'…':'')}
+let IDX=null;
+function buildIdx(D){IDX=[];M.forEach(d=>d.cards.forEach(c=>IDX.push({k:'card',m:d.id,t:c[1],x:strip(c[2]),a:c[2],tp:c[3]||c[0]})));
+  if(D)Object.entries(D).forEach(([m,o])=>['sums','notes'].forEach(k=>o[k].forEach((x,i)=>IDX.push({k,m,i,t:x.t,x:h2t(x.h)}))))}
+VIEWS.search=()=>{setTitle('Search');
+  V.innerHTML=`<input class="sbox" id="sq" type="search" placeholder="Search cards, notes and sheets, e.g. EOQ" value="${esc(SQ)}" autocomplete="off"><div id="sres"></div>`;
+  const inp=$('sq'),out=$('sres');let tm;
+  const run=()=>{const q=inp.value.trim().toLowerCase();SQ=inp.value;if(q.length<2){out.innerHTML='<p class="lede" style="margin-top:14px">Type at least two letters. Searches every flashcard, lecture note, cheat sheet and formula sheet.</p>';return}
+    if(!IDX||IDX.length<500&&DATA)buildIdx(DATA);
+    const hits=IDX.filter(x=>(x.t+' '+x.x).toLowerCase().includes(q)),cards=hits.filter(x=>x.k==='card').slice(0,30),docs=hits.filter(x=>x.k!=='card').slice(0,30);
+    out.innerHTML=`<p class="lede" style="margin-top:12px">${hits.length} result${hits.length===1?'':'s'}${DATA?'':' in flashcards (notes are still loading)'}</p>
+     ${docs.length?`<div class="sect">Notes and sheets</div><div class="list">${docs.map((x,j)=>`<button class="row sr" data-j="${j}" style="--c:var(--${x.m})"><span class="n">${x.k==='sums'?'★':MODS[x.m].code.slice(-2)}</span><span><b>${esc(x.t)}</b><small>${MODS[x.m].short} · ${snip(x.x,q)||'match in title'}</small></span></button>`).join('')}</div>`:''}
+     ${cards.length?`<div class="sect">Flashcards</div>${cards.map(x=>`<details class="qcard sm sc" style="--c:var(--${x.m})"><summary><span class="top"><span>${MODS[x.m].code} · ${esc(x.tp)}</span></span><b>${snip(x.t,q)||esc(x.t)}</b></summary><div class="ex">${x.a}</div></details>`).join('')}`:''}`;
+    out.querySelectorAll('.sr').forEach(b=>b.addEventListener('click',()=>{const x=docs[+b.dataset.j];go('doc',{m:x.m,k:x.k,i:x.i,hl:q})}))};
+  inp.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(run,150)});run();setTimeout(()=>inp.focus(),50);
+  getData().then(D=>{buildIdx(D);run()}).catch(()=>{})};
+function highlight(root,q){if(!q)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];while(w.nextNode())nodes.push(w.currentNode);let first=null;
+  nodes.forEach(n=>{const s=n.nodeValue,l=s.toLowerCase();let i=l.indexOf(q);if(i<0)return;const f=document.createDocumentFragment();let p=0;
+    while(i>=0){f.append(s.slice(p,i));const mk=document.createElement('mark');mk.textContent=s.slice(i,i+q.length);f.append(mk);if(!first)first=mk;p=i+q.length;i=l.indexOf(q,p)}f.append(s.slice(p));n.replaceWith(f)});
+  if(first)setTimeout(()=>first.scrollIntoView({block:'center'}),60)}
+
+
+go('home');runTimer();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>

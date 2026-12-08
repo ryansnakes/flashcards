@@ -1,5 +1,5 @@
 // Offline support: serve from cache, refresh the cache in the background so updates arrive.
-const CACHE = 'uniflash-v3';
+const CACHE = 'uniflash-v4';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './content.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
