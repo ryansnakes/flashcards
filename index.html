@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Flashcards">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#1d3557">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<title>Uni Flashcards</title>
+<meta name="claude:search" content="A phone-friendly flashcard revision app with four decks of index cards for university modules: operations management, maths for data science, business analytics and applied AI. Tap a card to flip it, mark it as known or to see again, filter by topic, choose random or lecture order, and track progress. Looks like a stack of ruled index cards on a deep blue desk, like Anki or Quizlet.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, quick, a study tool you open on the bus.
+   IDEA: a box of ruled index cards, one tab colour per module.
+   PICTURE: the card itself, big, red margin line and blue rules; tap to turn it over.
+   COLOUR and TYPE: deep desk blue ground, white cards, four module tab colours; Schibsted Grotesk.
+   LAYOUT: module tabs, topic chips, the card, then Again / Got it; stacked on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#1d3557,#0f1b2d);--ink:#f5f7fa;--card:light-dark(#fffefb,#1c2638);--cink:light-dark(#18202b,#e9eef5);--rule:light-dark(#cfe0f3,#2b3a52);--margin:light-dark(#e86a6a,#a84a4a);--mut:light-dark(#b9c7da,#93a3ba);--ac:var(--om)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--om:#ef6f3c;--ds:#2bb3a3;--ba:#f2b134;--ai:#7aa7ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) max(4vw,14px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(4vw,14px,env(safe-area-inset-left))}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(26px,6vw,34px);line-height:1.05;margin:4px 0 2px;font-weight:800}
+.sub{color:var(--mut);font-size:14px;margin:0}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:16px 0 10px}
+.tab{border:0;border-radius:12px 12px 4px 4px;padding:10px 6px 8px;min-height:52px;background:rgba(255,255,255,.08);color:var(--ink);text-align:left;line-height:1.15;border-top:5px solid var(--c)}
+.tab b{display:block;font-size:15px}.tab span{font-size:13px;color:var(--mut)}
+.tab[aria-selected=true]{background:var(--c);color:#14202e}.tab[aria-selected=true] span{color:#14202e}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.chip{flex:none;border:1px solid rgba(255,255,255,.25);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:#14202e;border-color:var(--ink)}
+.mode{display:inline-grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.1);border-radius:999px;padding:3px;margin:0 0 10px}
+.mode button{border:0;background:none;color:var(--ink);border-radius:999px;min-height:38px;padding:0 16px;font-size:14px;font-weight:600}
+.mode button[aria-pressed=true]{background:var(--ink);color:#14202e}
+</style>
+<div class="wrap">
+<header><div><h1>Uni Flashcards</h1><p class="sub">Tap the card to turn it over. Your progress stays on this device.</p></div></header>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="chips" id="chips" aria-label="Topics"></div>
+<div class="mode" role="group" aria-label="Card order"><button id="mRand" aria-pressed="true">Random</button><button id="mLec" aria-pressed="false">Lecture order</button></div>
+
+<style>
+.meter{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mut);margin:2px 0 12px}
+.bar{flex:1;height:8px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.stage{perspective:1400px}
+.cardb{position:relative;width:100%;min-height:clamp(300px,52vh,440px);border:0;padding:0;background:none;color:var(--cink);text-align:left;transform-style:preserve-3d;transition:transform .45s ease}
+.cardb.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;background:var(--card);box-shadow:0 2px 0 rgba(0,0,0,.15),0 18px 40px rgba(0,0,0,.35);padding:22px 20px 20px 46px;overflow:auto;display:flex;flex-direction:column;
+ background-image:linear-gradient(90deg,transparent 32px,var(--margin) 32px,var(--margin) 34px,transparent 34px),repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px);background-position:0 0,0 58px}
+.face.back{transform:rotateY(180deg)}
+.face .top{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#6b7a8d;font-weight:600;margin-bottom:14px}
+.face .top em{font-style:normal;color:var(--ac);filter:brightness(.8)}
+.q{font-size:clamp(21px,5vw,27px);line-height:1.25;font-weight:700;margin:auto 0;text-wrap:balance}
+.a{font-size:17px;line-height:1.55;margin:0 0 auto}
+.a b{font-weight:700}
+.hint{font-size:13px;color:#6b7a8d;margin-top:14px}
+.ctrl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.ctrl button{min-height:54px;border-radius:12px;border:0;font-weight:700;font-size:17px}
+.again{background:rgba(255,255,255,.12);color:var(--ink)}
+.got{background:var(--ac);color:#14202e}
+.nav{display:flex;justify-content:space-between;gap:8px;margin-top:10px}
+.nav button{background:none;border:0;color:var(--mut);min-height:44px;padding:0 6px;font-size:15px}
+.done{text-align:center;padding:40px 20px}
+.done h2{font-size:28px;margin:0 0 6px}
+</style>
+<div class="meter"><span id="count">0 of 0</span><div class="bar"><i id="fill"></i></div><span id="known">0 known</span></div>
+<div class="stage" id="stage">
+ <button class="cardb" id="card" aria-live="polite">
+  <div class="face front"><div class="top"><em id="ftopic"></em><span id="fnum"></span></div><div class="q" id="fq"></div><div class="hint">Tap to see the answer</div></div>
+  <div class="face back"><div class="top"><em id="btopic"></em><span>Answer</span></div><div class="a" id="ba"></div></div>
+ </button>
+</div>
+<div class="ctrl" id="ctrl"><button class="again" id="again">Again</button><button class="got" id="got">Got it</button></div>
+<div class="nav"><button id="prev">‹ Back</button><button id="shuf">Shuffle</button><button id="reset">Reset progress</button><button id="next">Skip ›</button></div>
+</div>
+
+<script>
+{
+const M=[
+{id:'om',name:'Ops Mgmt',code:'BEM2007',c:'var(--om)',order:['Key terms','Intro and processes','Projects','Critical path','Crashing','Inventory','Circular economy','Decisions','Break-even','Lean and processes','JIT and TOC'],cards:[['Key terms','Define: Process','An arrangement of resources that transforms inputs into outputs.','Intro and processes'],
+['Key terms','Define: Process hierarchy','Operations are made of processes, which are made of smaller processes, down to individual tasks.','Intro and processes'],
+['Key terms','Define: Four Vs','Volume, variety, variation (in demand) and visibility: the dimensions on which operations differ.','Intro and processes'],
+['Key terms','Define: Value add (VA)','An activity the customer is willing to pay for. It changes the product or service and is done right first time.','Intro and processes'],
+['Key terms','Define: Waste (muda)','Any activity that costs money or time without adding value for the customer.','Intro and processes'],
+['Key terms','Define: Bottleneck','The resource or stage with the least capacity relative to the demand on it. It limits the whole system\'s output.','Intro and processes'],
+['Key terms','Define: Cycle time','The time between successive outputs of a line, set by the slowest stage.','Intro and processes'],
+['Key terms','Define: Takt time','Available working time ÷ customer demand: the pace production must run at to match sales.','Lean and processes'],
+['Key terms','Define: Scope','Everything about a project: the work to be done and the expected outcomes.','Projects'],
+['Key terms','Define: Configuration management','Formal control of changes to a project against its approved baseline.','Projects'],
+['Key terms','Define: Network diagram','A chart of the logical links between a project\'s activities.','Critical path'],
+['Key terms','Define: Path','A sequence of linked activities through a project network.','Critical path'],
+['Key terms','Define: Predecessor / successor','An activity that must finish before another can start / an activity that can only start after another.','Critical path'],
+['Key terms','Define: EST and EFT','Earliest start time and earliest finish time, found in the forward pass.','Critical path'],
+['Key terms','Define: LST and LFT','Latest start time and latest finish time, found in the backward pass.','Critical path'],
+['Key terms','Define: Float (slack)','How long an activity can be delayed without delaying the whole project.','Critical path'],
+['Key terms','Define: Critical activity','An activity with zero slack. Any delay to it delays the project.','Critical path'],
+['Key terms','Define: Normal time / crash time','The usual duration of an activity / the shortest it can be made by adding resources.','Crashing'],
+['Key terms','Define: Crashing','Shortening activity durations by adding resources, usually at extra cost.','Crashing'],
+['Key terms','Define: Fast tracking','Overlapping activities that were planned to happen in sequence.','Crashing'],
+['Key terms','Define: Gantt chart','A chart showing activities as bars against a timeline.','Crashing'],
+['Key terms','Define: Inventory','The stock of any item or resource an organisation uses in production or sells.','Inventory'],
+['Key terms','Define: MRO','Maintenance, repair and operating supplies, such as spare parts and office supplies.','Inventory'],
+['Key terms','Define: Holding (carrying) cost','The cost of keeping stock: storage, handling, insurance, obsolescence, depreciation, theft.','Inventory'],
+['Key terms','Define: Ordering cost','The admin cost of placing a purchase or production order.','Inventory'],
+['Key terms','Define: Shortage cost','The cost of running out: lost customers and late penalties.','Inventory'],
+['Key terms','Define: Economic order quantity (EOQ)','The order size that minimises total holding plus ordering cost.','Inventory'],
+['Key terms','Define: Lead time','The time between placing an order and receiving it.','Inventory'],
+['Key terms','Define: Reorder point','The stock level at which the next order is placed: daily usage × lead time.','Inventory'],
+['Key terms','Define: Annual monetary value (AMV)','Annual demand × unit cost. Used to rank items in ABC analysis.','Inventory'],
+['Key terms','Define: Periodic review system','Stock is checked and topped up at fixed intervals, rather than when it hits a reorder point.','Inventory'],
+['Key terms','Define: States of nature','Future events outside the decision maker\'s control, such as low, medium or high demand.','Decisions'],
+['Key terms','Define: Payoff','The result (e.g. profit) of choosing an option when a particular state of nature occurs.','Decisions'],
+['Key terms','Define: Regret (opportunity loss)','The best payoff in a state minus the payoff of the option chosen.','Decisions'],
+['Key terms','Define: Expected monetary value (EMV)','Σ probability × payoff: the average payoff over many repeats.','Decisions'],
+['Key terms','Define: EVPI','Expected value of perfect information: the most worth paying to know the future state. EPPP − best EMV.','Decisions'],
+['Key terms','Define: Contribution','Selling price − variable cost per unit. It goes towards covering fixed costs, then profit.','Break-even'],
+['Key terms','Define: Break-even point','Where total revenue equals total cost, so there is no profit and no loss.','Break-even'],
+['Key terms','Define: Margin of safety','How far sales can fall before reaching break-even: expected sales − break-even sales.','Break-even'],
+['Key terms','Define: Lean','A set of principles and methods for removing non-value-adding activity from any process.','Lean and processes'],
+['Key terms','Define: Kaizen','Continuous improvement: "change for the better".','Lean and processes'],
+['Key terms','Define: Kanban','A card or signal that authorises the previous stage to produce or deliver more, so demand pulls work through.','Lean and processes'],
+['Key terms','Define: Pull vs push','Pull: work is produced only when the next stage asks for it. Push: work is made to a schedule and pushed on (e.g. MRP).','Lean and processes'],
+['Key terms','Define: Jidoka','Built-in quality: stopping the process when a problem occurs so defects aren\'t passed on.','Lean and processes'],
+['Key terms','Define: Poka-yoke','Mistake-proofing: designing a process so errors can\'t happen or are caught at once.','Lean and processes'],
+['Key terms','Define: Andon','A visual signal that shows the status of a process or that there is a problem.','Lean and processes'],
+['Key terms','Define: Heijunka','Level scheduling: smoothing the mix and volume of production over time.','Lean and processes'],
+['Key terms','Define: SMED','Single-minute exchange of dies: cutting set-up (changeover) time.','Lean and processes'],
+['Key terms','Define: Value stream','Every step, value-adding or not, needed to take a product or service from start to finish.','Lean and processes'],
+['Key terms','Define: Value stream mapping (VSM)','A diagram of the material and information flow through a value stream, used to find and remove waste.','Lean and processes'],
+['Key terms','Define: Just in time (JIT)','Producing and delivering goods just when they are needed, using demand pull and minimal stock.','JIT and TOC'],
+['Key terms','Define: Theory of constraints (TOC)','Improving flow by focusing on the bottleneck. Also called OPT, from Goldratt\'s The Goal.','JIT and TOC'],
+['Key terms','Define: Drum, buffer, rope','Drum: the bottleneck setting the pace. Buffer: stock before it. Rope: a signal releasing work at its rate.','JIT and TOC'],
+['Key terms','Define: Circular economy','An economy that keeps resources in use as long as possible, then recovers and regenerates them, instead of make-use-dispose.','Circular economy'],
+
+['Critical path','What is the critical path?','The <b>longest</b> path through the network. Its length is the minimum project duration, and every activity on it has zero slack.'],
+['Critical path','Forward pass: how do you get EST at a merge?','Take the <b>highest</b> EFT of the activities feeding in. EFT = EST + duration.'],
+['Critical path','Backward pass: how do you get LFT at a burst?','Take the <b>lowest</b> LST of the activities that follow. LST = LFT − duration.'],
+['Critical path','Formula for slack (float)?','Slack = LST − EST = LFT − EFT.'],
+['Crashing','Cost slope formula?','(Crash cost − normal cost) ÷ (normal time − crash time) = cost per day saved.'],
+['Crashing','Which activity do you crash first?','The <b>cheapest</b> activity (lowest cost slope) that is <b>on the critical path</b> and still has crash time left.'],
+['Crashing','What if two paths become critical?','Shorten <b>both</b> at once: either an activity they share or the cheapest activity on each. Recalculate every path after each step.'],
+['Crashing','When do you stop crashing?','When the target is reached, when the next day costs more than the penalty saved, or when a critical path can\'t be cut further.'],
+['Crashing','Crashing vs fast tracking?','Crashing adds resources to shorten an activity (extra cost). Fast tracking overlaps activities planned in sequence (extra risk).'],
+['Inventory','EOQ formula?','EOQ = √(2 × Co × D ÷ Ch). Co = cost per order, D = annual demand, Ch = holding cost per unit per year.'],
+['Inventory','Total cost at order size Q?','Ct = Ch × Q/2 + Co × D/Q (add price × D when there are discounts). At the EOQ, holding cost = ordering cost.'],
+['Inventory','Reorder point?','Average daily usage × lead time in days.'],
+['Inventory','How do you handle quantity discounts?','Find the EOQ and cost it at its valid price (including purchase cost). Then cost each cheaper price break at its minimum quantity. Pick the lowest total.'],
+['Inventory','ABC analysis: what goes in class A?','Items with the highest annual monetary value (demand × unit cost): about 20% of items giving about 80% of value.'],
+['Inventory','Four business reasons to hold inventory?','Buffer, cycle, anticipation and pipeline inventory.'],
+['Decisions','Maximax vs maximin?','Maximax: best of each option\'s best payoff (optimist). Maximin: best of each option\'s worst payoff (pessimist).'],
+['Decisions','How do you work out regret?','Regret = best payoff in that state − this option\'s payoff. Minimax regret picks the option whose largest regret is smallest.'],
+['Decisions','Hurwicz formula?','H = α × max + (1 − α) × min, with α from 0 (pessimist) to 1 (optimist). Pick the highest.'],
+['Decisions','Laplace criterion?','Average each option\'s payoffs, treating the states as equally likely. Pick the highest.'],
+['Decisions','EMV and EOL?','EMV = Σ probability × payoff (pick highest). EOL = Σ probability × regret (pick lowest). Both pick the same option.'],
+['Decisions','EVPI?','EPPP − best EMV, where EPPP = Σ probability × best payoff in each state. It equals the lowest EOL.'],
+['Break-even','Break-even units for one product?','F ÷ (S − V): fixed costs ÷ contribution per unit. Round up.'],
+['Break-even','Weighted contribution method?','Break-even revenue = F ÷ (total forecast contribution ÷ total forecast revenue).'],
+['Break-even','Make or buy break-even volume?','x = (Fm − Fb) ÷ (Vb − Vm). Above x, make; below x, buy.'],
+['Break-even','Composite unit method?','Treat the sales mix (e.g. 3 cakes + 1 coffee) as one unit, add up its contribution, then F ÷ contribution per composite unit.'],
+['Lean and processes','Takt time?','Available working time ÷ customer demand in that time. The pace production must run at.'],
+['JIT and TOC','Theory of constraints: the four steps?','Identify, exploit, subordinate, elevate the constraint. Drum = bottleneck, buffer = stock before it, rope = release signal.'],
+['Lean and processes','Muda, mura, muri?','Muda = waste, mura = unevenness, muri = overburden.'],
+['Intro and processes','What is operations management?','Managing the resources that produce and deliver products and services, so customers get the right quality, on time, in the right quantity, at the lowest reasonable cost.'],
+['Intro and processes','Transformed vs transforming resources?','Transformed: materials, information and customers (what gets changed). Transforming: facilities and staff (what does the changing).'],
+['Intro and processes','What does high volume usually mean for an operation?','High repeatability and specialisation, capital intensive, low unit costs.'],
+['Intro and processes','What does high visibility mean?','Customers see the process: short waiting tolerance, satisfaction depends on perception, contact skills needed, higher unit costs.'],
+['Intro and processes','The four Vs?','Volume, variety, variation and visibility.'],
+['Intro and processes','The five performance objectives?','Quality, speed, dependability, flexibility, cost.'],
+['Intro and processes','The five manufacturing process types, low to high volume?','Project, jobbing, batch, mass (line), continuous.'],
+['Intro and processes','The three service process types?','Professional service (e.g. lawyer), service shop (e.g. bank branch, gym), mass service (e.g. supermarket).'],
+['Intro and processes','Product-process matrix: where should a process sit?','On the natural diagonal (line of fit). Off it, the process has too much or too little flexibility, which raises cost.'],
+['Intro and processes','VA, NVA and NNVA?','Value add: the customer will pay for it. Non-value add: waste. Necessary non-value add: adds no value but is needed for VA work or the law.'],
+['Intro and processes','Three ways to reduce waste in a process?','Elimination, time compression and concurrency (doing activities in parallel).'],
+['Intro and processes','The seven wastes?','Transport, inventory, motion, waiting, over-production, over-processing, defects (TIMWOOD).'],
+['Intro and processes','The four versions of every process?','What people say it is, what they think it is, what it actually is, and what it should be.'],
+['Intro and processes','Process mapping symbols (scientific management)?','Circle = operation, square = inspection, arrow = transport, D = delay, triangle = storage.'],
+['Intro and processes','What sets the cycle time of a line?','Its slowest stage. The most overloaded stage is the bottleneck.'],
+['Intro and processes','Long thin vs short fat?','Long thin: many short stages in sequence. Short fat: few stages done in parallel.'],
+['Intro and processes','Balancing loss?','Total idle time per cycle ÷ (number of stages × cycle time).'],
+['Intro and processes','Primary examination questions?','Purpose, place, sequence, person, means: what, where, when, who and how, and why each.'],
+['Intro and processes','Secondary examination questions?','What else, where else, when else, who else, how else, to find a better design.'],
+['Projects','What is a project?','A temporary effort to create a unique product, service or result, limited by budget, schedule and resources.'],
+['Projects','The four stages of the project life cycle?','Conceptualisation, planning, execution, termination. Resource use peaks in execution.'],
+['Projects','The iron triangle?','Cost, time and scope (performance).'],
+['Projects','Statement of work vs project charter?','SOW: a detailed narrative of the work required. Charter: formally approves the project and authorises the manager to use resources.'],
+['Projects','WBS and work package?','WBS breaks the scope into manageable pieces in a hierarchy. A work package is its lowest level, with one deliverable and one owner.'],
+['Projects','Merge vs burst activity?','Merge: two or more immediate predecessors. Burst: two or more immediate successors.'],
+['Crashing','Why might you crash a project?','A deadline is brought forward, late penalties cost more than speeding up, or finishing early has commercial value.'],
+['Crashing','Benefits of a Gantt chart?','Easy to read and create, shows the schedule baseline, tracks progress and shows resource needs.'],
+['Inventory','The four types of inventory?','Raw materials, work in progress, finished goods, and MRO (maintenance, repair and operating supplies).'],
+['Inventory','Three inventory costs?','Holding (carrying), ordering, and shortage costs.'],
+['Inventory','EOQ assumptions?','One product, known constant demand, fixed lead time, no stock-outs, fixed cost per order, instant replenishment.'],
+['Circular economy','Linear vs circular economy?','Linear: make, use, dispose. Circular: keep resources in use as long as possible, then recover and regenerate them.'],
+['Circular economy','Ellen MacArthur Foundation\'s three principles?','Eliminate waste and pollution, circulate products and materials at their highest value, regenerate nature.'],
+['Circular economy','Weetman\'s four areas of circular principles?','Product design, materials, business models, and "waste is food".'],
+['Decisions','Uncertain vs risky decision?','Uncertain: outcomes known but not their probabilities. Risky: outcomes and probabilities known.'],
+['Decisions','Maximum likelihood criterion?','Pick the best option for the single most likely state.'],
+['Decisions','Why can EMV be a poor guide?','It is a long-run average, but many decisions are made once; a big possible loss may be unaffordable.'],
+['Break-even','Fixed vs variable costs?','Fixed: paid even at zero output (rent, loan payments). Variable: change with volume (materials, labour, energy).'],
+['Break-even','Main assumption of a break-even chart?','Costs and revenue are straight lines. In reality variable costs change (e.g. overtime) and fixed costs step up.'],
+['Lean and processes','What is lean?','Principles and methods for finding and removing non-value-adding activity, from the Toyota Production System.'],
+['Lean and processes','The two pillars of the lean house?','Just in time, and built-in quality (jidoka).'],
+['Lean and processes','The five principles of lean thinking?','Specify value, map the value stream, create flow, respond to pull, pursue perfection.'],
+['Lean and processes','SMED principles?','Separate internal from external set-up work, convert internal to external, do things in parallel, streamline what is left.'],
+['Lean and processes','What does a value stream map show?','The flow of both materials and information from supplier to customer, with a timeline of processing and waiting time.'],
+['Lean and processes','The three types of VSM?','Current state, current state with improvement opportunities, future state.'],
+['JIT and TOC','What is just in time?','Producing goods just in time to be sold and parts just in time to be assembled, with demand pulling material through using kanbans.'],
+['JIT and TOC','When does JIT suit an operation?','High volume, low variety, repetitive work, firm schedules and nearby suppliers.'],
+['JIT and TOC','Bottleneck vs non-bottleneck?','Bottleneck: capacity less than demand on it. Non-bottleneck: capacity greater than demand on it.'],
+['JIT and TOC','An hour lost at the bottleneck…?','…is an hour lost for the whole system. An hour saved at a non-bottleneck is a mirage.'],
+['JIT and TOC','Transfer batch vs process batch?','Transfer batch: moved between machines. Process batch: one production run. They need not be equal.'],
+['JIT and TOC','Nissan and Sommer: what makes it work?','A coding tag tells Sommer which trim each car needs, and Sommer is 3 km away. Nissan holds no stock; the supplier holds it.']]},
+{id:'ds',name:'Data Sci',code:'CSC2028',c:'var(--ds)',order:['Key terms','Equations','Functions','Vectors and matrices','Probability','Distributions','Sampling','Summary stats','Hypothesis tests'],cards:[['Key terms','Define: Expression','Numbers, symbols and operations with no equals sign, e.g. 2x + 3.','Equations'],
+['Key terms','Define: Equation','A statement that two expressions are equal, which can be solved, e.g. 2x + 3 = 11.','Equations'],
+['Key terms','Define: Quadratic','An equation or function with a squared term as its highest power: ax² + bx + c.','Equations'],
+['Key terms','Define: Discriminant','b² − 4ac. Positive: two real roots; zero: one; negative: none.','Equations'],
+['Key terms','Define: Function','A rule that maps each input to an output.','Functions'],
+['Key terms','Define: Gradient','The steepness of a line: change in y ÷ change in x.','Functions'],
+['Key terms','Define: Intercept','Where a graph crosses an axis. The y-intercept is the value when x = 0.','Functions'],
+['Key terms','Define: Root','An x value where f(x) = 0: where the graph crosses the x-axis.','Functions'],
+['Key terms','Define: Parabola','The symmetrical U or ∩ shaped curve of a quadratic.','Functions'],
+['Key terms','Define: Turning point (vertex)','Where a graph changes direction: a maximum or minimum.','Functions'],
+['Key terms','Define: Asymptote','A line a curve approaches but never touches.','Functions'],
+['Key terms','Define: Polynomial','A sum of terms axⁿ with whole-number powers: linear, quadratic, cubic…','Functions'],
+['Key terms','Define: Exponential function','y = aˣ: output changes by a constant factor, so growth is proportional to current size.','Functions'],
+['Key terms','Define: Scalar','A single number.','Vectors and matrices'],
+['Key terms','Define: Vector','An ordered list of numbers with magnitude and direction, e.g. one person\'s [height, weight, age].','Vectors and matrices'],
+['Key terms','Define: Unit vector','A vector of length 1 in the same direction: a ÷ |a|.','Vectors and matrices'],
+['Key terms','Define: Matrix','A rectangular table of numbers in rows and columns.','Vectors and matrices'],
+['Key terms','Define: Transpose','Swapping a matrix\'s rows and columns, so m × n becomes n × m.','Vectors and matrices'],
+['Key terms','Define: Determinant','A number from a square matrix (ad − bc for 2 × 2) showing how it scales area. 0 means no inverse.','Vectors and matrices'],
+['Key terms','Define: Inverse matrix','A⁻¹ such that AA⁻¹ = I. Only some square matrices have one.','Vectors and matrices'],
+['Key terms','Define: Symmetric matrix','A matrix equal to its own transpose, e.g. a correlation matrix.','Vectors and matrices'],
+['Key terms','Define: Sample space','The set of all possible outcomes.','Probability'],
+['Key terms','Define: Event','A subset of outcomes from the sample space.','Probability'],
+['Key terms','Define: Union (A ∪ B)','A or B or both.','Probability'],
+['Key terms','Define: Intersection (A ∩ B)','A and B both happen.','Probability'],
+['Key terms','Define: Complement (Aᶜ)','A does not happen. P(Aᶜ) = 1 − P(A).','Probability'],
+['Key terms','Define: Marginal, joint and conditional probability','P(A); P(A ∩ B); P(A | B). Joint = conditional × marginal.','Probability'],
+['Key terms','Define: Prior, likelihood, posterior','In Bayes: P(A) is the prior, P(B | A) the likelihood, P(A | B) the posterior.','Probability'],
+['Key terms','Define: Random variable','A number assigned to the outcome of a random process.','Distributions'],
+['Key terms','Define: Discrete vs continuous variable','Discrete: separate values, usually counts. Continuous: any value in a range, usually measurements.','Distributions'],
+['Key terms','Define: Expectation E(X)','The long-run average or centre of a distribution: Σ x P(X = x).','Distributions'],
+['Key terms','Define: Variance','The average squared distance from the mean: a measure of spread.','Distributions'],
+['Key terms','Define: Standard deviation','The square root of the variance, in the original units.','Distributions'],
+['Key terms','Define: Covariance','A measure of whether two variables move together. Its size depends on the units.','Distributions'],
+['Key terms','Define: Correlation','Standardised covariance from −1 to 1, measuring the strength of a linear relationship.','Distributions'],
+['Key terms','Define: Z-score','How many standard deviations a value is from the mean: (x − μ) ÷ σ.','Distributions'],
+['Key terms','Define: Population','The whole group a research question is about.','Sampling'],
+['Key terms','Define: Sample','The group actually studied.','Sampling'],
+['Key terms','Define: Sampling pool','The part of the population you can actually reach.','Sampling'],
+['Key terms','Define: Statistical inference','Learning about a population by studying a sample.','Sampling'],
+['Key terms','Define: Bias','A systematic error that pulls results consistently in one direction.','Sampling'],
+['Key terms','Define: Selection bias','Bias from how participants are chosen, e.g. recruiting only from specialist hospitals.','Sampling'],
+['Key terms','Define: Standard error','The standard deviation of a sample statistic, e.g. σ ÷ √n for the mean.','Sampling'],
+['Key terms','Define: Confidence interval','A range of values likely to contain the population parameter, e.g. mean ± 1.96 SE for 95%.','Sampling'],
+['Key terms','Define: Significance level (α)','The probability of a Type I error you accept, often 0.05.','Hypothesis tests'],
+['Key terms','Define: Power','1 − β: the probability of detecting a real effect.','Hypothesis tests'],
+['Key terms','Define: Median','The middle value of ordered data.','Summary stats'],
+['Key terms','Define: IQR','Q₃ − Q₁: the spread of the middle 50% of the data.','Summary stats'],
+
+['Equations','Quadratic formula?','x = (−b ± √(b² − 4ac)) ÷ 2a. If b² − 4ac &lt; 0 there are no real roots.'],
+['Equations','What happens when you divide an inequality by a negative?','The inequality sign flips.'],
+['Functions','Gradient between two points?','m = (y₂ − y₁) ÷ (x₂ − x₁). Then y − y₁ = m(x − x₁).'],
+['Functions','Turning point of y = ax² + bx + c?','x = −b ÷ 2a. A minimum if a &gt; 0, a maximum if a &lt; 0.'],
+['Functions','What does y = (x − 2)² + 3 do to y = x²?','Shifts it 2 right and 3 up.'],
+['Vectors and matrices','Magnitude of a vector?','|a| = √(a₁² + a₂² + … + aₙ²). Unit vector = a ÷ |a|.'],
+['Vectors and matrices','When are two vectors orthogonal?','When their dot product is 0.'],
+['Vectors and matrices','Determinant and inverse of [[a, b], [c, d]]?','det = ad − bc. Inverse = (1/det) × [[d, −b], [−c, a]]; none if det = 0.'],
+['Vectors and matrices','When can you multiply A × B?','When the number of columns of A equals the number of rows of B.'],
+['Probability','Addition rule?','P(A ∪ B) = P(A) + P(B) − P(A ∩ B).'],
+['Probability','Conditional probability?','P(A | B) = P(A ∩ B) ÷ P(B).'],
+['Probability','Test for independence?','P(A ∩ B) = P(A) × P(B), or equivalently P(A | B) = P(A).'],
+['Probability','Bayes\' theorem?','P(A | B) = P(B | A) × P(A) ÷ P(B), with P(B) from the law of total probability.'],
+['Probability','nCr?','n! ÷ (r!(n − r)!): ways to choose r from n when order doesn\'t matter.'],
+['Distributions','Binomial: P(X = x), mean and variance?','nCx pˣ(1 − p)ⁿ⁻ˣ. E(X) = np, Var(X) = np(1 − p).'],
+['Distributions','Poisson: P(X = x), mean and variance?','e^(−λ)λˣ ÷ x!. Mean = variance = λ.'],
+['Distributions','Uniform(a, b): density, mean, variance?','f(x) = 1 ÷ (b − a); E = (a + b) ÷ 2; Var = (b − a)² ÷ 12.'],
+['Distributions','Var(aX + bY)?','a²Var(X) + b²Var(Y) + 2ab Cov(X, Y).'],
+['Distributions','The 68–95–99.7 rule?','For a Normal distribution, about 68%, 95% and 99.7% of values lie within 1, 2 and 3 SDs of the mean.'],
+['Sampling','Standard error of the mean?','SE = σ ÷ √n (or s ÷ √n). Quadrupling n halves it.'],
+['Sampling','95% confidence interval for a mean?','Sample mean ± 1.96 × SE.'],
+['Sampling','Stratified vs systematic sampling?','Stratified: split into groups, sample randomly from each. Systematic: every kth item from a list.'],
+['Sampling','What does the Central Limit Theorem say?','For large n, the sample mean is approximately Normal with mean μ and SD σ ÷ √n, whatever the population\'s shape.'],
+['Summary stats','Sample variance?','s² = Σ(x − x̄)² ÷ (n − 1).'],
+['Summary stats','Correlation formula?','r = Cov(X, Y) ÷ (SD(X) × SD(Y)), between −1 and 1.'],
+['Summary stats','Which centre and spread for skewed data?','Median and IQR, because they are not pulled by outliers.'],
+['Hypothesis tests','Type I vs Type II error?','Type I: rejecting a true H₀ (probability α). Type II: not rejecting a false H₀ (probability β). Power = 1 − β.'],
+['Hypothesis tests','When do you reject H₀?','When the p-value is below the significance level (e.g. p &lt; 0.05).'],
+['Hypothesis tests','Pooled SD and two-sample t?','sₚ = √(((n₁−1)s₁² + (n₂−1)s₂²) ÷ (n₁+n₂−2)); T = (x̄₁ − x̄₂) ÷ (sₚ√(1/n₁ + 1/n₂)); df = n₁ + n₂ − 2.'],
+['Equations','BODMAS?','Brackets, orders (powers), division and multiplication, addition and subtraction.'],
+['Equations','Rules of exponents?','xᵃ × xᵇ = xᵃ⁺ᵇ; (xy)ᵃ = xᵃyᵃ; x⁻ᵃ = 1/xᵃ.'],
+['Equations','Expression vs equation vs formula?','Expression: no equals sign (2x + 3). Equation: can be solved (2x + 3 = 11). Formula: a relationship used repeatedly (y = 2x + 3).'],
+['Equations','Solve x² + 5x + 6 = 0 by factorising.','(x + 2)(x + 3) = 0, so x = −2 or x = −3.'],
+['Equations','Simplify √12.','√(4 × 3) = 2√3. Leave roots in exact form.'],
+['Functions','y = mx + d: what do m and d do?','m is the gradient (slope); d is the y-intercept. Changing d shifts the line without changing its steepness.'],
+['Functions','How do you find the intercepts?','y-intercept: set x = 0. x-intercepts (roots): set y = 0.'],
+['Functions','Key facts about y = aˣ?','Growth if a &gt; 1, decay if 0 &lt; a &lt; 1. Passes through (0, 1), always positive, and y = 0 is an asymptote.'],
+['Functions','What does f(x + k) do?','Shifts the graph k to the left (horizontal shifts go opposite to the sign).'],
+['Functions','f(g(x)) with f(x) = x² and g(x) = x + 1?','(x + 1)². Apply g first, then f.'],
+['Vectors and matrices','Dot product of a and b?','a₁b₁ + a₂b₂ + … + aₙbₙ: multiply matching components and add.'],
+['Vectors and matrices','Size of an (m × n) times (n × p) product?','m × p. The inner dimensions must match.'],
+['Vectors and matrices','Is matrix multiplication commutative?','No: AB ≠ BA in general. It is associative: (AB)C = A(BC).'],
+['Vectors and matrices','Identity matrix?','1s on the diagonal, 0s elsewhere. IA = AI = A.'],
+['Vectors and matrices','What is a singular matrix?','One with determinant 0, so it has no inverse.'],
+['Vectors and matrices','(AB)ᵀ?','BᵀAᵀ.'],
+['Probability','Mutually exclusive vs independent?','Mutually exclusive: can\'t happen together, P(A ∩ B) = 0. Independent: P(A ∩ B) = P(A)P(B).'],
+['Probability','Is P(A | B) the same as P(B | A)?','Usually not. Most people with diabetes have high HbA1c, but most with high HbA1c don\'t have diabetes.'],
+['Probability','Permutations formula?','ₙPᵣ = n! ÷ (n − r)!, when order matters. 1st, 2nd and 3rd from 5 people: 60.'],
+['Probability','Quick way to do "at least one" questions?','1 − P(none).'],
+['Distributions','PMF, PDF and CDF?','PMF: P(X = x) for discrete. PDF: density for continuous (area = probability). CDF: F(x) = P(X ≤ x).'],
+['Distributions','P(X = exact value) for a continuous variable?','0. Probabilities are areas over intervals.'],
+['Distributions','Does zero correlation mean no relationship?','No. Correlation only measures linear association; a U-shape can have r near 0.'],
+['Distributions','Poisson rate over a longer interval?','It scales: 6 an hour means λ = 12 over two hours.'],
+['Sampling','Bias vs noise?','Noise shrinks as the sample grows; bias doesn\'t. More data from a skewed method gives a more precise wrong answer.'],
+['Sampling','Cluster sampling?','Randomly pick some natural groups and include everyone in them.'],
+['Sampling','Simple random sampling?','Everyone in the population has the same chance of being selected.'],
+['Hypothesis tests','What is a p-value?','The probability of results at least as extreme as those observed, if H₀ is true.'],
+['Hypothesis tests','Null vs alternative hypothesis?','H₀: no effect or no difference. H₁: there is an effect or difference (two-sided: ≠).']]},
+{id:'ba',name:'Bus. Analytics',code:'BEM2039',c:'var(--ba)',order:['Key terms','Basics','Descriptive stats','Covariance','Group topics','Distributions','Regression','Parsimony','Ethics','Neural nets','Time series','Bootstrap'],cards:[['Key terms','Define: Business analytics','Using maths and statistics to get meaning from data in order to make better business decisions.','Basics'],
+['Key terms','Define: Business intelligence','Tools that turn data into meaningful information, bridging the gap between collecting data and using it.','Basics'],
+['Key terms','Define: Big data','Datasets so large or complex that traditional processing is inadequate.','Basics'],
+['Key terms','Define: Data mining','Discovering patterns in large datasets using statistics and AI.','Basics'],
+['Key terms','Define: Model','A simplified version of reality: a function y = f(x).','Basics'],
+['Key terms','Define: Black box','A model whose rule f is too complex to write down, such as a neural network.','Basics'],
+['Key terms','Define: Population','The entire group of interest.','Descriptive stats'],
+['Key terms','Define: Sample','A subset of the population, used because it is quicker and cheaper.','Descriptive stats'],
+['Key terms','Define: Random variable','A numerical description of an uncertain outcome, unknown before it happens.','Descriptive stats'],
+['Key terms','Define: Mean, median, mode','Average; middle value of ordered data; most frequent value.','Descriptive stats'],
+['Key terms','Define: Range','Maximum − minimum.','Descriptive stats'],
+['Key terms','Define: Interquartile range','Q₃ − Q₁: the middle 50% of the data. Robust to outliers.','Descriptive stats'],
+['Key terms','Define: Variance','Average squared deviation from the mean (÷ N for a population, ÷ n − 1 for a sample).','Descriptive stats'],
+['Key terms','Define: Standard deviation','The square root of the variance, in the original units.','Descriptive stats'],
+['Key terms','Define: Z-score','How many SDs a value is from the mean: (x − x̄) ÷ s.','Descriptive stats'],
+['Key terms','Define: Coefficient of variation','s ÷ x̄: spread relative to the mean.','Descriptive stats'],
+['Key terms','Define: Covariance','A measure of whether two variables move in the same or opposite directions.','Covariance'],
+['Key terms','Define: Correlation (r)','Standardised covariance from −1 to 1: direction and strength of a linear relationship.','Covariance'],
+['Key terms','Define: Probability distribution','All the values a random variable can take and how likely each is.','Distributions'],
+['Key terms','Define: Dependent variable (Y)','The outcome we want to explain or predict.','Regression'],
+['Key terms','Define: Independent variable (X)','The explanatory variable that helps explain or predict Y.','Regression'],
+['Key terms','Define: Error term (ε)','Everything that affects Y but isn\'t in the model.','Regression'],
+['Key terms','Define: Residual','Actual − predicted value: e = y − ŷ.','Regression'],
+['Key terms','Define: Intercept','The expected Y when X = 0.','Regression'],
+['Key terms','Define: R² (coefficient of determination)','The proportion of the variation in Y explained by the model, from 0 to 1.','Regression'],
+['Key terms','Define: Overfitting','When a model learns the noise in the training data as well as the real pattern, so it predicts new data badly.','Parsimony'],
+['Key terms','Define: Parsimony','Preferring the simplest model that explains the data well (Occam\'s razor).','Parsimony'],
+['Key terms','Define: Multicollinearity','When the independent variables are correlated with each other.','Regression'],
+['Key terms','Define: Homoscedasticity','Residuals having constant variance for all values of the independent variables.','Regression'],
+['Key terms','Define: Time series','A sequence of observations of one thing at equally spaced points in time.','Time series'],
+['Key terms','Define: Trend','The long-term direction of a series.','Time series'],
+['Key terms','Define: Seasonality','Regular short-term patterns that repeat over a fixed, known period.','Time series'],
+['Key terms','Define: Stationarity','Constant mean, constant variance, and covariance depending only on the lag.','Time series'],
+['Key terms','Define: Autocorrelation','A series\' correlation with its own past values.','Time series'],
+['Key terms','Define: ACF','Autocorrelation function: a plot of autocorrelation at each lag.','Time series'],
+['Key terms','Define: PACF','Partial autocorrelation function. It cuts off after lag p for an AR(p) model.','Time series'],
+['Key terms','Define: Differencing','Subtracting earlier values (yₜ − yₜ₋₁) to make a series stationary.','Time series'],
+['Key terms','Define: Autoregressive (AR) model','A model that predicts a series from its own past values.','Time series'],
+['Key terms','Define: Bootstrap','Repeatedly resampling the data with replacement to estimate a statistic and its uncertainty.','Bootstrap'],
+['Key terms','Define: Standard error','The SD of a statistic\'s sampling (or bootstrap) distribution.','Bootstrap'],
+['Key terms','Define: Internal vs external validation','Testing a model on the current data (e.g. cross-validation) vs on a completely new dataset.','Bootstrap'],
+['Key terms','Define: Holdout method','Fit the model on a training set and test it on a separate test set.','Bootstrap'],
+['Key terms','Define: Neural network','A system of many simple, highly connected units that learn from examples, inspired by the brain.','Neural nets'],
+['Key terms','Define: Weights and bias','Weights: the importance given to each input. Bias: a constant added before the activation function.','Neural nets'],
+['Key terms','Define: Activation function','The function that turns a neuron\'s weighted sum into its output.','Neural nets'],
+['Key terms','Define: Volume (trading)','The number of shares traded in a period.','Group topics'],
+
+['Basics','The four types of analytics?','Descriptive (what happened), diagnostic (why), predictive (what will happen), prescriptive (what should we do).'],
+['Basics','Mathematical vs statistical model?','A mathematical model is an exact rule. A statistical model includes an error term for uncertainty.'],
+['Descriptive stats','Why divide by n − 1 for a sample?','The sample mean comes from the same data, so dividing by n would underestimate the population variance.'],
+['Descriptive stats','Coefficient of variation?','CV = s ÷ x̄: risk relative to the mean.'],
+['Descriptive stats','Chebyshev\'s theorem?','At least 1 − 1/k² of values lie within k SDs of the mean, for any distribution (75% within 2, 88.9% within 3).'],
+['Descriptive stats','Outlier rules of thumb?','|z| &gt; 3, or more than 1.5 × IQR (mild) or 3 × IQR (extreme) beyond Q₁ or Q₃.'],
+['Covariance','Sample covariance by hand?','Means → deviations → multiply row by row → add → divide by n − 1.'],
+['Covariance','Covariance vs correlation?','Covariance shows direction only (depends on units). Correlation shows direction and strength, from −1 to 1.'],
+['Covariance','Ice cream and drownings are correlated. Why?','Temperature drives both. Correlation is not causation.'],
+['Distributions','Binomial or Poisson: complaints per hour?','Poisson: a count of events in an interval, with no fixed number of trials.'],
+['Distributions','Which distribution for waiting time to the next event?','Exponential (memoryless).'],
+['Distributions','R functions for Binomial and Poisson probabilities?','dbinom(x, n, p) and dpois(x, λ). Cumulative: pbinom, ppois, pnorm.'],
+['Regression','What does the slope b₁ mean?','The average change in Y for a one-unit increase in X.'],
+['Regression','Slope and intercept formulas?','b₁ = Σ(x − x̄)(y − ȳ) ÷ Σ(x − x̄)²; b₀ = ȳ − b₁x̄.'],
+['Regression','What does OLS minimise?','The sum of squared residuals, Σe², where e = actual − predicted.'],
+['Regression','R² formula?','R² = 1 − RSS ÷ TSS: the share of the variation in Y the model explains.'],
+['Regression','Adjusted R²?','1 − ((n − 1) ÷ (n − p − 1)) × (1 − R²). Penalises extra variables and can fall when a useless one is added.'],
+['Regression','Three assumptions about residuals?','Independent, constant variance (homoscedasticity), Normally distributed.'],
+['Regression','Multicollinearity?','When predictors are correlated with each other, so their separate effects can\'t be told apart. Check with pairs() or cor().'],
+['Regression','Interpolation vs extrapolation?','Predicting inside the range of the data (fine) vs outside it (unreliable).'],
+['Parsimony','Occam\'s razor in modelling?','Between models that fit similarly, prefer the simpler one.'],
+['Parsimony','Signs of overfitting?','Great on training data, poor on new data, too many variables, hard to interpret.'],
+['Time series','Conditions for weak stationarity?','Constant mean, constant variance, and covariance that depends only on the lag.'],
+['Time series','AR(1) model and its stationarity condition?','Yₜ = c + φYₜ₋₁ + εₜ. Stationary if |φ| &lt; 1; φ = 1 is a random walk.'],
+['Time series','How do you choose p for an AR(p)?','The PACF cuts off after lag p.'],
+['Time series','First vs seasonal difference?','yₜ − yₜ₋₁ removes a trend; yₜ − yₜ₋₁₂ (monthly) removes a stable seasonal pattern. Do the seasonal one first.'],
+['Bootstrap','What is a bootstrap sample?','A sample of the same size drawn with replacement from the original data.'],
+['Bootstrap','Bootstrap 95% confidence interval?','Statistic ± 2 × SE, where SE is the SD of the bootstrap distribution.'],
+['Bootstrap','K-fold cross-validation?','Split the data into k parts; train on k − 1 and test on the one left out, for each part in turn.'],
+['Neural nets','What does a single neuron compute?','z = Σwᵢxᵢ + b, then output y = f(z). With f(z) = z it is linear regression.'],
+['Ethics','Kant\'s categorical imperative?','If an action isn\'t right for everyone to take, it isn\'t right for anyone.'],
+['Ethics','Descartes\' rule of change?','If an action can\'t be taken repeatedly, it isn\'t right to take it at all.'],
+['Descriptive stats','Population vs sample notation?','Greek for the population (μ, σ, ρ), Latin for the sample (x̄, s, r).'],
+['Descriptive stats','Why prefer the median for salaries?','The mean is very sensitive to outliers; the median is not.'],
+['Descriptive stats','How do you find Q₁ and Q₃ (lecture method)?','Q₁ = median of the lower half, Q₃ = median of the upper half. IQR = Q₃ − Q₁.'],
+['Group topics','Candlestick: green vs red?','Green (bullish): closed higher than it opened. Red (bearish): closed lower. Wicks show the high and low.'],
+['Group topics','Bollinger Bands?','Middle band = 20-period moving average; upper and lower = MB ± 2σ. Near the upper band suggests overbought.'],
+['Group topics','What is the Google Trends index?','Relative search interest from 0 to 100, where 100 is the peak in the period. Not absolute search volume.'],
+['Group topics','Sales forecasting steps in R?','Plot, ts(), decompose(), trendline, seasonal boxplot, fit an AR model and forecast.'],
+['Time series','Time series vs cross-sectional data?','Time series: one object over many equally spaced periods. Cross-sectional: many objects at one point in time.'],
+['Time series','The four components of a time series?','Trend, cycle, seasonal, residual.'],
+['Time series','Additive vs multiplicative seasonality?','Additive: swings stay the same size. Multiplicative: swings grow or shrink with the level.'],
+['Time series','White noise?','Mean 0, constant variance, no correlation over time. A good model leaves residuals like this.'],
+['Time series','Random walk?','Yₜ = Yₜ₋₁ + εₜ. Non-stationary: shocks never die out and variance grows.'],
+['Time series','ACF of a random walk?','Stays near 1 even at large lags: a sign of non-stationarity.'],
+['Bootstrap','Central Limit Theorem?','Sample means are approximately Normal with mean μ and standard error σ ÷ √n, whatever the population shape.'],
+['Bootstrap','Bagging?','Fit a model to many bootstrap samples and combine them, to reduce overfitting.'],
+['Bootstrap','Share of observations a bootstrap sample leaves out?','About 36.8% (e⁻¹).'],
+['Parsimony','Curse of dimensionality?','As variables are added, data become sparse, patterns are harder to find, and much more data is needed.'],
+['Parsimony','Big data vs smart data?','Big: millions of rows, thousands of variables. Smart: relevant observations and informative variables, giving interpretable models.'],
+['Parsimony','Data mining tasks with examples?','Classification (loans), prediction (house prices), clustering (segments), association (market baskets), anomaly detection (fraud).'],
+['Neural nets','What do hidden layers add?','Non-linear combinations of inputs, so the network finds useful features itself. More flexible but risks overfitting and is a black box.'],
+['Neural nets','The pigeon experiment?','Pigeons learned to tell Van Gogh from Chagall and generalised to unseen paintings, like a network learning from examples.'],
+['Ethics','Data protection principles?','Fair and lawful, specified purposes, adequate and not excessive, accurate, not kept too long, kept secure.'],
+['Ethics','Professional conduct for analysts?','Don\'t lie, protect personal data, don\'t torture the data, understand data quality, document and govern.'],
+['Ethics','The Golden Rule?','Do unto others as you would have them do unto you.']]},
+{id:'ai',name:'Applied AI',code:'COM2029',c:'var(--ai)',order:['Key terms','Basics','Reading','LLMs','Bias','Fine-tuning','Anthropomorphism','Images','Trust','Prompting','Creativity','Deskilling','Research','Assessment'],cards:[['Key terms','Define: Artificial intelligence model','The trained file that maps inputs to outputs, such as an image classifier or an LLM.','Basics'],
+['Key terms','Define: Large language model (LLM)','A very large model trained on text to predict the next token, used as a chatbot or assistant.','LLMs'],
+['Key terms','Define: Training','Learning a model\'s parameters from data.','Basics'],
+['Key terms','Define: Inference','Using a trained model on new inputs.','Basics'],
+['Key terms','Define: Supervised learning','Learning from labelled examples where the correct answer is known.','Basics'],
+['Key terms','Define: Benchmark','A standard test used to compare models.','Basics'],
+['Key terms','Define: Token','The unit of text a model works with: characters, words or sub-words.','LLMs'],
+['Key terms','Define: Tokenisation','Breaking text into the tokens a model knows.','LLMs'],
+['Key terms','Define: Vocabulary','The set of tokens a language model knows.','LLMs'],
+['Key terms','Define: Parameters','The numbers inside a model that are learned in training.','LLMs'],
+['Key terms','Define: Pretraining','The first stage: learning patterns from huge amounts of text by predicting the next token.','Fine-tuning'],
+['Key terms','Define: Base model','A pretrained next-token predictor before any fine-tuning.','Fine-tuning'],
+['Key terms','Define: Prompt / completion','The user\'s input / the model\'s output.','Fine-tuning'],
+['Key terms','Define: Supervised fine-tuning (SFT)','Further training on example prompt-answer pairs showing the behaviour wanted.','Fine-tuning'],
+['Key terms','Define: RLHF','Reinforcement learning from human feedback: people rank responses and the model is trained towards the preferred ones.','Fine-tuning'],
+['Key terms','Define: Reward model','A model trained on human rankings to score responses, used in RLHF.','Fine-tuning'],
+['Key terms','Define: Hallucination','Confident output that is false, such as invented citations or legal cases.','LLMs'],
+['Key terms','Define: Bias (in AI)','When a model reproduces stereotypes or skewed views from its training data.','Bias'],
+['Key terms','Define: Anthropomorphism','Attributing human qualities such as feelings or intentions to an AI.','Anthropomorphism'],
+['Key terms','Define: AI agent','An AI system that takes actions to complete tasks, not just chat.','Basics'],
+['Key terms','Define: Chain of Verification (CoV)','A technique where the model checks its answers with separate verification questions.','Prompting'],
+['Key terms','Define: Meta-prompting','Asking the LLM to help write the prompt.','Prompting'],
+['Key terms','Define: Prompt chaining','Feeding one prompt\'s output into the next.','Prompting'],
+['Key terms','Define: Prompt engineering','Designing prompts to get better outputs from a model.','Prompting'],
+['Key terms','Define: Deepfake','A realistic AI-generated or altered image, video or audio of a real person or event.','Images'],
+['Key terms','Define: Vibe coding','Creating code from plain-language prompts to an AI.','Deskilling'],
+['Key terms','Define: Cognitive deskilling','Losing a skill by repeatedly delegating it to AI.','Deskilling'],
+['Key terms','Define: Cognitive burden','The overload of handling too many AI-generated options.','Creativity'],
+['Key terms','Define: arXiv','A free online repository of research papers, with a large AI section.','Research'],
+
+['Basics','Training vs inference?','Training builds the model from data; inference is using the trained model on new inputs.'],
+['Basics','Supervised learning?','Learning from labelled examples where the correct answer is known, like the cats v dogs classifier.'],
+['Basics','What is a benchmark?','A standard test used to compare models.'],
+['LLMs','What is a token?','The unit of text a language model works with: characters in a tiny model, words or sub-words in large ones.'],
+['LLMs','What are parameters?','The numbers inside a model learned during training (about 1.8 million in the Little Language Machine).'],
+['LLMs','What does every LLM fundamentally do?','Predict the next token from the ones before. It is a scaled-up next-token predictor.'],
+['LLMs','Why did "The capital of France is" give nonsense in the Alice model?','Nothing about France was in its training data. Output reflects the training data.'],
+['LLMs','What is a hallucination?','Confident output that is false, such as invented legal cases or citations.'],
+['Fine-tuning','Base model?','A pretrained next-token predictor before any fine-tuning.'],
+['Fine-tuning','SFT?','Supervised fine-tuning: training on example prompt-answer pairs that show the desired assistant behaviour.'],
+['Fine-tuning','RLHF?','People rank responses, a reward model learns their preferences, and the assistant is trained to score higher.'],
+['Fine-tuning','Why do chatbots sound human?','Pretraining text, friendly SFT examples and raters preferring warm answers in RLHF. It comes from tuning, not feelings.'],
+['Bias','How did the workshop test LLM bias?','Fresh chats with memory off: stories about professions (record gender) and a "typical wedding" (whose culture?).'],
+['Bias','Why do models reproduce stereotypes?','They learn from human text, which contains those stereotypes.'],
+['Anthropomorphism','Anthropomorphism and its risk?','Attributing human qualities to AI. It can make us trust and act on AI advice more than we should.'],
+['Prompting','Chain of Verification?','Get the model to check its answers with separate verification questions, ideally in a new chat.'],
+['Prompting','What did the class find about older prompt tricks?','Many were written for weaker models; with today\'s models a simple prompt is often just as good. Test techniques yourself.'],
+['Prompting','Meta-prompting?','Asking the LLM to help write the prompt.'],
+['Prompting','Prompt chaining?','Feeding one prompt\'s output into the next prompt.'],
+['Trust','What most affects trust in LLM answers?','Past experience with the tool, and especially whether and how it cites external sources.'],
+['Creativity','How should you manage endless AI options?','Ask for about five, use them to find your criteria, ask for many more filtered by those criteria, then choose yourself.'],
+['Creativity','Why do people still want several options?','Choosing lets us own the decision rather than handing it to a machine.'],
+['Deskilling','Cognitive deskilling?','Losing a skill by repeatedly delegating it to AI.'],
+['Deskilling','The lecturer\'s rule of thumb on delegating?','Delegate tasks peripheral to the skills you want to build, and use the time saved on your core skills.'],
+['Deskilling','Vibe coding?','Creating code from plain-language prompts to an AI.'],
+['Research','What is the arXiv?','A free repository of research papers, with a large AI section; most papers are technical.'],
+['Assessment','CW2 report: when is it due and what is it worth?','14 December 2026, 75% of the module. 8 pages, with links to your LLM conversations.'],
+['Assessment','The three areas CW2 marking focuses on?','Critical analysis and reflection on your LLM use; coverage of the module themes; structure and writing.'],
+['Basics','When did ChatGPT launch?','30 November 2022. It reached a million users in five days.'],
+['Basics','Cats v dogs workshop: what changed between the groups?','Training data size: 8 images vs 101. More varied examples generally give a more accurate model.'],
+['Basics','Why can\'t we just write rules for cat vs dog?','It is very hard to write rules that work for every image, so machines learn from examples instead.'],
+['Basics','Why did tools give different answers to the same question?','Different training data, different fine-tuning, and randomness in generation.'],
+['Reading','Best way to use AI for reading critically?','Ask it to find gaps, inconsistencies and weak assumptions, not just summarise. Check against the original.'],
+['LLMs','The four steps of the Little Language Machine?','Vocabulary, tokenise, train (predict next token), generate.'],
+['Fine-tuning','The SFT demo with Pythia-14M?','Fine-tuned on four Q&A pairs; it answered those and partly generalised, but made mistakes on others.'],
+['Fine-tuning','How can arena-style rating bias a model?','If many raters prefer the same features (e.g. warmth or brevity), RLHF pushes the model towards them.'],
+['Anthropomorphism','How can a prompt reduce anthropomorphism?','Ask for no first person, no small talk, bullet points and a capability disclaimer.'],
+['Images','Week 5 image workshop?','Recreate a random photo with an image generator, refine the prompt, then study the winning prompt.'],
+['Trust','Week 6 plant workshop?','Identify campus plants with one LLM, compare with a second LLM and image search, and record confidence and time.'],
+['Trust','When is checking AI output worth it?','For important topics. Weigh the checking time against using other sources.'],
+['Assessment','CW1?','A 3-page reflective essay (25%) applying workshop tasks to your discipline; due 2 November 2026.'],
+['Assessment','Set text for the module?','Melanie Mitchell, Artificial Intelligence: A Guide for Thinking Humans.'],
+['Research','How to keep up with new AI papers?','Ask an LLM to search the arXiv, or set up a weekly scheduled task to review new papers.']]}
+];
+const $=id=>document.getElementById(id);
+let st={}; try{st=JSON.parse(localStorage.getItem('uniflash')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('uniflash',JSON.stringify(st))}catch(e){}};
+st.known=st.known||{}; let mod=M.find(m=>m.id===st.mod)||M[0], topic='All', queue=[], pos=0, hist=[];
+const key=(m,c)=>m.id+':'+c[1];
+const inTopic=c=>topic==='All'||c[0]===topic||c[3]===topic;
+function build(shuffle){
+  queue=mod.cards.filter(inTopic).filter(c=>!st.known[key(mod,c)]);
+  if(st.ord==='lec'){const o=mod.order||[],rk=c=>{const r=o.indexOf(c[3]||c[0]);return r<0?999:r};queue.sort((a,b)=>rk(a)-rk(b))}
+  else for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]]}
+  pos=0;hist=[];show();
+}
+function tabs(){
+  $('tabs').innerHTML=M.map(m=>{const k=m.cards.filter(c=>st.known[key(m,c)]).length;return `<button class="tab" role="tab" style="--c:${m.c}" aria-selected="${m===mod}" data-m="${m.id}"><b>${m.name}</b><span>${k}/${m.cards.length}</span></button>`}).join('');
+  const seen=new Set(mod.cards.map(c=>c[0])),ts=['All',...(mod.order||[]).filter(t=>seen.has(t)),...[...seen].filter(t=>!(mod.order||[]).includes(t))];
+  $('chips').innerHTML=ts.map(t=>`<button class="chip" aria-pressed="${t===topic}" data-t="${t}">${t}</button>`).join('');
+  document.documentElement.style.setProperty('--ac',mod.c);
+}
+function show(){
+  tabs();
+  const pool=mod.cards.filter(inTopic), k=pool.filter(c=>st.known[key(mod,c)]).length;
+  $('count').textContent=`${pool.length-k} left`;$('known').textContent=`${k} of ${pool.length} known`;
+  $('fill').style.width=(pool.length?k/pool.length*100:0)+'%';
+  const card=$('card');card.classList.remove('flip');
+  const c=queue[pos];
+  if(!c){$('stage').hidden=true;$('ctrl').hidden=true;
+    if(!$('done')){const d=document.createElement('div');d.id='done';d.className='done';$('stage').after(d)}
+    $('done').hidden=false;$('done').innerHTML=`<h2>All done here</h2><p>You know every card in this ${topic==='All'?'deck':'topic'}. Tap “Reset progress” to go again, or pick another deck.</p>`;return}
+  if($('done'))$('done').hidden=true;$('stage').hidden=false;$('ctrl').hidden=false;
+  $('ftopic').textContent=$('btopic').textContent=mod.code+' · '+(c[3]?'Key term · '+c[3]:c[0]);
+  $('fnum').textContent=`${pos+1} / ${queue.length}`;
+  $('fq').textContent=c[1];$('ba').innerHTML=c[2];
+}
+const flip=()=>$('card').classList.toggle('flip');
+function mark(ok){const c=queue[pos];if(!c)return;hist.push([pos,queue.slice(),ok?key(mod,c):null]);
+  if(ok){st.known[key(mod,c)]=1;save();queue.splice(pos,1)}else{queue.splice(pos,1);queue.splice(Math.min(pos+3,queue.length),0,c)}
+  if(pos>=queue.length)pos=0;show()}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;mod=M.find(m=>m.id===b.dataset.m);st.mod=mod.id;save();topic='All';build(true)});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;topic=b.dataset.t;build(true)});
+$('card').addEventListener('click',flip);
+$('got').addEventListener('click',()=>mark(true));
+$('again').addEventListener('click',()=>mark(false));
+$('next').addEventListener('click',()=>{if(queue.length){pos=(pos+1)%queue.length;show()}});
+$('prev').addEventListener('click',()=>{const h=hist.pop();if(h){pos=h[0];queue=h[1];if(h[2]){delete st.known[h[2]];save()}show()}else if(queue.length){pos=(pos-1+queue.length)%queue.length;show()}});
+$('shuf').addEventListener('click',()=>build(true));
+function setMode(m){st.ord=m;save();$('mRand').setAttribute('aria-pressed',m!=='lec');$('mLec').setAttribute('aria-pressed',m==='lec');$('shuf').textContent=m==='lec'?'Restart':'Shuffle';build(true)}
+$('mRand').addEventListener('click',()=>setMode('rand'));$('mLec').addEventListener('click',()=>setMode('lec'));
+let armed=false;$('reset').addEventListener('click',e=>{if(!armed){armed=true;e.target.textContent='Tap again to reset';setTimeout(()=>{armed=false;e.target.textContent='Reset progress'},3000);return}
+  armed=false;e.target.textContent='Reset progress';mod.cards.forEach(c=>{if(inTopic(c))delete st.known[key(mod,c)]});save();build(true)});
+document.addEventListener('keydown',e=>{if(e.target.closest('button')&&e.target.id!=='card')return;
+  if(e.key===' '){e.preventDefault();flip()}else if(e.key==='ArrowRight')mark(true);else if(e.key==='ArrowLeft')mark(false)});
+setMode(st.ord==='lec'?'lec':'rand');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
