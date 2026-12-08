@@ -1,6 +1,6 @@
 {
-  "name": "Uni Flashcards",
-  "short_name": "Flashcards",
+  "name": "Uni Revision",
+  "short_name": "Revision",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

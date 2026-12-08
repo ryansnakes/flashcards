@@ -4,91 +4,148 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Flashcards">
+<meta name="apple-mobile-web-app-title" content="Revision">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#1d3557">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
-<title>Uni Flashcards</title>
-<meta name="claude:search" content="A phone-friendly flashcard revision app with four decks of index cards for university modules: operations management, maths for data science, business analytics and applied AI. Tap a card to flip it, mark it as known or to see again, filter by topic, choose random or lecture order, and track progress. Looks like a stack of ruled index cards on a deep blue desk, like Anki or Quizlet.">
+<title>Uni Revision</title>
+<meta name="claude:search" content="A phone-friendly university revision app for four modules: operations management, maths for data science, business analytics and applied AI. A home screen leads to flashcards, randomly generated practice tests with worked answers, exam guides, cheat sheets and formula sheets, and full lecture notes. Styled like ruled index cards on a deep blue desk, similar to Anki, Quizlet or a revision guide.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: calm, quick, a study tool you open on the bus.
-   IDEA: a box of ruled index cards, one tab colour per module.
-   PICTURE: the card itself, big, red margin line and blue rules; tap to turn it over.
-   COLOUR and TYPE: deep desk blue ground, white cards, four module tab colours; Schibsted Grotesk.
-   LAYOUT: module tabs, topic chips, the card, then Again / Got it; stacked on phones. */
-:root{color-scheme:light dark;--bg:light-dark(#1d3557,#0f1b2d);--ink:#f5f7fa;--card:light-dark(#fffefb,#1c2638);--cink:light-dark(#18202b,#e9eef5);--rule:light-dark(#cfe0f3,#2b3a52);--margin:light-dark(#e86a6a,#a84a4a);--mut:light-dark(#b9c7da,#93a3ba);--ac:var(--om)}
+   IDEA: a box of ruled index cards with a coloured tab per module.
+   PICTURE: big white cards on a deep desk blue; notes read like a clean revision guide.
+   COLOUR and TYPE: desk blue ground, white paper, four module tab colours; Schibsted Grotesk.
+   LAYOUT: top bar with back, then one screen at a time: home tiles, module tabs, content. */
+:root{color-scheme:light dark;--bg:light-dark(#1d3557,#0f1b2d);--ink:#f5f7fa;--card:light-dark(#fffefb,#1c2638);--cink:light-dark(#18202b,#e9eef5);--rule:light-dark(#cfe0f3,#2b3a52);--margin:light-dark(#e86a6a,#a84a4a);--mut:light-dark(#b9c7da,#93a3ba);--pmut:light-dark(#5d6b7d,#9fb0c6);--ac:#ef6f3c;--ok:#2f9e6e;--bad:#d9534f}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 :root{--om:#ef6f3c;--ds:#2bb3a3;--ba:#f2b134;--ai:#7aa7ff}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
-button{font:inherit;cursor:pointer}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;min-height:100vh;-webkit-tap-highlight-color:transparent}
+button{font:inherit;cursor:pointer;color:inherit}
 button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-.wrap{max-width:760px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) max(4vw,14px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(4vw,14px,env(safe-area-inset-left))}
-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-h1{font-size:clamp(26px,6vw,34px);line-height:1.05;margin:4px 0 2px;font-weight:800}
-.sub{color:var(--mut);font-size:14px;margin:0}
-.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:16px 0 10px}
-.tab{border:0;border-radius:12px 12px 4px 4px;padding:10px 6px 8px;min-height:52px;background:rgba(255,255,255,.08);color:var(--ink);text-align:left;line-height:1.15;border-top:5px solid var(--c)}
-.tab b{display:block;font-size:15px}.tab span{font-size:13px;color:var(--mut)}
-.tab[aria-selected=true]{background:var(--c);color:#14202e}.tab[aria-selected=true] span{color:#14202e}
-.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
-.chip{flex:none;border:1px solid rgba(255,255,255,.25);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px;white-space:nowrap}
-.chip[aria-pressed=true]{background:var(--ink);color:#14202e;border-color:var(--ink)}
-.mode{display:inline-grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.1);border-radius:999px;padding:3px;margin:0 0 10px}
-.mode button{border:0;background:none;color:var(--ink);border-radius:999px;min-height:38px;padding:0 16px;font-size:14px;font-weight:600}
-.mode button[aria-pressed=true]{background:var(--ink);color:#14202e}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:8px;padding:calc(10px + env(safe-area-inset-top)) max(4vw,12px,env(safe-area-inset-right)) 10px max(4vw,12px,env(safe-area-inset-left));border-bottom:1px solid rgba(255,255,255,.08)}
+.bar h1{font-size:19px;line-height:1.2;margin:0;font-weight:800;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.back{border:0;background:rgba(255,255,255,.1);border-radius:12px;min-width:44px;height:44px;font-size:24px;line-height:1;display:grid;place-items:center}
+.back[hidden]{display:none}
+.wrap{max-width:760px;margin:0 auto;padding:16px max(4vw,14px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(4vw,14px,env(safe-area-inset-left))}
+.lede{color:var(--mut);margin:0 0 16px;font-size:15px}
+.load{color:var(--mut);padding:40px 0;text-align:center}
 </style>
-<div class="wrap">
-<header><div><h1>Uni Flashcards</h1><p class="sub">Tap the card to turn it over. Your progress stays on this device.</p></div></header>
-<div class="tabs" role="tablist" id="tabs"></div>
-<div class="chips" id="chips" aria-label="Topics"></div>
-<div class="mode" role="group" aria-label="Card order"><button id="mRand" aria-pressed="true">Random</button><button id="mLec" aria-pressed="false">Lecture order</button></div>
+<header class="bar"><button class="back" id="back" aria-label="Back" hidden>‹</button><h1 id="title">Uni Revision</h1></header>
+<main class="wrap" id="view"></main>
 
 <style>
+/* home */
+.hello{font-size:clamp(28px,7vw,40px);line-height:1.05;font-weight:800;margin:8px 0 6px;text-wrap:balance}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.tile{position:relative;border:0;border-radius:14px;background:var(--card);color:var(--cink);text-align:left;padding:16px 14px 14px;min-height:148px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 10px 26px rgba(0,0,0,.28);overflow:hidden;
+ background-image:repeating-linear-gradient(transparent 0 27px,var(--rule) 27px 28px);background-position:0 46px}
+.tile::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--c)}
+.tile svg{width:38px;height:38px}
+.tile b{font-size:19px;line-height:1.15;display:block}
+.tile span{font-size:13px;color:var(--pmut);display:block;margin-top:2px}
+.next{margin-top:18px;background:rgba(255,255,255,.07);border-radius:14px;padding:14px 16px}
+.next h2{font-size:15px;margin:0 0 8px;color:var(--mut);font-weight:600}
+.dl{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid rgba(255,255,255,.08);font-size:15px}
+.dl:first-of-type{border-top:0}.dl em{font-style:normal;color:var(--mut);white-space:nowrap}
+/* module picker */
+.mods{display:grid;gap:10px}
+.mod{border:0;border-radius:14px;background:var(--card);color:var(--cink);text-align:left;padding:14px 16px 14px 22px;min-height:76px;position:relative;box-shadow:0 8px 20px rgba(0,0,0,.25);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mod::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;border-radius:14px 0 0 14px;background:var(--c)}
+.mod b{display:block;font-size:18px;line-height:1.2}.mod span{font-size:13px;color:var(--pmut)}
+.mod i{font-style:normal;font-size:13px;font-weight:600;color:var(--pmut);white-space:nowrap}
+/* lists and documents */
+.list{background:var(--card);color:var(--cink);border-radius:14px;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.row{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;text-align:left;padding:14px 16px;min-height:56px;border-top:1px solid var(--rule);color:var(--cink)}
+.row:first-child{border-top:0}
+.row .n{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--c);color:#14202e}
+.row b{font-weight:600;font-size:16px;line-height:1.3}.row small{display:block;color:var(--pmut);font-size:13px}
+.row::after{content:"›";margin-left:auto;color:var(--pmut);font-size:22px}
+.sect{font-size:14px;color:var(--mut);margin:20px 4px 8px;font-weight:600}
+.doc{background:var(--card);color:var(--cink);border-radius:14px;padding:20px 18px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25);border-top:6px solid var(--c)}
+.doc h2{font-size:21px;line-height:1.25;margin:26px 0 8px}
+.doc h3{font-size:17px;margin:20px 0 6px}
+.doc>:first-child{margin-top:0}
+.doc p,.doc li{font-size:16px;line-height:1.6}
+.doc ul,.doc ol{padding-left:22px}
+.doc .tw{overflow-x:auto;margin:12px -4px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;font-size:14px;line-height:1.4;min-width:100%}
+.doc th,.doc td{border:1px solid var(--rule);padding:7px 9px;text-align:left;vertical-align:top}
+.doc th{background:light-dark(#eef4fb,#243148);font-weight:700}
+.dnav{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.dnav button{flex:1;border:0;border-radius:12px;background:rgba(255,255,255,.1);min-height:50px;padding:6px 12px;font-size:14px;text-align:left;line-height:1.25}
+.dnav button:last-child{text-align:right}.dnav button[disabled]{visibility:hidden}
+</style>
+
+<style>
+/* flashcards */
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chip{flex:none;border:1px solid rgba(255,255,255,.25);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:#14202e;border-color:var(--ink)}
+.seg{display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;background:rgba(255,255,255,.1);border-radius:999px;padding:3px;margin:0 0 10px}
+.seg button{border:0;background:none;border-radius:999px;min-height:38px;padding:0 16px;font-size:14px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--ink);color:#14202e}
 .meter{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mut);margin:2px 0 12px}
-.bar{flex:1;height:8px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.bar2{flex:1;height:8px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}
+.bar2 i{display:block;height:100%;width:0;background:var(--c);transition:width .3s}
 .stage{perspective:1400px}
 .cardb{position:relative;width:100%;min-height:clamp(300px,52vh,440px);border:0;padding:0;background:none;color:var(--cink);text-align:left;transform-style:preserve-3d;transition:transform .45s ease}
 .cardb.flip{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;background:var(--card);box-shadow:0 2px 0 rgba(0,0,0,.15),0 18px 40px rgba(0,0,0,.35);padding:22px 20px 20px 46px;overflow:auto;display:flex;flex-direction:column;
  background-image:linear-gradient(90deg,transparent 32px,var(--margin) 32px,var(--margin) 34px,transparent 34px),repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px);background-position:0 0,0 58px}
 .face.back{transform:rotateY(180deg)}
-.face .top{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#6b7a8d;font-weight:600;margin-bottom:14px}
-.face .top em{font-style:normal;color:var(--ac);filter:brightness(.8)}
+.face .top{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--pmut);font-weight:600;margin-bottom:14px}
 .q{font-size:clamp(21px,5vw,27px);line-height:1.25;font-weight:700;margin:auto 0;text-wrap:balance}
 .a{font-size:17px;line-height:1.55;margin:0 0 auto}
-.a b{font-weight:700}
-.hint{font-size:13px;color:#6b7a8d;margin-top:14px}
+.hint{font-size:13px;color:var(--pmut);margin-top:14px}
 .ctrl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
-.ctrl button{min-height:54px;border-radius:12px;border:0;font-weight:700;font-size:17px}
-.again{background:rgba(255,255,255,.12);color:var(--ink)}
-.got{background:var(--ac);color:#14202e}
+.ctrl button,.big{min-height:54px;border-radius:12px;border:0;font-weight:700;font-size:17px}
+.again{background:rgba(255,255,255,.12)}
+.got,.big{background:var(--c);color:#14202e}
+.big{width:100%;margin-top:16px}
 .nav{display:flex;justify-content:space-between;gap:8px;margin-top:10px}
 .nav button{background:none;border:0;color:var(--mut);min-height:44px;padding:0 6px;font-size:15px}
-.done{text-align:center;padding:40px 20px}
-.done h2{font-size:28px;margin:0 0 6px}
+.done{text-align:center;padding:40px 20px}.done h2{font-size:28px;margin:0 0 6px}
 </style>
-<div class="meter"><span id="count">0 of 0</span><div class="bar"><i id="fill"></i></div><span id="known">0 known</span></div>
-<div class="stage" id="stage">
- <button class="cardb" id="card" aria-live="polite">
-  <div class="face front"><div class="top"><em id="ftopic"></em><span id="fnum"></span></div><div class="q" id="fq"></div><div class="hint">Tap to see the answer</div></div>
-  <div class="face back"><div class="top"><em id="btopic"></em><span>Answer</span></div><div class="a" id="ba"></div></div>
- </button>
-</div>
-<div class="ctrl" id="ctrl"><button class="again" id="again">Again</button><button class="got" id="got">Got it</button></div>
-<div class="nav"><button id="prev">‹ Back</button><button id="shuf">Shuffle</button><button id="reset">Reset progress</button><button id="next">Skip ›</button></div>
-</div>
+
+<style>
+/* practice tests */
+.panel{background:rgba(255,255,255,.07);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.panel h2{font-size:15px;margin:0 0 10px;color:var(--mut);font-weight:600}
+.panel .chips{flex-wrap:wrap;overflow:visible;padding:0}
+.qcard{background:var(--card);color:var(--cink);border-radius:14px;padding:18px 18px 20px;box-shadow:0 10px 26px rgba(0,0,0,.3);border-top:6px solid var(--c)}
+.qcard .top{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--pmut);font-weight:600;margin-bottom:10px}
+.qtext{font-size:18px;line-height:1.45;font-weight:600}
+.qtext table{border-collapse:collapse;font-size:14px;font-weight:400;margin:10px 0;min-width:100%}
+.qtext th,.qtext td{border:1px solid var(--rule);padding:6px 8px;text-align:left}
+.qtext th{background:light-dark(#eef4fb,#243148)}
+.qtext .tw{overflow-x:auto}
+.opts{display:grid;gap:8px;margin-top:16px}
+.opt{display:flex;gap:12px;align-items:flex-start;border:2px solid var(--rule);background:none;border-radius:12px;padding:12px 14px;min-height:52px;text-align:left;color:var(--cink);font-size:16px;line-height:1.4}
+.opt .l{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--rule)}
+.opt.ok{border-color:var(--ok);background:light-dark(#e6f5ee,#183a2c)}.opt.ok .l{background:var(--ok);color:#fff}
+.opt.no{border-color:var(--bad);background:light-dark(#fbeaea,#3d1f22)}.opt.no .l{background:var(--bad);color:#fff}
+.opt[disabled]{cursor:default}
+.ex{margin-top:14px;padding:12px 14px;border-radius:10px;background:light-dark(#f1f5fa,#202c40);font-size:15px;line-height:1.55}
+.ex b.v{display:block;margin-bottom:4px}
+.score{text-align:center;padding:8px 0 4px}
+.score .big2{font-size:64px;font-weight:800;line-height:1}
+.score p{color:var(--mut);margin:6px 0 0}
+.rev{margin-top:16px}
+.rev .qcard{margin-bottom:10px}
+.hist{font-size:14px;color:var(--mut)}
+.hist div{display:flex;justify-content:space-between;padding:4px 0}
+</style>
 
 <script>
 {
@@ -510,58 +567,406 @@ const M=[
 ['Assessment','Set text for the module?','Melanie Mitchell, Artificial Intelligence: A Guide for Thinking Humans.'],
 ['Research','How to keep up with new AI papers?','Ask an LLM to search the arXiv, or set up a weekly scheduled task to review new papers.']]}
 ];
-const $=id=>document.getElementById(id);
-let st={}; try{st=JSON.parse(localStorage.getItem('uniflash')||'{}')}catch(e){}
+const MODS={om:{name:'Operations Management',short:'Ops Mgmt',code:'BEM2007'},ds:{name:'Mathematics for Data Science',short:'Data Science',code:'CSC2028'},ba:{name:'Business Analytics in Practice',short:'Bus. Analytics',code:'BEM2039'},ai:{name:'Introduction to Applied AI',short:'Applied AI',code:'COM2029'}};
+const DATES=[['COM2029 CW2 report due','2026-12-14'],['CSC2028 online exam','January']];
+const $=id=>document.getElementById(id), V=$('view');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let st={};try{st=JSON.parse(localStorage.getItem('uniflash')||'{}')}catch(e){}
+st.known=st.known||{};st.tests=st.tests||{};
 const save=()=>{try{localStorage.setItem('uniflash',JSON.stringify(st))}catch(e){}};
-st.known=st.known||{}; let mod=M.find(m=>m.id===st.mod)||M[0], topic='All', queue=[], pos=0, hist=[];
-const key=(m,c)=>m.id+':'+c[1];
-const inTopic=c=>topic==='All'||c[0]===topic||c[3]===topic;
-function build(shuffle){
-  queue=mod.cards.filter(inTopic).filter(c=>!st.known[key(mod,c)]);
-  if(st.ord==='lec'){const o=mod.order||[],rk=c=>{const r=o.indexOf(c[3]||c[0]);return r<0?999:r};queue.sort((a,b)=>rk(a)-rk(b))}
-  else for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]]}
-  pos=0;hist=[];show();
+const deck=id=>M.find(m=>m.id===id);
+/* content file (notes and summaries) */
+let DATA=null,dataP=null;
+function getData(){if(DATA)return Promise.resolve(DATA);if(!dataP)dataP=fetch('content.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>DATA=j);return dataP}
+/* only plain formatting tags survive from stored notes */
+const OKT=new Set(['H2','H3','H4','P','UL','OL','LI','TABLE','THEAD','TBODY','TR','TH','TD','B','STRONG','I','EM','CODE','BR','SUB','SUP']);
+function safe(html){const d=new DOMParser().parseFromString('<div>'+html+'</div>','text/html').body.firstChild;
+  (function walk(n){[...n.childNodes].forEach(c=>{if(c.nodeType===1){if(!OKT.has(c.tagName)){c.replaceWith(...c.childNodes);walk(n);return}[...c.attributes].forEach(a=>c.removeAttribute(a.name));walk(c)}else if(c.nodeType!==3)c.remove()})})(d);
+  d.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='tw';t.replaceWith(w);w.appendChild(t)});return d.innerHTML}
+/* navigation */
+let stack=[];
+function go(view,arg,replace){if(replace)stack.pop();stack.push([view,arg]);render()}
+function back(){if(stack.length>1){stack.pop();render()}}
+$('back').addEventListener('click',back);
+function render(){const [v,a]=stack[stack.length-1];$('back').hidden=stack.length<2;document.documentElement.style.setProperty('--c',a&&a.m?`var(--${a.m})`:'var(--om)');window.scrollTo(0,0);VIEWS[v](a||{})}
+function setTitle(t){$('title').textContent=t;document.title=t==='Uni Revision'?t:t+' · Uni Revision'}
+const ICON={
+fc:'<svg viewBox="0 0 40 40"><rect x="9" y="5" width="26" height="19" rx="3" fill="var(--c)" opacity=".5"/><rect x="4" y="13" width="28" height="21" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10 21h14M10 27h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
+pt:'<svg viewBox="0 0 40 40"><rect x="7" y="4" width="26" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 13l3 3 5-6M12 25l3 3 5-6" stroke="var(--c)" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 14h5M24 26h5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
+ts:'<svg viewBox="0 0 40 40"><rect x="5" y="6" width="30" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M11 13h18" stroke="var(--c)" stroke-width="3" stroke-linecap="round"/><path d="M11 20h18M11 26h11" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
+nt:'<svg viewBox="0 0 40 40"><path d="M8 6h18l6 6v22H8z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M26 6v6h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M13 19h14M13 25h14M13 31h8" stroke="var(--c)" stroke-width="2.6" stroke-linecap="round"/></svg>'};
+const SECT={fc:['Flashcards','Tap to turn, mark what you know'],pt:['Practice tests','New questions every time'],ts:['Topic summaries','Exam guides, cheat and formula sheets'],nt:['Notes','Every lecture, plus cheat sheets']};
+function daysTo(s){if(!/^\d{4}-/.test(s))return s;const [y,m,d]=s.split('-').map(Number),t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()),b=new Date(y,m-1,d),n=Math.round((b-a)/864e5);
+  return n<0?'passed':n===0?'today':n===1?'tomorrow':`in ${n} days`}
+const VIEWS={
+home(){setTitle('Uni Revision');
+  const tot=M.reduce((s,m)=>s+m.cards.length,0),kn=Object.keys(st.known).length;
+  V.innerHTML=`<p class="hello">What are we revising?</p><p class="lede">${kn} of ${tot} flashcards known across your four modules.</p>
+  <div class="tiles">${Object.entries(SECT).map(([k,[t,s]],i)=>`<button class="tile" data-s="${k}" style="--c:var(--${['om','ds','ba','ai'][i]})">${ICON[k]}<div><b>${t}</b><span>${s}</span></div></button>`).join('')}</div>
+  <div class="next"><h2>Coming up</h2>${DATES.map(([n,d])=>`<div class="dl"><span>${esc(n)}</span><em>${esc(daysTo(d))}</em></div>`).join('')}</div>`;
+  V.querySelectorAll('.tile').forEach(b=>b.addEventListener('click',()=>go('pick',{s:b.dataset.s})))},
+pick({s}){setTitle(SECT[s][0]);
+  const info=m=>{const d=deck(m);if(s==='fc'){const k=d.cards.filter(c=>st.known[m+':'+c[1]]).length;return `${k}/${d.cards.length} known`}
+    if(s==='pt'){const h=st.tests[m]||[];return h.length?`last ${h[0].s}/${h[0].n}`:'no tests yet'}
+    if(s==='nt')return DATA?`${DATA[m].notes.length} notes`:'';if(s==='ts')return DATA?`${DATA[m].sums.length} sheets`:'';return ''};
+  V.innerHTML=`<p class="lede">Choose a module.</p><div class="mods">${Object.entries(MODS).map(([m,o])=>`<button class="mod" data-m="${m}" style="--c:var(--${m})"><div><b>${o.name}</b><span>${o.code}</span></div><i>${info(m)}</i></button>`).join('')}</div>`;
+  V.querySelectorAll('.mod').forEach(b=>b.addEventListener('click',()=>go(s,{m:b.dataset.m})));
+  if((s==='nt'||s==='ts')&&!DATA)getData().then(()=>{if(stack[stack.length-1][0]==='pick')render()}).catch(()=>{})},
+nt({m}){setTitle(MODS[m].short+' notes');V.innerHTML='<p class="load">Loading notes…</p>';
+  getData().then(D=>{const d=D[m];
+    V.innerHTML=`<p class="lede">${esc(MODS[m].name)} · ${d.notes.length} notes</p>
+    <div class="sect">Cheat sheets</div><div class="list">${d.sums.map((x,i)=>`<button class="row" data-k="s" data-i="${i}"><span class="n">★</span><span><b>${esc(x.t)}</b></span></button>`).join('')}</div>
+    <div class="sect">Lecture notes</div><div class="list">${d.notes.map((x,i)=>`<button class="row" data-k="n" data-i="${i}"><span class="n">${String(i).padStart(2,'0')}</span><span><b>${esc(x.t)}</b></span></button>`).join('')}</div>`;
+    V.querySelectorAll('.row').forEach(b=>b.addEventListener('click',()=>go('doc',{m,k:b.dataset.k==='s'?'sums':'notes',i:+b.dataset.i})))}).catch(failLoad)},
+ts({m}){setTitle(MODS[m].short+' summaries');V.innerHTML='<p class="load">Loading…</p>';
+  getData().then(D=>{const d=D[m],sub={exam:'What is assessed and when, and what to focus on',cheat:'Every topic on a page or two',formula:'Every formula in one table'};
+    V.innerHTML=`<p class="lede">${esc(MODS[m].name)}</p><div class="list">${d.sums.map((x,i)=>`<button class="row" data-i="${i}"><span class="n">${['A','B','C'][i]}</span><span><b>${esc(x.t)}</b><small>${sub[x.k]}</small></span></button>`).join('')}</div>
+    ${m==='ai'?'<p class="lede" style="margin-top:14px">Applied AI has no formulas, so there is no formula sheet for it.</p>':''}`;
+    V.querySelectorAll('.row').forEach(b=>b.addEventListener('click',()=>go('doc',{m,k:'sums',i:+b.dataset.i})))}).catch(failLoad)},
+doc({m,k,i}){getData().then(D=>{const arr=D[m][k],x=arr[i];setTitle(x.t);
+    V.innerHTML=`<article class="doc">${safe(x.h)}</article><div class="dnav"><button id="pv" ${i>0?'':'disabled'}>‹ ${i>0?esc(arr[i-1].t):''}</button><button id="nx" ${i<arr.length-1?'':'disabled'}>${i<arr.length-1?esc(arr[i+1].t):''} ›</button></div>`;
+    $('pv').addEventListener('click',()=>go('doc',{m,k,i:i-1},true));$('nx').addEventListener('click',()=>go('doc',{m,k,i:i+1},true))}).catch(failLoad)},
+fc({m}){setTitle(MODS[m].short+' flashcards');flash(m)},
+pt({m}){setTitle(MODS[m].short+' tests');testSetup(m)},
+run({m}){testRun(m)},
+res({m}){testResult(m)}
+};
+function failLoad(){V.innerHTML='<p class="load">The notes couldn\'t load. Check your connection and try again; once loaded they work offline.</p>'}
+
+/* ---------- flashcards ---------- */
+function flash(id){
+  const mod=deck(id);let topic='All',queue=[],pos=0,hist=[];
+  V.innerHTML=`<div class="chips" id="chips"></div>
+  <div class="seg" role="group" aria-label="Card order"><button id="mRand">Random</button><button id="mLec">Lecture order</button></div>
+  <div class="meter"><span id="count"></span><div class="bar2"><i id="fill"></i></div><span id="known"></span></div>
+  <div class="stage" id="stage"><button class="cardb" id="card" aria-live="polite">
+   <div class="face front"><div class="top"><span id="ftopic"></span><span id="fnum"></span></div><div class="q" id="fq"></div><div class="hint">Tap to see the answer</div></div>
+   <div class="face back"><div class="top"><span id="btopic"></span><span>Answer</span></div><div class="a" id="ba"></div></div></button></div>
+  <div class="done" id="done" hidden></div>
+  <div class="ctrl" id="ctrl"><button class="again" id="again">Again</button><button class="got" id="got">Got it</button></div>
+  <div class="nav"><button id="prev">‹ Back</button><button id="shuf">Shuffle</button><button id="reset">Reset progress</button><button id="next">Skip ›</button></div>`;
+  const key=c=>id+':'+c[1], inTopic=c=>topic==='All'||c[0]===topic||c[3]===topic;
+  const seen=new Set(mod.cards.map(c=>c[0])),topics=['All',...(mod.order||[]).filter(t=>seen.has(t)),...[...seen].filter(t=>!(mod.order||[]).includes(t))];
+  function chips(){$('chips').innerHTML=topics.map(t=>`<button class="chip" aria-pressed="${t===topic}" data-t="${esc(t)}">${esc(t)}</button>`).join('')}
+  function build(){queue=mod.cards.filter(inTopic).filter(c=>!st.known[key(c)]);
+    if(st.ord==='lec'){const o=mod.order||[],rk=c=>{const r=o.indexOf(c[3]||c[0]);return r<0?999:r};queue.sort((a,b)=>rk(a)-rk(b))}
+    else for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]]}
+    pos=0;hist=[];show()}
+  function show(){chips();const pool=mod.cards.filter(inTopic),k=pool.filter(c=>st.known[key(c)]).length;
+    $('count').textContent=`${pool.length-k} left`;$('known').textContent=`${k} of ${pool.length} known`;$('fill').style.width=(pool.length?k/pool.length*100:0)+'%';
+    $('card').classList.remove('flip');const c=queue[pos];
+    if(!c){$('stage').hidden=$('ctrl').hidden=true;$('done').hidden=false;$('done').innerHTML=`<h2>All done here</h2><p>You know every card in this ${topic==='All'?'deck':'topic'}. Tap “Reset progress” to go again, or pick another topic.</p>`;return}
+    $('stage').hidden=$('ctrl').hidden=false;$('done').hidden=true;
+    $('ftopic').textContent=$('btopic').textContent=mod.code+' · '+(c[3]?'Key term · '+c[3]:c[0]);$('fnum').textContent=`${pos+1} / ${queue.length}`;
+    $('fq').textContent=c[1];$('ba').innerHTML=c[2]}
+  function mark(ok){const c=queue[pos];if(!c)return;hist.push([pos,queue.slice(),ok?key(c):null]);
+    if(ok){st.known[key(c)]=1;save();queue.splice(pos,1)}else{queue.splice(pos,1);queue.splice(Math.min(pos+3,queue.length),0,c)}
+    if(pos>=queue.length)pos=0;show()}
+  function setMode(x){st.ord=x;save();$('mRand').setAttribute('aria-pressed',x!=='lec');$('mLec').setAttribute('aria-pressed',x==='lec');$('shuf').textContent=x==='lec'?'Restart':'Shuffle';build()}
+  $('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){topic=b.dataset.t;build()}});
+  $('card').addEventListener('click',()=>$('card').classList.toggle('flip'));
+  $('got').addEventListener('click',()=>mark(true));$('again').addEventListener('click',()=>mark(false));
+  $('next').addEventListener('click',()=>{if(queue.length){pos=(pos+1)%queue.length;show()}});
+  $('prev').addEventListener('click',()=>{const h=hist.pop();if(h){pos=h[0];queue=h[1];if(h[2]){delete st.known[h[2]];save()}show()}else if(queue.length){pos=(pos-1+queue.length)%queue.length;show()}});
+  $('shuf').addEventListener('click',build);
+  let armed=false;$('reset').addEventListener('click',e=>{if(!armed){armed=true;e.target.textContent='Tap again to reset';setTimeout(()=>{armed=false;e.target.textContent='Reset progress'},3000);return}
+    armed=false;e.target.textContent='Reset progress';mod.cards.forEach(c=>{if(inTopic(c))delete st.known[key(c)]});save();build()});
+  $('mRand').addEventListener('click',()=>setMode('rand'));$('mLec').addEventListener('click',()=>setMode('lec'));
+  setMode(st.ord==='lec'?'lec':'rand');
 }
-function tabs(){
-  $('tabs').innerHTML=M.map(m=>{const k=m.cards.filter(c=>st.known[key(m,c)]).length;return `<button class="tab" role="tab" style="--c:${m.c}" aria-selected="${m===mod}" data-m="${m.id}"><b>${m.name}</b><span>${k}/${m.cards.length}</span></button>`}).join('');
-  const seen=new Set(mod.cards.map(c=>c[0])),ts=['All',...(mod.order||[]).filter(t=>seen.has(t)),...[...seen].filter(t=>!(mod.order||[]).includes(t))];
-  $('chips').innerHTML=ts.map(t=>`<button class="chip" aria-pressed="${t===topic}" data-t="${t}">${t}</button>`).join('');
-  document.documentElement.style.setProperty('--ac',mod.c);
-}
-function show(){
-  tabs();
-  const pool=mod.cards.filter(inTopic), k=pool.filter(c=>st.known[key(mod,c)]).length;
-  $('count').textContent=`${pool.length-k} left`;$('known').textContent=`${k} of ${pool.length} known`;
-  $('fill').style.width=(pool.length?k/pool.length*100:0)+'%';
-  const card=$('card');card.classList.remove('flip');
-  const c=queue[pos];
-  if(!c){$('stage').hidden=true;$('ctrl').hidden=true;
-    if(!$('done')){const d=document.createElement('div');d.id='done';d.className='done';$('stage').after(d)}
-    $('done').hidden=false;$('done').innerHTML=`<h2>All done here</h2><p>You know every card in this ${topic==='All'?'deck':'topic'}. Tap “Reset progress” to go again, or pick another deck.</p>`;return}
-  if($('done'))$('done').hidden=true;$('stage').hidden=false;$('ctrl').hidden=false;
-  $('ftopic').textContent=$('btopic').textContent=mod.code+' · '+(c[3]?'Key term · '+c[3]:c[0]);
-  $('fnum').textContent=`${pos+1} / ${queue.length}`;
-  $('fq').textContent=c[1];$('ba').innerHTML=c[2];
-}
-const flip=()=>$('card').classList.toggle('flip');
-function mark(ok){const c=queue[pos];if(!c)return;hist.push([pos,queue.slice(),ok?key(mod,c):null]);
-  if(ok){st.known[key(mod,c)]=1;save();queue.splice(pos,1)}else{queue.splice(pos,1);queue.splice(Math.min(pos+3,queue.length),0,c)}
-  if(pos>=queue.length)pos=0;show()}
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;mod=M.find(m=>m.id===b.dataset.m);st.mod=mod.id;save();topic='All';build(true)});
-$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;topic=b.dataset.t;build(true)});
-$('card').addEventListener('click',flip);
-$('got').addEventListener('click',()=>mark(true));
-$('again').addEventListener('click',()=>mark(false));
-$('next').addEventListener('click',()=>{if(queue.length){pos=(pos+1)%queue.length;show()}});
-$('prev').addEventListener('click',()=>{const h=hist.pop();if(h){pos=h[0];queue=h[1];if(h[2]){delete st.known[h[2]];save()}show()}else if(queue.length){pos=(pos-1+queue.length)%queue.length;show()}});
-$('shuf').addEventListener('click',()=>build(true));
-function setMode(m){st.ord=m;save();$('mRand').setAttribute('aria-pressed',m!=='lec');$('mLec').setAttribute('aria-pressed',m==='lec');$('shuf').textContent=m==='lec'?'Restart':'Shuffle';build(true)}
-$('mRand').addEventListener('click',()=>setMode('rand'));$('mLec').addEventListener('click',()=>setMode('lec'));
-let armed=false;$('reset').addEventListener('click',e=>{if(!armed){armed=true;e.target.textContent='Tap again to reset';setTimeout(()=>{armed=false;e.target.textContent='Reset progress'},3000);return}
-  armed=false;e.target.textContent='Reset progress';mod.cards.forEach(c=>{if(inTopic(c))delete st.known[key(mod,c)]});save();build(true)});
-document.addEventListener('keydown',e=>{if(e.target.closest('button')&&e.target.id!=='card')return;
-  if(e.key===' '){e.preventDefault();flip()}else if(e.key==='ArrowRight')mark(true);else if(e.key==='ArrowLeft')mark(false)});
-setMode(st.ord==='lec'?'lec':'rand');
+document.addEventListener('keydown',e=>{const c=$('card');if(!c||e.target.closest('button')&&e.target!==c)return;
+  if(e.key===' '){e.preventDefault();c.classList.toggle('flip')}else if(e.key==='ArrowRight')$('got').click();else if(e.key==='ArrowLeft')$('again').click()});
+
+/* ---------- practice tests: random generators ---------- */
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), P=a=>a[Math.floor(Math.random()*a.length)];
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const nf=(x,dp=0)=>{const v=Math.round(x*10**dp)/10**dp;return (v<0?'−':'')+Math.abs(v).toLocaleString('en-GB',{minimumFractionDigits:dp,maximumFractionDigits:dp})};
+const gbp=(x,dp=0)=>(x<0?'−£':'£')+nf(Math.abs(x),dp);
+const sg=x=>x<0?'−'+Math.abs(x):''+x, par=x=>x<0?`(${sg(x)})`:''+x;
+const tbl=rows=>'<div class="tw"><table>'+rows.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${c}</td>`:`<th>${c}</th>`).join('')+'</tr>').join('')+'</table></div>';
+/* build 4 options: correct value plus distractors, all formatted, unique */
+function nopts(c,ds,fmt){const out=[fmt(c)];const add=v=>{if(!isFinite(v))return;const s=fmt(v);if(!out.includes(s))out.push(s)};
+  ds.forEach(add);let k=1;while(out.length<4&&k<40){add(c*(1+(k%2?1:-1)*0.1*Math.ceil(k/2))+(c===0?k:0));k++}
+  const o=shuf(out.slice(0,4));return {opts:o,ans:o.indexOf(fmt(c))}}
+function topts(c,ds){const out=[c];ds.forEach(d=>{if(!out.includes(d))out.push(d)});const o=shuf(out.slice(0,4));return {opts:o,ans:o.indexOf(c)}}
+const Q=(q,o,ex)=>Object.assign({q,ex},o);
+
+/* ---- Operations Management ---- */
+function payoff(){const opts=shuf(['Expand','Subcontract','Do nothing','New site','Upgrade','Partner']).slice(0,3),states=['Low','Medium','High'];
+  const pr=P([[0.2,0.5,0.3],[0.3,0.4,0.3],[0.1,0.6,0.3],[0.25,0.5,0.25],[0.4,0.4,0.2],[0.2,0.3,0.5]]);
+  const pay=opts.map(()=>states.map(()=>R(-12,30)*5));return {opts,states,pr,pay,t:tbl([['£000',...states.map((s,i)=>`${s} (p = ${pr[i]})`)],...opts.map((o,i)=>[o,...pay[i].map(sg)])])}}
+const emv=(p,row)=>row.reduce((s,v,j)=>s+p.pr[j]*v,0);
+const GEN={om:[
+ {t:'Inventory',f(){const D=R(20,200)*100,Co=R(10,60),Ch=R(2,12),e=Math.sqrt(2*Co*D/Ch);
+   return Q(`Annual demand is ${nf(D)} units, each order costs £${Co} and holding one unit for a year costs £${Ch}. What is the EOQ, to the nearest unit?`,
+   nopts(e,[Math.sqrt(Co*D/Ch),Math.sqrt(2*D*Ch/Co),2*Co*D/Ch/100],v=>nf(v)+' units'),`EOQ = √(2 × Co × D ÷ Ch) = √(2 × ${Co} × ${nf(D)} ÷ ${Ch}) = √${nf(2*Co*D/Ch)} ≈ <b>${nf(e)} units</b>.`)}},
+ {t:'Inventory',f(){const D=R(20,200)*100,Co=R(10,60),Ch=R(2,12),e=Math.sqrt(2*Co*D/Ch),tc=Ch*e/2+Co*D/e;
+   return Q(`Demand is ${nf(D)} units a year, ordering costs £${Co} per order and holding costs £${Ch} per unit per year. What is the total annual holding plus ordering cost when ordering the EOQ?`,
+   nopts(tc,[tc/2,2*tc,1.5*tc],v=>gbp(v)),`EOQ = √(2 × ${Co} × ${nf(D)} ÷ ${Ch}) ≈ ${nf(e,1)}. Holding = ${Ch} × EOQ/2 ≈ ${gbp(Ch*e/2)}; ordering = ${Co} × ${nf(D)}/EOQ ≈ ${gbp(Co*D/e)}. They are equal at the EOQ, so the total is <b>${gbp(tc)}</b>.`)}},
+ {t:'Inventory',f(){const u=R(5,80),L=R(2,14),days=P([250,260,300,365]),D=u*days;
+   return Q(`A shop uses ${nf(D)} units a year over ${days} working days. The supplier's lead time is ${L} days. What is the reorder point?`,
+   nopts(u*L,[u*(L+1),u*(L-1),Math.round(D/L)],v=>nf(v)+' units'),`Daily usage = ${nf(D)} ÷ ${days} = ${u}. Reorder point = daily usage × lead time = ${u} × ${L} = <b>${nf(u*L)} units</b>.`)}},
+ {t:'Inventory',f(){const Q0=P([100,120,150,200,250,400,500]),n=R(8,60),D=Q0*n;
+   return Q(`Annual demand is ${nf(D)} units and the order quantity is ${Q0}. How many orders are placed each year?`,nopts(n,[n/2,2*n,Q0/10],v=>nf(v,1).replace('.0','')),
+   `Orders per year = D ÷ Q = ${nf(D)} ÷ ${Q0} = <b>${n}</b>.`)}},
+ {t:'Crashing',f(){const nt=R(5,12),ct=nt-R(1,3),nc=R(5,30)*100,cc=nc+(nt-ct)*R(1,6)*50,s=(cc-nc)/(nt-ct);
+   return Q(`An activity normally takes ${nt} days and costs ${gbp(nc)}. Crashed, it takes ${ct} days and costs ${gbp(cc)}. What is its cost slope?`,
+   nopts(s,[cc/(nt-ct),(cc-nc)/nt,(cc-nc)/ct],v=>gbp(v)+' per day'),`Cost slope = (crash cost − normal cost) ÷ (normal time − crash time) = (${nf(cc)} − ${nf(nc)}) ÷ (${nt} − ${ct}) = <b>${gbp(s)} per day</b>.`)}},
+ {t:'Critical path',f(){const d={A:R(2,6),B:R(3,9),C:R(2,9),D:R(2,8),E:R(2,8),F:R(1,5)};const p1=d.B+d.D,p2=d.C+d.E;if(p1===p2)d.E++;
+   const q1=d.B+d.D,q2=d.C+d.E,T=d.A+d.F+Math.max(q1,q2),cp=q1>q2?'A-B-D-F':'A-C-E-F';
+   return Q(`What is the minimum project duration?`+tbl([['Activity','Predecessor','Days'],['A','–',d.A],['B','A',d.B],['C','A',d.C],['D','B',d.D],['E','C',d.E],['F','D, E',d.F]]),
+   nopts(T,[d.A+d.F+Math.min(q1,q2),Object.values(d).reduce((a,b)=>a+b),d.A+d.F+Math.max(d.B,d.C)+Math.max(d.D,d.E)],v=>nf(v)+' days'),
+   `Paths: A-B-D-F = ${d.A+q1+d.F} days, A-C-E-F = ${d.A+q2+d.F} days. The longest path, ${cp}, is critical, so the project takes <b>${T} days</b>.`)}},
+ {t:'Critical path',f(){const d={A:R(2,6),B:R(3,9),C:R(2,9),D:R(2,8),E:R(2,8),F:R(1,5)};if(d.B+d.D===d.C+d.E)d.D++;
+   const q1=d.B+d.D,q2=d.C+d.E,x=q1>q2?'C':'B',sl=Math.abs(q1-q2);
+   return Q(`How much slack does activity ${x} have?`+tbl([['Activity','Predecessor','Days'],['A','–',d.A],['B','A',d.B],['C','A',d.C],['D','B',d.D],['E','C',d.E],['F','D, E',d.F]]),
+   nopts(sl,[0,sl+1,d[x]],v=>nf(v)+(v===1?' day':' days')),`Paths: A-B-D-F = ${d.A+q1+d.F}, A-C-E-F = ${d.A+q2+d.F}. Activity ${x} is on the shorter path, so it can slip by the difference: <b>${sl} days</b>.`)}},
+ {t:'Crashing',f(){const L=shuf(['A','B','C','D','E','F']);const crit=L.slice(0,3),other=L[3];const sl={};crit.forEach(a=>sl[a]=R(4,20)*25);sl[other]=Math.min(...crit.map(a=>sl[a]))-R(1,3)*25;
+   const best=crit.reduce((a,b)=>sl[a]<=sl[b]?a:b);if(crit.filter(a=>sl[a]===sl[best]).length>1)sl[best]-=10;
+   return Q(`The critical path is ${crit.slice().sort().join('-')}. Activity ${other} is not critical. Every activity can still be crashed by at least a day. Cost slopes: ${[...crit,other].sort().map(a=>`${a} ${gbp(sl[a])}`).join(', ')}. Which activity should be crashed first?`,
+   topts(best,[...crit.filter(a=>a!==best),other]),`Only activities on the critical path shorten the project, so ignore ${other} even though it is cheap. The cheapest critical activity is <b>${best}</b> at ${gbp(sl[best])} per day.`)}},
+ {t:'Break-even',f(){const F=R(5,80)*1000,S=R(8,60),V=R(2,S-3),b=Math.ceil(F/(S-V));
+   return Q(`Fixed costs are ${gbp(F)} a year. Each unit sells for £${S} and has variable costs of £${V}. What is the break-even point in units?`,
+   nopts(b,[Math.ceil(F/S),Math.ceil(F/V),Math.ceil(F/(S+V))],v=>nf(v)+' units'),`Contribution = £${S} − £${V} = £${S-V}. Break-even = ${nf(F)} ÷ ${S-V} = ${nf(F/(S-V),2)}, rounded up to <b>${nf(b)} units</b>.`)}},
+ {t:'Break-even',f(){const F=R(5,80)*1000,S=R(8,60),V=R(2,S-3),q=Math.ceil(F/(S-V))+R(-6,10)*50,p=q*(S-V)-F;
+   return Q(`Fixed costs are ${gbp(F)}, price is £${S} and variable cost is £${V} per unit. What is the profit (or loss) at ${nf(q)} units?`,
+   nopts(p,[q*S-F,q*(S-V),q*(S-V)+F],v=>gbp(v)),`Profit = Q × (S − V) − F = ${nf(q)} × ${S-V} − ${nf(F)} = <b>${gbp(p)}</b>.`)}},
+ {t:'Break-even',f(){const F=R(5,60)*1000,S=R(10,50),V=R(2,S-4),T=R(2,30)*1000,u=Math.ceil((F+T)/(S-V));
+   return Q(`Fixed costs are ${gbp(F)}, price £${S}, variable cost £${V}. How many units are needed for a profit of ${gbp(T)}?`,
+   nopts(u,[Math.ceil(F/(S-V)),Math.ceil((F-T)/(S-V)),Math.ceil((F+T)/S)],v=>nf(v)+' units'),`(F + target profit) ÷ (S − V) = (${nf(F)} + ${nf(T)}) ÷ ${S-V} = ${nf((F+T)/(S-V),1)}, so <b>${nf(u)} units</b>.`)}},
+ {t:'Break-even',f(){const Fm=R(10,60)*1000,Fb=R(0,5)*1000,Vm=R(2,10),Vb=Vm+R(1,6),x=(Fm-Fb)/(Vb-Vm);
+   return Q(`Making a part needs ${gbp(Fm)} of fixed costs and £${Vm} per unit. Buying it has fixed costs of ${gbp(Fb)} and costs £${Vb} per unit. At what annual volume do the two cost the same?`,
+   nopts(x,[Fm/(Vb-Vm),(Fm+Fb)/(Vb-Vm),(Fm-Fb)/(Vb+Vm)],v=>nf(v)+' units'),`x = (Fm − Fb) ÷ (Vb − Vm) = (${nf(Fm)} − ${nf(Fb)}) ÷ (${Vb} − ${Vm}) = <b>${nf(x)} units</b>. Above that, make; below it, buy.`)}},
+ {t:'Decisions',f(){const p=payoff(),i=R(0,2),e=emv(p,p.pay[i]),avg=p.pay[i].reduce((a,b)=>a+b)/3,rev=p.pay[i].reduce((s,v,j)=>s+p.pr[2-j]*v,0);
+   return Q(`Payoffs (£000) and probabilities are below. What is the EMV of <b>${p.opts[i]}</b>?`+p.t,nopts(e,[avg,rev,Math.max(...p.pay[i])*Math.max(...p.pr)],v=>nf(v,1)),
+   `EMV = Σ probability × payoff = ${p.pay[i].map((v,j)=>`${p.pr[j]}(${sg(v)})`).join(' + ')} = <b>${nf(e,1)}</b>.`)}},
+ {t:'Decisions',f(){let p,crit,val,win;for(let k=0;k<50;k++){p=payoff();crit=P(['maximax','maximin','Laplace','minimax regret','EMV','Hurwicz']);
+   const best=[0,1,2].map(j=>Math.max(...p.pay.map(r=>r[j]))),a=P([0.3,0.4,0.6,0.7]);
+   const f={maximax:r=>Math.max(...r),maximin:r=>Math.min(...r),Laplace:r=>r.reduce((x,y)=>x+y)/3,'minimax regret':r=>-Math.max(...r.map((v,j)=>best[j]-v)),EMV:r=>emv(p,r),Hurwicz:r=>a*Math.max(...r)+(1-a)*Math.min(...r)}[crit];
+   val=p.pay.map(f);const m=Math.max(...val);if(val.filter(v=>Math.abs(v-m)<1e-9).length===1||k===49){win=val.indexOf(m);if(crit==='Hurwicz')crit=`Hurwicz (α = ${a})`;break}}
+   const how={maximax:'best payoff of each option, then the highest',maximin:'worst payoff of each option, then the highest',Laplace:'average of each option, then the highest','minimax regret':'largest regret of each option, then the smallest',EMV:'Σ probability × payoff, then the highest'}[crit]||'α × max + (1 − α) × min, then the highest';
+   const shown=crit==='minimax regret'?val.map(v=>-v):val;
+   return Q(`Using the <b>${crit}</b> criterion, which option should be chosen?`+p.t,topts(p.opts[win],p.opts.filter((_,i)=>i!==win)),
+   `Take the ${how}: ${p.opts.map((o,i)=>`${o} ${nf(shown[i],1)}`).join(', ')}. Choose <b>${p.opts[win]}</b>.`)}},
+ {t:'Decisions',f(){const p=payoff(),best=[0,1,2].map(j=>Math.max(...p.pay.map(r=>r[j]))),eppp=best.reduce((s,v,j)=>s+p.pr[j]*v,0),em=p.pay.map(r=>emv(p,r)),b=Math.max(...em);
+   return Q(`Payoffs (£000) are below. What is the expected value of perfect information (EVPI)?`+p.t,nopts(eppp-b,[eppp,b,eppp-Math.min(...em)],v=>nf(v,1)),
+   `EPPP = ${best.map((v,j)=>`${p.pr[j]}(${sg(v)})`).join(' + ')} = ${nf(eppp,1)}. Best EMV = ${nf(b,1)}. EVPI = EPPP − best EMV = <b>${nf(eppp-b,1)}</b>.`)}},
+ {t:'Decisions',f(){const mx=R(10,60)*5,mn=R(-20,8)*5,a=P([0.2,0.3,0.4,0.6,0.7,0.8]),h=a*mx+(1-a)*mn;
+   return Q(`An option's best payoff is ${sg(mx)} and its worst is ${sg(mn)}. What is its Hurwicz value with α = ${a}?`,nopts(h,[(1-a)*mx+a*mn,(mx+mn)/2,a*mx],v=>nf(v,1)),
+   `H = α × max + (1 − α) × min = ${a} × ${sg(mx)} + ${nf(1-a,1)} × ${par(mn)} = <b>${nf(h,1)}</b>.`)}},
+ {t:'Lean and processes',f(){const h=R(6,10),d=R(12,90)*10,t=h*3600/d;
+   return Q(`A line runs ${h} hours a day and customers want ${d} units a day. What is the takt time?`,nopts(t,[h*60/d,d/h,t*2],v=>nf(v,1)+' seconds'),
+   `Takt = available time ÷ demand = (${h} × 3,600) ÷ ${d} = <b>${nf(t,1)} seconds</b> per unit.`)}},
+ {t:'Intro and processes',f(){const s=[R(20,60),R(20,60),R(20,60),R(20,60)].map(x=>x/100),c=Math.max(...s),idle=s.reduce((a,v)=>a+c-v,0),bl=idle/(4*c)*100;
+   return Q(`A four-stage line has stage times of ${s.map(x=>nf(x,2)).join(', ')} minutes. What is the balancing loss?`,
+   nopts(bl,[idle/s.reduce((a,b)=>a+b)*100,(c-Math.min(...s))/c*100,idle*100],v=>nf(v,1)+'%'),
+   `Cycle time = slowest stage = ${nf(c,2)}. Idle time = ${s.map(x=>nf(c-x,2)).join(' + ')} = ${nf(idle,2)}. Balancing loss = ${nf(idle,2)} ÷ (4 × ${nf(c,2)}) = <b>${nf(bl,1)}%</b>.`)}}
+],
+/* ---- Data Science ---- */
+ds:[
+ {t:'Equations',f(){let a,b;do{a=R(-9,9);b=R(-9,9)}while(a===b||a===-b||!a||!b);const s=a+b,p=a*b;
+   const poly=`x² ${s>0?'−':'+'} ${Math.abs(s)===1?'':Math.abs(s)}x ${p<0?'−':'+'} ${Math.abs(p)} = 0`.replace(' 0x','');
+   const o=x=>`x = ${sg(x[0])} or x = ${sg(x[1])}`;return Q(`Solve ${s===0?`x² ${p<0?'−':'+'} ${Math.abs(p)} = 0`:poly}.`,topts(o([a,b].sort((x,y)=>x-y)),[o([-a,-b].sort((x,y)=>x-y)),o([a,-b].sort((x,y)=>x-y)),o([-a,b].sort((x,y)=>x-y))]),
+   `Find two numbers that multiply to ${sg(p)} and add to ${sg(s)}: ${sg(a)} and ${sg(b)}. So (x ${a<0?'+':'−'} ${Math.abs(a)})(x ${b<0?'+':'−'} ${Math.abs(b)}) = 0, giving <b>x = ${sg(Math.min(a,b))} or x = ${sg(Math.max(a,b))}</b>.`)}},
+ {t:'Equations',f(){const k=R(0,2);let a=P([1,2,3]),b,c;if(k===0){const r=R(1,5)*P([1,-1]);b=-2*a*r;c=a*r*r}else if(k===1){b=R(1,6)*P([1,-1]);c=Math.floor(b*b/(4*a))+R(1,6)}else{b=R(1,8)*P([1,-1]);c=Math.ceil(b*b/(4*a))-R(1,8)}
+   const D=b*b-4*a*c,ans=D>0?'Two real roots':D===0?'One repeated root':'No real roots';
+   return Q(`How many real roots does ${a===1?'':a}x² ${b<0?'−':'+'} ${Math.abs(b)}x ${c<0?'−':'+'} ${Math.abs(c)} = 0 have?`,topts(ans,['Two real roots','One repeated root','No real roots','Three real roots'].filter(x=>x!==ans)),
+   `Discriminant b² − 4ac = ${b*b} − 4(${a})(${sg(c)}) = <b>${sg(D)}</b>. ${D>0?'Positive: two real roots.':D===0?'Zero: one repeated root.':'Negative: no real roots.'}`)}},
+ {t:'Equations',f(){const x=R(-8,9),a=R(2,9),c=R(1,a-1)||1,b=R(-15,15),d=(a-c)*x+b;
+   return Q(`Solve ${a}x ${b<0?'−':'+'} ${Math.abs(b)} = ${c===1?'':c}x ${d<0?'−':'+'} ${Math.abs(d)}.`,nopts(x,[-x,x+1,(d+b)/(a-c)],v=>'x = '+nf(v,2).replace('.00','')),
+   `Collect x terms: ${a}x − ${c}x = ${sg(d)} − ${sg(b)}, so ${a-c}x = ${sg(d-b)} and <b>x = ${sg(x)}</b>.`)}},
+ {t:'Functions',f(){let x1,x2,y1,y2;do{x1=R(-6,6);x2=R(-6,6);y1=R(-9,9);y2=R(-9,9)}while(x1===x2||y1===y2);const m=(y2-y1)/(x2-x1);
+   return Q(`What is the gradient of the line through (${sg(x1)}, ${sg(y1)}) and (${sg(x2)}, ${sg(y2)})?`,nopts(m,[(x2-x1)/(y2-y1),-m,(y2+y1)/(x2+x1||1)],v=>nf(v,2)),
+   `m = (y₂ − y₁) ÷ (x₂ − x₁) = (${sg(y2)} − ${par(y1)}) ÷ (${sg(x2)} − ${par(x1)}) = ${sg(y2-y1)} ÷ ${sg(x2-x1)} = <b>${nf(m,2)}</b>.`)}},
+ {t:'Functions',f(){const a=P([1,2,3,-1,-2]),x0=R(1,4)*P([1,-1]),b=-2*a*x0,c=R(-9,9),y0=a*x0*x0+b*x0+c,o=(x,y)=>`(${sg(x)}, ${sg(y)})`;
+   const tp=o(x0,y0)+(a>0?', minimum':', maximum'),fx=x=>a*x*x+b*x+c;
+   return Q(`Find the turning point of y = ${a===1?'':a===-1?'−':sg(a)}x² ${b<0?'−':'+'} ${Math.abs(b)}x ${c<0?'−':'+'} ${Math.abs(c)}.`,
+   topts(tp,[o(x0,y0)+(a>0?', maximum':', minimum'),o(-x0,fx(-x0))+(a>0?', minimum':', maximum'),o(x0,c)+(a>0?', minimum':', maximum')]),
+   `x = −b ÷ 2a = ${sg(-b)} ÷ ${2*a} = ${sg(x0)}; y = ${sg(y0)}. a is ${a>0?'positive, so U-shaped: a minimum':'negative, so ∩-shaped: a maximum'}. <b>${tp}</b>.`)}},
+ {t:'Functions',f(){const A=R(100,500),r=P([2,3,4,5,8,10]),t=R(2,6),v=A*(1+r/100)**t;
+   return Q(`A value grows as V(t) = ${A} × ${nf(1+r/100,2)}ᵗ. What is V(${t})?`,nopts(v,[A*(1+r/100*t),A*(1+r/100)*t,A*(r/100)**t+A],v=>nf(v,2)),
+   `V(${t}) = ${A} × ${nf(1+r/100,2)}^${t} = <b>${nf(v,2)}</b>: exponential growth of ${r}% per period.`)}},
+ {t:'Vectors and matrices',f(){const u=[R(-5,6),R(-5,6),R(-5,6)],v=[R(-5,6),R(-5,6),R(-5,6)],d=u[0]*v[0]+u[1]*v[1]+u[2]*v[2];
+   return Q(`Find u · v for u = (${u.map(sg).join(', ')}) and v = (${v.map(sg).join(', ')}).`,nopts(d,[u[0]*v[0]+u[1]*v[1],d+2*u[2]*v[2],u.reduce((a,b)=>a+b)*v.reduce((a,b)=>a+b)],v=>nf(v)),
+   `Multiply matching components and add: ${u.map((x,i)=>`(${sg(x)})(${sg(v[i])})`).join(' + ')} = <b>${sg(d)}</b>. ${d===0?'Zero, so they are orthogonal.':''}`)}},
+ {t:'Vectors and matrices',f(){const [v,m]=P([[[3,4],5],[[6,8],10],[[5,12],13],[[8,15],17],[[1,2,2],3],[[2,3,6],7],[[1,4,8],9],[[2,6,9],11]]),w=v.map(x=>x*P([1,-1]));
+   return Q(`What is the magnitude of (${w.map(sg).join(', ')})?`,nopts(m,[v.reduce((a,b)=>a+b),v.reduce((a,b)=>a+b*b,0),m+1],x=>nf(x)),
+   `|a| = √(${w.map(x=>`(${sg(x)})²`).join(' + ')}) = √${v.reduce((a,b)=>a+b*b,0)} = <b>${m}</b>.`)}},
+ {t:'Vectors and matrices',f(){const [a,b,c,d]=[R(-6,9),R(-6,9),R(-6,9),R(-6,9)],det=a*d-b*c;
+   return Q(`Find the determinant of [[${sg(a)}, ${sg(b)}], [${sg(c)}, ${sg(d)}]].`,nopts(det,[a*d+b*c,a*c-b*d,b*c-a*d],v=>nf(v)),
+   `det = ad − bc = (${sg(a)})(${sg(d)}) − (${sg(b)})(${sg(c)}) = ${sg(a*d)} − ${par(b*c)} = <b>${sg(det)}</b>${det===0?', so the matrix is singular (no inverse)':''}.`)}},
+ {t:'Vectors and matrices',f(){const [m,n,p,w]=shuf([1,2,3,4,5,6]),ok=Math.random()<0.75,q=ok?n:w,ans=ok?`${m} × ${p}`:'Not defined';
+   return Q(`A is ${m} × ${n} and B is ${q} × ${p}. What size is AB?`,topts(ans,[ok?'Not defined':`${m} × ${p}`,`${p} × ${m}`,`${n} × ${q}`,`${m} × ${n}`,`${q} × ${p}`]),
+   ok?`Inner dimensions match (${n} = ${q}), and the outer ones give the size: <b>${m} × ${p}</b>.`:`The columns of A (${n}) must equal the rows of B (${q}). They don't, so AB is <b>not defined</b>.`)}},
+ {t:'Probability',f(){const a=R(2,7)/10,b=R(2,6)/10,i=Math.round(R(1,Math.min(a,b)*10-1)*10)/100||0.05,u=a+b-i;
+   return Q(`P(A) = ${a}, P(B) = ${b} and P(A ∩ B) = ${i}. Find P(A ∪ B).`,nopts(u,[a+b,a*b,a+b+i],v=>nf(v,2)),`P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = ${a} + ${b} − ${i} = <b>${nf(u,2)}</b>.`)}},
+ {t:'Probability',f(){const n=[R(20,90),R(20,200),R(10,90),R(50,400)],[ab,anb,nab,nanb]=n,B=ab+nab,A=ab+anb,T=n.reduce((x,y)=>x+y);
+   return Q(`Of ${T} customers:`+tbl([['','Bought (B)','Didn\'t buy','Total'],['Saw advert (A)',ab,anb,A],['No advert',nab,nanb,nab+nanb],['Total',B,anb+nanb,T]])+`Find P(A | B), the probability a buyer saw the advert.`,
+   nopts(ab/B,[ab/A,ab/T,A/T],v=>nf(v,3)),`Given B, the denominator is the ${B} buyers: P(A | B) = P(A ∩ B) ÷ P(B) = ${ab} ÷ ${B} = <b>${nf(ab/B,3)}</b>. Don't confuse it with P(B | A) = ${ab}/${A}.`)}},
+ {t:'Probability',f(){const p=R(1,10)/100,s=R(80,99)/100,f=R(2,15)/100,pb=s*p+f*(1-p),post=s*p/pb;
+   return Q(`A test detects ${nf(s*100)}% of true cases and wrongly flags ${nf(f*100)}% of non-cases. ${nf(p*100)}% of people have the condition. What is P(condition | positive test)?`,
+   nopts(post,[s,s*p,1-f],v=>nf(v,3)),`P(positive) = ${s} × ${p} + ${f} × ${nf(1-p,2)} = ${nf(pb,4)}. Bayes: ${nf(s*p,4)} ÷ ${nf(pb,4)} = <b>${nf(post,3)}</b>.`)}},
+ {t:'Probability',f(){const p=R(1,4)/10,n=R(2,6),v=1-(1-p)**n;
+   return Q(`Each of ${n} independent parts fails with probability ${p}. What is the probability at least one fails?`,nopts(v,[n*p,p**n,1-p**n],x=>nf(x,4)),
+   `P(at least one) = 1 − P(none) = 1 − ${nf(1-p,1)}^${n} = <b>${nf(v,4)}</b>.`)}},
+ {t:'Probability',f(){const n=R(5,12),r=R(2,5),c=fact(n)/(fact(r)*fact(n-r));
+   return Q(`How many ways can ${r} people be chosen from ${n} if order doesn't matter?`,nopts(c,[fact(n)/fact(n-r),n*r,fact(n)/fact(r)],v=>nf(v)),
+   `${n}C${r} = ${n}! ÷ (${r}! × ${n-r}!) = <b>${nf(c)}</b>. (If order mattered it would be ${nf(fact(n)/fact(n-r))}.)`)}},
+ {t:'Distributions',f:binom},
+ {t:'Distributions',f:pois},
+ {t:'Distributions',f(){const n=R(10,60),p=R(1,9)/10;return Q(`X ~ Binomial(${n}, ${p}). What are E(X) and Var(X)?`,
+   topts(`E = ${nf(n*p,1)}, Var = ${nf(n*p*(1-p),2)}`,[`E = ${nf(n*p,1)}, Var = ${nf(n*p,1)}`,`E = ${nf(n*(1-p),1)}, Var = ${nf(n*p*(1-p),2)}`,`E = ${nf(n*p,1)}, Var = ${nf(Math.sqrt(n*p*(1-p)),2)}`]),
+   `E(X) = np = ${n} × ${p} = ${nf(n*p,1)}; Var(X) = np(1 − p) = ${nf(n*p,1)} × ${nf(1-p,1)} = <b>${nf(n*p*(1-p),2)}</b>.`)}},
+ {t:'Distributions',f(){const a=R(0,20),b=a+R(5,20),c=R(a,b-3),d=R(c+1,b),v=(d-c)/(b-a);
+   return Q(`X ~ Uniform(${a}, ${b}). Find P(${c} &lt; X &lt; ${d}).`,nopts(v,[(d-c)/b,1/(b-a),(d-a)/(b-a)],x=>nf(x,3)),`Probability = interval width ÷ total width = (${d} − ${c}) ÷ (${b} − ${a}) = <b>${nf(v,3)}</b>.`)}},
+ {t:'Distributions',f(){const a=R(1,4),b=P([1,-1,2,-2]),vx=R(1,9),vy=R(1,9),cv=R(-3,3),v=a*a*vx+b*b*vy+2*a*b*cv;
+   return Q(`Var(X) = ${vx}, Var(Y) = ${vy}, Cov(X, Y) = ${sg(cv)}. Find Var(${a===1?'':a}X ${b<0?'−':'+'} ${Math.abs(b)===1?'':Math.abs(b)}Y).`,
+   nopts(v,[a*vx+Math.abs(b)*vy,a*a*vx+b*b*vy,a*a*vx-b*b*vy+2*a*b*cv],x=>nf(x)),`a²Var(X) + b²Var(Y) + 2ab Cov = ${a*a}(${vx}) + ${b*b}(${vy}) + 2(${a})(${sg(b)})(${sg(cv)}) = <b>${sg(v)}</b>.`)}},
+ {t:'Sampling',f(){const s=R(4,30),n=P([16,25,36,49,64,81,100,144]),x=R(40,120),se=s/Math.sqrt(n),f=v=>`${nf(x-v,2)} to ${nf(x+v,2)}`;
+   return Q(`A sample of ${n} has mean ${x}. The population SD is ${s}. Give a 95% confidence interval for μ.`,topts(f(1.96*se),[f(1.96*s),f(se),f(1.96*s/n)]),
+   `SE = σ ÷ √n = ${s} ÷ ${Math.sqrt(n)} = ${nf(se,3)}. CI = ${x} ± 1.96 × ${nf(se,3)} = <b>${f(1.96*se)}</b>.`)}},
+ {t:'Summary stats',f(){const n=P([5,7,8]),d=Array.from({length:n},()=>R(1,40)),s=d.slice().sort((a,b)=>a-b),md=n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2,mn=d.reduce((a,b)=>a+b)/n;
+   return Q(`Find the median of ${d.join(', ')}.`,nopts(md,[mn,d[Math.floor(n/2)],s[n-1]-s[0]],v=>nf(v,1).replace('.0','')),
+   `Sort: ${s.join(', ')}. ${n%2?'The middle value':'The average of the two middle values'} is <b>${nf(md,1).replace('.0','')}</b>.`)}},
+ {t:'Summary stats',f(){const n=R(4,6),d=Array.from({length:n},()=>R(1,15)),m=d.reduce((a,b)=>a+b)/n,ss=d.reduce((a,v)=>a+(v-m)**2,0);
+   return Q(`Find the sample variance of ${d.join(', ')}.`,nopts(ss/(n-1),[ss/n,Math.sqrt(ss/(n-1)),ss],v=>nf(v,2)),
+   `Mean = ${nf(m,2)}. Σ(x − x̄)² = ${nf(ss,2)}. s² = ${nf(ss,2)} ÷ (${n} − 1) = <b>${nf(ss/(n-1),2)}</b>.`)}},
+ {t:'Summary stats',f:zscore},
+ {t:'Hypothesis tests',f(){const n1=R(8,20),n2=R(8,20),s1=R(3,9),s2=R(3,9),m1=R(40,70),m2=m1-R(1,9),sp=Math.sqrt(((n1-1)*s1*s1+(n2-1)*s2*s2)/(n1+n2-2)),T=(m1-m2)/(sp*Math.sqrt(1/n1+1/n2));
+   return Q(`Group 1: n = ${n1}, mean ${m1}, SD ${s1}. Group 2: n = ${n2}, mean ${m2}, SD ${s2}. Find the two-sample t statistic (pooled SD).`,nopts(T,[(m1-m2)/sp,(m1-m2)/(sp*(1/n1+1/n2)),(m1-m2)/Math.sqrt(s1*s1/n1+s2*s2/n2)*1.15],v=>nf(v,3)),
+   `sₚ = √((${n1-1} × ${s1*s1} + ${n2-1} × ${s2*s2}) ÷ ${n1+n2-2}) = ${nf(sp,3)}. T = (${m1} − ${m2}) ÷ (${nf(sp,3)} × √(1/${n1} + 1/${n2})) = <b>${nf(T,3)}</b>, df = ${n1+n2-2}.`)}},
+ {t:'Hypothesis tests',f(){const p=P([0.003,0.008,0.02,0.03,0.04,0.06,0.12,0.3]),ans=p<0.01?'Reject H₀ at both 5% and 1%':p<0.05?'Reject H₀ at 5% but not at 1%':'Do not reject H₀ at 5%';
+   return Q(`A test gives p = ${p}. What do you conclude?`,topts(ans,['Reject H₀ at both 5% and 1%','Reject H₀ at 5% but not at 1%','Do not reject H₀ at 5%','Accept H₁ with certainty'].filter(x=>x!==ans)),
+   `Reject H₀ when p is below the significance level. ${p} is ${p<0.05?'below':'above'} 0.05${p<0.05?` and ${p<0.01?'below':'above'} 0.01`:''}. <b>${ans}</b>.`)}}
+],
+/* ---- Business Analytics ---- */
+ba:[
+ {t:'Descriptive stats',f(){const d=Array.from({length:6},()=>R(10,40));d.push(R(120,300));const s=d.slice().sort((a,b)=>a-b),mn=d.reduce((a,b)=>a+b)/7,md=s[3],askMean=Math.random()<.5;
+   return Q(`Daily orders: ${shuf(d).join(', ')}. What is the ${askMean?'mean':'median'}?`,nopts(askMean?mn:md,askMean?[md,(mn+md)/2,d.reduce((a,b)=>a+b)/6]:[mn,s[2],s[4]],v=>nf(v,2).replace('.00','')),
+   askMean?`Mean = ${d.reduce((a,b)=>a+b)} ÷ 7 = <b>${nf(mn,2)}</b>. The outlier ${s[6]} pulls it well above the median (${md}).`:`Sorted: ${s.join(', ')}. The middle (4th) value is <b>${md}</b>; unlike the mean (${nf(mn,1)}) it isn't pulled up by ${s[6]}.`)}},
+ {t:'Covariance',f(){const X=[R(1,4),R(4,7),R(7,10),R(10,13)],Y=X.map(x=>x*R(1,3)+R(-3,6)),xb=X.reduce((a,b)=>a+b)/4,yb=Y.reduce((a,b)=>a+b)/4,sxy=X.reduce((s,x,i)=>s+(x-xb)*(Y[i]-yb),0);
+   return Q(`Find the sample covariance of X and Y.`+tbl([['X',...X],['Y',...Y]]),nopts(sxy/3,[sxy/4,sxy,X.reduce((s,x,i)=>s+x*Y[i],0)/3],v=>nf(v,3)),
+   `x̄ = ${nf(xb,2)}, ȳ = ${nf(yb,2)}. Σ(x − x̄)(y − ȳ) = ${nf(sxy,3)}. Divide by n − 1 = 3: <b>${nf(sxy/3,3)}</b>.`)}},
+ {t:'Covariance',f(){const sxx=R(20,200),syy=R(20,400),r0=R(-95,95)/100,sxy=Math.round(r0*Math.sqrt(sxx*syy)),r=sxy/Math.sqrt(sxx*syy);
+   return Q(`Σ(x − x̄)(y − ȳ) = ${sg(sxy)}, Σ(x − x̄)² = ${sxx} and Σ(y − ȳ)² = ${syy}. Find Pearson's r.`,nopts(r,[sxy/sxx,sxy/syy,sxy/(sxx+syy)],v=>nf(v,3)),
+   `r = Sxy ÷ √(Sxx × Syy) = ${sg(sxy)} ÷ √(${sxx} × ${syy}) = <b>${nf(r,3)}</b>: a ${Math.abs(r)>=.7?'strong':Math.abs(r)>=.3?'moderate':'weak'} ${r>0?'positive':'negative'} relationship.`)}},
+ {t:'Regression',f(){const b0=R(40,200),b1=R(-15,90)/10,x=R(5,40),y=b0+b1*x;
+   return Q(`A fitted model is Ŷ = ${b0} ${b1<0?'−':'+'} ${nf(Math.abs(b1),1)}X. Predict Y when X = ${x}.`,nopts(y,[b0+b1,b1*x,b0*x+b1],v=>nf(v,1)),`Ŷ = ${b0} ${b1<0?'−':'+'} ${nf(Math.abs(b1),1)} × ${x} = <b>${nf(y,1)}</b>.`)}},
+ {t:'Regression',f(){const sxx=R(20,200),sxy=R(-150,300),xb=R(2,30),yb=R(20,120),b1=sxy/sxx,b0=yb-b1*xb;
+   return Q(`Sxy = ${sg(sxy)}, Sxx = ${sxx}, x̄ = ${xb}, ȳ = ${yb}. Find the intercept b₀.`,nopts(b0,[yb-xb,yb-(sxx/sxy)*xb,b1],v=>nf(v,3)),
+   `b₁ = Sxy ÷ Sxx = ${nf(b1,4)}. b₀ = ȳ − b₁x̄ = ${yb} − (${nf(b1,4)}) × ${xb} = <b>${nf(b0,3)}</b>.`)}},
+ {t:'Regression',f(){const y=R(40,120),yh=y+R(-15,15)||y+3;return Q(`An observation has Y = ${y} and the model predicts ${yh}. What is the residual?`,nopts(y-yh,[yh-y,(y-yh)**2,y+yh],v=>sg(Math.round(v))),
+   `Residual = actual − predicted = ${y} − ${yh} = <b>${sg(y-yh)}</b>.`)}},
+ {t:'Regression',f(){const R2=R(40,95)/100,n=R(20,120),p=R(2,8),adj=1-(n-1)/(n-p-1)*(1-R2);
+   return Q(`A model with ${p} predictors and ${n} observations has R² = ${R2}. Find the adjusted R².`,nopts(adj,[1-(n-1)/(n-p)*(1-R2),R2*(n-p-1)/(n-1),1-(n-p-1)/(n-1)*(1-R2)],v=>nf(v,4)),
+   `Adjusted R² = 1 − ((n − 1) ÷ (n − p − 1)) × (1 − R²) = 1 − (${n-1} ÷ ${n-p-1}) × ${nf(1-R2,2)} = <b>${nf(adj,4)}</b>.`)}},
+ {t:'Time series',f(){const c=R(5,40),phi=R(2,9)/10*P([1,1,1,-1]),y=R(20,120),two=Math.random()<.5,f1=c+phi*y,f2=c+phi*f1;
+   return Q(`An AR(1) model is Yₜ = ${c} ${phi<0?'−':'+'} ${nf(Math.abs(phi),1)}Yₜ₋₁ + εₜ. The last value is ${y}. What is the ${two?'two-step-ahead':'next'} forecast?`,
+   nopts(two?f2:f1,two?[f1,c+phi*phi*y,c/(1-phi)]:[phi*y,c+y,c+phi*phi*y],v=>nf(v,2)),
+   `Ŷₜ₊₁ = ${c} ${phi<0?'−':'+'} ${nf(Math.abs(phi),1)} × ${y} = ${nf(f1,2)}${two?`. Ŷₜ₊₂ = ${c} ${phi<0?'−':'+'} ${nf(Math.abs(phi),1)} × ${nf(f1,2)} = <b>${nf(f2,2)}</b>`:''}${two?'':' → <b>'+nf(f1,2)+'</b>'}. Forecasts head towards c ÷ (1 − φ) = ${nf(c/(1-phi),2)}.`)}},
+ {t:'Time series',f(){const c=R(5,40),phi=R(1,9)/10,m=c/(1-phi);return Q(`For Yₜ = ${c} + ${phi}Yₜ₋₁ + εₜ, what is the long-run mean?`,nopts(m,[c,c/phi,c*(1-phi)],v=>nf(v,2)),`Long-run mean = c ÷ (1 − φ) = ${c} ÷ ${nf(1-phi,1)} = <b>${nf(m,2)}</b>.`)}},
+ {t:'Time series',f(){const phi=P([0,0.3,0.6,0.9,1,1.2,-0.5]),ans=phi===0?'White noise':phi===1?'Random walk (non-stationary)':Math.abs(phi)>1?'Explosive (non-stationary)':'Stationary';
+   return Q(`An AR(1) process has φ = ${sg(phi)}. How does it behave?`,topts(ans,['White noise','Random walk (non-stationary)','Explosive (non-stationary)','Stationary'].filter(x=>x!==ans)),
+   `|φ| &lt; 1 is stationary; φ = 0 is white noise; φ = 1 is a random walk; |φ| &gt; 1 is explosive. So: <b>${ans}</b>.`)}},
+ {t:'Time series',f(){const phi=R(3,9)/10,k=R(2,4),v=phi**k;return Q(`A stationary AR(1) has φ = ${phi}. What is its autocorrelation at lag ${k}?`,nopts(v,[phi*k,phi,phi/k],x=>nf(x,4)),`For AR(1), ρₖ = φᵏ = ${phi}^${k} = <b>${nf(v,4)}</b>.`)}},
+ {t:'Descriptive stats',f(){const a=[R(20,90),R(2,20)],b=[R(20,90),R(2,20)],ca=a[1]/a[0],cb=b[1]/b[0];if(Math.abs(ca-cb)<.02)b[1]+=3;const cA=a[1]/a[0],cB=b[1]/b[0];
+   return Q(`Investment A has mean return ${a[0]} and SD ${a[1]}; B has mean ${b[0]} and SD ${b[1]}. Using the coefficient of variation, which is less risky relative to its return?`,
+   topts(cA<cB?`A (CV ${nf(cA,3)})`:`B (CV ${nf(cB,3)})`,[cA<cB?`B (CV ${nf(cB,3)})`:`A (CV ${nf(cA,3)})`,a[1]<b[1]?`B (CV ${nf(cB,3)})`:`A (CV ${nf(cA,3)})`,'They are equally risky'].filter((x,i,arr)=>arr.indexOf(x)===i)),
+   `CV = SD ÷ mean: A = ${a[1]}/${a[0]} = ${nf(cA,3)}, B = ${b[1]}/${b[0]} = ${nf(cB,3)}. Lower CV is less risky relative to return: <b>${cA<cB?'A':'B'}</b>.`)}},
+ {t:'Descriptive stats',f:zscore},
+ {t:'Descriptive stats',f(){const k=P([1.5,2,2.5,3,4]),v=(1-1/(k*k))*100;return Q(`By Chebyshev's theorem, at least what share of any data lies within ${k} SDs of the mean?`,nopts(v,[1/(k*k)*100,{1.5:86.6,2:95,2.5:98.8,3:99.7,4:99.99}[k],(1-1/k)*100],x=>nf(x,1)+'%'),
+   `At least 1 − 1/k² = 1 − 1/${k*k} = <b>${nf(v,1)}%</b>, for any distribution (the 68–95–99.7 rule needs Normal data).`)}},
+ {t:'Descriptive stats',f(){const d=Array.from({length:8},()=>R(1,60)).sort((a,b)=>a-b),q1=(d[1]+d[2])/2,q3=(d[5]+d[6])/2;
+   return Q(`Using the median-of-each-half method, find the IQR of ${d.join(', ')}.`,nopts(q3-q1,[d[7]-d[0],d[6]-d[1],q3],v=>nf(v,1).replace('.0','')),
+   `Lower half ${d.slice(0,4).join(', ')} gives Q₁ = ${nf(q1,1)}; upper half ${d.slice(4).join(', ')} gives Q₃ = ${nf(q3,1)}. IQR = <b>${nf(q3-q1,1).replace('.0','')}</b>.`)}},
+ {t:'Distributions',f:binom},
+ {t:'Distributions',f:pois},
+ {t:'Distributions',f(){const k=P([1,2,3]),mu=R(20,80)*10,s=R(2,12)*10,above=Math.random()<.5,w={1:68,2:95,3:99.7}[k],v=above?(100-w)/2:w;
+   return Q(`Values are Normal with mean ${mu} and SD ${s}. Roughly what share ${above?`is above ${mu+k*s}`:`lies between ${mu-k*s} and ${mu+k*s}`}?`,nopts(v,above?[100-w,w,50]:[100-w,(100-w)/2,w/2],x=>nf(x,x%1?2:0).replace('.00','')+'%'),
+   `${mu-k*s} to ${mu+k*s} is μ ± ${k}σ, which holds about ${w}%. ${above?`The other ${nf(100-w,1)}% splits equally between the two tails, so above is <b>${nf(v,2).replace('.00','')}%</b>.`:`So <b>${w}%</b>.`}`)}},
+ {t:'Distributions',f(){const xs=[0,1,2,3],p=shuf([[0.1,0.4,0.3,0.2],[0.2,0.3,0.3,0.2],[0.3,0.3,0.3,0.1],[0.1,0.2,0.4,0.3],[0.25,0.25,0.25,0.25],[0.4,0.3,0.2,0.1]])[0];
+   const e=xs.reduce((s,x,i)=>s+x*p[i],0);return Q(`A promotion sells 0, 1, 2 or 3 units with probabilities ${p.join(', ')}. What is E(X)?`,nopts(e,[1.5,xs.reduce((s,x)=>s+x,0)*p[3],e+.5],v=>nf(v,2)),
+   `E(X) = Σ x P(x) = ${xs.map((x,i)=>`${x}(${p[i]})`).join(' + ')} = <b>${nf(e,2)}</b>.`)}},
+ {t:'Bootstrap',f(){const st0=R(50,200),se=R(5,40)/2;const f=v=>`${nf(st0-v,1)} to ${nf(st0+v,1)}`;
+   return Q(`A sample statistic is ${st0}. The SD of 2,000 bootstrap statistics is ${se}. Give an approximate 95% confidence interval.`,topts(f(2*se),[f(se),f(4*se),f(2*se/Math.sqrt(2000))]),
+   `The SD of the bootstrap distribution is the standard error, so the CI is ${st0} ± 2 × ${se} = <b>${f(2*se)}</b>.`)}},
+ {t:'Bootstrap',f(){const o=Array.from({length:5},()=>R(10,30)).sort((a,b)=>a-b),pk=()=>o[R(0,4)];let good=Array.from({length:5},pk).sort((a,b)=>a-b);
+   const bad1=[...o.slice(0,4),o[4]+R(1,4)].sort((a,b)=>a-b),bad2=o.slice(0,4),bad3=[...o,pk()].sort((a,b)=>a-b);
+   return Q(`The original sample is ${o.join(', ')}. Which is a valid bootstrap sample?`,topts(good.join(', '),[bad1.join(', '),bad2.join(', '),bad3.join(', ')]),
+   `A bootstrap sample has the same size (5), is drawn with replacement (repeats allowed) and only uses original values. <b>${good.join(', ')}</b> fits; the others add a new value or have the wrong size.`)}},
+ {t:'Group topics',f(){const mb=R(80,300),s=R(2,15),k=2;const f=v=>`${nf(mb-v,1)} and ${nf(mb+v,1)}`;
+   return Q(`The 20-day moving average of a share is ${mb} and the SD of closing prices is ${s}. Where are the Bollinger Bands (K = 2)?`,topts(f(k*s),[f(s),f(k*s*k),f(s/2)]),
+   `Upper and lower = MB ± K × σ = ${mb} ± 2 × ${s} = <b>${f(k*s)}</b>.`)}},
+ {t:'Neural nets',f(){const x=[R(1,5)*P([1,-1]),R(1,5)*P([1,-1])],w=[R(1,10)/10*P([1,-1]),R(1,10)/10*P([1,-1])],b=R(1,10)/10*P([1,-1]),z=x[0]*w[0]+x[1]*w[1]+b,out=z>=0?1:0,z2=z-2*b,z3=x[0]*w[0]-x[1]*w[1]+b;
+   return Q(`A neuron has inputs ${x.join(' and ')}, weights ${w.map(v=>nf(v,1)).join(' and ')}, and bias ${nf(b,1)}. It outputs 1 if z ≥ 0, otherwise 0. What is z, and the output?`,
+   topts(`z = ${nf(z,2)}, output ${out}`,[`z = ${nf(z,2)}, output ${1-out}`,`z = ${nf(z2,2)}, output ${z2>=0?1:0}`,`z = ${nf(z3,2)}, output ${z3>=0?1:0}`,`z = ${nf(-z,2)}, output ${-z>=0?1:0}`,`z = ${nf(z+1,2)}, output ${z+1>=0?1:0}`]),
+   `z = ${x.map((v,i)=>`(${sg(v)})(${nf(w[i],1)})`).join(' + ')} + ${nf(b,1)} = <b>${nf(z,2)}</b>, which is ${z>=0?'≥ 0, so the output is 1':'below 0, so the output is 0'}.`)}}
+],ai:[]};
+function fact(n){return n<=1?1:n*fact(n-1)}
+function binom(){const n=R(4,10),p=P([0.1,0.2,0.25,0.3,0.4,0.5,0.6]),k=R(1,Math.min(n-1,4)),c=fact(n)/(fact(k)*fact(n-k)),v=c*p**k*(1-p)**(n-k);
+  return Q(`X ~ Binomial(${n}, ${p}). Find P(X = ${k}).`,nopts(v,[p**k*(1-p)**(n-k),c*p**k,c*p**(n-k)*(1-p)**k],x=>nf(x,4)),
+  `P(X = ${k}) = ${n}C${k} × ${p}^${k} × ${nf(1-p,2)}^${n-k} = ${c} × ${nf(p**k,5)} × ${nf((1-p)**(n-k),5)} = <b>${nf(v,4)}</b>. In R: dbinom(${k}, ${n}, ${p}).`)}
+function pois(){const l=P([1,1.5,2,2.5,3,4,5,6]),k=R(0,5),v=Math.exp(-l)*l**k/fact(k);
+  return Q(`Events happen at an average of ${l} per hour. Using a Poisson model, find P(exactly ${k} in an hour).`,nopts(v,[l**k/fact(k),Math.exp(-l)*l**k,Math.exp(-l)*l*k/Math.max(1,fact(k))+.01],x=>nf(x,4)),
+  `P(X = ${k}) = e^(−${l}) × ${l}^${k} ÷ ${k}! = <b>${nf(v,4)}</b>. In R: dpois(${k}, ${l}).`)}
+function zscore(){const m=R(40,100)*10,s=R(5,30)*10,x=m+R(-25,25)*s/10,z=(x-m)/s;
+  return Q(`The mean is ${nf(m)} and the SD is ${nf(s)}. What is the z-score of ${nf(x)}?`,nopts(z,[(x-m)/(s*s)*100,(m-x)/s,x/s],v=>nf(v,2)),`z = (x − mean) ÷ SD = (${nf(x)} − ${nf(m)}) ÷ ${nf(s)} = <b>${nf(z,2)}</b>.`)}
+
+/* concept questions from the card bank, different every time */
+const strip=h=>h.replace(/<[^>]+>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
+function concept(d,c){const pool=d.cards.filter(x=>x!==c),same=x=>(x[3]||x[0])===(c[3]||c[0]);
+  if(c[1].startsWith('Define: ')&&Math.random()<.5){const term=x=>x[1].slice(8),terms=shuf(pool.filter(x=>x[1].startsWith('Define: ')).sort((a,b)=>same(b)-same(a)).slice(0,8)).slice(0,3).map(term);
+    const o=topts(term(c),terms);return {q:`Which term matches this definition?<br><span style="font-weight:400">${c[2]}</span>`,opts:o.opts.map(esc),ans:o.ans,ex:`<b>${esc(term(c))}</b>: ${c[2]}`,raw:1}}
+  const ds=shuf(pool.filter(x=>strip(x[2])!==strip(c[2])).sort((a,b)=>same(b)-same(a)).slice(0,7)).slice(0,3).map(x=>x[2]);
+  const o=topts(c[2],ds);return {q:esc(c[1]),opts:o.opts,ans:o.ans,ex:`<b>Answer:</b> ${c[2]}`,raw:1}}
+function makeTest(m,n,kind,topics){const d=deck(m),inT=t=>!topics.length||topics.includes(t);
+  const gens=(GEN[m]||[]).filter(g=>inT(g.t)),cards=shuf(d.cards.filter(c=>inT(c[0])||inT(c[3])));
+  const out=[],use={};let ci=0;
+  for(let i=0;i<n;i++){const wantCalc=kind==='calc'||(kind==='mix'&&Math.random()<.6);
+    let q=null;if(wantCalc&&gens.length){for(let k=0;k<20&&!q;k++){const gi=R(0,gens.length-1);if((use[gi]||0)<2||k>10){use[gi]=(use[gi]||0)+1;try{q=gens[gi].f();q.topic=gens[gi].t}catch(e){q=null}}}}
+    if(!q&&ci<cards.length){const c=cards[ci++];q=concept(d,c);q.topic=c[3]||c[0]}
+    if(!q&&gens.length){const g=P(gens);q=g.f();q.topic=g.t}
+    if(q&&q.ans>=0)out.push(q)}
+  return out}
+
+/* ---------- test screens ---------- */
+let T=null;
+function testSetup(m){const d=deck(m),calc=(GEN[m]||[]).length>0,seen=new Set(d.cards.map(c=>c[0]));
+  const topics=(d.order||[...seen]).filter(t=>seen.has(t)&&t!=='Key terms');
+  const pref=st.tpref&&st.tpref[m]||{n:10,kind:calc?'mix':'concept'};let sel=[];
+  const h=(st.tests[m]||[]).slice(0,5);
+  V.innerHTML=`<p class="lede">${esc(MODS[m].name)}. Every test is newly generated${calc?': calculations use fresh numbers each time':' from the module\'s concepts'}.</p>
+  <div class="panel"><h2>Number of questions</h2><div class="seg" id="len">${[5,10,20].map(x=>`<button data-v="${x}" aria-pressed="${pref.n===x}">${x}</button>`).join('')}</div></div>
+  ${calc?`<div class="panel"><h2>Question type</h2><div class="seg" id="kind">${[['mix','Mixed'],['calc','Calculations'],['concept','Concepts']].map(([k,t])=>`<button data-v="${k}" aria-pressed="${pref.kind===k}">${t}</button>`).join('')}</div></div>`:''}
+  <div class="panel"><h2>Topics <span style="font-weight:400">(none selected = all)</span></h2><div class="chips" id="tops">${topics.map(t=>`<button class="chip" aria-pressed="false" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div></div>
+  <button class="big" id="start">Start test</button>
+  ${h.length?`<div class="panel" style="margin-top:16px"><h2>Recent scores</h2><div class="hist">${h.map(x=>`<div><span>${esc(x.d)}</span><span>${x.s}/${x.n} (${Math.round(x.s/x.n*100)}%)</span></div>`).join('')}</div></div>`:''}`;
+  const segs=id=>{const e=$(id);if(!e)return;e.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;e.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    if(id==='len')pref.n=+b.dataset.v;else pref.kind=b.dataset.v})};segs('len');segs('kind');
+  $('tops').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const t=b.dataset.t,on=sel.includes(t);sel=on?sel.filter(x=>x!==t):[...sel,t];b.setAttribute('aria-pressed',!on)});
+  $('start').addEventListener('click',()=>{st.tpref=st.tpref||{};st.tpref[m]={n:pref.n,kind:pref.kind};save();
+    T={m,n:pref.n,kind:calc?pref.kind:'concept',topics:sel.slice(),qs:makeTest(m,pref.n,calc?pref.kind:'concept',sel),i:0,pick:[]};go('run',{m})})}
+function testRun(m){if(!T||T.m!==m){back();return}const q=T.qs[T.i],L='ABCD';setTitle(`Question ${T.i+1} of ${T.qs.length}`);
+  V.innerHTML=`<div class="meter"><span>${T.pick.filter((p,i)=>p===T.qs[i].ans).length} correct</span><div class="bar2"><i style="width:${T.i/T.qs.length*100}%"></i></div><span>${T.i+1}/${T.qs.length}</span></div>
+  <div class="qcard"><div class="top"><span>${MODS[m].code} · ${esc(q.topic)}</span><span>${q.raw?'Concept':'Calculation'}</span></div><div class="qtext">${q.q}</div>
+  <div class="opts">${q.opts.map((o,i)=>`<button class="opt" data-i="${i}"><span class="l">${L[i]}</span><span>${o}</span></button>`).join('')}</div><div id="fb"></div></div>
+  <button class="big" id="nextq" hidden>${T.i<T.qs.length-1?'Next question':'See results'}</button>`;
+  V.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{if(T.pick[T.i]!=null)return;const i=+b.dataset.i;T.pick[T.i]=i;
+    V.querySelectorAll('.opt').forEach((x,j)=>{x.disabled=true;if(j===q.ans)x.classList.add('ok');else if(j===i)x.classList.add('no')});
+    $('fb').innerHTML=`<div class="ex"><b class="v">${i===q.ans?'Correct.':'Not quite. The answer is '+L[q.ans]+'.'}</b>${q.ex}</div>`;$('nextq').hidden=false;$('nextq').scrollIntoView({block:'nearest',behavior:'smooth'})}));
+  $('nextq').addEventListener('click',()=>{if(T.i<T.qs.length-1){T.i++;go('run',{m},true)}else{
+    const s=T.pick.filter((p,i)=>p===T.qs[i].ans).length,t=new Date();(st.tests[m]=st.tests[m]||[]).unshift({d:t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+' '+t.toTimeString().slice(0,5),s,n:T.qs.length});st.tests[m]=st.tests[m].slice(0,10);save();go('res',{m},true)}})}
+function testResult(m){if(!T){back();return}const s=T.pick.filter((p,i)=>p===T.qs[i].ans).length,n=T.qs.length,pc=Math.round(s/n*100),L='ABCD';setTitle('Results');
+  const miss=T.qs.map((q,i)=>[q,i]).filter(([q,i])=>T.pick[i]!==q.ans);
+  V.innerHTML=`<div class="qcard score"><div class="big2">${s}/${n}</div><p style="color:var(--pmut)">${pc}% · ${pc>=80?'Excellent work.':pc>=60?'Good. Review the ones you missed below.':pc>=40?'Getting there. Go over the worked answers below.':'Worth another look at the notes for these topics.'}</p></div>
+  <button class="big" id="again2">New test, same settings</button>
+  <div class="nav"><button id="chg">Change settings</button><button id="home">Home</button></div>
+  ${miss.length?`<div class="sect">Questions to review</div><div class="rev">${miss.map(([q,i])=>`<div class="qcard"><div class="top"><span>${esc(q.topic)}</span><span>You chose ${L[T.pick[i]]}</span></div><div class="qtext">${q.q}</div><div class="ex"><b class="v">Answer ${L[q.ans]}: ${q.opts[q.ans]}</b>${q.ex}</div></div>`).join('')}</div>`:''}`;
+  $('again2').addEventListener('click',()=>{T={...T,qs:makeTest(m,T.n,T.kind,T.topics),i:0,pick:[]};go('run',{m},true)});
+  $('chg').addEventListener('click',back);$('home').addEventListener('click',()=>{stack=[];go('home')})}
+
+
+go('home');
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>
