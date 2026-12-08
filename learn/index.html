@@ -178,7 +178,16 @@ const SPK='curio-spotify';let SP;try{SP=JSON.parse(localStorage.getItem(SPK)||'{
 if(SP.auto===undefined)SP.auto=true;
 const DEFAULT_CLIENT_ID='76cfe93570594d5ab6784ae80f2c99e7';if(!SP.clientId)SP.clientId=DEFAULT_CLIENT_ID;
 if(!SP.playlist)SP.playlist={id:'5xHC3mUnUkfJ7XDNavTO8D',name:'Chilled Study Focus',uri:'spotify:playlist:5xHC3mUnUkfJ7XDNavTO8D'};
-const spSave=()=>{try{localStorage.setItem(SPK,JSON.stringify(SP))}catch(e){}};
+const spSave=()=>{SP.saved=Date.now();const j=JSON.stringify(SP);try{localStorage.setItem(SPK,j)}catch(e){}mirrorSave(j)};
+// Extra copies of the Spotify login, so iOS clearing one store doesn't sign you out.
+function idb(){return new Promise((res,rej)=>{try{const r=indexedDB.open('curio',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+async function mirrorSave(j){try{const db=await idb();const tx=db.transaction('kv','readwrite');tx.objectStore('kv').put(j,'spotify')}catch(e){}
+ try{const c=await caches.open('keep-curio-login');await c.put('./__spotify-login',new Response(j,{headers:{'Content-Type':'application/json'}}))}catch(e){}}
+async function mirrorLoad(){const out=[];try{const db=await idb();const v=await new Promise(r=>{const q=db.transaction('kv').objectStore('kv').get('spotify');q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)});if(v)out.push(JSON.parse(v))}catch(e){}
+ try{const c=await caches.open('keep-curio-login');const r=await c.match('./__spotify-login');if(r)out.push(await r.json())}catch(e){}
+ return out.filter(x=>x&&x.refresh).sort((a,b)=>(b.saved||0)-(a.saved||0))[0]||null}
+async function restoreLogin(){const m=await mirrorLoad();if(m&&(!SP.refresh||(m.saved||0)>(SP.saved||0))){const keep={auto:SP.auto,playlist:SP.playlist};SP=Object.assign({},m);if(!SP.playlist)SP.playlist=keep.playlist;if(SP.auto===undefined)SP.auto=keep.auto;try{localStorage.setItem(SPK,JSON.stringify(SP))}catch(e){}}
+ try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}}
 const REDIRECT=location.origin+location.pathname.replace(/index\.html$/,'');
 const SCOPES='user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative';
 const spOn=()=>!!(SP.clientId&&SP.refresh);
@@ -193,7 +202,7 @@ async function spCallback(){const p=new URLSearchParams(location.search);if(!p.h
  let pk=null;try{pk=JSON.parse(localStorage.getItem('curio-pkce')||'null')}catch(e){}
  if(!pk||pk.st!==p.get('state')){toast('Login came back to a different window. Open Curio from your Home Screen and tap Connect again.');return true}
  try{const j=await tokenCall({grant_type:'authorization_code',code:p.get('code'),redirect_uri:REDIRECT,client_id:SP.clientId,code_verifier:pk.v});
-  if(!j.access_token)throw j;SP.access=j.access_token;SP.refresh=j.refresh_token;SP.exp=Date.now()+(j.expires_in-60)*1000;spSave();localStorage.removeItem('curio-pkce');toast('Spotify connected 🎧');tab='progress'}
+  if(!j.access_token)throw j;SP.access=j.access_token;SP.refresh=j.refresh_token;SP.exp=Date.now()+(j.expires_in-60)*1000;delete SP.lastErr;spSave();localStorage.removeItem('curio-pkce');toast('Spotify connected 🎧');tab='progress'}
  catch(e){toast('Spotify login failed: check the Client ID and redirect URI')}return true}
 let refreshing=null;
 async function spToken(){if(SP.access&&Date.now()<SP.exp)return SP.access;if(!refreshing)refreshing=doRefresh().finally(()=>{refreshing=null});return refreshing}
@@ -202,7 +211,10 @@ async function doRefresh(){const cur=stored();if(cur.refresh&&cur.refresh!==SP.r
  if(!SP.refresh)return null;const used=SP.refresh;let j;
  try{j=await tokenCall({grant_type:'refresh_token',refresh_token:used,client_id:SP.clientId})}catch(e){return null} // offline: keep the login
  if(j&&j.access_token){SP.access=j.access_token;if(j.refresh_token)SP.refresh=j.refresh_token;SP.exp=Date.now()+(j.expires_in-60)*1000;spSave();return SP.access}
- if(j&&j.error==='invalid_grant'){const now=stored();if(now.refresh&&now.refresh!==used){SP.refresh=now.refresh;SP.access=now.access;SP.exp=now.exp;return SP.access||null}SP.refresh=null;SP.access=null;spSave()}
+ if(j&&j.error==='invalid_grant'){const now=stored();if(now.refresh&&now.refresh!==used){SP.refresh=now.refresh;SP.access=now.access;SP.exp=now.exp;return SP.access||null}
+  const m=await mirrorLoad();if(m&&m.refresh&&m.refresh!==used){SP.refresh=m.refresh;SP.access=m.access;SP.exp=m.exp;spSave();return (SP.access&&Date.now()<SP.exp)?SP.access:doRefresh()}
+  SP.refresh=null;SP.access=null;SP.lastErr={t:Date.now(),why:'Spotify rejected the saved login ('+(j.error_description||j.error)+')'};spSave()}
+ else if(j&&j.error){SP.lastErr={t:Date.now(),why:'Refresh failed: '+(j.error_description||j.error)+' (still signed in, will retry)'};spSave()}
  return null}
 async function api(path,opt={},retry=true){const t=await spToken();if(!t)throw{code:'auth'};
  const r=await fetch('https://api.spotify.com/v1'+path,{method:opt.method||'GET',headers:Object.assign({Authorization:'Bearer '+t},opt.body?{'Content-Type':'application/json'}:{}),body:opt.body?JSON.stringify(opt.body):undefined});
@@ -282,7 +294,7 @@ function musicPanel(){
  <li>Click <b>Create app</b>. Name: Curio. Description: anything. Redirect URI: paste this exactly and click Add:<span class="code">${esc(REDIRECT)}</span><button class="btn" data-a="copyRedirect" style="margin-top:6px">Copy redirect URI</button></li>
  <li>Tick <b>Web API</b>, agree to the terms and Save.</li><li>Open the app's <b>Settings</b>, copy the <b>Client ID</b> and paste it below.</li></ol>
  <input class="inp" id="cid" placeholder="Paste Client ID" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn" data-a="saveCid" style="margin-top:8px">Save and connect</button>`;
- if(!spOn())return `<p style="margin:0 0 8px">Client ID saved. Now connect your Spotify account.</p><button class="btn" data-a="spConnect" style="background:#1ed760;color:#05210f;border-color:#1ed760">Connect Spotify</button> <button class="btn" data-a="spForget">Change Client ID</button>`;
+ if(!spOn())return `${SP.lastErr?`<p class="small" style="margin:0 0 8px;color:#ffd666">Signed out ${esc(new Date(SP.lastErr.t).toLocaleString('en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'}))}: ${esc(SP.lastErr.why)}. Tell Claude this message if it keeps happening.</p>`:''}<p style="margin:0 0 8px">Client ID saved. Now connect your Spotify account.</p><button class="btn" data-a="spConnect" style="background:#1ed760;color:#05210f;border-color:#1ed760">Connect Spotify</button> <button class="btn" data-a="spForget">Change Client ID</button>`;
  return `<p style="margin:0 0 6px"><b style="color:#1ed760">Connected.</b> Study playlist: <b>${SP.playlist?esc(SP.playlist.name):'not chosen yet'}</b></p>
  <label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="auto" ${SP.auto?'checked':''} style="width:20px;height:20px;accent-color:#1ed760"> Start it when I tap Surprise me</label>
  <button class="btn" data-a="loadPl">${PLS?'Refresh playlists':'Choose playlist'}</button> <button class="btn" data-a="spOff">Disconnect</button>
@@ -333,7 +345,7 @@ const ACT={
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[b.dataset.a];if(f){e.preventDefault();f(b)}});
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
-(async()=>{try{await spCallback()}catch(e){}load();spPoll()})();
+(async()=>{try{await restoreLogin()}catch(e){}try{await spCallback()}catch(e){}load();spPoll()})();
 }
 </script>
 </body>
