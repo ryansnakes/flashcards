@@ -37,7 +37,21 @@
 "a": 2,
 "why": "72 ÷ 6 = 12 years."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Why 72 and not 70 or 69?",
+"a": "The exact maths uses natural logarithms and gives about 69.3. People use 72 because it divides neatly by 2, 3, 4, 6, 8, 9 and 12, and it's slightly more accurate for everyday rates of around 6–10%. For very low rates, 70 works a bit better."
+},
+{
+"q": "Does it work for debt too?",
+"a": "Yes. Any balance growing at a steady rate follows the same rule. A credit card charging 24% a year doubles an unpaid balance in about 3 years (72 ÷ 24), which is why paying off high-interest debt usually beats saving."
+},
+{
+"q": "How much does starting early really matter?",
+"a": "A lot. At 7%, money doubles roughly every 10 years. £1,000 invested at 20 could double about four times by 60, to around £16,000. The same £1,000 invested at 40 only has time to double twice, to around £4,000."
+}
+]
 },
 {
 "id": "f2",
@@ -60,7 +74,21 @@
 "why": "Real return ≈ nominal return − inflation = 5% − 2% = 3%."
 },
 "added": "2026-12-08",
-"interview": "Mentioning real vs nominal returns shows financial awareness in finance and analyst interviews."
+"interview": "Mentioning real vs nominal returns shows financial awareness in finance and analyst interviews.",
+"followups": [
+{
+"q": "What's the difference between CPI and RPI?",
+"a": "Both measure price rises, but they use different formulas and baskets. RPI tends to run higher and includes things like mortgage interest. The UK now treats CPI as its main measure, though RPI is still used for some things like certain student loan interest and rail fares."
+},
+{
+"q": "Is a bit of inflation actually good?",
+"a": "Most central banks think a small, steady amount (around 2%) is healthy. It encourages spending and investment rather than hoarding cash, and it gives room to cut interest rates in a downturn. Falling prices (deflation) can make people delay spending, which hurts the economy."
+},
+{
+"q": "How do I protect my savings from it?",
+"a": "Look for savings rates at or above inflation for short-term money, and for long-term money (5+ years), many people use diversified investments, which have historically beaten inflation over long periods, though with ups and downs along the way."
+}
+]
 },
 {
 "id": "f3",
@@ -82,7 +110,21 @@
 "a": 1,
 "why": "A percentage taken every year shrinks the base that future growth builds on."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What does an index fund actually hold?",
+"a": "It holds the shares in an index in the same proportions. A FTSE 100 tracker owns all 100 of the largest UK-listed companies, weighted by size. A global tracker might hold thousands of companies across dozens of countries."
+},
+{
+"q": "Why do most active funds lose to the index?",
+"a": "Before fees, the average active manager roughly matches the market, because together they largely are the market. After fees and trading costs, the average falls behind. And picking in advance which few will win over decades is very hard."
+},
+{
+"q": "What's a good fee to look for?",
+"a": "Broad index funds and ETFs often charge well under 0.3% a year, and some charge under 0.1%. Many actively managed funds charge 0.75% or more. Platform fees are on top, so compare the total cost."
+}
+]
 },
 {
 "id": "f4",
@@ -104,7 +146,21 @@
 "a": 1,
 "why": "Checking your own score is a soft search, invisible to lenders."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "How can I build a credit score from scratch?",
+"a": "Get on the electoral roll at your address, keep a phone contract or a credit card with a small, regularly paid balance, and never miss payments. Time does a lot of the work: an older, well-managed history looks better."
+},
+{
+"q": "Does my student loan affect my score?",
+"a": "UK student loans from the Student Loans Company aren't usually shown on your credit file. Lenders may still ask about them on mortgage applications, because repayments affect how much you can afford."
+},
+{
+"q": "What's a hard search vs a soft search?",
+"a": "A hard search happens when you actually apply for credit and is visible to other lenders. Lots of them in a short time can look desperate. A soft search, like checking your own score or an eligibility checker, isn't visible to lenders."
+}
+]
 },
 {
 "id": "f5",
@@ -127,7 +183,21 @@
 "why": "Old bonds pay less than new ones, so their price drops to compensate."
 },
 "added": "2026-12-08",
-"interview": "Linking interest rates to bond prices is a classic commercial-awareness talking point."
+"interview": "Linking interest rates to bond prices is a classic commercial-awareness talking point.",
+"followups": [
+{
+"q": "Why would anyone buy a bond instead of shares?",
+"a": "Bonds pay predictable income and, if held to the end, return your money unless the borrower defaults. They're usually less volatile than shares, so investors use them to steady a portfolio or for money they'll need sooner."
+},
+{
+"q": "What happened to the pension funds in 2022?",
+"a": "Some UK pension schemes used strategies that borrowed against gilts. When gilt prices dropped sharply after the September 2022 mini-budget, they faced sudden demands for cash and had to sell gilts, pushing prices down further. The Bank of England stepped in to buy gilts and calm the market."
+},
+{
+"q": "What does 'yield' actually mean?",
+"a": "Yield is the return you get from a bond relative to its price. If a bond pays £5 a year and costs £100, the yield is about 5%. If its price falls to £90, the same £5 now yields about 5.6%, which is why price and yield move in opposite directions."
+}
+]
 },
 {
 "id": "m1",
@@ -149,7 +219,21 @@
 "a": 1,
 "why": "Market cap = price per share × shares in issue."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What makes a share price go up?",
+"a": "In the long run, mostly what investors expect the company to earn in future. In the short run, news, sentiment, interest rates and simple buying and selling pressure can move it a lot, even if nothing about the business has changed."
+},
+{
+"q": "What's a dividend?",
+"a": "A cash payment a company makes to shareholders, usually from profits. Not all companies pay them: fast-growing ones often reinvest everything instead. Dividends are typically paid quarterly or twice a year in the UK."
+},
+{
+"q": "What's the difference between a share and a stock?",
+"a": "In everyday use, they mean the same thing. Strictly, 'stock' often refers to ownership in companies generally, and a 'share' is a single unit of that ownership in one company."
+}
+]
 },
 {
 "id": "m2",
@@ -171,7 +255,21 @@
 "a": 1,
 "why": "You buy at the higher price and sell at the lower one."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Who are market makers?",
+"a": "Firms that always offer to buy and sell a security, so others can trade instantly. They earn the spread for taking on the risk of holding stock. Without them, you might have to wait for another investor who wants the exact opposite trade."
+},
+{
+"q": "Why are some spreads so wide?",
+"a": "Spreads widen when few people trade a share, when prices are jumpy, or outside main market hours. Market makers charge more for the risk that the price moves before they can offload what they've bought."
+},
+{
+"q": "Does this matter for long-term investors?",
+"a": "Much less. If you buy once and hold for years, a small spread barely matters. It adds up quickly for frequent traders, who pay it every time they go in and out."
+}
+]
 },
 {
 "id": "m3",
@@ -194,7 +292,21 @@
 "why": "Spreading across many firms cancels out individual company shocks, not market-wide ones."
 },
 "added": "2026-12-08",
-"interview": "Explaining systematic vs idiosyncratic risk is useful for finance and risk placements."
+"interview": "Explaining systematic vs idiosyncratic risk is useful for finance and risk placements.",
+"followups": [
+{
+"q": "How many shares do you need to be diversified?",
+"a": "Studies suggest that around 20–30 shares from different industries remove much of the company-specific risk. A broad index fund holding hundreds or thousands of companies does this for you in one go."
+},
+{
+"q": "Can you be too diversified?",
+"a": "If you own everything, you'll never beat the market, but you'll also never badly trail it. The real risk is 'diworsification': owning lots of overlapping funds that add cost and complexity without adding real variety."
+},
+{
+"q": "Does diversification work in a crash?",
+"a": "Only partly. In a crash, many shares fall together, because that's market risk. Spreading across different kinds of asset, like bonds, cash or other regions, can soften the blow more than just holding more shares."
+}
+]
 },
 {
 "id": "m4",
@@ -216,7 +328,21 @@
 "a": 1,
 "why": "A price can rise without limit, so the loss on a short has no cap."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Why do people short stocks at all?",
+"a": "To profit from a fall, to hedge other holdings, or because they think a company is overvalued or even fraudulent. Short sellers have exposed some real frauds, such as the German payments company Wirecard."
+},
+{
+"q": "How did GameStop end for most buyers?",
+"a": "The price spiked and then fell back sharply within weeks. Some early buyers made life-changing gains. Many who bought near the peak lost a lot, because the price later traded far below its January 2021 high."
+},
+{
+"q": "Is short selling bad for markets?",
+"a": "It's debated. Supporters say it helps prices reflect bad news and uncovers fraud. Critics say it can pile pressure on struggling companies. Regulators sometimes restrict it temporarily during crises."
+}
+]
 },
 {
 "id": "m5",
@@ -238,7 +364,21 @@
 "a": 2,
 "why": "Losses are multiplied by 10, so a 10% fall equals 100% of your deposit."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What exactly is a CFD?",
+"a": "A contract for difference: you and a broker agree to swap the difference in an asset's price between when you open and close the trade. You never own the asset. CFDs are usually leveraged, which multiplies gains and losses."
+},
+{
+"q": "Why do brokers offer so much leverage?",
+"a": "Leverage makes small accounts feel big and encourages more trading, which earns brokers spreads and overnight financing fees. UK rules now cap retail leverage and require warnings about how many clients lose money."
+},
+{
+"q": "Is there a safer way to learn trading?",
+"a": "Many brokers offer demo accounts with fake money, which let you practise without risk. Learning how markets, risk and position sizing work before using real money is far cheaper than learning from losses."
+}
+]
 },
 {
 "id": "p1",
@@ -260,7 +400,21 @@
 "a": 1,
 "why": "Stoics focus on judgement, choice and effort: the things fully in our power."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "How do I actually use this day to day?",
+"a": "When something stresses you, sort it into two piles: what you control (your effort, attitude, next action) and what you don't (other people, results, luck). Put energy only into the first pile. Writing it down helps."
+},
+{
+"q": "Who were the main Stoics?",
+"a": "The big three are Epictetus (a former slave and teacher), Seneca (a Roman statesman and writer) and Marcus Aurelius (a Roman emperor). Their writings are short, practical and still widely read."
+},
+{
+"q": "Isn't this just not caring?",
+"a": "No. Stoics care deeply about doing things well and being a good person. They just don't tie their peace of mind to outcomes they can't control. Effort is your job; results are partly luck."
+}
+]
 },
 {
 "id": "p2",
@@ -282,7 +436,21 @@
 "a": 1,
 "why": "Utilitarianism looks at outcomes: the greatest good for the greatest number."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What would most philosophers do?",
+"a": "In a 2020 survey of philosophers, most said they'd pull the lever in the classic case. Far fewer accept pushing someone off the bridge, which suggests how you cause harm matters, not just the numbers."
+},
+{
+"q": "Why does pushing feel worse than pulling?",
+"a": "One idea is the doctrine of double effect: harm you intend as a means (using the man as a brake) feels worse than harm that's a side effect (the one person on the other track). Psychology also shows physical, personal force feels more wrong."
+},
+{
+"q": "Does this matter in real life?",
+"a": "Yes. Health services decide which treatments to fund, knowing money spent on one patient isn't spent on another. Engineers programming self-driving cars and military planners face similar trade-offs."
+}
+]
 },
 {
 "id": "p3",
@@ -304,7 +472,21 @@
 "a": 1,
 "why": "It asks what makes something the same thing as it changes."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What's the answer?",
+"a": "There isn't one agreed answer. Some say identity follows continuity: gradual replacement keeps the same ship. Others say it follows the original material. Some argue 'same' just depends on what we care about in context."
+},
+{
+"q": "How does this apply to people?",
+"a": "Your memories, personality and body all change over time. Philosophers like John Locke argued personal identity rests on continuity of memory and consciousness, rather than on the same physical stuff."
+},
+{
+"q": "Where else does this puzzle show up?",
+"a": "In law (is a company the same after all its staff change?), in sport (a football club with new players, owners and stadium), and in tech (is software the same program after every line is rewritten?)."
+}
+]
 },
 {
 "id": "p4",
@@ -326,7 +508,21 @@
 "a": 1,
 "why": "The shadows stand for surface appearances people take as real."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What happens to the escaped prisoner?",
+"a": "When he returns to free the others, his eyes are no longer used to the dark, so he stumbles. The prisoners think the journey ruined him and, Plato suggests, might even kill anyone who tried to drag them out."
+},
+{
+"q": "Is this about Socrates?",
+"a": "Many read it that way. Socrates questioned everyone's beliefs and was executed by Athens in 399 BC. Plato, his student, seems to suggest the philosopher who sees truth is often resented by the people he tries to help."
+},
+{
+"q": "How does it apply today?",
+"a": "It's a reminder to question where your picture of the world comes from: algorithms, news sources, friend groups. Stepping outside them can be uncomfortable but shows you more of what's actually there."
+}
+]
 },
 {
 "id": "p5",
@@ -348,7 +544,21 @@
 "a": 1,
 "why": "We exist first, then create who we are by how we choose to live."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What's 'bad faith' exactly?",
+"a": "Sartre's term for pretending you have no choice, so you don't have to take responsibility. Saying 'I had to, it's just who I am' or 'everyone does it' can be bad faith when you actually could choose differently."
+},
+{
+"q": "What did Camus mean by the absurd?",
+"a": "The clash between our hunger for meaning and a universe that offers none. Instead of despair or false hope, Camus suggested we live fully anyway, using the image of Sisyphus pushing his boulder forever and finding a kind of happiness in it."
+},
+{
+"q": "Is existentialism depressing?",
+"a": "It can sound bleak, but many find it freeing. If no one has written your purpose for you, you get to choose what matters and build your own meaning through what you do."
+}
+]
 },
 {
 "id": "po1",
@@ -370,7 +580,21 @@
 "a": 1,
 "why": "The candidate with the most votes wins, even without a majority."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Which countries use proportional representation?",
+"a": "Many European countries, including Germany, the Netherlands, Spain and the Nordic countries, use forms of it. In the UK, the Scottish Parliament and the Welsh Senedd use mixed or proportional systems."
+},
+{
+"q": "What's a 'safe seat'?",
+"a": "A constituency where one party wins by such a large margin that it rarely changes hands. Critics say safe seats mean many votes make little difference; supporters say they give MPs stability to focus on their area."
+},
+{
+"q": "Why hasn't the UK changed system?",
+"a": "Voters rejected the Alternative Vote in 2011. Parties that win big majorities under first past the post have little incentive to change it, while smaller parties tend to push for reform. Opinion remains split."
+}
+]
 },
 {
 "id": "po2",
@@ -392,7 +616,21 @@
 "a": 2,
 "why": "Royal assent from the monarch turns a bill into an Act of Parliament."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What does the House of Lords actually do?",
+"a": "It scrutinises and revises bills, often making detailed amendments the Commons accepts. Members aren't elected: most are appointed life peers, plus some hereditary peers and Church of England bishops."
+},
+{
+"q": "How long does a bill take?",
+"a": "It varies hugely. Emergency laws can pass in days. Big, complex bills can take a year or more, especially if the Lords and Commons keep sending amendments back and forth."
+},
+{
+"q": "Can ordinary people propose laws?",
+"a": "Indirectly. Petitions on the Parliament website with over 100,000 signatures are considered for debate. Individual MPs can also introduce Private Members' Bills, though few become law."
+}
+]
 },
 {
 "id": "po3",
@@ -414,7 +652,21 @@
 "a": 1,
 "why": "Half of 650 is 325, so 326 seats gives a majority."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Who chooses a new party leader?",
+"a": "Each party has its own rules. For example, the Conservatives use a vote of MPs to shortlist candidates, then members choose. Labour uses nominations from MPs and others, then a vote of members and affiliated supporters."
+},
+{
+"q": "What's a minority government?",
+"a": "When the biggest party lacks a majority but governs alone, relying on other parties' support vote by vote or through a formal deal. Passing laws is harder because every vote needs allies."
+},
+{
+"q": "Can MPs remove a Prime Minister?",
+"a": "Yes, indirectly. The Commons can pass a vote of no confidence in the government, and a party can remove its own leader through its internal rules, which ends their time as PM."
+}
+]
 },
 {
 "id": "po4",
@@ -436,7 +688,21 @@
 "a": 1,
 "why": "They come from where factions sat in the French assembly of 1789."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What's the political compass?",
+"a": "A popular two-axis chart: economic left–right on one axis, authoritarian–libertarian on the other. Political scientists use more detailed models, but the two-axis idea captures a lot that a single line misses."
+},
+{
+"q": "Where do UK parties sit?",
+"a": "It depends on the issue and who's measuring, and positions shift over time. Most analysts would put the major UK parties fairly close to the centre compared with many countries, with differences mainly on tax, spending, immigration and Europe."
+},
+{
+"q": "Why do people's views cluster?",
+"a": "Research suggests values, upbringing, personality, economic interests and the groups we belong to all play a part. Parties also bundle positions together, so supporters often adopt the whole package."
+}
+]
 },
 {
 "id": "po5",
@@ -459,7 +725,21 @@
 "why": "The Bank of England's Monetary Policy Committee sets Bank Rate."
 },
 "added": "2026-12-08",
-"interview": "Knowing who controls rates vs taxes is basic commercial awareness for finance interviews."
+"interview": "Knowing who controls rates vs taxes is basic commercial awareness for finance interviews.",
+"followups": [
+{
+"q": "Why is Bank of England independence important?",
+"a": "The idea is that unelected experts focused only on inflation will make better long-term decisions than politicians tempted to cut rates before elections. Critics argue big economic decisions should have more democratic control."
+},
+{
+"q": "What is quantitative easing?",
+"a": "When interest rates are already near zero, a central bank can create money to buy bonds, pushing down long-term interest rates and supporting lending and spending. The Bank of England used it after 2008 and during the pandemic."
+},
+{
+"q": "How do interest rates affect me?",
+"a": "Higher rates mean pricier mortgages and loans but better savings returns. Lower rates do the opposite. They also affect jobs and prices across the economy, with a delay of a year or more."
+}
+]
 },
 {
 "id": "ps1",
@@ -481,7 +761,21 @@
 "a": 1,
 "why": "Unpredictable (variable ratio) rewards produce the most persistent responding."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Is TikTok designed to be addictive?",
+"a": "Like most social apps, it's designed to maximise time spent and engagement, using features like infinite scroll, autoplay and a highly personalised feed. Whether that counts as 'addictive' in a clinical sense is debated, but the habit-forming effect is real."
+},
+{
+"q": "What actually reduces scrolling?",
+"a": "Friction works best: app time limits, logging out, moving the app off your home screen, or a pause before it opens. Studies of 'pause before opening' tools have found people open apps noticeably less often."
+},
+{
+"q": "Why is it hard to stop mid-scroll?",
+"a": "There's no natural endpoint, and the next video might be the great one. Your brain treats that uncertainty as exciting, so stopping feels like missing out. Setting a fixed stopping point in advance helps."
+}
+]
 },
 {
 "id": "ps2",
@@ -504,7 +798,21 @@
 "why": "Actively testing your view against strong counter-evidence counters the bias."
 },
 "added": "2026-12-08",
-"interview": "'I try to look for evidence against my first idea' is a great line for analyst interviews."
+"interview": "'I try to look for evidence against my first idea' is a great line for analyst interviews.",
+"followups": [
+{
+"q": "How do I catch myself doing it?",
+"a": "Ask: 'What would convince me I'm wrong?' If you can't name anything, you're probably reasoning backwards from your conclusion. Deliberately reading the best case for the other side is a good habit."
+},
+{
+"q": "Does social media make it worse?",
+"a": "Feeds tend to show you more of what you engage with, which can surround you with views you already hold. That makes it easier to believe everyone agrees with you."
+},
+{
+"q": "How do analysts guard against it?",
+"a": "By writing down their hypothesis before looking at data, testing it against alternative explanations, using control groups and asking colleagues to challenge their conclusions."
+}
+]
 },
 {
 "id": "ps3",
@@ -526,7 +834,21 @@
 "a": 1,
 "why": "Studies often estimate losses weigh about twice as much as equal gains."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "How does this affect investors?",
+"a": "Loss aversion leads to the 'disposition effect': selling winners too early to lock in gains, and holding losers too long to avoid admitting a loss. Many investors would do better by judging each holding on its future prospects."
+},
+{
+"q": "How do companies use it?",
+"a": "Free trials (losing access feels bad), 'only 2 left' messages, and framing discounts as avoiding a loss. 'Don't lose your progress' is a classic app notification for a reason."
+},
+{
+"q": "Can you overcome it?",
+"a": "Thinking about decisions as a portfolio of many bets, rather than one-off wins and losses, helps. So does asking whether you'd make the same decision if you were starting fresh today."
+}
+]
 },
 {
 "id": "ps4",
@@ -549,7 +871,21 @@
 "why": "Spaced reviews just before forgetting strengthen memory the most."
 },
 "added": "2026-12-08",
-"challenge": "Tomorrow, without looking, write down three things you learned today."
+"challenge": "Tomorrow, without looking, write down three things you learned today.",
+"followups": [
+{
+"q": "What's the best review schedule?",
+"a": "A common pattern is to review after 1 day, 3 days, a week, then a few weeks. Apps like Anki adjust the gaps based on how easily you remember. Curio's recall questions follow a similar schedule."
+},
+{
+"q": "Is testing better than re-reading?",
+"a": "Yes. Research on 'retrieval practice' shows that trying to recall something strengthens memory far more than reading it again. That's why flashcards and quizzes beat highlighting."
+},
+{
+"q": "Does this work for skills too?",
+"a": "Spacing helps with skills like music or sport as well. Several shorter practice sessions spread over days usually beat one long session."
+}
+]
 },
 {
 "id": "ps5",
@@ -571,7 +907,21 @@
 "a": 1,
 "why": "Low performers greatly overestimated how well they'd done."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Why is the effect debated?",
+"a": "Some researchers showed that similar patterns appear from random noise and statistical regression, even without a real psychological effect. Others argue the core finding still holds. The safest takeaway is that self-assessment is often unreliable."
+},
+{
+"q": "How can I judge my own skill better?",
+"a": "Get outside feedback, compare yourself against objective tests, and look at your track record rather than how confident you feel. Feeling certain isn't the same as being right."
+},
+{
+"q": "What about experts who underestimate themselves?",
+"a": "Skilled people sometimes assume tasks that feel easy to them are easy for everyone, so they underrate how unusual their ability is. It's a gentler version of the same mismatch."
+}
+]
 },
 {
 "id": "b1",
@@ -594,7 +944,21 @@
 "why": "The five are rivalry, new entrants, substitutes, buyer power and supplier power."
 },
 "added": "2026-12-08",
-"interview": "Use five forces to structure any 'what do you think of our industry?' interview question."
+"interview": "Use five forces to structure any 'what do you think of our industry?' interview question.",
+"followups": [
+{
+"q": "How would I use this in an interview?",
+"a": "If asked about an industry, walk through the forces quickly: who the rivals are, how easy it is to enter, what substitutes exist, and how much power customers and suppliers have. Then say which force matters most and why."
+},
+{
+"q": "What are some industries with strong profits?",
+"a": "Industries with high barriers to entry, few substitutes and loyal customers tend to be profitable, such as some software platforms or branded consumer goods. Airlines and restaurants often struggle."
+},
+{
+"q": "Is the framework still relevant?",
+"a": "Mostly, yes, though critics say it underplays cooperation, digital platforms and fast-changing technology. Many analysts add factors like regulation or 'complementors' (businesses that make your product more valuable)."
+}
+]
 },
 {
 "id": "b2",
@@ -617,7 +981,21 @@
 "why": "Each new customer costs more to win than they bring in."
 },
 "added": "2026-12-08",
-"interview": "Unit economics is a strong angle for commercial and analyst case studies."
+"interview": "Unit economics is a strong angle for commercial and analyst case studies.",
+"followups": [
+{
+"q": "How do you calculate LTV simply?",
+"a": "A rough version: average monthly profit per customer ÷ monthly churn rate. If a customer brings £10 profit a month and 5% of customers leave each month, LTV is about £10 ÷ 0.05 = £200."
+},
+{
+"q": "How do companies lower CAC?",
+"a": "Referrals, word of mouth, strong brands, search engine optimisation and better-targeted ads. Network effects help too, because customers bring in other customers."
+},
+{
+"q": "Why do startups accept losing money at first?",
+"a": "They bet that CAC will fall and LTV will rise as they grow, improve the product and keep customers longer. It works when the bet is right; when it isn't, the company runs out of money."
+}
+]
 },
 {
 "id": "b3",
@@ -639,7 +1017,21 @@
 "a": 1,
 "why": "The incumbent's user base is itself the main source of value."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What's the cold start problem?",
+"a": "A new network is worthless when it's empty. Platforms solve it by focusing on a small group first, like one university for early Facebook, or by bringing on one side of the market themselves."
+},
+{
+"q": "Can network effects work in reverse?",
+"a": "Yes. If people start leaving, the product becomes less useful for those who remain, so even more leave. This happened to earlier social networks like Myspace."
+},
+{
+"q": "Is every big tech company a network effect?",
+"a": "No. Some rely more on scale, data, brands or switching costs. But many of the most valuable platforms, like marketplaces, payment networks and social media, have strong network effects."
+}
+]
 },
 {
 "id": "b4",
@@ -662,7 +1054,21 @@
 "why": "Copying meant giving up late fees and store revenue it relied on."
 },
 "added": "2026-12-08",
-"interview": "Disruption is a great lens when asked about threats to the company you're interviewing with."
+"interview": "Disruption is a great lens when asked about threats to the company you're interviewing with.",
+"followups": [
+{
+"q": "Can incumbents avoid being disrupted?",
+"a": "Sometimes, by creating separate teams that are allowed to compete with the main business. Netflix itself did this, shifting from DVDs to streaming even though it hurt its DVD business."
+},
+{
+"q": "What are some current disruption examples?",
+"a": "Commonly cited cases include streaming versus traditional TV, ride-hailing versus taxis, and online banks versus high-street branches. Whether AI tools disrupt some industries is being widely debated."
+},
+{
+"q": "Is 'disruption' overused?",
+"a": "Yes. Christensen himself argued many 'disruptors' are really just competitors with a better product. True disruption starts at the low end or in a new market that incumbents ignore."
+}
+]
 },
 {
 "id": "b5",
@@ -684,7 +1090,21 @@
 "a": 1,
 "why": "A decoy exists mainly to make a target option look more attractive."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Does charm pricing really work?",
+"a": "Studies have found that prices ending in 9 can lift sales, partly because we read left to right and anchor on the first digit. The effect varies; luxury brands often avoid it to look premium."
+},
+{
+"q": "How do I avoid being manipulated?",
+"a": "Decide what you're willing to pay before you see the options, compare unit prices, and ignore the 'was' price. Ask whether you'd buy it at this price if no other options were shown."
+},
+{
+"q": "How is this used on subscriptions?",
+"a": "Three-tier plans often include a middle option designed to look like the best value, and annual plans are shown as a monthly price to make them feel smaller."
+}
+]
 },
 {
 "id": "d1",
@@ -707,7 +1127,21 @@
 "why": "Randomly assigning X removes hidden third factors."
 },
 "added": "2026-12-08",
-"interview": "Mention A/B testing when asked how you'd prove a change worked."
+"interview": "Mention A/B testing when asked how you'd prove a change worked.",
+"followups": [
+{
+"q": "What's a confounding variable?",
+"a": "A hidden factor that affects both things you're comparing, creating a misleading link. Hot weather is the confounder behind ice cream sales and drownings."
+},
+{
+"q": "How does an A/B test prove causation?",
+"a": "Users are randomly split: one group sees version A, the other version B. Because the split is random, other factors even out, so any reliable difference in results is likely caused by the change."
+},
+{
+"q": "Can you show causation without an experiment?",
+"a": "Sometimes, using methods like natural experiments, comparing similar groups before and after a change, or statistical controls. They're useful but rely on more assumptions than a randomised test."
+}
+]
 },
 {
 "id": "d2",
@@ -729,7 +1163,21 @@
 "a": 1,
 "why": "Areas with no holes on survivors were where hits proved fatal."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Where does survivorship bias show up in business?",
+"a": "Studying only successful start-ups, funds that still exist, or customers who stayed. The failures, closed funds and customers who left often hold the most important lessons."
+},
+{
+"q": "How does it affect investing?",
+"a": "Fund performance tables often leave out funds that closed after doing badly, making the average look better than it really was. Good research includes the 'dead' funds."
+},
+{
+"q": "How do I avoid it?",
+"a": "Ask: 'What am I not seeing?' Before drawing lessons from winners, look for the ones that tried the same thing and failed."
+}
+]
 },
 {
 "id": "d3",
@@ -751,7 +1199,21 @@
 "a": 1,
 "why": "The median only cares about the middle position, not how big outliers are."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "When should I use the mean?",
+"a": "When data is roughly symmetrical without big outliers, like heights or exam marks in a typical class. It uses every value, which makes it useful for totals and further calculations."
+},
+{
+"q": "What about the mode?",
+"a": "The mode is the most common value. It's useful for categories, like the most popular shoe size or the most common customer complaint."
+},
+{
+"q": "How does this trick people in the news?",
+"a": "A headline 'average' can be the mean, inflated by a few extreme values. House prices, wealth and pay are classic cases where the median gives a better sense of what's typical."
+}
+]
 },
 {
 "id": "d4",
@@ -774,7 +1236,21 @@
 "why": "A lurking variable distributes cases unevenly between groups."
 },
 "added": "2026-12-08",
-"interview": "Simpson's paradox is a memorable example when asked about pitfalls in data analysis."
+"interview": "Simpson's paradox is a memorable example when asked about pitfalls in data analysis.",
+"followups": [
+{
+"q": "Is there a sports example?",
+"a": "A player can have a better batting average than another in two separate seasons, yet a worse average across both combined, if they had many more attempts in their weaker season."
+},
+{
+"q": "How do I spot it in my own analysis?",
+"a": "Break results down by key groups, such as region, customer type or product, and check whether the overall trend holds within each group. If it flips, look at how the groups' sizes differ."
+},
+{
+"q": "Why does it confuse people so much?",
+"a": "We expect totals to behave like their parts. But combining groups of very different sizes can weight the overall figure towards one group, flipping the apparent trend."
+}
+]
 },
 {
 "id": "d5",
@@ -796,7 +1272,21 @@
 "a": 2,
 "why": "It's about how surprising the data would be if there were truly no effect."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What's a confidence interval?",
+"a": "A range that shows how precise an estimate is. A 95% confidence interval comes from a method that, over many repeated samples, captures the true value 95% of the time. Narrow intervals mean more precise estimates."
+},
+{
+"q": "What is p-hacking?",
+"a": "Running lots of tests, tweaking data or analyses, and reporting only the ones that come out significant. It produces results that look real but often don't replicate."
+},
+{
+"q": "What's an effect size?",
+"a": "How big a difference or relationship actually is, like a 2% increase in sales. A result can be statistically significant but too small to matter in practice."
+}
+]
 },
 {
 "id": "h1",
@@ -818,7 +1308,21 @@
 "a": 1,
 "why": "He sold early, re-entered near the peak and lost a large sum."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What made the South Sea Company special?",
+"a": "It took on a large chunk of British government debt in exchange for trading rights and became a political project as well as a business. Promises of fabulous trade profits fuelled the buying frenzy."
+},
+{
+"q": "Did anyone go to prison?",
+"a": "Parliament's investigation found bribery and fraud. Some company directors had their estates confiscated, and the Chancellor of the Exchequer, John Aislabie, was expelled from Parliament and briefly imprisoned in the Tower of London."
+},
+{
+"q": "What's a modern bubble that looks similar?",
+"a": "The dot-com bubble of the late 1990s saw internet companies with little profit valued at huge sums, before a crash in 2000–2002. Many people also point to crypto booms and busts."
+}
+]
 },
 {
 "id": "h2",
@@ -840,7 +1344,21 @@
 "a": 1,
 "why": "Archival research suggests the impact was much smaller than legend claims."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Why tulips?",
+"a": "Tulips were exotic, new to Europe and status symbols among wealthy Dutch merchants. Rare striped varieties were especially prized and couldn't be reliably bred, which made them scarce."
+},
+{
+"q": "How were the bulbs traded?",
+"a": "Much trading happened in taverns using contracts for bulbs still in the ground, a bit like futures. When buyers stopped turning up in February 1637, many contracts were never honoured."
+},
+{
+"q": "Why did the myth grow?",
+"a": "Moralising pamphlets and later writers like Charles Mackay retold the story as a cautionary tale. It was a good story, so the exaggerations stuck."
+}
+]
 },
 {
 "id": "h3",
@@ -862,7 +1380,21 @@
 "a": 1,
 "why": "Nixon suspended the dollar's convertibility into gold."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Why did the US end gold convertibility?",
+"a": "Other countries held more dollars than the US had gold to back them, and some started swapping dollars for gold. Ending convertibility stopped the drain and gave the US more freedom over its money."
+},
+{
+"q": "Is fiat money a bad thing?",
+"a": "Views differ. Supporters say it lets central banks respond to recessions and crises. Critics argue it makes high inflation easier. Most economists today support fiat money with independent central banks."
+},
+{
+"q": "Do central banks still hold gold?",
+"a": "Yes. Many still keep large gold reserves as a store of value and a safety net, even though currencies are no longer tied to it. Some central banks have been buying more in recent years."
+}
+]
 },
 {
 "id": "h4",
@@ -885,7 +1417,21 @@
 "why": "Lehman Brothers filed for bankruptcy on 15 September 2008."
 },
 "added": "2026-12-08",
-"interview": "A quick, clear explanation of 2008 is useful for any bank or risk placement interview."
+"interview": "A quick, clear explanation of 2008 is useful for any bank or risk placement interview.",
+"followups": [
+{
+"q": "What was a mortgage-backed security?",
+"a": "A bundle of thousands of mortgages turned into a tradable investment. Investors received payments from homeowners. When many borrowers stopped paying, these investments lost value fast."
+},
+{
+"q": "Why did ratings agencies rate them as safe?",
+"a": "Their models assumed house prices wouldn't fall nationwide at the same time. Critics also point to a conflict of interest, because the banks creating the products paid for the ratings."
+},
+{
+"q": "What changed after the crisis?",
+"a": "Banks must now hold more capital and liquid assets, face regular stress tests, and in the UK, separate everyday retail banking from riskier investment banking ('ring-fencing')."
+}
+]
 },
 {
 "id": "h5",
@@ -907,7 +1453,21 @@
 "a": 1,
 "why": "Johannes Gutenberg, working in Mainz."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "How fast did printing spread?",
+"a": "Within about 50 years of Gutenberg's press, printing shops had opened in many European cities, producing millions of books. Printing reached England in 1476, when William Caxton set up a press in Westminster."
+},
+{
+"q": "Did it really cause the Reformation?",
+"a": "It didn't cause it alone, but it helped Luther's ideas spread faster than the Church could respond. Historians see it as an important accelerator rather than the only cause."
+},
+{
+"q": "Is the internet the new printing press?",
+"a": "Many historians make that comparison. Both massively cut the cost of sharing information, spread new ideas and also spread misinformation, and both triggered big debates about control."
+}
+]
 },
 {
 "id": "s1",
@@ -930,7 +1490,21 @@
 "why": "Longer-period swell carries more energy and arrives more organised."
 },
 "added": "2026-12-08",
-"challenge": "Before your next surf, check the forecast's swell period and guess the conditions before you arrive."
+"challenge": "Before your next surf, check the forecast's swell period and guess the conditions before you arrive.",
+"followups": [
+{
+"q": "What makes a wave 'clean'?",
+"a": "Light or offshore winds (blowing from land to sea) hold up the wave faces and keep them smooth. Strong onshore winds make them messy and crumbly."
+},
+{
+"q": "Why are some breaks better at certain tides?",
+"a": "The depth of water over the seabed changes with the tide. Some reefs and sandbanks only make waves break well at low tide, others at mid or high tide."
+},
+{
+"q": "What's a good beginner forecast?",
+"a": "Small waves (about 0.5–1 m), a medium period, and light or offshore winds. A longer period at the same height usually means more push and bigger sets."
+}
+]
 },
 {
 "id": "s2",
@@ -952,7 +1526,21 @@
 "a": 2,
 "why": "0.1 mm × 2²⁰ ≈ 105 m."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Why can't you fold paper 42 times?",
+"a": "Each fold doubles the thickness and quarters the area of each layer, so the paper quickly becomes a thick, tiny block that can't bend. You'd need an impossibly long piece of paper."
+},
+{
+"q": "Where does exponential growth show up?",
+"a": "Compound interest, viral spread, social media shares and early-stage technology adoption. In each case, growth looks slow at first, then suddenly dramatic."
+},
+{
+"q": "Does growth ever stay exponential?",
+"a": "Not forever. Real-world growth usually slows as it hits limits, like running out of people to infect or customers to reach. This S-shaped pattern is called logistic growth."
+}
+]
 },
 {
 "id": "s3",
@@ -974,7 +1562,21 @@
 "a": 1,
 "why": "A longer path through air scatters out blue, leaving reds and oranges."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Why are clouds white, then?",
+"a": "Cloud droplets are much bigger than gas molecules, so they scatter all colours of light roughly equally. Mixed together, all colours look white."
+},
+{
+"q": "Why is the sea blue?",
+"a": "Water absorbs red light slightly more than blue. Over metres of depth, that leaves mostly blue light, and reflections of the sky add to it."
+},
+{
+"q": "What colour is the sky on Mars?",
+"a": "Usually a butterscotch or pinkish colour during the day, because fine dust scatters light differently. Martian sunsets can look bluish."
+}
+]
 },
 {
 "id": "s4",
@@ -996,7 +1598,21 @@
 "a": 1,
 "why": "Blinding stops expectations from creating effects that aren't due to the drug."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Are placebos ethical to use?",
+"a": "Giving placebos without consent is generally considered unethical outside trials. Open-label placebos, where people know, are being studied as one way to get some benefit honestly."
+},
+{
+"q": "What's the nocebo effect?",
+"a": "When expecting side effects causes real symptoms. In trials, some people given dummy pills report side effects like headaches or tiredness, simply because they were warned they might occur."
+},
+{
+"q": "Does the placebo effect cure diseases?",
+"a": "It mainly affects symptoms people experience and report, like pain or nausea. It doesn't shrink tumours or cure infections, which is why trials compare real treatments against placebos."
+}
+]
 },
 {
 "id": "s5",
@@ -1018,7 +1634,21 @@
 "a": 1,
 "why": "Sleep helps consolidate and strengthen new memories."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "How much sleep do people my age need?",
+"a": "Most adults need at least 7 hours a night, and many young adults benefit from a bit more. Regular timing matters too: going to bed and waking at similar times helps your body clock."
+},
+{
+"q": "Do naps help?",
+"a": "Short naps of around 10–20 minutes can boost alertness without much grogginess. Longer naps late in the day can make it harder to sleep at night."
+},
+{
+"q": "Does using my phone in bed really matter?",
+"a": "Bright screens and engaging content can delay sleep, mostly by keeping your brain alert. Putting the phone down 30–60 minutes before sleep is one of the simplest improvements."
+}
+]
 },
 {
 "id": "t1",
@@ -1040,7 +1670,21 @@
 "a": 1,
 "why": "Next-token prediction is the core training objective."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Why do chatbots make things up?",
+"a": "They generate text that sounds plausible based on patterns, not by looking facts up in a database. If the training data or question is unclear, they can produce confident but wrong details."
+},
+{
+"q": "What's a token?",
+"a": "A chunk of text the model processes, often a word or part of a word. Models have a 'context window' measured in tokens, which limits how much text they can consider at once."
+},
+{
+"q": "How are they made more helpful?",
+"a": "After initial training, models are refined using human feedback and examples of good answers. This teaches them to follow instructions, be clearer and avoid harmful outputs."
+}
+]
 },
 {
 "id": "t2",
@@ -1062,7 +1706,21 @@
 "a": 1,
 "why": "Watch time reveals real interest and is heavily weighted."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Can I reset my TikTok algorithm?",
+"a": "You can tap 'Not interested' on videos, clear your watch history, or refresh your For You feed in the app's settings. Watching different content for a while also shifts what you see."
+},
+{
+"q": "Does it listen to my conversations?",
+"a": "There's no good public evidence that apps secretly record conversations for ads. Recommendations are usually explained by your behaviour, contacts, location and similar users."
+},
+{
+"q": "Why does it know me so well?",
+"a": "Because watch time on short videos gives the algorithm hundreds of signals a day. It quickly learns which topics, creators and formats hold your attention."
+}
+]
 },
 {
 "id": "t3",
@@ -1084,7 +1742,21 @@
 "a": 1,
 "why": "Anyone can encrypt with it; only the private key decrypts."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Is HTTPS completely safe?",
+"a": "It protects data travelling between your device and the website. It doesn't guarantee the website itself is trustworthy: scam sites can have HTTPS too."
+},
+{
+"q": "What is end-to-end encryption?",
+"a": "Only the sender and receiver can read messages, not even the company running the service. WhatsApp and Signal use it for messages by default."
+},
+{
+"q": "Will quantum computers break encryption?",
+"a": "Large future quantum computers could break some public-key methods. Researchers have developed 'post-quantum' algorithms, and governments and tech firms are starting to adopt them."
+}
+]
 },
 {
 "id": "t4",
@@ -1106,7 +1778,21 @@
 "a": 1,
 "why": "It described the regular doubling of transistors on a chip."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Is Moore's law dead?",
+"a": "Not completely, but it has slowed. Shrinking transistors is harder and more expensive. Progress now also comes from better chip designs, stacking and specialised chips."
+},
+{
+"q": "What's a transistor?",
+"a": "A tiny electronic switch that can be on or off. Billions of them working together perform the calculations in computers and phones."
+},
+{
+"q": "Why do AI chips matter so much?",
+"a": "AI training involves huge amounts of the same kinds of maths. Chips built for that, like GPUs, can do it far faster and more efficiently than general-purpose processors."
+}
+]
 },
 {
 "id": "t5",
@@ -1128,7 +1814,21 @@
 "a": 1,
 "why": "TCP ensures reliable, ordered delivery."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What's an IP address?",
+"a": "A number that identifies a device on a network, a bit like a postal address, so packets know where to go. Domain names like google.com are translated into IP addresses by DNS."
+},
+{
+"q": "How fast does data travel?",
+"a": "Signals in fibre-optic cables travel at roughly two-thirds of the speed of light. A trip across the Atlantic takes tens of milliseconds."
+},
+{
+"q": "What happens if an undersea cable breaks?",
+"a": "Traffic is rerouted through other cables, though speeds may drop in affected regions. Specialist ships repair breaks, which can take days or weeks."
+}
+]
 },
 {
 "id": "sk1",
@@ -1152,7 +1852,21 @@
 },
 "added": "2026-12-08",
 "challenge": "Open any spreadsheet and use all five moves once today.",
-"interview": "Mentioning XLOOKUP and tables shows practical Excel skill for analyst roles."
+"interview": "Mentioning XLOOKUP and tables shows practical Excel skill for analyst roles.",
+"followups": [
+{
+"q": "What's the difference between VLOOKUP and XLOOKUP?",
+"a": "VLOOKUP only looks to the right and breaks if you insert columns. XLOOKUP can look in any direction, returns exact matches by default and handles missing values more neatly."
+},
+{
+"q": "What's the most useful formula for analysts?",
+"a": "Many would say SUMIFS: it adds numbers that meet several conditions, like total sales in one region for one month. COUNTIFS and AVERAGEIFS work the same way."
+},
+{
+"q": "Should I learn pivot tables?",
+"a": "Yes. They summarise thousands of rows in seconds: totals by category, month or region, without writing formulas. They come up a lot in placement tasks."
+}
+]
 },
 {
 "id": "sk2",
@@ -1175,7 +1889,21 @@
 "why": "Items are attached to places along a familiar route."
 },
 "added": "2026-12-08",
-"challenge": "Memorise 10 random items using your flat, then recall them tomorrow."
+"challenge": "Memorise 10 random items using your flat, then recall them tomorrow.",
+"followups": [
+{
+"q": "How many items can I store this way?",
+"a": "Memory athletes store hundreds of items using many palaces. For everyday use, a familiar route of 10–20 locations is enough for lists, speeches or exam points."
+},
+{
+"q": "Why do weird images work better?",
+"a": "Our brains remember things that are unusual, emotional or vivid far better than ordinary details. An exaggerated, strange picture is more memorable than a plain one."
+},
+{
+"q": "Can I use it for revision?",
+"a": "Yes. It works well for ordered lists, key steps or arguments. Pair it with spaced recall questions so the information sticks long term."
+}
+]
 },
 {
 "id": "sk3",
@@ -1198,7 +1926,21 @@
 "why": "It's what you'll do if this negotiation fails."
 },
 "added": "2026-12-08",
-"challenge": "Before your next purchase or deal, write down your BATNA first."
+"challenge": "Before your next purchase or deal, write down your BATNA first.",
+"followups": [
+{
+"q": "How do I find the other side's BATNA?",
+"a": "Research and listen. Ask open questions about their timelines and alternatives. If an employer has struggled to fill a role, their BATNA may be weak."
+},
+{
+"q": "What's 'interests, not positions'?",
+"a": "A position is what someone says they want ('£25k'). An interest is why ('I need to cover rent'). Focusing on interests opens up other solutions, like relocation help or a start-date bonus."
+},
+{
+"q": "Should students negotiate placement offers?",
+"a": "Pay on structured schemes is often fixed, but it's reasonable to ask politely about start dates, relocation support or flexibility. Knowing your alternatives helps you ask with confidence."
+}
+]
 },
 {
 "id": "sk4",
@@ -1222,7 +1964,21 @@
 },
 "added": "2026-12-08",
 "challenge": "Answer 'Why do you want this placement?' out loud in exactly three points, with a pause after each.",
-"interview": "Three-point answers with signposting work for almost any interview question."
+"interview": "Three-point answers with signposting work for almost any interview question.",
+"followups": [
+{
+"q": "How do I stop saying 'um'?",
+"a": "Replace it with a short pause. Slowing down slightly and knowing your structure in advance also helps, because 'um' often appears while you're thinking of your next point."
+},
+{
+"q": "What if I forget my point?",
+"a": "Pause, summarise what you've said so far, then continue. A brief silence looks thoughtful. Having your three points noted down also helps."
+},
+{
+"q": "How do I structure interview answers?",
+"a": "For 'why' questions, use three points. For experience questions, use STAR: Situation, Task, Action, Result, spending most of your time on Action and Result."
+}
+]
 },
 {
 "id": "sk5",
@@ -1245,7 +2001,21 @@
 "why": "It ends up 11th, the middle of 21 cards."
 },
 "added": "2026-12-08",
-"challenge": "Do the trick on a friend this week."
+"challenge": "Do the trick on a friend this week.",
+"followups": [
+{
+"q": "Why does the card end up 11th?",
+"a": "Each time you put the chosen column in the middle and redeal, the card moves closer to the centre of the deck. After three rounds, it's always locked into the middle position, the 11th of 21."
+},
+{
+"q": "How do I make it look like magic?",
+"a": "Act like you're reading their face, take your time, and reveal the card in a dramatic way, like spelling a magic word or having them deal it themselves."
+},
+{
+"q": "Are there other easy maths tricks?",
+"a": "Yes, plenty. One classic: ask someone to pick a number, double it, add 10, halve it and subtract their original number. The answer is always 5."
+}
+]
 },
 {
 "id": "e1",
@@ -1267,7 +2037,21 @@
 "a": 1,
 "why": "Below-market caps can discourage letting and maintenance."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What do economists suggest instead of rent caps?",
+"a": "Many favour building more homes, reforming planning rules, or giving targeted help to low-income renters. Some support milder forms of rent stabilisation that limit sharp rises without fixing rents."
+},
+{
+"q": "What happened in Berlin?",
+"a": "Berlin froze rents in 2020. Some studies found rents in controlled flats fell, but the supply of flats for rent dropped and rents rose for uncontrolled homes. Germany's constitutional court struck the law down in 2021."
+},
+{
+"q": "What's a price ceiling?",
+"a": "A legal maximum price. If it's below the market price, demand exceeds supply, causing shortages, waiting lists or lower quality, depending on the market."
+}
+]
 },
 {
 "id": "e2",
@@ -1290,7 +2074,21 @@
 "why": "Specialise where your opportunity cost is lowest."
 },
 "added": "2026-12-08",
-"interview": "Opportunity cost is a useful idea for any business decision question."
+"interview": "Opportunity cost is a useful idea for any business decision question.",
+"followups": [
+{
+"q": "What's opportunity cost again?",
+"a": "The value of the best alternative you give up. If you spend an hour working a shift instead of revising, the opportunity cost is the revision you didn't do."
+},
+{
+"q": "Does trade create losers?",
+"a": "Yes. Overall gains are usually larger than losses, but some workers and industries lose out when cheaper imports arrive. That's why policies like retraining are debated."
+},
+{
+"q": "Does this apply to individuals?",
+"a": "Very much. People specialise in work they're relatively good at and trade for everything else. A doctor hiring a cleaner, even if they're fast at cleaning, is comparative advantage in action."
+}
+]
 },
 {
 "id": "e3",
@@ -1312,7 +2110,21 @@
 "a": 1,
 "why": "Unpaid work isn't a market transaction, so GDP leaves it out."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What's real GDP?",
+"a": "GDP adjusted for inflation. If GDP rises 5% but prices rise 3%, real growth is about 2%. Real GDP shows whether the economy is producing more, not just charging more."
+},
+{
+"q": "What's the UK's GDP roughly?",
+"a": "The UK has one of the world's ten largest economies, producing roughly £2.5–3 trillion of output a year in recent years. Per person, it sits behind some other rich countries."
+},
+{
+"q": "What are alternatives to GDP?",
+"a": "Measures like the Human Development Index (which adds health and education), median household income, and national wellbeing surveys. The UK's Office for National Statistics publishes wellbeing data alongside GDP."
+}
+]
 },
 {
 "id": "e4",
@@ -1334,7 +2146,21 @@
 "a": 1,
 "why": "Confessing is the dominant strategy, even though mutual silence is better."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "What's a Nash equilibrium?",
+"a": "A situation where no player can do better by changing only their own choice, given what others are doing. In the prisoner's dilemma, both confessing is the Nash equilibrium, even though it's worse for both."
+},
+{
+"q": "How does repetition change things?",
+"a": "When the game repeats, players can reward cooperation and punish cheating. Strategies like 'tit for tat', which copies the other player's last move, can sustain cooperation."
+},
+{
+"q": "Where does it appear in business?",
+"a": "Price wars, advertising battles and decisions about sharing information. Firms may all advertise heavily, cancelling each other out, when everyone would profit more by spending less."
+}
+]
 },
 {
 "id": "e5",
@@ -1356,7 +2182,21 @@
 "a": 1,
 "why": "Cheap borrowing increased how much buyers could offer."
 },
-"added": "2026-12-08"
+"added": "2026-12-08",
+"followups": [
+{
+"q": "Do higher interest rates make houses cheaper?",
+"a": "They tend to reduce what buyers can borrow, which can slow or reverse price rises. But mortgage repayments go up, so homes can become less affordable even if prices fall."
+},
+{
+"q": "Why does building more homes take so long?",
+"a": "Planning permission, land costs, construction capacity and local objections all play a part. Developers also build at the pace they can sell without pushing prices down sharply."
+},
+{
+"q": "What policies are debated most?",
+"a": "Reforming planning, building more social housing, changing property taxes, and help for first-time buyers. Each has supporters and critics, and economists disagree on how much each would help."
+}
+]
 }
 ]
 }

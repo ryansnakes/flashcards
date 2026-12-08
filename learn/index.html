@@ -66,6 +66,13 @@ nav button.on{color:var(--ink)}nav button.on .i{color:var(--acc)}
 .sugs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
 .sug{padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:14px;text-align:left}
 .ask{display:flex;gap:8px}
+.fq{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);margin-top:8px;font-size:15px;font-weight:600}
+.fq::after{content:"+";float:right;color:var(--acc);font-weight:700}
+.fq.open::after{content:"–"}
+.fa{padding:2px 14px 4px;font-size:15px;color:#e6efe9;animation:rise .25s ease}
+.seg{display:flex;gap:6px;margin-bottom:12px}.seg button{flex:1;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);font-weight:600}.seg button.on{background:var(--ink);color:var(--bg)}
+.dayh{font-size:12.5px;color:var(--mut);margin:16px 0 4px;font-weight:600}
+.v{font-size:13px;margin-left:6px}
 .ask input{flex:1;background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:14px;padding:11px 13px;font-size:16px}
 .verdict{position:fixed;left:0;right:0;bottom:calc(62px + var(--sb));z-index:19;display:flex;justify-content:center;gap:28px;padding:12px 0 10px;background:linear-gradient(180deg,rgba(11,29,31,0),var(--bg) 35%)}
 .vb{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:32px;font-weight:700;border:2px solid}
@@ -227,7 +234,8 @@ function streak(){let n=0,k=dkey();if(!(ST.days[k]&&ST.days[k].secs>=60))k=addDa
 const weekSecs=()=>{let s=0;for(let i=0;i<7;i++){const d=ST.days[addDays(dkey(),-i)];if(d)s+=d.secs}return s};
 const mins=s=>Math.round(s/60);
 const topTopics=n=>Object.entries(ST.score).filter(([t,s])=>s>0&&(DATA.topics||{})[t]).sort((a,b)=>b[1]-a[1]).slice(0,n).map(([t])=>t);
-function sugsFor(l){return [`Explain "${l.title}" more simply`,`Give me a real-life example`,`What do most people get wrong about this?`]}
+function sugsFor(l){return (l.followups&&l.followups.length)?l.followups.map(f=>f.q):[`Explain "${l.title}" more simply`,`Give me a real-life example`,`What do most people get wrong about this?`]}
+let OPENQ={};
 V.learn=()=>{
  if(!CUR){const td=day();return barHtml()+`<div class="start"><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button><p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
  const l=BYID[CUR.id];
@@ -241,17 +249,25 @@ V.learn=()=>{
  <div class="body">${String(l.body||'').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>
  ${l.fact?`<div class="fact"><b>Huh, cool</b>${esc(l.fact)}</div>`:''}
  ${(l.sources||[]).filter(s=>/^https:\/\//.test(s.url||'')).length?`<p class="src">Sources: ${l.sources.filter(s=>/^https:\/\//.test(s.url||'')).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name||'link')}</a>`).join(', ')}</p>`:''}
- <div class="follow"><div class="sugs">${sugsFor(l).map((s,i)=>`<button class="sug" data-a="ask" data-i="${i}">${esc(s)}</button>`).join('')}</div>
- <div class="ask"><input id="askq" placeholder="Ask your own follow-up…" enterkeyhint="go"><button class="btn" data-a="ask">Ask</button></div></div></article>`};
+ <div class="follow"><b style="font-size:14px">Curious?</b>${(l.followups||[]).length?l.followups.map((f,i)=>`<button class="fq ${OPENQ[l.id+i]?'open':''}" data-a="fq" data-i="${i}">${esc(f.q)}</button>${OPENQ[l.id+i]?`<div class="fa">${esc(f.a)}</div>`:''}`).join(''):`<div class="sugs" style="margin-top:8px">${sugsFor(l).map((s,i)=>`<button class="sug" data-a="ask" data-i="${i}">${esc(s)}</button>`).join('')}</div>`}
+ <div class="ask" style="margin-top:12px"><input id="askq" placeholder="Something else? Ask Claude…" enterkeyhint="go"><button class="btn" data-a="ask">Ask</button></div></div></article>`};
 V.learn.after=()=>{
- $('#verdict').innerHTML=CUR&&(CUR.kind==='lesson'||CUR.ans!=null)?`<div class="verdict">${CUR.kind==='lesson'?'<button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button>':'<button class="vb y" data-a="next" aria-label="Next">→</button>'}</div>`:'';
- if(CUR&&CUR.kind==='lesson')startTimer();
+ $('#verdict').innerHTML=CUR&&CUR.reread?`<div class="verdict"><button class="btn" data-a="backLib" style="min-height:52px;padding:12px 22px">← Back to library</button></div>`:CUR&&(CUR.kind==='lesson'||CUR.ans!=null)?`<div class="verdict">${CUR.kind==='lesson'?'<button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button>':'<button class="vb y" data-a="next" aria-label="Next">→</button>'}</div>`:'';
+ if(CUR&&CUR.kind==='lesson'&&!CUR.reread)startTimer();
  const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}};
 V.interests=()=>{const ts=Object.keys(DATA.topics||{}).filter(t=>DATA.lessons.some(l=>l.topic===t));const mx=Math.max(5,...ts.map(t=>ST.score[t]||0));const tops=topTopics(3);
  return `<h1>Your interests</h1><section class="panel"><p style="margin:0 0 6px">${tops.length?`You're most into <b>${tops.map(t=>esc(tname(t))).join(', ')}</b>. You'll see more of these, with the odd surprise.`:'Tick and cross a few lessons and this fills in.'}</p>
  <div class="bars">${ts.sort((a,b)=>(ST.score[b]||0)-(ST.score[a]||0)).map(t=>`<div class="br" style="--c:${col(t)}"><span>${esc(tname(t))}</span><div class="track"><i style="width:${Math.max(0,ST.score[t]||0)/mx*100}%"></i></div></div>`).join('')}</div></section>`};
-V.saved=()=>{const L=ST.saved.map(id=>BYID[id]).filter(Boolean);
- return `<h1>Saved</h1>${L.length?`<section class="panel">${L.map(l=>`<div class="li"><div class="d"><span class="tag" style="--c:${col(l.topic)}">${esc(tname(l.topic))}</span><b>${esc(l.title)}</b><span class="small">${esc(l.fact||l.hook)}</span><div style="margin-top:8px;display:flex;gap:8px"><button class="btn" data-a="reread" data-id="${l.id}">Read again</button><button class="btn" data-a="unsave" data-id="${l.id}">Remove</button></div></div></div>`).join('')}</section>`:'<section class="panel empty">Tap ☆ on any lesson to keep it here.</section>'}`};
+let LIBSEG='history';
+function libItem(l,extra){const r=ST.seen[l.id]||{};return `<div class="li"><div class="d"><span class="tag" style="--c:${col(l.topic)}">${esc(tname(l.topic))}${r.v===1?'<span class="v" style="color:var(--ok)">✓</span>':r.v===-1?'<span class="v" style="color:var(--bad)">✕</span>':''}</span><b>${esc(l.title)}</b><span class="small mut">${esc(l.hook)}</span><div style="margin-top:8px;display:flex;gap:8px"><button class="btn" data-a="reread" data-id="${l.id}">Read again</button>${extra||''}</div></div></div>`}
+function dayLabel(t){const k=dkey(new Date(t));if(k===dkey())return 'Today';if(k===addDays(dkey(),-1))return 'Yesterday';return new Date(t).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}
+V.library=()=>{const seg=`<div class="seg"><button class="${LIBSEG==='history'?'on':''}" data-a="seg" data-s="history">History</button><button class="${LIBSEG==='saved'?'on':''}" data-a="seg" data-s="saved">Saved ☆ ${ST.saved.length}</button></div>`;
+ if(LIBSEG==='saved'){const L=ST.saved.map(id=>BYID[id]).filter(Boolean);
+  return `<h1>Library</h1>${seg}${L.length?`<section class="panel">${L.map(l=>libItem(l,`<button class="btn" data-a="unsave" data-id="${l.id}">Remove</button>`)).join('')}</section>`:'<section class="panel empty">Tap ☆ on any lesson to keep it here.</section>'}`}
+ const H=Object.entries(ST.seen).filter(([id,r])=>BYID[id]&&r.t).sort((a,b)=>b[1].t-a[1].t);
+ if(!H.length)return `<h1>Library</h1>${seg}<section class="panel empty">Lessons you've seen will appear here.</section>`;
+ let out='',last='';H.forEach(([id,r])=>{const d=dayLabel(r.t);if(d!==last){if(last)out+='</section>';out+=`<p class="dayh">${esc(d)}</p><section class="panel" style="padding-top:4px;padding-bottom:4px">`;last=d}out+=libItem(BYID[id])});out+='</section>';
+ return `<h1>Library</h1>${seg}<p class="mut small" style="margin:0">${H.length} lesson${H.length>1?'s':''} seen</p>${out}`};
 V.progress=()=>{const ds=[];for(let i=6;i>=0;i--){const k=addDays(dkey(),-i);ds.push([k,(ST.days[k]||{}).secs||0])}const mx=Math.max(60,...ds.map(d=>d[1]));
  let les=0,opens=0;ds.forEach(([k])=>{les+=(ST.days[k]||{}).lessons||0;opens+=(ST.days[k]||{}).opens||0});
  return `<h1>Progress</h1><div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${mins(weekSecs())}</b><span>min this week</span></div><div class="stat"><b>${les}</b><span>learned this week</span></div></div>
@@ -272,14 +288,14 @@ function musicPanel(){
  <button class="btn" data-a="loadPl">${PLS?'Refresh playlists':'Choose playlist'}</button> <button class="btn" data-a="spOff">Disconnect</button>
  <div id="pls">${PLS?PLS.map(p=>`<button class="pl ${SP.playlist&&SP.playlist.id===p.id?'on':''}" data-a="pickPl" data-id="${esc(p.id)}">${esc(p.name)}</button>`).join(''):''}</div>`}
 V.progress_after=()=>{const a=$('#auto');if(a)a.onchange=()=>{SP.auto=a.checked;spSave()}};
-const TABS=[['learn','✦','Learn'],['interests','◎','Interests'],['saved','★','Saved'],['progress','▲','Progress']];
+const TABS=[['learn','✦','Learn'],['interests','◎','Interests'],['library','☰','Library'],['progress','▲','Progress']];
 function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML=''}
  $('#nav').innerHTML=TABS.map(([k,i,l])=>`<button class="${tab===k?'on':''}" data-a="tab" data-t="${k}"><span class="i">${i}</span>${l}</button>`).join('');
  $('#main').innerHTML=V[tab]();if(V[tab].after)V[tab].after();if(tab==='progress')V.progress_after()}
 
 // ---------- actions ----------
 const ACT={
- tab:b=>{if(tab==='learn'&&CUR&&CUR.kind==='lesson'){clearInterval(timer);const r=ST.seen[CUR.id]||(ST.seen[CUR.id]={t:Date.now(),secs:0});r.secs=(r.secs||0)+secs;save()}if(b.dataset.t==='learn'&&tab==='learn'){CUR=null}tab=b.dataset.t;render();window.scrollTo(0,0)},
+ tab:b=>{if(tab==='learn'&&CUR&&CUR.kind==='lesson'&&!CUR.reread){clearInterval(timer);const r=ST.seen[CUR.id]||(ST.seen[CUR.id]={t:Date.now(),secs:0});r.secs=(r.secs||0)+secs;save()}if(b.dataset.t==='learn'&&(tab==='learn'||(CUR&&CUR.reread))){CUR=null}tab=b.dataset.t;render();window.scrollTo(0,0)},
  go:()=>{nextCard();if(spOn()&&SP.auto&&SP.playlist&&!(NP&&NP.playing&&isPhone(NP.dev))){if(NP&&NP.playing)toPhone();else spStartPlaylist(true)}},
  y:()=>{finishLesson(1);nextCard()},
  x:()=>{finishLesson(-1);nextCard()},
@@ -304,7 +320,11 @@ const ACT={
   else await spStartPlaylist(false)}catch(e){toast('Spotify didn\'t respond')}spBusy=false;setTimeout(spPoll,800)},
  mNext:async()=>{const id=NP&&isPhone(NP.dev)?NP.dev.id:await phoneId();if(!id){NOPHONE=true;drawBar();return}
   try{await api('/me/player/next?device_id='+encodeURIComponent(id),{method:'POST'});setTimeout(spPoll,700)}catch(e){if(e.status===404){await spStartPlaylist(false)}else toast('Spotify didn\'t respond')}},
- reread:b=>{CUR={kind:'lesson',id:b.dataset.id};tab='learn';render();window.scrollTo(0,0)},
+ reread:b=>{CUR={kind:'lesson',id:b.dataset.id,reread:true};tab='learn';render();window.scrollTo(0,0)},
+ backLib:()=>{CUR=null;tab='library';render();window.scrollTo(0,0)},
+ seg:b=>{LIBSEG=b.dataset.s;render()},
+ fq:b=>{const l=BYID[CUR.id];const k=l.id+b.dataset.i;const was=OPENQ[k];OPENQ[k]=!was;if(!was&&!OPENQ['_b'+l.id]){OPENQ['_b'+l.id]=1;bump(l.topic,4);save()}
+  const y=window.scrollY;$('#main').innerHTML=V.learn();window.scrollTo(0,y);const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}},
  unsave:b=>{ST.saved=ST.saved.filter(x=>x!==b.dataset.id);save();render()},
  export:async()=>{try{await navigator.clipboard.writeText(JSON.stringify(ST));toast('Backup copied')}catch(e){toast('Copy failed')}},
  importShow:()=>{$('#imp').innerHTML='<textarea id="impT" placeholder="Paste your backup here"></textarea><button class="btn" data-a="importGo" style="margin-top:8px">Restore backup</button>'},
