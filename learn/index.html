@@ -170,6 +170,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 const SPK='curio-spotify';let SP;try{SP=JSON.parse(localStorage.getItem(SPK)||'{}')}catch(e){SP={}}
 if(SP.auto===undefined)SP.auto=true;
 const DEFAULT_CLIENT_ID='76cfe93570594d5ab6784ae80f2c99e7';if(!SP.clientId)SP.clientId=DEFAULT_CLIENT_ID;
+if(!SP.playlist)SP.playlist={id:'5xHC3mUnUkfJ7XDNavTO8D',name:'Chilled Study Focus',uri:'spotify:playlist:5xHC3mUnUkfJ7XDNavTO8D'};
 const spSave=()=>{try{localStorage.setItem(SPK,JSON.stringify(SP))}catch(e){}};
 const REDIRECT=location.origin+location.pathname.replace(/index\.html$/,'');
 const SCOPES='user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative';
@@ -187,29 +188,37 @@ async function spCallback(){const p=new URLSearchParams(location.search);if(!p.h
  try{const j=await tokenCall({grant_type:'authorization_code',code:p.get('code'),redirect_uri:REDIRECT,client_id:SP.clientId,code_verifier:pk.v});
   if(!j.access_token)throw j;SP.access=j.access_token;SP.refresh=j.refresh_token;SP.exp=Date.now()+(j.expires_in-60)*1000;spSave();localStorage.removeItem('curio-pkce');toast('Spotify connected 🎧');tab='progress'}
  catch(e){toast('Spotify login failed: check the Client ID and redirect URI')}return true}
-async function spToken(){if(SP.access&&Date.now()<SP.exp)return SP.access;if(!SP.refresh)return null;
- try{const j=await tokenCall({grant_type:'refresh_token',refresh_token:SP.refresh,client_id:SP.clientId});if(!j.access_token){if(j.error==='invalid_grant'){SP.refresh=null;SP.access=null;spSave()}return null}
-  SP.access=j.access_token;if(j.refresh_token)SP.refresh=j.refresh_token;SP.exp=Date.now()+(j.expires_in-60)*1000;spSave();return SP.access}catch(e){return null}}
+let refreshing=null;
+async function spToken(){if(SP.access&&Date.now()<SP.exp)return SP.access;if(!refreshing)refreshing=doRefresh().finally(()=>{refreshing=null});return refreshing}
+function stored(){try{return JSON.parse(localStorage.getItem(SPK)||'{}')}catch(e){return {}}}
+async function doRefresh(){const cur=stored();if(cur.refresh&&cur.refresh!==SP.refresh){SP.refresh=cur.refresh;SP.access=cur.access;SP.exp=cur.exp;if(SP.access&&Date.now()<SP.exp)return SP.access}
+ if(!SP.refresh)return null;const used=SP.refresh;let j;
+ try{j=await tokenCall({grant_type:'refresh_token',refresh_token:used,client_id:SP.clientId})}catch(e){return null} // offline: keep the login
+ if(j&&j.access_token){SP.access=j.access_token;if(j.refresh_token)SP.refresh=j.refresh_token;SP.exp=Date.now()+(j.expires_in-60)*1000;spSave();return SP.access}
+ if(j&&j.error==='invalid_grant'){const now=stored();if(now.refresh&&now.refresh!==used){SP.refresh=now.refresh;SP.access=now.access;SP.exp=now.exp;return SP.access||null}SP.refresh=null;SP.access=null;spSave()}
+ return null}
 async function api(path,opt={},retry=true){const t=await spToken();if(!t)throw{code:'auth'};
  const r=await fetch('https://api.spotify.com/v1'+path,{method:opt.method||'GET',headers:Object.assign({Authorization:'Bearer '+t},opt.body?{'Content-Type':'application/json'}:{}),body:opt.body?JSON.stringify(opt.body):undefined});
  if(r.status===401&&retry){SP.exp=0;return api(path,opt,false)}
  if(r.status===204||r.status===202)return null;let j=null;try{j=await r.json()}catch(e){}
  if(!r.ok)throw{status:r.status,reason:j&&j.error&&j.error.reason,message:j&&j.error&&j.error.message};return j}
 async function spPoll(){if(!spOn()||document.visibilityState!=='visible')return;try{const j=await api('/me/player');
+ if(j&&j.device&&j.device.type==='Smartphone'&&j.device.id){SP.phoneId=j.device.id;SP.phoneName=j.device.name;spSave()}
  NP=j&&j.item?{name:j.item.name,artist:(j.item.artists||j.item.show&&[j.item.show]||[]).map(a=>a.name).join(', '),playing:!!j.is_playing,dev:j.device?{id:j.device.id,name:j.device.name,type:j.device.type}:null}:null}catch(e){if(e.code==='auth')NP=null}drawBar()}
-const ONPHONE=/iPhone|iPad|Android/i.test(navigator.userAgent);
-function bestDevice(list){const ok=(list||[]).filter(d=>!d.is_restricted&&d.id);const want=ONPHONE?'Smartphone':'Computer';
- return ok.find(d=>d.type===want)||ok.find(d=>d.is_active)||ok[0]||null}
+const isPhone=d=>!!d&&d.type==='Smartphone';
+let NOPHONE=false;
+async function phoneId(){try{const d=await api('/me/player/devices');const ok=(d.devices||[]).filter(x=>x.type==='Smartphone'&&x.id&&!x.is_restricted);const ph=ok.find(x=>x.id===SP.phoneId)||ok[0];
+  if(ph){SP.phoneId=ph.id;SP.phoneName=ph.name;spSave();return ph.id}}catch(e){}return SP.phoneId||null}
 function barHtml(){if(!spOn())return '';const pl=SP.playlist;
- return `<div class="music" id="mbar"><span style="color:#1ed760">♪</span><span class="nm">${NP?`<b>${esc(NP.name)}</b> · ${esc(NP.artist)}${NP.dev?`<br><span class="mut" style="font-size:12px">on ${esc(NP.dev.name)}${(ONPHONE&&NP.dev.type!=='Smartphone')?' · <u data-a="mHere">move here</u>':''}</span>`:''}`:pl?esc(pl.name):'Pick a playlist in Progress → Music'}</span><button class="mb" data-a="mPlay" aria-label="Play or pause">${NP&&NP.playing?'❚❚':'▶'}</button><button class="mb" data-a="mNext" aria-label="Next song">⏭</button></div>`}
+ return `<div class="music" id="mbar"><span style="color:#1ed760">♪</span><span class="nm">${NP?`<b>${esc(NP.name)}</b> · ${esc(NP.artist)}${NOPHONE?`<br><span style="font-size:12px">Phone not available: <a href="https://open.spotify.com/" target="_blank" rel="noopener">open Spotify once</a></span>`:NP.dev&&!isPhone(NP.dev)?`<br><span class="mut" style="font-size:12px">on ${esc(NP.dev.name)} · tap ▶ to play on your phone</span>`:''}`:NOPHONE?'<b>Open Spotify once</b> so your phone can play<br><a href="https://open.spotify.com/" target="_blank" rel="noopener" style="font-size:12px">Open Spotify</a>':pl?esc(pl.name):'Pick a playlist in Progress → Music'}</span><button class="mb" data-a="mPlay" aria-label="Play or pause">${NP&&NP.playing&&isPhone(NP.dev)?'❚❚':'▶'}</button><button class="mb" data-a="mNext" aria-label="Next song">⏭</button></div>`}
 function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml()}
 async function spStartPlaylist(quiet){const pl=SP.playlist;if(!pl){if(!quiet)toast('Pick a playlist in Progress → Music');return}
- let dev=null;try{const d=await api('/me/player/devices');dev=bestDevice(d.devices)}catch(e){}
- if(!dev||(ONPHONE&&dev.type!=='Smartphone')){if(!quiet)openSpotifyHint();if(!dev)return}
- try{await api('/me/player/play?device_id='+encodeURIComponent(dev.id),{method:'PUT',body:{context_uri:pl.uri}})}
- catch(e){if(e.status===404){if(!quiet)openSpotifyHint();return}else if(e.status===403){if(!quiet)toast('Spotify says this needs Premium');return}else{if(!quiet)toast('Spotify didn\'t respond. Try again.');return}}
- try{await api('/me/player/shuffle?state=true&device_id='+encodeURIComponent(dev.id),{method:'PUT'})}catch(e){}setTimeout(spPoll,900)}
-function openSpotifyHint(){toast('Opening Spotify so your phone shows up. Come back and tap ▶');const pl=SP.playlist;if(pl&&pl.id)setTimeout(()=>{window.open('https://open.spotify.com/playlist/'+encodeURIComponent(pl.id),'_blank')},900)}
+ const id=await phoneId();if(!id){NOPHONE=true;drawBar();return}
+ try{await api('/me/player/play?device_id='+encodeURIComponent(id),{method:'PUT',body:{context_uri:pl.uri}});NOPHONE=false}
+ catch(e){if(e.status===404){NOPHONE=true;drawBar();return}if(!quiet)toast(e.status===403?'Spotify says this needs Premium':'Spotify didn\'t respond. Try again.');return}
+ try{await api('/me/player/shuffle?state=true&device_id='+encodeURIComponent(id),{method:'PUT'})}catch(e){}setTimeout(spPoll,900)}
+async function toPhone(){const id=await phoneId();if(!id){NOPHONE=true;drawBar();return false}
+ try{await api('/me/player',{method:'PUT',body:{device_ids:[id],play:true}});NOPHONE=false;setTimeout(spPoll,900);return true}catch(e){if(e.status===404){NOPHONE=true;drawBar()}return false}}
 setInterval(spPoll,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')spPoll()});
 
 // ---------- views ----------
@@ -271,7 +280,7 @@ function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML
 // ---------- actions ----------
 const ACT={
  tab:b=>{if(tab==='learn'&&CUR&&CUR.kind==='lesson'){clearInterval(timer);const r=ST.seen[CUR.id]||(ST.seen[CUR.id]={t:Date.now(),secs:0});r.secs=(r.secs||0)+secs;save()}if(b.dataset.t==='learn'&&tab==='learn'){CUR=null}tab=b.dataset.t;render();window.scrollTo(0,0)},
- go:()=>{nextCard();if(spOn()&&SP.auto&&SP.playlist&&!(NP&&NP.playing))spStartPlaylist(true)},
+ go:()=>{nextCard();if(spOn()&&SP.auto&&SP.playlist&&!(NP&&NP.playing&&isPhone(NP.dev))){if(NP&&NP.playing)toPhone();else spStartPlaylist(true)}},
  y:()=>{finishLesson(1);nextCard()},
  x:()=>{finishLesson(-1);nextCard()},
  next:()=>nextCard(),
@@ -288,10 +297,13 @@ const ACT={
  spOff:()=>{SP={clientId:SP.clientId,auto:SP.auto,playlist:SP.playlist};NP=null;PLS=null;spSave();render();toast('Disconnected')},
  loadPl:async()=>{try{const j=await api('/me/playlists?limit=50');PLS=(j.items||[]).filter(Boolean).map(p=>({id:p.id,name:p.name,uri:p.uri}));if(!PLS.length)toast('No playlists found');render()}catch(e){toast(e.code==='auth'?'Reconnect Spotify first':'Couldn\'t load playlists')}},
  pickPl:b=>{const p=(PLS||[]).find(x=>x.id===b.dataset.id);if(!p)return;SP.playlist=p;spSave();render();toast('Study playlist: '+p.name)},
- mPlay:async()=>{if(spBusy)return;spBusy=true;try{if(NP&&NP.playing){await api('/me/player/pause',{method:'PUT'});NP.playing=false;drawBar()}else if(NP){try{await api('/me/player/play',{method:'PUT'});NP.playing=true;drawBar()}catch(e){await spStartPlaylist(false)}}else await spStartPlaylist(false)}catch(e){toast(e.status===404?'Open Spotify for a second, then try again':'Spotify didn\'t respond')}spBusy=false;setTimeout(spPoll,800)},
- mHere:async()=>{try{const d=await api('/me/player/devices');const dev=(d.devices||[]).find(x=>x.type==='Smartphone'&&!x.is_restricted);
-  if(!dev){openSpotifyHint();return}await api('/me/player',{method:'PUT',body:{device_ids:[dev.id],play:true}});toast('Playing on '+dev.name);setTimeout(spPoll,900)}catch(e){toast('Couldn\'t move the music. Open Spotify and pick This iPhone.')}},
- mNext:async()=>{try{await api('/me/player/next',{method:'POST'});setTimeout(spPoll,700)}catch(e){toast(e.status===404?'Nothing is playing yet: tap ▶':'Spotify didn\'t respond')}},
+ mPlay:async()=>{if(spBusy)return;spBusy=true;try{
+  if(NP&&NP.playing&&isPhone(NP.dev)){await api('/me/player/pause?device_id='+encodeURIComponent(NP.dev.id),{method:'PUT'});NP.playing=false;drawBar()}
+  else if(NP&&NP.playing){await toPhone()}
+  else if(NP&&isPhone(NP.dev)){try{await api('/me/player/play?device_id='+encodeURIComponent(NP.dev.id),{method:'PUT'});NP.playing=true;drawBar()}catch(e){await spStartPlaylist(false)}}
+  else await spStartPlaylist(false)}catch(e){toast('Spotify didn\'t respond')}spBusy=false;setTimeout(spPoll,800)},
+ mNext:async()=>{const id=NP&&isPhone(NP.dev)?NP.dev.id:await phoneId();if(!id){NOPHONE=true;drawBar();return}
+  try{await api('/me/player/next?device_id='+encodeURIComponent(id),{method:'POST'});setTimeout(spPoll,700)}catch(e){if(e.status===404){await spStartPlaylist(false)}else toast('Spotify didn\'t respond')}},
  reread:b=>{CUR={kind:'lesson',id:b.dataset.id};tab='learn';render();window.scrollTo(0,0)},
  unsave:b=>{ST.saved=ST.saved.filter(x=>x!==b.dataset.id);save();render()},
  export:async()=>{try{await navigator.clipboard.writeText(JSON.stringify(ST));toast('Backup copied')}catch(e){toast('Copy failed')}},
