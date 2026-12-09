@@ -61,7 +61,7 @@ nav button.on .i{color:var(--acc);transform:translateY(-1px) scale(1.1);text-sha
 @keyframes ring{from{transform:scale(.92);opacity:.9}to{transform:scale(1.35);opacity:0}}
 .big{position:relative;z-index:1;width:100%;height:100%;border-radius:50%;color:#2a0d05;font:700 32px/1.05 var(--serif);
  background:radial-gradient(circle at 32% 26%,#fff3ea 0,#ffc2a8 14%,#ff8a66 38%,#f0603d 62%,#a8361f 100%);
- box-shadow:inset -18px -26px 50px rgba(120,20,0,.45),inset 14px 18px 40px rgba(255,255,255,.35),0 0 60px rgba(255,122,89,.55),0 0 140px rgba(255,122,89,.35);
+ background-size:150% 150%;background-position:50% 50%;box-shadow:inset -18px -26px 50px rgba(120,20,0,.45),inset 14px 18px 40px rgba(255,255,255,.35),0 0 60px rgba(255,122,89,.55),0 0 140px rgba(255,122,89,.35);
  animation:breathe 4.5s ease-in-out infinite}
 .big small{display:block;font:500 14px var(--sans);margin-top:8px;color:#5a2416;opacity:.85}
 @keyframes breathe{50%{transform:scale(1.035);box-shadow:inset -18px -26px 50px rgba(120,20,0,.45),inset 14px 18px 40px rgba(255,255,255,.4),0 0 80px rgba(255,122,89,.7),0 0 180px rgba(255,122,89,.4)}}
@@ -80,7 +80,8 @@ nav button.on .i{color:var(--acc);transform:translateY(-1px) scale(1.1);text-sha
 .lesson{position:relative;padding:22px 20px 20px;border-radius:28px;background:linear-gradient(165deg,rgba(255,255,255,.085),rgba(255,255,255,.025) 60%);border:1px solid var(--line);
  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 40px 90px -40px var(--c),0 10px 30px rgba(0,0,0,.35);animation:deal .5s cubic-bezier(.2,.85,.25,1) both;overflow:hidden}
 .lesson::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--c),transparent);opacity:.9}
-.lesson::after{content:"";position:absolute;inset:-40% -40% auto auto;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--c),transparent 65%);opacity:.12;pointer-events:none}
+.lesson::after{content:"";position:absolute;left:calc(var(--gx,85%) - 35%);top:calc(var(--gy,-5%) - 35%);width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--c),transparent 65%);opacity:calc(.12 + var(--gl,0)*.14);pointer-events:none}
+main{perspective:1400px}
 .lesson.still{animation:none}
 @keyframes deal{from{opacity:0;transform:translateY(40px) scale(.94) rotate(-2deg)}to{opacity:1;transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
@@ -344,7 +345,7 @@ function attachSwipe(){const c=$('#card');if(!c)return;let x0=0,y0=0,dx=0,on=fal
  c.addEventListener('pointerdown',e=>{if(e.target.closest('button,input,a'))return;on=true;lock=null;x0=e.clientX;y0=e.clientY;dx=0},{passive:true});
  c.addEventListener('pointermove',e=>{if(!on)return;const mx=e.clientX-x0,my=e.clientY-y0;
   if(lock===null&&(Math.abs(mx)>8||Math.abs(my)>8))lock=Math.abs(mx)>Math.abs(my)*1.2?'x':'y';
-  if(lock!=='x')return;dx=mx;c.style.transform=`translateX(${dx}px) rotate(${dx/22}deg)`;yes.style.opacity=Math.max(0,Math.min(1,dx/90));no.style.opacity=Math.max(0,Math.min(1,-dx/90))},{passive:true});
+  if(lock!=='x')return;dx=mx;c.style.rotate='';c.style.transform=`translateX(${dx}px) rotate(${dx/22}deg)`;yes.style.opacity=Math.max(0,Math.min(1,dx/90));no.style.opacity=Math.max(0,Math.min(1,-dx/90))},{passive:true});
  const end=()=>{if(!on)return;on=false;if(lock==='x'&&Math.abs(dx)>90){const dir=dx>0?1:-1;c.style.transition='transform .25s ease-out,opacity .25s';c.style.transform=`translateX(${dir*window.innerWidth*1.2}px) rotate(${dir*20}deg)`;c.style.opacity='0';
    ST.swipes=(ST.swipes||0)+1;setTimeout(()=>rate(dir,true),200)}else if(lock==='x')reset();lock=null};
  c.addEventListener('pointerup',end);c.addEventListener('pointercancel',()=>{if(lock==='x')reset();on=false;lock=null})}
@@ -363,7 +364,7 @@ const OUT=()=>MASTER||(AC&&AC.destination);
 function unlockAudio(){const a=ac();if(!a)return;try{const b=a.createBuffer(1,1,22050),src=a.createBufferSource();src.buffer=b;src.connect(a.destination);src.start(0)}catch(e){}
  if(a.state!=='running'){a.resume().catch(()=>{});setTimeout(()=>{if(AC&&AC.state!=='running'){try{AC.close()}catch(e){}AC=null;MASTER=null;ANA=null;AMB=null;if(tab==='learn')ambientStart()}},400)}}
 document.addEventListener('pointerdown',unlockAudio,{passive:true});document.addEventListener('touchend',unlockAudio,{passive:true});
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){unlockAudio();if(tab==='learn')setTimeout(ambientStart,300)}else ambientStop(true)});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){unlockAudio();if(tab==='learn'){setTimeout(ambientStart,300);if(motionListening&&!TILT.raf)setTimeout(tiltLoop,300)}}else ambientStop(true)});
 function tone(f,t0,dur,type,vol,f2){const a=ac();if(!a)return;const t=a.currentTime+t0;const o=a.createOscillator(),g=a.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+dur);
  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol||.1,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);g.connect(OUT());o.start(t);o.stop(t+dur+.03)}
 function noise(t0,dur,vol,from,to){const a=ac();if(!a)return;const t=a.currentTime+t0;const n=a.createBufferSource();const b=a.createBuffer(1,Math.ceil(a.sampleRate*dur),a.sampleRate);const d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;n.buffer=b;
@@ -406,6 +407,38 @@ const abuf=new Uint8Array(128);
 function orbLoop(){cancelAnimationFrame(AMBraf);if(!AMB)return;
  const step=()=>{if(!AMB)return;const w2=document.querySelector('.orbwrap');if(w2){let amp=0;if(ANA){ANA.getByteTimeDomainData(abuf);let sum=0;for(let i=0;i<abuf.length;i++){const v=(abuf[i]-128)/128;sum+=v*v}amp=Math.min(1,Math.sqrt(sum/abuf.length)*9)}w2.style.setProperty('--amp',amp.toFixed(3))}
   if(AC&&AC.currentTime>AMB.next){twinkle();AMB.next=AC.currentTime+(CUR?7+Math.random()*7:3+Math.random()*4.5)}AMBraf=requestAnimationFrame(step)};AMBraf=requestAnimationFrame(step)}
+
+
+// ---------- tilt and shake: the orb floats with the phone, cards tilt in 3D ----------
+const TILT={x:0,y:0,vx:0,vy:0,tx:0,ty:0,b0:null,dev:false,last:0,raf:0,asked:false};
+const tiltOn=()=>ST.tilt!==false&&!calm();
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function onOri(e){if(e.beta==null||e.gamma==null)return;TILT.dev=true;let b=e.beta,g=e.gamma;const ang=(screen.orientation&&screen.orientation.angle)||window.orientation||0;
+ if(ang===90){const t=g;g=b;b=-t}else if(ang===-90||ang===270){const t=g;g=-b;b=t}
+ if(TILT.b0==null)TILT.b0=b;TILT.b0+=(b-TILT.b0)*.004;TILT.tx=clamp(g/28,-1.2,1.2);TILT.ty=clamp((b-TILT.b0)/28,-1.2,1.2)}
+function onMot(e){const a=e.acceleration;if(!a||a.x==null)return;const m=Math.hypot(a.x,a.y,a.z||0);
+ if(m>2.5){TILT.vx+=clamp(-a.x*.018,-.25,.25);TILT.vy+=clamp(a.y*.018,-.25,.25)}
+ const now=Date.now();if(m>7&&now-TILT.last>420){TILT.last=now;jiggle(m)}}
+function jiggle(m){if(!tiltOn())return;const k=clamp(m/14,.4,1.4);const ang=Math.random()*Math.PI*2;TILT.vx+=Math.cos(ang)*.35*k;TILT.vy+=Math.sin(ang)*.35*k;
+ const w=document.querySelector('.orbwrap');
+ if(w){const r=w.getBoundingClientRect();for(let i=0;i<3;i++){const a2=Math.random()*Math.PI*2;sparks(r.left+r.width/2+Math.cos(a2)*r.width*.45,r.top+r.height/2+Math.sin(a2)*r.height*.45,i%2?'#ffd2c2':'#7fe0c2',7)}if(AMB)twinkle();else sfx('tap')}
+ else{const c=$('#card');if(c&&!flying&&!c.style.transform)c.animate([{translate:'0 0'},{translate:`${8*k}px 0`},{translate:`${-7*k}px 0`},{translate:`${4*k}px 0`},{translate:'0 0'}],{duration:380,easing:'ease-out'})}}
+function tiltLoop(){cancelAnimationFrame(TILT.raf);const step=()=>{if(!tiltOn()||tab!=='learn'||document.visibilityState!=='visible'){TILT.raf=0;resetTilt();return}
+  TILT.vx+=(TILT.tx-TILT.x)*.055;TILT.vy+=(TILT.ty-TILT.y)*.055;TILT.vx*=.86;TILT.vy*=.86;TILT.x+=TILT.vx;TILT.y+=TILT.vy;const x=TILT.x,y=TILT.y;
+  const w=document.querySelector('.orbwrap');if(w){w.style.translate=`${(x*28).toFixed(1)}px ${(y*28).toFixed(1)}px`;w.querySelectorAll('.orbit').forEach((o,i)=>{o.style.translate=`${(-x*(6+i*5)).toFixed(1)}px ${(-y*(6+i*5)).toFixed(1)}px`});const big=w.querySelector('.big');if(big)big.style.setProperty('background-position',`${50-x*12}% ${50-y*12}%`)}
+  const sky=document.querySelector('.sky');if(sky)sky.style.translate=`${(-x*22).toFixed(1)}px ${(-y*22).toFixed(1)}px`;
+  const c=$('#card');if(c){if(c.style.transform||flying){c.style.rotate=''}else{const mag=Math.min(1.2,Math.hypot(x,y));c.style.rotate=mag>.01?`${(-y).toFixed(3)} ${x.toFixed(3)} 0 ${(mag*6).toFixed(2)}deg`:'';c.style.setProperty('--gx',(50+x*45).toFixed(1)+'%');c.style.setProperty('--gy',(30+y*45).toFixed(1)+'%');c.style.setProperty('--gl',mag.toFixed(2))}}
+  TILT.raf=requestAnimationFrame(step)};TILT.raf=requestAnimationFrame(step)}
+function resetTilt(){const w=document.querySelector('.orbwrap');if(w)w.style.translate='';const sky=document.querySelector('.sky');if(sky)sky.style.translate='';const c=$('#card');if(c)c.style.rotate=''}
+let motionListening=false;
+function startMotion(){if(motionListening)return;motionListening=true;window.addEventListener('deviceorientation',onOri);window.addEventListener('devicemotion',onMot);if(!TILT.raf)tiltLoop()}
+async function askMotion(){if(TILT.asked||!tiltOn())return;TILT.asked=true;
+ try{if(typeof DeviceOrientationEvent!=='undefined'&&typeof DeviceOrientationEvent.requestPermission==='function'){const r=await DeviceOrientationEvent.requestPermission();if(r!=='granted'){ST.tiltDenied=true;save();return}
+   try{if(typeof DeviceMotionEvent!=='undefined'&&DeviceMotionEvent.requestPermission)await DeviceMotionEvent.requestPermission()}catch(e){}}
+  ST.tiltDenied=false;save();startMotion()}catch(e){}}
+document.addEventListener('click',askMotion,{passive:true});
+// laptop: follow the mouse instead
+window.addEventListener('pointermove',e=>{if(TILT.dev||e.pointerType!=='mouse'||!tiltOn())return;TILT.tx=((e.clientX/innerWidth)-.5)*1.2;TILT.ty=((e.clientY/innerHeight)-.5)*1.2;if(!TILT.raf&&tab==='learn')tiltLoop()},{passive:true});
 
 let flying=false;
 function curTopic(){if(!CUR)return '';return CUR.kind==='quick'?QBYID[CUR.id].topic:(BYID[CUR.id]||{}).topic}
@@ -470,7 +503,7 @@ V.progress=()=>{const ds=[];for(let i=6;i>=0;i--){const k=addDays(dkey(),-i);ds.
  return `<h1>Progress</h1><div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${mins(weekSecs())}</b><span>min this week</span></div><div class="stat"><b>${les}</b><span>learned this week</span></div></div>
  <section class="panel" style="margin-top:12px"><b>Minutes learning, last 7 days</b><div class="week">${ds.map(([k,s])=>`<div class="${k===dkey()?'t':''}"><span>${mins(s)}</span><i style="height:${s/mx*100}%"></i>${['Su','Mo','Tu','We','Th','Fr','Sa'][new Date(k+'T12:00').getDay()]}</div>`).join('')}</div>
  <p class="mut small" style="margin:10px 0 0">Opened ${opens} time${opens===1?'':'s'} this week instead of scrolling.</p></section>
- <h2>Feel</h2><section class="panel"><label class="tog"><input type="checkbox" id="snd" ${ST.sound!==false?'checked':''}> Sound effects</label><label class="tog"><input type="checkbox" id="mot" ${ST.motion!==false?'checked':''}> Fly-away cards and sparks</label><label class="tog"><input type="checkbox" id="amb" ${ST.ambient!==false?'checked':''}> Ambient hum while you learn (goes quiet while Spotify plays)</label><p class="mut small" style="margin:4px 0 0">Sounds mix with your music. If you hear nothing, check your iPhone's silent switch.</p></section>
+ <h2>Feel</h2><section class="panel"><label class="tog"><input type="checkbox" id="snd" ${ST.sound!==false?'checked':''}> Sound effects</label><label class="tog"><input type="checkbox" id="mot" ${ST.motion!==false?'checked':''}> Fly-away cards and sparks</label><label class="tog"><input type="checkbox" id="tlt" ${ST.tilt!==false?'checked':''}> Tilt and shake effects${ST.tiltDenied?' <span class="small" style="color:#ffd666">(motion access was declined: close Curio fully and reopen it to be asked again)</span>':''}</label><label class="tog"><input type="checkbox" id="amb" ${ST.ambient!==false?'checked':''}> Ambient hum while you learn (goes quiet while Spotify plays)</label><p class="mut small" style="margin:4px 0 0">Sounds mix with your music. If you hear nothing, check your iPhone's silent switch.</p></section>
  <h2>Music</h2><section class="panel">${musicPanel()}</section>
  <h2>Backup</h2><section class="panel"><p class="small mut" style="margin:0 0 8px">Your progress lives on this device. Copy a backup to move it or keep it safe.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-a="export">Copy backup</button><button class="btn" data-a="importShow">Restore</button><button class="btn" data-a="reset" style="color:var(--bad)">Reset</button></div><div id="imp"></div></section>`};
 
@@ -486,10 +519,10 @@ function musicPanel(){
  <label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="apause" ${SP.autoPause?'checked':''} style="width:20px;height:20px;accent-color:#1ed760"> Pause when I leave Curio, resume when I'm back</label>
  <button class="btn" data-a="loadPl">${PLS?'Refresh playlists':'Choose playlist'}</button> <button class="btn" data-a="spOff">Disconnect</button>
  <div id="pls">${PLS?PLS.map(p=>`<button class="pl ${SP.playlist&&SP.playlist.id===p.id?'on':''}" data-a="pickPl" data-id="${esc(p.id)}">${esc(p.name)}</button>`).join(''):''}</div>`}
-V.progress_after=()=>{const sn=$('#snd');if(sn)sn.onchange=()=>{ST.sound=sn.checked;save();if(sn.checked)sfx('right')};const mo=$('#mot');if(mo)mo.onchange=()=>{ST.motion=mo.checked;save()};const am=$('#amb');if(am)am.onchange=()=>{ST.ambient=am.checked;save()};const a=$('#auto');if(a)a.onchange=()=>{SP.auto=a.checked;spSave()};const p=$('#apause');if(p)p.onchange=()=>{SP.autoPause=p.checked;spSave()}};
+V.progress_after=()=>{const sn=$('#snd');if(sn)sn.onchange=()=>{ST.sound=sn.checked;save();if(sn.checked)sfx('right')};const mo=$('#mot');if(mo)mo.onchange=()=>{ST.motion=mo.checked;save()};const tl=$('#tlt');if(tl)tl.onchange=()=>{ST.tilt=tl.checked;save();if(tl.checked){TILT.asked=false;askMotion()}};const am=$('#amb');if(am)am.onchange=()=>{ST.ambient=am.checked;save()};const a=$('#auto');if(a)a.onchange=()=>{SP.auto=a.checked;spSave()};const p=$('#apause');if(p)p.onchange=()=>{SP.autoPause=p.checked;spSave()}};
 const TABS=[['learn','✦','Learn'],['interests','◎','Interests'],['library','☰','Library'],['progress','▲','Progress']];
 function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML=''}
- if(tab==='learn')setTimeout(ambientStart,60);else ambientStop();
+ if(tab==='learn'){setTimeout(ambientStart,60);if(tiltOn()&&(motionListening||!TILT.dev)&&!TILT.raf)setTimeout(tiltLoop,80)}else ambientStop();
  $('#nav').innerHTML=TABS.map(([k,i,l])=>`<button class="${tab===k?'on':''}" data-a="tab" data-t="${k}"><span class="i">${i}</span>${l}</button>`).join('');
  $('#main').innerHTML=V[tab]();if(V[tab].after)V[tab].after();if(tab==='progress')V.progress_after()}
 
