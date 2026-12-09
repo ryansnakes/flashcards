@@ -2572,6 +2572,380 @@
 }
 ],
 "added": "2026-12-09"
+},
+{
+"id": "x20261209k",
+"topic": "news",
+"title": "The UK plans to ban some ransom payments",
+"level": 1,
+"hook": "Ministers want hospitals, schools and councils to stop paying hackers, even when their systems are locked.",
+"body": "On 9 December the government launched a National Cyber Action Plan with more than 40 measures. Its headline idea, set out a week earlier, is a ban on schools, hospitals, councils and key infrastructure paying ransomware gangs. Larger organisations would also have to report attacks quickly. The ban isn't law yet: ministers plan to bring it in through a National Security Bill.\n\nThe plan adds £60 million for an AI-powered 'cyber shield', and Security Minister Dan Jarvis warned that state hackers, naming Iran and Russia, are increasingly active.\n\nSupporters say gangs target essential services because they pay, so removing payment removes the motive. Critics worry that a victim unable to pay may face longer outages or lost data, and question how new 'Cyber Risk Orders' restricting suspects online would work in practice.",
+"example": "If a hospital's records were encrypted, it couldn't buy the key back; it would have to rely on backups and rebuild instead.",
+"fact": "Ransomware gangs often steal data as well as locking it, then threaten to publish it, so backups alone don't remove all the pressure to pay.",
+"quiz": {
+"q": "Who would the proposed ransom-payment ban mainly cover?",
+"opts": [
+"Every UK business",
+"Only banks",
+"Public bodies and key infrastructure",
+"Only individuals"
+],
+"a": 2,
+"why": "It targets schools, hospitals, councils and critical infrastructure, not every private firm."
+},
+"followups": [
+{
+"q": "Why not just ban everyone from paying?",
+"a": "A total ban would hit small firms that might go bust without their data, and could push payments underground. Starting with public bodies and infrastructure targets the services gangs most like to hit, while reporting rules give the government a fuller picture of attacks elsewhere."
+},
+{
+"q": "What is ransomware, exactly?",
+"a": "Malicious software that encrypts an organisation's files so they can't be used, followed by a demand for payment, usually in cryptocurrency, for the decryption key. Modern gangs also copy the data first and threaten to leak it, a tactic known as double extortion."
+},
+{
+"q": "When would the ban take effect?",
+"a": "Not yet. The government intends to include it in a forthcoming National Security Bill, which must pass both Houses of Parliament. The details, such as exactly which organisations count as critical infrastructure, could still change as MPs and peers debate it."
+}
+],
+"sources": [
+{
+"name": "Cyber Security News",
+"url": "https://cybersecuritynews.com/uk-national-cyber-action-plan/"
+},
+{
+"name": "Euronews via KhanList",
+"url": "https://khanlist.com/story/uk-unveils-cyber-defence-plan-amid-ai-and-iranian-hacking-35928fd6"
+},
+{
+"name": "Beaumont Capital Markets: UK news today",
+"url": "https://beaumont-capitalmarkets.co.uk/uk-news-today-9-december-2026/"
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209l",
+"topic": "philosophy",
+"title": "Stoic trick: rehearse the worst",
+"level": 3,
+"hook": "The Stoics deliberately imagined losing everything, and claimed it made them happier.",
+"body": "Once you know the dichotomy of control, the Stoics offer a drill to go with it: premeditatio malorum, the 'pre-meditation of evils'. Each morning, Seneca advised, picture what could go wrong: the delay, the insult, the loss.\n\nThis sounds bleak, but it does two jobs. First, setbacks you've already rehearsed land softer; you've met them before. Second, imagining losing something reminds you that you still have it. Epictetus suggested that when kissing your child goodnight, you remember they are mortal, so you appreciate them tonight.\n\nModern psychology has echoes of this. Cognitive behavioural therapy, partly inspired by Stoicism, asks people to think through feared outcomes calmly rather than avoid them.",
+"example": "Before an exam, spend two minutes imagining a question you can't answer and how you'd calmly move on. On the day, it's a plan, not a panic.",
+"fact": "Albert Ellis and Aaron Beck, founders of the therapies that became CBT, both acknowledged Stoic philosophy, especially Epictetus, as an influence.",
+"quiz": {
+"q": "What does 'premeditatio malorum' ask you to do?",
+"opts": [
+"Plan revenge on enemies",
+"Imagine misfortunes in advance",
+"Meditate on pleasant memories",
+"Ignore anything negative"
+],
+"a": 1,
+"why": "It means rehearsing possible setbacks so they hurt less and you value what you have."
+},
+"followups": [
+{
+"q": "Isn't this just pessimism?",
+"a": "No. Pessimism expects the worst; the Stoic exercise only imagines it, briefly and calmly, then gets on with the day. The point is preparation and gratitude, not gloom. Seneca also stressed that most feared events never happen, and we suffer more in imagination than in reality."
+},
+{
+"q": "Who was Seneca?",
+"a": "A Roman Stoic philosopher, playwright and adviser to the emperor Nero in the first century AD. He was also extremely rich, which critics then and now saw as awkward for a philosopher praising simplicity. His 'Letters to Lucilius' remain one of the most readable guides to Stoicism."
+},
+{
+"q": "Did the Stoics practise discomfort too?",
+"a": "Yes. Seneca recommended spending a few days a month eating plain food and wearing rough clothes, then asking: 'Is this what I feared?' The aim was to prove that losing comforts is survivable, so the fear of losing them loses its grip."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209m",
+"topic": "philosophy",
+"title": "Camus: imagine Sisyphus happy",
+"level": 2,
+"hook": "A man condemned to push a boulder uphill forever became Camus' hero for how to live.",
+"body": "Existentialists said we must make our own meaning. Albert Camus pushed further. He called the clash between our hunger for meaning and a universe that offers none 'the absurd'.\n\nHe saw three responses: physical suicide; 'philosophical suicide', escaping into comforting beliefs you can't justify; or revolt, living fully while staring the absurd in the face.\n\nHis symbol is Sisyphus, the Greek king condemned to roll a rock up a hill, only to watch it roll back down, forever. Camus argues the moment of freedom is the walk back down, when Sisyphus knows his fate and carries on anyway. His famous last line: 'One must imagine Sisyphus happy.' Meaning isn't found at the top; it's in the pushing.",
+"example": "A revision session that feels pointless becomes bearable when you stop waiting for it to 'mean' something and commit to doing it well anyway.",
+"fact": "Camus won the Nobel Prize in Literature in 1957, aged 44, one of the youngest winners ever. He died in a car crash three years later.",
+"quiz": {
+"q": "In Camus' view, what is 'the absurd'?",
+"opts": [
+"A silly event",
+"The clash between our search for meaning and a silent universe",
+"A type of comedy",
+"A proof that God exists"
+],
+"a": 1,
+"why": "The absurd is the gap between what we want (meaning) and what the world offers (silence)."
+},
+"followups": [
+{
+"q": "Was Camus an existentialist?",
+"a": "He rejected the label, partly because of a bitter falling-out with Jean-Paul Sartre in the early 1950s over politics. Many still group them together because both start from a world without built-in meaning, but Camus focused on living with that, not on building meaning through choice."
+},
+{
+"q": "What's 'philosophical suicide'?",
+"a": "Camus' term for escaping the absurd by leaping to a belief that conveniently solves it, such as a promise that everything happens for a reason. He thought that was dishonest: it erases the problem rather than facing it."
+},
+{
+"q": "Where can I read this?",
+"a": "'The Myth of Sisyphus', a short essay published in 1942, sets out the idea. His novel 'The Stranger' (or 'The Outsider' in some British translations), from the same year, shows it through a character. Both are brief enough to read in a weekend."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209n",
+"topic": "history",
+"title": "John Law and the Mississippi Bubble",
+"level": 2,
+"hook": "An escaped convict ran France's finances, and built a bubble even bigger than the South Sea one.",
+"body": "John Law was a Scottish gambler who killed a man in a duel in London in 1694, was sentenced to death, and escaped abroad. Two decades later he was running France's money.\n\nFrance was crippled by war debts. Law's idea was paper money backed by a bank, plus the Mississippi Company, which held trading rights in French Louisiana. Investors could swap government debt for company shares. Hype about American riches sent shares soaring in 1719, and Paris filled with newly rich speculators.\n\nBut the bank printed notes to keep prices up. In 1720, the same year the South Sea Bubble burst in London, confidence cracked, shares and notes collapsed, and Law fled France. He died poor in Venice in 1729.",
+"example": "It's the 2008 pattern in miniature: easy money and a great story pushed prices up until people asked what lay underneath.",
+"fact": "Law was appointed France's Controller General of Finances in 1720, just months before the whole system fell apart.",
+"quiz": {
+"q": "What did investors swap for Mississippi Company shares?",
+"opts": [
+"Gold bars",
+"Government debt",
+"Land in Scotland",
+"Tulip bulbs"
+],
+"a": 1,
+"why": "Law's scheme let holders of French state debt trade it for shares, shrinking the debt."
+},
+"followups": [
+{
+"q": "Was Law a fraud or a genius?",
+"a": "Both views exist. Many economists credit him with sharp insights: that money is about trust and circulation, not just gold, and that credit can boost an economy. His mistake was printing notes without limit to prop up share prices, which turned a clever idea into inflation and collapse."
+},
+{
+"q": "Why did both bubbles burst in 1720?",
+"a": "They were linked. Both used the same trick of converting state debt into company shares, and money flowed between Paris, London and Amsterdam. When the French system began failing, nervous investors pulled back across Europe."
+},
+{
+"q": "Did France recover?",
+"a": "Slowly. The crash left the French deeply suspicious of paper money and banks for decades. Some historians argue that distrust kept France's public finances weak through the 18th century, a strain that contributed to the crisis before the 1789 Revolution."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209o",
+"topic": "history",
+"title": "Weimar 1923: money worth less than paper",
+"level": 3,
+"hook": "By November 1923, a single US dollar cost about 4.2 trillion German marks.",
+"body": "After the First World War, Germany owed huge reparations and had a fragile new government. In January 1923, France and Belgium occupied the Ruhr, Germany's industrial heartland, after missed payments. The government backed striking workers and paid them by printing money.\n\nInflation became hyperinflation. Prices doubled within days. Workers were paid twice a day and rushed to spend wages before they lost value. By November, one US dollar cost about 4.2 trillion marks.\n\nThe fix was a new currency, the Rentenmark, worth one trillion old marks, plus a firm limit on how much could be issued. Inflation stopped almost at once. But savings were wiped out, and the trauma shaped German attitudes to inflation for a century.",
+"example": "A saver who had put away enough for a house in 1914 might have found it could buy little more than a loaf of bread by late 1923.",
+"fact": "Germany's 100 trillion mark note, issued in 1924, was the largest denomination the country ever printed.",
+"quiz": {
+"q": "What did the Rentenmark replace the old mark at?",
+"opts": [
+"1 to 1",
+"1 to 1,000",
+"1 to 1 million",
+"1 to 1 trillion"
+],
+"a": 3,
+"why": "One Rentenmark was set equal to one trillion paper marks."
+},
+"followups": [
+{
+"q": "Why didn't Germany just stop printing?",
+"a": "The government was trapped: it needed money for reparations, wages and the Ruhr strike, but couldn't raise taxes or borrow enough. Printing felt like the only option, and each round made the next one bigger, until confidence in the currency vanished entirely."
+},
+{
+"q": "Who gained from hyperinflation?",
+"a": "Debtors. Anyone who owed money in marks, including businesses with big loans and the state itself, could repay with worthless notes. People who owned real things, like land, factories or foreign currency, did well. Savers, pensioners and lenders lost almost everything."
+},
+{
+"q": "Is that why the Bundesbank was so strict?",
+"a": "Many historians think so. Post-war West Germany built a fiercely independent central bank focused on stable prices, and that culture shaped the European Central Bank. German public suspicion of high inflation and money printing is often traced back to 1923."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209p",
+"topic": "finance",
+"title": "The yield curve: a famous recession signal",
+"level": 2,
+"hook": "One line on a chart has warned of almost every US recession for half a century.",
+"body": "The yield curve plots interest rates on government bonds from short to long maturities. Normally it slopes upward: lending for ten years pays more than for three months, because you're locking money away longer.\n\nSometimes it flips. Short-term rates rise above long-term ones, an 'inversion'. That usually happens when a central bank has pushed short rates up to fight inflation, while investors expect slower growth and rate cuts ahead, so they accept lower long-term yields.\n\nIn the US, an inverted curve preceded every recession since the late 1960s. But it isn't magic. The curve inverted in 2022 and stayed inverted for a long stretch, yet the expected recession didn't arrive straight away, reminding everyone that a signal is not a schedule.",
+"example": "If a 3-month gilt yields 5% but a 10-year gilt yields 4%, the curve is inverted: markets are betting rates will fall.",
+"fact": "Economist Campbell Harvey linked the inverted yield curve to recessions in his 1986 PhD thesis, years before it became a market obsession.",
+"quiz": {
+"q": "What does an 'inverted' yield curve mean?",
+"opts": [
+"Long-term rates are below short-term rates",
+"All rates are negative",
+"Bond prices are rising",
+"Shares are cheaper than bonds"
+],
+"a": 0,
+"why": "Inversion means shorter loans pay more than longer ones, the reverse of normal."
+},
+"followups": [
+{
+"q": "Why would anyone accept less for lending longer?",
+"a": "Because they expect rates to fall. Locking in 4% for ten years beats rolling 5% loans if short rates soon drop to 2%. And long bonds rise in price when rates fall, so buyers may profit. Their demand pushes long yields down, inverting the curve."
+},
+{
+"q": "Does the inversion cause the recession?",
+"a": "Partly, perhaps. Banks borrow short and lend long, so an inverted curve squeezes their profits and can make them lend less. But mostly it reflects what's already happening: tight monetary policy and gloomy expectations. It's a symptom as much as a cause."
+},
+{
+"q": "Does it work in the UK?",
+"a": "Less reliably. The UK curve has inverted at times without a clear recession following, partly because gilt yields are shaped by pension funds' heavy demand for long-dated bonds. Most research on the signal's track record focuses on the US."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209q",
+"topic": "psychology",
+"title": "The sunk cost trap",
+"level": 2,
+"hook": "Two governments kept funding a plane they knew would lose money, and gave a bias its nickname.",
+"body": "A sunk cost is money, time or effort already spent that you can't get back. Logically, it shouldn't affect what you do next: only future costs and benefits matter. Yet we hate 'wasting' what we've put in, so we throw more after it.\n\nThe classic case is Concorde. Britain and France kept funding the supersonic jet long after it was clear it would never pay back its development costs. Economists call the bias the 'Concorde fallacy'.\n\nIt's loss aversion in disguise: walking away makes the loss feel real. The fix is a simple question: 'If I hadn't already spent anything, would I start this today?' If the answer is no, the past spending is no reason to continue.",
+"example": "You're bored an hour into a three-hour film you paid £12 for. The £12 is gone either way; the only choice is how to spend the next two hours.",
+"fact": "Only 20 Concordes were ever built, including prototypes and pre-production aircraft, and just 14 flew for airlines.",
+"quiz": {
+"q": "What should rationally drive the decision to continue a project?",
+"opts": [
+"How much you've already spent",
+"Future costs and benefits",
+"How embarrassing quitting would be",
+"How long you've worked on it"
+],
+"a": 1,
+"why": "Past spending can't be recovered, so only what happens next should count."
+},
+"followups": [
+{
+"q": "Is sticking with things ever smart?",
+"a": "Yes, when the future benefits are worth it. Persevering through a hard degree module makes sense if the payoff ahead is real. The fallacy is only when the reason for continuing is 'I've already put so much in', rather than 'the rest is worth doing'."
+},
+{
+"q": "Do animals fall for it?",
+"a": "The term 'Concorde fallacy' was actually coined by biologists studying whether animals defend nests harder after investing more in them. Evidence is mixed: many animals seem to judge by future value instead, which suggests humans may be unusually prone to it."
+},
+{
+"q": "How do companies avoid it?",
+"a": "Some set 'kill criteria' before a project starts: specific results that must be hit by certain dates, or it's stopped. Others bring in fresh decision-makers who didn't champion the project, since the people who started something find it hardest to end it."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209r",
+"topic": "psychology",
+"title": "How one word can rewrite a memory",
+"level": 3,
+"hook": "Change a single verb in a question, and people remember broken glass that was never there.",
+"body": "In 1974, psychologists Elizabeth Loftus and John Palmer showed students a film of a car crash, then asked how fast the cars were going when they 'hit' or 'smashed into' each other. The 'smashed' group estimated about 41 mph; the 'hit' group about 34.\n\nA week later came the twist. Asked whether they'd seen broken glass, which wasn't in the film, 32% of the 'smashed' group said yes, compared with 14% of the 'hit' group.\n\nThe lesson: memory isn't a recording you replay. Each time you recall something, you rebuild it, and new information can be stitched in. This is why the wording of police questions matters, and why confident eyewitnesses can still be wrong.",
+"example": "Asking a friend 'How awful was the party?' rather than 'How was the party?' may shape what they remember about it.",
+"fact": "Loftus later helped show that people could be led to 'remember' entire childhood events that never happened, such as being lost in a shopping centre.",
+"quiz": {
+"q": "In the 1974 study, what did changing 'hit' to 'smashed' do?",
+"opts": [
+"Nothing measurable",
+"Made people recall the film better",
+"Raised speed estimates and false memories of glass",
+"Made people refuse to answer"
+],
+"a": 2,
+"why": "The stronger verb raised speed estimates and made false recall of broken glass more than twice as common."
+},
+"followups": [
+{
+"q": "Does this connect to the forgetting curve?",
+"a": "Yes. As memories fade, there are more gaps to fill, and we fill them with guesses, expectations and things we heard later. That's why older memories are more open to distortion, and why recalling something accurately soon after it happens helps protect it."
+},
+{
+"q": "Has it changed how police work?",
+"a": "In many places, yes. UK police use 'cognitive interview' techniques, asking open questions like 'Tell me everything you remember' rather than leading ones. Line-ups are also run more carefully, because misidentification by sincere eyewitnesses has contributed to wrongful convictions."
+},
+{
+"q": "Can I trust my own memories?",
+"a": "For the gist, mostly. Details are shakier than they feel, and confidence isn't a good guide to accuracy. Writing things down soon after they happen, or keeping notes and photos, gives you a fixed record that your brain can't quietly edit."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209s",
+"topic": "tech",
+"title": "GPS only works thanks to Einstein",
+"level": 2,
+"hook": "Without correcting for relativity, your phone's location would drift by kilometres every day.",
+"body": "GPS satellites orbit about 20,000 km up, each carrying atomic clocks. Your phone listens to several at once and works out its position from tiny differences in when their signals arrive. Light travels about 30 cm in a nanosecond, so timing must be extraordinarily precise.\n\nHere's the twist. Because the satellites move fast, special relativity says their clocks run slow by about 7 microseconds a day. Because they sit higher in Earth's gravity, general relativity says they run fast by about 45. The net effect: satellite clocks gain roughly 38 microseconds daily.\n\nThat sounds tiny, but uncorrected it would add errors of around 10 km a day. So engineers set the clocks to tick slightly slower before launch. Einstein's theory runs every map app on Earth.",
+"example": "When your phone places you on the right side of a road, it's relying on corrections from a theory published over a century ago.",
+"fact": "A phone needs signals from at least four satellites: three to fix position in space, and a fourth to correct its own far less accurate clock.",
+"quiz": {
+"q": "Roughly how much do GPS satellite clocks gain per day due to relativity?",
+"opts": [
+"38 seconds",
+"38 milliseconds",
+"38 microseconds",
+"38 nanoseconds"
+],
+"a": 2,
+"why": "The combined effects of speed and gravity add about 38 millionths of a second a day."
+},
+"followups": [
+{
+"q": "Who owns GPS?",
+"a": "The US Space Force operates it, and it began as a military system. Other countries built their own: Russia's GLONASS, the EU's Galileo and China's BeiDou. Most modern phones use several systems at once, which makes positioning faster and more accurate."
+},
+{
+"q": "Why is GPS bad indoors?",
+"a": "Satellite signals are extremely weak by the time they reach Earth, and walls and roofs block them. Indoors, phones lean on Wi-Fi networks and mobile masts with known locations instead, which is why your blue dot gets wobbly inside buildings."
+},
+{
+"q": "Can GPS be jammed?",
+"a": "Yes. Because the signals are so faint, a cheap transmitter can drown them out nearby, and 'spoofing' can feed fake signals. Jamming has disrupted aircraft navigation in some regions, which is why planes and ships keep backup systems."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209t",
+"topic": "skills",
+"title": "Reading a surf forecast: swell period",
+"level": 1,
+"hook": "Two forecasts both say 1-metre waves, but one means great surf and the other means mush.",
+"body": "Most beginners look at wave height. Experienced surfers look first at swell period: the time in seconds between one wave and the next passing a fixed point.\n\nShort periods, around 6 to 8 seconds, usually mean wind swell, generated by local winds nearby. The waves are choppy, weak and messy. Longer periods, 12 seconds or more, mean groundswell from distant storms. These waves have travelled far, sorting themselves into clean lines, and carry far more energy, so they break harder and often bigger than the height suggests.\n\nThen check wind. Offshore wind, blowing from land to sea, holds wave faces up and keeps them clean. Onshore wind crumbles them. A long period plus light offshore wind is the combination to look for.",
+"example": "'1 m at 14 s, light easterly' on a west-facing Cornish beach often beats '1.5 m at 7 s, strong westerly'.",
+"fact": "Long-period swells can travel thousands of kilometres; surf in Cornwall can come from storms far out in the Atlantic, days earlier.",
+"quiz": {
+"q": "What does a long swell period usually indicate?",
+"opts": [
+"Local wind chop",
+"Powerful groundswell from distant storms",
+"A rising tide",
+"Dangerously cold water"
+],
+"a": 1,
+"why": "Long-period waves come from far-off storms and carry more energy."
+},
+"followups": [
+{
+"q": "Why do longer periods carry more energy?",
+"a": "Longer-period waves are longer and faster, and their energy extends deeper below the surface. When they reach shallow water near the coast, more of that energy is forced upward, so they can stand up much taller than the offshore height on a forecast suggests."
+},
+{
+"q": "What does tide have to do with it?",
+"a": "A lot. Many breaks only work at certain tides because the depth over sandbars or reefs changes. Some beaches close out at low tide and work at mid, while others go flat at high tide. Local knowledge, or a surf report for that specific spot, helps."
+},
+{
+"q": "What's a 'set'?",
+"a": "Swells arrive in groups: a few bigger waves, then a lull. Surfers call each group a set. Longer-period swells tend to have clearer sets with longer gaps, so watching the water for 10 minutes before paddling out helps you time your entry and spot where waves break."
+}
+],
+"added": "2026-12-09"
 }
 ]
 }

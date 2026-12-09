@@ -1317,6 +1317,251 @@
 "example": "Councils can't launch new campaigns during purdah.",
 "added": "2026-12-09",
 "origin": "Borrowed from a Hindi/Urdu word for curtain or seclusion."
+},
+{
+"id": "q20261209p",
+"topic": "philosophy",
+"type": "myth",
+"text": "Epictetus, the famous Stoic teacher, started life as a slave.",
+"answer": true,
+"why": "He was born into slavery in what is now Turkey and later freed, going on to teach in Rome and then Greece.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209q",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Plato's Republic",
+"Marcus Aurelius' Meditations"
+],
+"a": 0,
+"why": "The Republic dates from around 375 BC; Meditations was written in the 2nd century AD, over 500 years later.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209r",
+"topic": "philosophy",
+"type": "wow",
+"text": "Socrates was sentenced to death by a jury of 501 Athenian citizens.",
+"why": "He was convicted in 399 BC of impiety and corrupting the young, and executed by drinking hemlock.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209s",
+"topic": "history",
+"type": "pick",
+"q": "Which is older?",
+"opts": [
+"Oxford University",
+"The Aztec Empire"
+],
+"a": 0,
+"why": "Teaching at Oxford existed by 1096; the Aztec capital Tenochtitlan was founded around 1325.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209t",
+"topic": "history",
+"type": "myth",
+"text": "Medieval Europeans believed the Earth was flat.",
+"answer": false,
+"why": "Educated medieval Europeans knew the Earth was round; the 'flat Earth' story was largely spread in the 19th century.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209u",
+"topic": "history",
+"type": "wow",
+"text": "The Bank of England was founded in 1694 to lend money to the government to fund a war against France.",
+"why": "Investors lent William III £1.2 million and in return the Bank got its charter.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209v",
+"topic": "finance",
+"type": "pick",
+"q": "£1,000 grows at 7% a year for 30 years. Roughly what's it worth?",
+"opts": [
+"£3,100",
+"£5,000",
+"£7,600"
+],
+"a": 2,
+"why": "Compounding: 1.07 to the power 30 is about 7.6, far more than the £3,100 simple interest would give.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209w",
+"topic": "finance",
+"type": "myth",
+"text": "Bitcoin's total supply is capped at 21 million coins.",
+"answer": true,
+"why": "The limit is written into Bitcoin's code: new coins are released ever more slowly, and the last fractions are expected around 2140.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209x",
+"topic": "markets",
+"type": "wow",
+"text": "The London Stock Exchange traces its roots to 17th-century traders who did deals in coffee houses on Exchange Alley, because they were too rowdy for the Royal Exchange.",
+"why": "Jonathan's Coffee House was a key meeting place for brokers.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209y",
+"topic": "psychology",
+"type": "pick",
+"q": "Which is better for remembering something a week later?",
+"opts": [
+"Re-reading notes",
+"Testing yourself"
+],
+"a": 1,
+"why": "Retrieval practice, actively recalling information, consistently beats re-reading in memory studies.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209z",
+"topic": "psychology",
+"type": "myth",
+"text": "Venting anger, like punching a pillow, reduces aggression.",
+"answer": false,
+"why": "Studies, including work by Brad Bushman, found venting tends to keep anger going rather than release it.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209aa",
+"topic": "skills",
+"type": "wow",
+"text": "Caught in a rip current? Don't swim straight back to shore. Swim parallel to the beach, or float and raise a hand, because rips are often only a few metres wide.",
+"why": "Fighting a rip head-on exhausts even strong swimmers.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209ab",
+"topic": "science",
+"type": "pick",
+"q": "Which travels faster through water?",
+"opts": [
+"Sound",
+"A tsunami wave"
+],
+"a": 0,
+"why": "Sound moves about 1,500 m/s in seawater; a deep-ocean tsunami travels at roughly 200 m/s, still as fast as a jet.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209ac",
+"topic": "tech",
+"type": "myth",
+"text": "The first computer 'bug' was a real insect.",
+"answer": true,
+"why": "In 1947, engineers found a moth stuck in a relay of the Harvard Mark II and taped it into the logbook, though 'bug' already meant a fault.",
+"added": "2026-12-09"
+},
+{
+"id": "q20261209ad",
+"topic": "economics",
+"type": "pick",
+"q": "Which did Britain introduce first?",
+"opts": [
+"Income tax",
+"VAT"
+],
+"a": 0,
+"why": "William Pitt brought in income tax in 1799 to pay for war with France; VAT arrived in 1973 when the UK joined the European Economic Community.",
+"added": "2026-12-09"
+},
+{
+"id": "w20261209a",
+"topic": "politics",
+"type": "word",
+"word": "Hypothecation",
+"pos": "noun",
+"defn": "Earmarking money from a particular tax for one specific purpose.",
+"wrong": [
+"Raising a tax without a vote in Parliament.",
+"Cutting a tax to encourage spending."
+],
+"example": "Supporters of hypothecation say people accept taxes more readily when they know where the money goes.",
+"origin": "From Greek 'hypotheke', a pledge or deposit.",
+"added": "2026-12-09"
+},
+{
+"id": "w20261209b",
+"topic": "politics",
+"type": "word",
+"word": "Means-testing",
+"pos": "noun",
+"defn": "Giving a benefit only to people whose income or wealth is below a set level.",
+"wrong": [
+"Paying the same benefit to everyone regardless of income.",
+"Checking whether a policy works before it launches."
+],
+"example": "The debate over means-testing the winter fuel payment turned on fairness versus simplicity.",
+"added": "2026-12-09"
+},
+{
+"id": "w20261209c",
+"topic": "politics",
+"type": "word",
+"word": "Subsidiarity",
+"pos": "noun",
+"defn": "The principle that decisions should be taken at the most local level that can handle them well.",
+"wrong": [
+"The principle that central government must fund every local service.",
+"A system where smaller parties support a larger one in coalition."
+],
+"example": "Advocates of devolution often appeal to subsidiarity: councils know their towns better than Whitehall does.",
+"origin": "Rooted in Catholic social teaching and later written into EU treaties.",
+"added": "2026-12-09"
+},
+{
+"id": "w20261209d",
+"topic": "words",
+"type": "word",
+"word": "Perspicacious",
+"pos": "adjective",
+"defn": "Quick to notice and understand things that others miss.",
+"wrong": [
+"Sweating heavily under pressure.",
+"Speaking clearly and confidently in public."
+],
+"example": "A perspicacious analyst spotted the accounting problem months before the share price fell.",
+"origin": "From Latin 'perspicax', sharp-sighted.",
+"added": "2026-12-09"
+},
+{
+"id": "w20261209e",
+"topic": "words",
+"type": "word",
+"word": "Sanguine",
+"pos": "adjective",
+"defn": "Calmly optimistic, especially when things look difficult.",
+"wrong": [
+"Easily angered by small setbacks.",
+"Deeply suspicious of other people's motives."
+],
+"example": "The founder stayed sanguine about the funding round despite two investors pulling out.",
+"origin": "From Latin 'sanguis', blood: a ruddy, blood-dominated temperament was thought to make people cheerful.",
+"added": "2026-12-09"
+},
+{
+"id": "w20261209f",
+"topic": "words",
+"type": "word",
+"word": "Recalcitrant",
+"pos": "adjective",
+"defn": "Stubbornly refusing to obey rules or authority.",
+"wrong": [
+"Willing to change your mind after an argument.",
+"Repeating the same mistake without noticing."
+],
+"example": "Ministers struggled to win over a recalcitrant group of backbenchers.",
+"origin": "From Latin 'recalcitrare', to kick back, as a stubborn horse does.",
+"added": "2026-12-09"
 }
 ]
 }
