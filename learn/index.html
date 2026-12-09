@@ -106,7 +106,8 @@ main{perspective:1400px}
 .fq::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--acc);font-weight:700;font-size:18px;transition:transform .25s}
 .fq.open{border-color:rgba(127,224,194,.45);background:rgba(127,224,194,.06)}
 .fq.open::after{transform:translateY(-50%) rotate(45deg);color:var(--acc2)}
-.fa{padding:6px 14px 4px;font-size:15px;color:#e6efe9;animation:rise .3s ease}
+.faw{overflow:hidden}.faw[hidden]{display:none}
+.fa{padding:6px 14px 4px;font-size:15px;color:#e6efe9;will-change:transform}
 .deeper{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;padding:14px;border-radius:16px;border:1px solid rgba(255,122,89,.45);background:linear-gradient(120deg,rgba(255,122,89,.18),rgba(157,140,255,.14));color:#ffe1d6;font-weight:700;position:relative;overflow:hidden}
 .deeper::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.18),transparent 70%);transform:translateX(-100%);animation:sheen 3.5s ease-in-out infinite}
 @keyframes sheen{60%,100%{transform:translateX(100%)}}
@@ -374,8 +375,12 @@ let NOPHONE=false;
 async function phoneId(){try{const d=await api('/me/player/devices');const ok=(d.devices||[]).filter(x=>x.type==='Smartphone'&&x.id&&!x.is_restricted);const ph=ok.find(x=>x.id===SP.phoneId)||ok[0];
   if(ph){SP.phoneId=ph.id;SP.phoneName=ph.name;NOPHONE=false;spSave();return ph.id}}catch(e){}return SP.phoneId||null}
 function barHtml(){if(!spOn())return '';const pl=SP.playlist;
- return `<div class="music" id="mbar"><span class="eq ${NP&&NP.playing&&isPhone(NP.dev)?'on':''}"><i></i><i></i><i></i></span><span class="nm">${NP?`<b>${esc(NP.name)}</b> · ${esc(NP.artist)}${NOPHONE?`<br><span style="font-size:12px">Phone not available: <a href="https://open.spotify.com/" target="_blank" rel="noopener">open Spotify once</a></span>`:NP.dev&&!isPhone(NP.dev)?`<br><span class="mut" style="font-size:12px">on ${esc(NP.dev.name)} · tap ▶ to play on your phone</span>`:''}`:NOPHONE?'<b>Open Spotify once</b> so your phone can play<br><a href="https://open.spotify.com/" target="_blank" rel="noopener" style="font-size:12px">Open Spotify</a>':pl?esc(pl.name):'Pick a playlist in Progress → Music'}</span><button class="mb" data-a="mPlay" aria-label="Play or pause">${NP&&NP.playing&&isPhone(NP.dev)?'❚❚':'▶'}</button><button class="mb" data-a="mNext" aria-label="Next song">⏭</button></div>`}
-function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml();if(NP&&NP.playing&&isPhone(NP.dev)){songStop();ambientStop()}else{if((!NP||!NP.playing)&&SPHUSH&&Date.now()-SPHUSH>2500)SPHUSH=0;if(!SONG.playing&&songWanted())songStart();if(!AMB&&AC&&ambientWanted())ambientStart()}}
+ const h=`<div class="music" id="mbar"><span class="eq ${NP&&NP.playing&&isPhone(NP.dev)?'on':''}"><i></i><i></i><i></i></span><span class="nm">${NP?`<b>${esc(NP.name)}</b> · ${esc(NP.artist)}${NOPHONE?`<br><span style="font-size:12px">Phone not available: <a href="https://open.spotify.com/" target="_blank" rel="noopener">open Spotify once</a></span>`:NP.dev&&!isPhone(NP.dev)?`<br><span class="mut" style="font-size:12px">on ${esc(NP.dev.name)} · tap ▶ to play on your phone</span>`:''}`:NOPHONE?'<b>Open Spotify once</b> so your phone can play<br><a href="https://open.spotify.com/" target="_blank" rel="noopener" style="font-size:12px">Open Spotify</a>':pl?esc(pl.name):'Pick a playlist in Progress → Music'}</span><button class="mb" data-a="mPlay" aria-label="Play or pause">${NP&&NP.playing&&isPhone(NP.dev)?'❚❚':'▶'}</button><button class="mb" data-a="mNext" aria-label="Next song">⏭</button></div>`;LASTBAR=h;return h}
+let LASTBAR='';
+function drawBar(){const b=$('#mbar');if(b){const prev=LASTBAR,h=barHtml();if(h!==prev){const t=document.createElement('div');t.innerHTML=h;const n=t.firstElementChild;
+  if(!n)b.remove();else{const on=n.querySelector('.eq').classList.contains('on'),e=b.querySelector('.eq');if(e&&e.classList.contains('on')!==on)e.classList.toggle('on',on);
+   const nm=b.querySelector('.nm'),nn=n.querySelector('.nm');if(nm&&nm.innerHTML!==nn.innerHTML){nm.animate([{opacity:1},{opacity:0}],{duration:160}).onfinish=()=>{nm.innerHTML=nn.innerHTML;nm.animate([{opacity:0},{opacity:1}],{duration:220})}}
+   const p=b.querySelector('[data-a=mPlay]'),np=n.querySelector('[data-a=mPlay]');if(p&&np&&p.textContent!==np.textContent)p.textContent=np.textContent}}}if(NP&&NP.playing&&isPhone(NP.dev)){songStop();ambientStop()}else{if((!NP||!NP.playing)&&SPHUSH&&Date.now()-SPHUSH>2500)SPHUSH=0;if(!SONG.playing&&songWanted())songStart();if(!AMB&&AC&&ambientWanted())ambientStart()}}
 async function spStartPlaylist(quiet){const pl=SP.playlist;if(!pl){if(!quiet)toast('Pick a playlist in Progress → Music');return}hushForSpotify();
  const id=await phoneId();if(!id){NOPHONE=true;unhush();drawBar();return}
  try{await api('/me/player/play?device_id='+encodeURIComponent(id),{method:'PUT',body:{context_uri:pl.uri}});NOPHONE=false}
@@ -431,6 +436,7 @@ const SFX={
  right:()=>{[659.3,830.6,987.8,1318.5].forEach((f,i)=>tone(f,i*.06,.32,'triangle',.06))},
  wrong:()=>{tone(311,0,.2,'triangle',.075);tone(233,.11,.28,'triangle',.075)},
  tap:()=>tone(1150,0,.05,'sine',.04,900),
+ slide:()=>{noise(0,.3,.05,2400,380);tone(520,0,.22,'sine',.035,260)},
  open:()=>tone(660,0,.1,'sine',.05,990),
  star:()=>{tone(1046.5,0,.14,'sine',.06);tone(1568,.07,.24,'sine',.05)},
  deeper:()=>{tone(392,0,.4,'sine',.06,196);noise(0,.4,.03,1800,300)}
@@ -479,12 +485,12 @@ function onMot(e){const a=e.acceleration;if(!a||a.x==null)return;const m=Math.hy
 function jiggle(m){if(!tiltOn())return;const k=clamp(m/22,.3,.9);const ang=Math.random()*Math.PI*2;TILT.vx+=Math.cos(ang)*.18*k;TILT.vy+=Math.sin(ang)*.18*k;
  const w=document.querySelector('.orbwrap');
  if(w){const r=w.getBoundingClientRect();for(let i=0;i<3;i++){const a2=Math.random()*Math.PI*2;sparks(r.left+r.width/2+Math.cos(a2)*r.width*.45,r.top+r.height/2+Math.sin(a2)*r.height*.45,i%2?'#ffd2c2':'#7fe0c2',7)}if(AMB)twinkle();else sfx('tap')}
- else{const c=$('#card');if(c&&!flying&&!c.style.transform)c.animate([{translate:'0 0'},{translate:`${5*k}px 0`},{translate:`${-4*k}px 0`},{translate:`${2*k}px 0`},{translate:'0 0'}],{duration:380,easing:'ease-out'})}}
+}
 function tiltLoop(){cancelAnimationFrame(TILT.raf);const step=()=>{if(!tiltOn()||tab!=='learn'||document.visibilityState!=='visible'){TILT.raf=0;resetTilt();return}
   TILT.vx+=(TILT.tx-TILT.x)*.035;TILT.vy+=(TILT.ty-TILT.y)*.035;TILT.vx*=.84;TILT.vy*=.84;TILT.x+=TILT.vx;TILT.y+=TILT.vy;const x=TILT.x,y=TILT.y;
   const w=document.querySelector('.orbwrap');if(w){w.style.translate=`${(x*22).toFixed(1)}px ${(y*22).toFixed(1)}px`;w.querySelectorAll('.orbit').forEach((o,i)=>{o.style.translate=`${(-x*(6+i*5)).toFixed(1)}px ${(-y*(6+i*5)).toFixed(1)}px`});const big=w.querySelector('.big');if(big)big.style.setProperty('background-position',`${50-x*12}% ${50-y*12}%`)}
   const sky=document.querySelector('.sky');if(sky)sky.style.translate=`${(-x*14).toFixed(1)}px ${(-y*14).toFixed(1)}px`;
-  const c=$('#card');if(c){if(c.style.transform||flying){c.style.rotate=''}else{const mag=Math.min(1.2,Math.hypot(x,y));c.style.rotate=mag>.01?`${(-y).toFixed(3)} ${x.toFixed(3)} 0 ${(mag*3.5).toFixed(2)}deg`:'';c.style.setProperty('--gx',(50+x*45).toFixed(1)+'%');c.style.setProperty('--gy',(30+y*45).toFixed(1)+'%');c.style.setProperty('--gl',mag.toFixed(2))}}
+  
   TILT.raf=requestAnimationFrame(step)};TILT.raf=requestAnimationFrame(step)}
 function resetTilt(){const w=document.querySelector('.orbwrap');if(w)w.style.translate='';const sky=document.querySelector('.sky');if(sky)sky.style.translate='';const c=$('#card');if(c)c.style.rotate=''}
 let motionListening=false;
@@ -736,7 +742,7 @@ function quickCard(q){const a=CUR.ans;let body='';
  else body=`<p class="qk">DID YOU KNOW?</p><h3>${esc(q.text)}</h3>`;
  let rev=(a!=null||q.type==='wow')&&q.why?`<p class="reveal">${a!=null?`<b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Yep.':'Nope.'}</b> `:''}${esc(q.why)}</p>`:'';
  if(q.type==='word'&&a!=null)rev=`<div class="reveal"><b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Nailed it.':'Not quite.'}</b> <b>${esc(q.word)}</b>: ${esc(q.defn)}<p class="wex">“${esc(q.example)}”</p>${q.origin?`<p class="mut small" style="margin:6px 0 0">Origin: ${esc(q.origin)}</p>`:''}</div>`;
- return `<article class="lesson qc sw ${a!=null?'still':''}" id="card" style="--c:${col(q.topic)}"><span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span><span class="tag">${esc(tname(q.topic))}</span>${body}${rev}</article>`}
+ return `<article class="lesson qc ${a!=null?'still':''}" id="card" style="--c:${col(q.topic)}"><span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span><span class="tag">${esc(tname(q.topic))}</span>${body}${rev}</article>`}
 V.learn=()=>{
  if(!CUR){const td=day();return barHtml()+`<div class="start" id="startz"><button class="skyhint" data-a="skyOpen"><b>⌄</b>pull down for your sky</button><div class="orbwrap"><div class="orbit" style="animation-duration:7s"><i style="--oc:#ff7a59"></i></div><div class="orbit" style="animation-duration:12s;animation-direction:reverse;inset:-9%"><i style="--oc:#7fe0c2"></i></div><div class="orbit" style="animation-duration:17s;inset:-18%"><i style="--oc:#9d8cff"></i></div><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button></div>${wrapReady()?'<button class="wrapready" data-a="wrapOpen">✨ Your week in Curio is ready</button>':''}<p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
  if(CUR.kind==='quick')return barHtml()+quickCard(QBYID[CUR.id]);
@@ -746,19 +752,18 @@ V.learn=()=>{
   ${q.opts.map((o,i)=>`<button class="opt ${ans!=null?(i===q.a?'right':i===ans?'wrong':''):''}" data-a="qans" data-i="${i}" ${ans!=null?'disabled':''}>${esc(o)}</button>`).join('')}
   ${ans!=null?`<p style="margin:14px 0 0"><b style="color:${ans===q.a?'var(--ok)':'var(--bad)'}">${ans===q.a?'Locked in.':'Not quite.'}</b> ${esc(q.why)}</p>`:''}</article>`}
  const saved=ST.saved.includes(l.id);
- return barHtml()+(THREAD&&!CUR.reread?`<div class="thread"><span>🕳️ Thread: <b>${esc(tname(THREAD.topic))}</b></span><button class="btn" data-a="endThread" style="min-height:36px;padding:6px 12px;font-size:13px">Back to random</button></div>`:'')+`<article class="lesson ${CUR.reread?'':'sw'}" id="card" style="--c:${col(l.topic)}">${CUR.reread?'':'<span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span>'}<div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
+ return barHtml()+(THREAD&&!CUR.reread?`<div class="thread"><span>🕳️ Thread: <b>${esc(tname(THREAD.topic))}</b></span><button class="btn" data-a="endThread" style="min-height:36px;padding:6px 12px;font-size:13px">Back to random</button></div>`:'')+`<article class="lesson" id="card" style="--c:${col(l.topic)}">${CUR.reread?'':'<span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span>'}<div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
  <h3>${esc(l.title)}</h3><p class="hook">${esc(l.hook)}</p>
  <div class="body">${String(l.body||'').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>
  ${l.fact?`<div class="fact"><b>Huh, cool</b>${esc(l.fact)}</div>`:''}
  ${CUR.reread?'':`<button class="deeper" data-a="deeper">Go deeper into ${esc(tname(l.topic).toLowerCase())} ↓</button>`}
  ${(l.sources||[]).filter(s=>/^https:\/\//.test(s.url||'')).length?`<p class="src">Sources: ${l.sources.filter(s=>/^https:\/\//.test(s.url||'')).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name||'link')}</a>`).join(', ')}</p>`:''}
- <div class="follow"><b style="font-size:14px">Curious?</b>${(l.followups||[]).length?l.followups.map((f,i)=>`<button class="fq ${OPENQ[l.id+i]?'open':''}" data-a="fq" data-i="${i}">${esc(f.q)}</button>${OPENQ[l.id+i]?`<div class="fa">${esc(f.a)}</div>`:''}`).join(''):`<div class="sugs" style="margin-top:8px">${sugsFor(l).map((s,i)=>`<button class="sug" data-a="ask" data-i="${i}">${esc(s)}</button>`).join('')}</div>`}
- <div class="ask" style="margin-top:12px"><input id="askq" placeholder="Something else? Ask Claude…" enterkeyhint="go"><button class="btn" data-a="ask">Ask</button></div></div></article>${CUR.reread||(ST.swipes||0)>=6?'':'<p class="hint">Tip: swipe the card right for ✓ or left for ✕</p>'}`};
+ <div class="follow"><b style="font-size:14px">Curious?</b>${(l.followups||[]).length?l.followups.map((f,i)=>`<button class="fq ${OPENQ[l.id+i]?'open':''}" data-a="fq" data-i="${i}">${esc(f.q)}</button><div class="faw" ${OPENQ[l.id+i]?'':'hidden'}><div class="fa">${esc(f.a)}</div></div>`).join(''):`<div class="sugs" style="margin-top:8px">${sugsFor(l).map((s,i)=>`<button class="sug" data-a="ask" data-i="${i}">${esc(s)}</button>`).join('')}</div>`}
+ <div class="ask" style="margin-top:12px"><input id="askq" placeholder="Something else? Ask Claude…" enterkeyhint="go"><button class="btn" data-a="ask">Ask</button></div></div></article>`};
 V.learn.after=()=>{
  const qReady=CUR&&CUR.kind==='quick'&&(CUR.ans!=null||QBYID[CUR.id].type==='wow');
  $('#verdict').innerHTML=qReady?`<div class="verdict"><button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button></div>`:CUR&&CUR.reread?`<div class="verdict"><button class="btn" data-a="backLib" style="min-height:52px;padding:12px 22px">← Back to library</button></div>`:CUR&&(CUR.kind==='lesson'||CUR.ans!=null)?`<div class="verdict">${CUR.kind==='lesson'?'<button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button>':'<button class="vb y" data-a="next" aria-label="Next">→</button>'}</div>`:'';
- if(CUR&&CUR.kind==='lesson'&&!CUR.reread){startTimer();attachSwipe()}
- if(qReady)attachSwipe();
+ if(CUR&&CUR.kind==='lesson'&&!CUR.reread){startTimer()}
  if(!CUR)attachPull();
  const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}};
 V.interests=()=>{const ts=Object.keys(DATA.topics||{}).filter(t=>hasContent(t));const mx=Math.max(5,...ts.map(t=>ST.score[t]||0));const tops=topTopics(3);
@@ -886,8 +891,12 @@ const ACT={
  reread:b=>{CUR={kind:'lesson',id:b.dataset.id,reread:true};tab='learn';render();window.scrollTo(0,0)},
  backLib:()=>{CUR=null;tab='library';render();window.scrollTo(0,0)},
  seg:b=>{LIBSEG=b.dataset.s;render()},
- fq:b=>{sfx('open');const l=BYID[CUR.id];const k=l.id+b.dataset.i;const was=OPENQ[k];OPENQ[k]=!was;if(!was&&!OPENQ['_b'+l.id]){OPENQ['_b'+l.id]=1;bump(l.topic,4);ST.fu=(ST.fu||[]).filter(x=>x!==l.id).concat(l.id).slice(-40);ST.fuCount=(ST.fuCount||0)+1;save();setTimeout(checkBadges,300)}
-  const y=window.scrollY;$('#main').innerHTML=V.learn();window.scrollTo(0,y);const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}},
+ fq:b=>{const l=BYID[CUR.id];const k=l.id+b.dataset.i;const was=OPENQ[k];OPENQ[k]=!was;sfx(was?'slide':'open');if(!was&&!OPENQ['_b'+l.id]){OPENQ['_b'+l.id]=1;bump(l.topic,4);ST.fu=(ST.fu||[]).filter(x=>x!==l.id).concat(l.id).slice(-40);ST.fuCount=(ST.fuCount||0)+1;save();setTimeout(checkBadges,300)}
+  const w=b.nextElementSibling;if(!w||!w.classList.contains('faw'))return;const fa=w.firstElementChild;b.classList.toggle('open',!was);w.getAnimations().forEach(a=>a.cancel());fa.getAnimations().forEach(a=>a.cancel());
+  const ease='cubic-bezier(.22,.9,.24,1)';
+  if(!was){w.hidden=false;const h=w.scrollHeight;w.animate([{height:'0px',opacity:0},{height:h+'px',opacity:1}],{duration:420,easing:ease});fa.animate([{transform:'translateY(-10px)',filter:'blur(3px)'},{transform:'none',filter:'blur(0)'}],{duration:420,easing:ease})}
+  else{const h=w.scrollHeight;fa.animate([{transform:'none',opacity:1},{transform:'translateX(70px)',opacity:0}],{duration:280,easing:'cubic-bezier(.5,0,.75,0)',fill:'forwards'});
+   const a=w.animate([{height:h+'px'},{height:'0px'}],{duration:320,delay:150,easing:ease,fill:'forwards'});a.onfinish=()=>{w.hidden=true;a.cancel();fa.getAnimations().forEach(x=>x.cancel())}}},
  unsave:b=>{ST.saved=ST.saved.filter(x=>x!==b.dataset.id);save();render()},
  export:async()=>{try{await navigator.clipboard.writeText(JSON.stringify(ST));toast('Backup copied')}catch(e){toast('Copy failed')}},
  importShow:()=>{$('#imp').innerHTML='<textarea id="impT" placeholder="Paste your backup here"></textarea><button class="btn" data-a="importGo" style="margin-top:8px">Restore backup</button>'},
