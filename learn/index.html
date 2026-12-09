@@ -178,11 +178,43 @@ textarea{width:100%;min-height:110px;background:rgba(0,0,0,.28);border:1px solid
 .pl{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);margin-top:6px;font-size:14px}
 .pl.on{border-color:#1ed760;background:rgba(30,215,96,.12)}
 .tog{display:flex;gap:10px;align-items:center;margin:8px 0}
+/* knowledge sky */
+.skyhint{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--mut);font-size:12.5px;letter-spacing:.04em;margin-bottom:-6px;opacity:.85;animation:hintb 2.6s ease-in-out infinite}
+.skyhint b{font-size:18px;line-height:1;color:#cfe2ff;text-shadow:0 0 12px rgba(180,200,255,.8)}
+@keyframes hintb{50%{transform:translateY(-5px);opacity:1}}
+.start{touch-action:none;-webkit-user-select:none;user-select:none}
+#ksky{position:fixed;inset:0;z-index:40;transform:translateY(-100%);visibility:hidden;background:radial-gradient(120% 80% at 50% 0%,#14234a 0%,#0a1230 40%,#04070f 100%);overflow:hidden;touch-action:none}
+#ksky.on{visibility:visible}
+#ksky canvas{position:absolute;inset:0;width:100%;height:100%}
+.skytop{position:absolute;left:0;right:0;top:0;padding:calc(18px + var(--st)) 20px 10px;text-align:center;pointer-events:none}
+.skytop h2{margin:0;font:700 26px/1.1 var(--serif);background:linear-gradient(100deg,#fff,#cfe2ff 60%,#9d8cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.skytop p{margin:4px 0 0;color:#a9b8d8;font-size:13px}
+.skyback{position:absolute;left:50%;bottom:calc(20px + var(--sb));transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;color:#cfe2ff;font-size:12.5px;padding:10px 18px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(207,226,255,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.skyback b{font-size:18px;line-height:1;animation:hintb 2.6s ease-in-out infinite reverse}
+.starpop{position:absolute;left:16px;right:16px;bottom:calc(86px + var(--sb));padding:16px;border-radius:22px;background:rgba(12,20,40,.82);border:1px solid rgba(207,226,255,.22);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);animation:rise .3s cubic-bezier(.2,.8,.2,1);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.starpop b{display:block;font:700 19px/1.2 var(--serif);margin:4px 0 6px}
+.starpop p{margin:0 0 12px;color:#c9d3ea;font-size:14.5px}
+/* badges */
+.ranks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rank{padding:12px;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);position:relative;overflow:hidden}
+.rank::before{content:"";position:absolute;inset:auto -30% -60% auto;width:80%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--c),transparent 65%);opacity:.18}
+.rank .rn{font:700 16px/1.15 var(--serif)}.rank .rl{font-size:12px;color:var(--mut)}
+.rank .track{height:6px;margin-top:8px}
+.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.bdg{text-align:center;padding:12px 6px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.bdg .bi{font-size:30px;line-height:1.1;display:block;filter:grayscale(1) brightness(.5);opacity:.5}
+.bdg b{display:block;font-size:12.5px;margin-top:6px}.bdg span{display:block;font-size:11px;color:var(--mut);margin-top:2px;line-height:1.3}
+.bdg.got{border-color:rgba(255,214,102,.45);background:linear-gradient(160deg,rgba(255,214,102,.12),rgba(255,122,89,.05));box-shadow:0 0 26px rgba(255,214,102,.12)}
+.bdg.got .bi{filter:none;opacity:1;text-shadow:0 0 16px rgba(255,214,102,.7);animation:pop .5s}
+.unlock{position:fixed;left:50%;bottom:calc(100px + var(--sb));transform:translateX(-50%);z-index:80;display:flex;align-items:center;gap:12px;padding:12px 18px;border-radius:20px;background:linear-gradient(120deg,rgba(255,214,102,.95),rgba(255,160,110,.95));color:#2a1405;font-weight:700;box-shadow:0 18px 50px rgba(255,160,110,.4);animation:unl 3.2s cubic-bezier(.2,.8,.2,1) forwards;pointer-events:none;max-width:90vw}
+.unlock .bi{font-size:28px}
+@keyframes unl{0%{opacity:0;transform:translate(-50%,20px) scale(.9)}10%,80%{opacity:1;transform:translate(-50%,0) scale(1)}100%{opacity:0;transform:translate(-50%,14px)}}
 .tog input{width:20px;height:20px;accent-color:var(--acc)}
 </style>
 </head>
 <body>
 <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div><div class="grain" aria-hidden="true"></div>
+<div id="ksky" aria-label="Knowledge sky"><canvas id="skyc"></canvas><div class="skytop"><h2>Your knowledge sky</h2><p id="skystat"></p></div><div id="skypop"></div><button class="skyback" data-a="skyClose"><b>⌃</b>Back to the orb</button></div>
 <main id="main"><p class="mut">Loading…</p></main>
 <div id="verdict"></div>
 <nav id="nav"></nav>
@@ -214,7 +246,7 @@ async function load(){
  BYID={};(DATA.lessons||[]).forEach(l=>BYID[l.id]=l);
  try{const r=await fetch('quick.json',{cache:'no-cache'});QUICK=(await r.json()).quick||[]}catch(e){try{const c=await caches.match('quick.json');if(c)QUICK=(await c.json()).quick||[]}catch(e2){}}
  QBYID={};QUICK.forEach(q=>QBYID[q.id]=q);if(!ST.qseen)ST.qseen={};
- ST.lastVisit=dkey();day().opens++;save();render();
+ ST.lastVisit=dkey();day().opens++;save();render();setTimeout(checkBadges,1500);
 }
 const tname=t=>(DATA.topics||{})[t]||t;
 
@@ -253,14 +285,14 @@ function nextCard(){
 function tick(){if(document.visibilityState!=='visible'||tab!=='learn'||!CUR)return;secs++;day().secs++;if(secs%15===0)save()}
 function startTimer(){clearInterval(timer);secs=0;timer=setInterval(tick,1000)}
 function finishLesson(v){clearInterval(timer);
- if(CUR.kind==='quick'){const q=QBYID[CUR.id];const r=ST.qseen[q.id]||(ST.qseen[q.id]={});r.t=Date.now();r.v=v;if(CUR.ans!=null)r.ok=CUR.ok;bump(q.topic,v===1?1.5:-1.5);if(r.ok)bump(q.topic,.5);day().lessons+=0;save();return}
+ if(CUR.kind==='quick'){const q=QBYID[CUR.id];const r=ST.qseen[q.id]||(ST.qseen[q.id]={});r.t=Date.now();r.v=v;if(CUR.ans!=null){r.ok=CUR.ok;if(CUR.ok)ST.qright=(ST.qright||0)+1}bump(q.topic,v===1?1.5:-1.5);if(r.ok)bump(q.topic,.5);day().lessons+=0;save();return}
  const l=BYID[CUR.id];const r=ST.seen[l.id]||(ST.seen[l.id]={t:0,secs:0});
  r.t=Date.now();r.secs=(r.secs||0)+secs;r.v=v;r.remix=false;
  const inThread=!!THREAD;
  if(!(inThread&&v===-1))bump(l.topic,v===1?3:-3);if(secs>=30)bump(l.topic,1);
- if(v===1||secs>=30){if(!r.done){r.done=true;day().lessons++}if(!ST.quiz[l.id])ST.quiz[l.id]={due:addDays(dkey(),1),step:0}}
+ if(v===1||secs>=30){if(!r.done){r.done=true;day().lessons++;const hr=new Date().getHours();if(hr<4)ST.owl=1;if(hr>=4&&hr<7)ST.lark=1}if(!ST.quiz[l.id])ST.quiz[l.id]={due:addDays(dkey(),1),step:0}}
  if(inThread&&v===-1)THREAD=null;
- save()}
+ ST.bestStreak=Math.max(ST.bestStreak||0,streak());save();setTimeout(checkBadges,500)}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){const h=+sessionStorage.getItem('curio-h')||0;if(h&&Date.now()-h>10*60e3){day().opens++;save()}}else{sessionStorage.setItem('curio-h',Date.now());save()}});
 
 
@@ -321,14 +353,14 @@ async function phoneId(){try{const d=await api('/me/player/devices');const ok=(d
   if(ph){SP.phoneId=ph.id;SP.phoneName=ph.name;NOPHONE=false;spSave();return ph.id}}catch(e){}return SP.phoneId||null}
 function barHtml(){if(!spOn())return '';const pl=SP.playlist;
  return `<div class="music" id="mbar"><span class="eq ${NP&&NP.playing&&isPhone(NP.dev)?'on':''}"><i></i><i></i><i></i></span><span class="nm">${NP?`<b>${esc(NP.name)}</b> · ${esc(NP.artist)}${NOPHONE?`<br><span style="font-size:12px">Phone not available: <a href="https://open.spotify.com/" target="_blank" rel="noopener">open Spotify once</a></span>`:NP.dev&&!isPhone(NP.dev)?`<br><span class="mut" style="font-size:12px">on ${esc(NP.dev.name)} · tap ▶ to play on your phone</span>`:''}`:NOPHONE?'<b>Open Spotify once</b> so your phone can play<br><a href="https://open.spotify.com/" target="_blank" rel="noopener" style="font-size:12px">Open Spotify</a>':pl?esc(pl.name):'Pick a playlist in Progress → Music'}</span><button class="mb" data-a="mPlay" aria-label="Play or pause">${NP&&NP.playing&&isPhone(NP.dev)?'❚❚':'▶'}</button><button class="mb" data-a="mNext" aria-label="Next song">⏭</button></div>`}
-function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml();if(NP&&NP.playing&&isPhone(NP.dev)){songStop();ambientStop()}else{if(NP&&!NP.playing)SPHUSH=0;if(!SONG.playing&&songWanted())songStart();if(!AMB&&AC&&ambientWanted())ambientStart()}}
+function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml();if(NP&&NP.playing&&isPhone(NP.dev)){songStop();ambientStop()}else{if((!NP||!NP.playing)&&SPHUSH&&Date.now()-SPHUSH>2500)SPHUSH=0;if(!SONG.playing&&songWanted())songStart();if(!AMB&&AC&&ambientWanted())ambientStart()}}
 async function spStartPlaylist(quiet){const pl=SP.playlist;if(!pl){if(!quiet)toast('Pick a playlist in Progress → Music');return}hushForSpotify();
- const id=await phoneId();if(!id){NOPHONE=true;drawBar();return}
+ const id=await phoneId();if(!id){NOPHONE=true;unhush();drawBar();return}
  try{await api('/me/player/play?device_id='+encodeURIComponent(id),{method:'PUT',body:{context_uri:pl.uri}});NOPHONE=false}
- catch(e){if(e.status===404){NOPHONE=true;drawBar();return}if(!quiet)toast(e.status===403?'Spotify says this needs Premium':'Spotify didn\'t respond. Try again.');return}
+ catch(e){unhush();if(e.status===404){NOPHONE=true;drawBar();return}if(!quiet)toast(e.status===403?'Spotify says this needs Premium':'Spotify didn\'t respond. Try again.');return}
  try{await api('/me/player/shuffle?state=true&device_id='+encodeURIComponent(id),{method:'PUT'})}catch(e){}setTimeout(spPoll,900)}
-async function toPhone(){hushForSpotify();const id=await phoneId();if(!id){NOPHONE=true;drawBar();return false}
- try{await api('/me/player',{method:'PUT',body:{device_ids:[id],play:true}});NOPHONE=false;setTimeout(spPoll,900);return true}catch(e){if(e.status===404){NOPHONE=true;drawBar()}return false}}
+async function toPhone(){hushForSpotify();const id=await phoneId();if(!id){NOPHONE=true;unhush();drawBar();return false}
+ try{await api('/me/player',{method:'PUT',body:{device_ids:[id],play:true}});NOPHONE=false;setTimeout(spPoll,900);return true}catch(e){unhush();if(e.status===404){NOPHONE=true;drawBar()}return false}}
 
 // Pause Spotify when you leave Curio, resume when you come back.
 document.addEventListener('visibilitychange',()=>{if(!spOn()||!SP.autoPause)return;
@@ -391,6 +423,7 @@ function sparksAt(el,color,n){if(!el)return;const r=el.getBoundingClientRect();s
 let AMB=null,AMBraf=0;
 let SPHUSH=0;const spotifyOn=()=>(NP&&NP.playing&&isPhone(NP.dev))||Date.now()-SPHUSH<7000;
 function hushForSpotify(){SPHUSH=Date.now();ambientStop();songStop()}
+function unhush(){SPHUSH=0;if(songWanted())songStart();if(!AMB&&ambientWanted())ambientStart()}
 function ambientWanted(){return ST.ambient!==false&&ST.sound!==false&&!(tab==='learn'&&CUR&&songActive())&&document.visibilityState==='visible'&&!spotifyOn()}
 const ambLevel=()=>tab!=='learn'?.6:CUR?.55:.9;
 function ambientStart(){if(!ambientWanted()){ambientStop();return}const a=ac();if(!a)return;if(AMB){AMB.g.gain.cancelScheduledValues(a.currentTime);AMB.g.gain.setTargetAtTime(ambLevel(),a.currentTime,.8);orbLoop();return}
@@ -458,7 +491,112 @@ function songStop(fast){if(!SONG.playing||!AC)return;const a=AC;SONG.offset=a.cu
  try{g.gain.cancelScheduledValues(a.currentTime);g.gain.setTargetAtTime(0,a.currentTime,fast?.06:.45);setTimeout(()=>{try{src.stop();g.disconnect()}catch(e){}},fast?350:2400)}catch(e){}}
 function songVol(v){ST.songVol=v;save();if(SONG.playing&&SONG.g&&AC){SONG.g.gain.cancelScheduledValues(AC.currentTime);SONG.g.gain.setTargetAtTime(v,AC.currentTime,.1)}}
 window.__curioDebug=()=>({ambient:!!AMB,song:SONG.playing,spotify:spotifyOn()});
-function soundScene(){setTimeout(ambientStart,60);if(tab==='learn'&&CUR)songStart();else songStop()}
+function soundScene(){setTimeout(ambientStart,60);if(tab==='learn'&&CUR){songStart();setTimeout(()=>{if(!SONG.playing&&songWanted())songStart()},1500);setTimeout(()=>{if(!SONG.playing&&songWanted())songStart()},7500)}else songStop()}
+
+
+// ---------- knowledge sky ----------
+const SKY={open:false,raf:0,stars:[],bg:[],shoot:null,t0:0,sel:null,w:0,h:0,dpr:1};
+function hashf(str){let h=2166136261;for(const c of str){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0)/4294967295}
+function learnedIds(){return Object.entries(ST.seen).filter(([id,r])=>BYID[id]&&(r.done||r.v===1||ST.saved.includes(id))).sort((a,b)=>(a[1].t||0)-(b[1].t||0))}
+function buildSky(){const c=$('#skyc');const dpr=Math.min(2,window.devicePixelRatio||1);const w=innerWidth,h=innerHeight;SKY.w=w;SKY.h=h;SKY.dpr=dpr;c.width=w*dpr;c.height=h*dpr;
+ SKY.bg=Array.from({length:Math.round(w*h/2600)},(_,i)=>({x:hashf('bx'+i)*w,y:hashf('by'+i)*h,r:.3+hashf('br'+i)*1.1,p:hashf('bp'+i)*6.28,s:.6+hashf('bs'+i)*1.8}));
+ const L=learnedIds();const by={};L.forEach(([id,r])=>{const t=BYID[id].topic;(by[t]=by[t]||[]).push([id,r])});
+ const topics=Object.keys(by).sort((a,b)=>(ST.score[b]||0)-(ST.score[a]||0));
+ SKY.stars=[];SKY.groups=[];const n=topics.length;const cols=n<=2?n||1:n<=6?2:3,rows=Math.ceil(n/cols)||1;const top=118,bot=h-120,cw=w/cols,ch=(bot-top)/rows;
+ topics.forEach((t,ti)=>{const row=Math.floor(ti/cols),cl=ti%cols;const off=(row%2)?cw*.18:-cw*.12;const gx=Math.min(w-40,Math.max(40,cw*(cl+.5)+off*(cols>1?1:0)+(hashf(t+'x')-.5)*cw*.25)),gy=top+ch*(row+.55)+(hashf(t+'y')-.5)*ch*.25;
+  const sc=Math.max(0,ST.score[t]||0);const grp={t,x:gx,y:gy,glow:Math.min(1,.25+sc/30),stars:[]};const spread=Math.min(cw,ch)*.33;
+  by[t].forEach(([id,r],i)=>{const a=hashf(id+'a')*Math.PI*2,d=(i===0?0:8+hashf(id+'d')*Math.min(spread,14+by[t].length*6));const liked=r.v===1,saved=ST.saved.includes(id),nah=r.v===-1;
+   const st={id,t,x:gx+Math.cos(a)*d,y:gy+Math.sin(a)*d*.8,r:liked?2.6:nah?1.1:1.8,saved,nah,p:hashf(id+'p')*6.28,delay:(ti*110+i*55)};st.r+=Math.min(1.4,sc/25);grp.stars.push(st);SKY.stars.push(st)});
+  SKY.groups.push(grp)});
+ $('#skystat').textContent=L.length?`${L.length} star${L.length>1?'s':''} · ${topics.length} constellation${topics.length>1?'s':''} · tap a star`:'Learn something and your first star appears';}
+function drawSky(){const c=$('#skyc');if(!c)return;const g=c.getContext('2d');const {w,h,dpr}=SKY;const now=performance.now(),el=now-SKY.t0;g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);
+ const px=(TILT.x||0)*10,py=(TILT.y||0)*10;
+ // nebulae per constellation
+ SKY.groups.forEach(gr=>{const rad=g.createRadialGradient(gr.x+px*.5,gr.y+py*.5,0,gr.x+px*.5,gr.y+py*.5,140);rad.addColorStop(0,hexA(col(gr.t),.16*gr.glow+.04));rad.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=rad;g.fillRect(0,0,w,h)});
+ // background stars
+ SKY.bg.forEach(s=>{const a=.35+.35*Math.sin(now/1000*s.s+s.p);g.globalAlpha=Math.min(1,el/900)*a;g.fillStyle='#dfe8ff';g.beginPath();g.arc(s.x+px*.3,s.y+py*.3,s.r,0,6.283);g.fill()});g.globalAlpha=1;
+ // constellation lines
+ SKY.groups.forEach(gr=>{const st=gr.stars;if(st.length<2)return;g.strokeStyle=hexA(col(gr.t),.32);g.lineWidth=1;g.beginPath();st.forEach((s,i)=>{const k=Math.min(1,Math.max(0,(el-s.delay-300)/500));if(i===0)g.moveTo(s.x+px,s.y+py);else if(k>0){const p0=st[i-1];g.lineTo(p0.x+px+(s.x-p0.x)*k,p0.y+py+(s.y-p0.y)*k);g.moveTo(p0.x+px+(s.x-p0.x)*k,p0.y+py+(s.y-p0.y)*k)}});g.stroke()});
+ // stars
+ SKY.stars.forEach(s=>{const k=Math.min(1,Math.max(0,(el-s.delay)/450));if(k<=0)return;const tw=.75+.25*Math.sin(now/700+s.p);const x=s.x+px,y=s.y+py,r=s.r*(k<1?1+(1-k)*2:1);
+  const glow=g.createRadialGradient(x,y,0,x,y,r*7);glow.addColorStop(0,hexA(col(s.t),(s.nah?.25:.55)*tw*k));glow.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=glow;g.beginPath();g.arc(x,y,r*7,0,6.283);g.fill();
+  g.globalAlpha=k*(s.nah?.5:1);g.fillStyle='#fff';g.beginPath();g.arc(x,y,r,0,6.283);g.fill();
+  if(!s.nah&&r>2.2){g.strokeStyle=hexA('#ffffff',.5*tw);g.lineWidth=.7;g.beginPath();g.moveTo(x-r*3.2,y);g.lineTo(x+r*3.2,y);g.moveTo(x,y-r*3.2);g.lineTo(x,y+r*3.2);g.stroke()}
+  if(s.saved){g.strokeStyle=hexA('#ffd666',.7*tw);g.lineWidth=1.2;g.beginPath();g.arc(x,y,r+4,0,6.283);g.stroke()}
+  if(SKY.sel===s.id){g.strokeStyle='rgba(255,255,255,.9)';g.lineWidth=1.4;g.beginPath();g.arc(x,y,r+9+Math.sin(now/200)*1.5,0,6.283);g.stroke()}g.globalAlpha=1});
+ // labels
+ g.textAlign='center';g.font='700 11px "Schibsted Grotesk",system-ui';SKY.groups.forEach(gr=>{const k=Math.min(1,Math.max(0,(el-500)/700));g.globalAlpha=k*(.45+gr.glow*.55);g.fillStyle=col(gr.t);const lo=Math.max(...gr.stars.map(s=>s.y));const lab=tname(gr.t).toUpperCase();const hw=g.measureText(lab).width/2+8;g.fillText(lab,Math.min(w-hw,Math.max(hw,gr.x+px)),lo+24+py)});g.globalAlpha=1;
+ // shooting star
+ if(!SKY.shoot&&Math.random()<.004)SKY.shoot={x:Math.random()*w*.7,y:Math.random()*h*.35,vx:6+Math.random()*4,vy:2.5+Math.random()*2,life:1};
+ if(SKY.shoot){const s=SKY.shoot;const tail=g.createLinearGradient(s.x,s.y,s.x-s.vx*12,s.y-s.vy*12);tail.addColorStop(0,`rgba(255,255,255,${s.life})`);tail.addColorStop(1,'rgba(255,255,255,0)');g.strokeStyle=tail;g.lineWidth=1.6;g.beginPath();g.moveTo(s.x,s.y);g.lineTo(s.x-s.vx*12,s.y-s.vy*12);g.stroke();s.x+=s.vx;s.y+=s.vy;s.life-=.012;if(s.life<=0||s.x>w+50)SKY.shoot=null}
+ if(SKY.open)SKY.raf=requestAnimationFrame(drawSky)}
+function hexA(hex,a){const h=hex.replace('#','');const n=parseInt(h.length===3?h.split('').map(c=>c+c).join(''):h,16);return `rgba(${n>>16&255},${n>>8&255},${n&255},${Math.max(0,Math.min(1,a)).toFixed(3)})`}
+function skySound(){tone(523.25,0,1.4,'sine',.035);tone(783.99,.12,1.6,'sine',.03);tone(1174.66,.3,1.8,'sine',.022);noise(0,1.2,.025,2500,600)}
+function openSky(fromDrag){const k=$('#ksky');const m=$('#main');if(SKY.open)return;SKY.open=true;SKY.sel=null;$('#skypop').innerHTML='';buildSky();SKY.t0=performance.now();k.classList.add('on');cancelAnimationFrame(SKY.raf);SKY.raf=requestAnimationFrame(drawSky);
+ sfx('swell');setTimeout(skySound,250);const cur=fromDrag||0;
+ k.animate([{transform:`translateY(calc(-100% + ${cur}px))`},{transform:'translateY(0)'}],{duration:650,easing:'cubic-bezier(.2,.8,.2,1)',fill:'forwards'});
+ m.animate([{transform:`translateY(${cur}px)`,opacity:1},{transform:'translateY(55vh)',opacity:0}],{duration:650,easing:'cubic-bezier(.2,.8,.2,1)',fill:'forwards'});
+ $('#nav').animate([{opacity:1},{opacity:0}],{duration:400,fill:'forwards'})}
+function closeSky(fromDrag){const k=$('#ksky');const m=$('#main');if(!SKY.open)return;const cur=fromDrag||0;sfx('open');
+ k.animate([{transform:`translateY(${cur}px)`},{transform:'translateY(-100%)'}],{duration:600,easing:'cubic-bezier(.5,0,.2,1)',fill:'forwards'}).onfinish=()=>{k.classList.remove('on');SKY.open=false;cancelAnimationFrame(SKY.raf)};
+ m.animate([{transform:'translateY(55vh)',opacity:0},{transform:'translateY(0)',opacity:1}],{duration:600,easing:'cubic-bezier(.5,0,.2,1)',fill:'forwards'}).onfinish=a=>{m.getAnimations().forEach(x=>x.cancel())};
+ $('#nav').animate([{opacity:0},{opacity:1}],{duration:500,fill:'forwards'}).onfinish=()=>$('#nav').getAnimations().forEach(x=>x.cancel())}
+// pull down on the home screen (above and around the orb) to reveal the sky
+function attachPull(){const z=$('#startz');if(!z||z._pull)return;z._pull=1;let y0=0,x0=0,dy=0,on=false,lock=null;const k=$('#ksky'),m=$('#main');
+ z.addEventListener('pointerdown',e=>{on=true;lock=null;y0=e.clientY;x0=e.clientX;dy=0},{passive:true});
+ z.addEventListener('pointermove',e=>{if(!on||SKY.open)return;const my=e.clientY-y0,mx=e.clientX-x0;if(lock===null&&(Math.abs(my)>10||Math.abs(mx)>10))lock=(my>0&&Math.abs(my)>Math.abs(mx))?'y':'n';if(lock!=='y')return;
+  dy=Math.max(0,my);if(!k.classList.contains('on')){k.classList.add('on');buildSky();SKY.t0=performance.now()-400;cancelAnimationFrame(SKY.raf);SKY.open=true;SKY.raf=requestAnimationFrame(drawSky);SKY.open=false}
+  const e2=dy*.85;k.style.transform=`translateY(calc(-100% + ${e2}px))`;m.style.transform=`translateY(${e2*.6}px)`;m.style.opacity=String(Math.max(.2,1-dy/420))},{passive:true});
+ const end=()=>{if(!on)return;on=false;if(lock!=='y'){lock=null;return}lock=null;const e2=dy*.85;k.style.transform='';m.style.transform='';m.style.opacity='';
+  window.__noClickUntil=Date.now()+400;if(dy>110){SKY.open=false;openSky(e2)}else{k.animate([{transform:`translateY(calc(-100% + ${e2}px))`},{transform:'translateY(-100%)'}],{duration:300,easing:'ease-out'}).onfinish=()=>{if(!SKY.open){k.classList.remove('on');cancelAnimationFrame(SKY.raf)}};m.animate([{transform:`translateY(${e2*.6}px)`},{transform:'none'}],{duration:300,easing:'ease-out'})}};
+ z.addEventListener('pointerup',end);z.addEventListener('pointercancel',end)}
+// on the sky: drag up to go back, tap a star to see it
+(()=>{const k=document.getElementById('ksky');let y0=0,x0=0,dy=0,on=false,moved=false;
+ k.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;on=true;moved=false;y0=e.clientY;x0=e.clientX;dy=0},{passive:true});
+ k.addEventListener('pointermove',e=>{if(!on||!SKY.open)return;const my=e.clientY-y0;if(Math.abs(my)>8||Math.abs(e.clientX-x0)>8)moved=true;dy=Math.min(0,my);if(dy<0)k.style.transform=`translateY(${dy}px)`},{passive:true});
+ k.addEventListener('pointerup',e=>{if(!on)return;on=false;k.style.transform='';if(dy<-90){closeSky(dy);return}if(dy<0){k.animate([{transform:`translateY(${dy}px)`},{transform:'translateY(0)'}],{duration:250,easing:'ease-out'})}
+  if(!moved){const px=(TILT.x||0)*10,py=(TILT.y||0)*10;let best=null,bd=28;SKY.stars.forEach(s=>{const d=Math.hypot(s.x+px-e.clientX,s.y+py-e.clientY);if(d<bd){bd=d;best=s}});
+   if(best){SKY.sel=best.id;const l=BYID[best.id];twinkleNote();$('#skypop').innerHTML=`<div class="starpop" style="--c:${col(l.topic)}"><span class="tag">${esc(tname(l.topic))}</span><b>${esc(l.title)}</b><p>${esc(l.hook)}</p><div style="display:flex;gap:8px"><button class="btn" data-a="skyRead" data-id="${l.id}">Read again</button><button class="btn" data-a="skyPopClose">Close</button></div></div>`}else{SKY.sel=null;$('#skypop').innerHTML=''}}});
+ k.addEventListener('pointercancel',()=>{on=false;k.style.transform=''})})();
+function twinkleNote(){const f=[1046.5,1318.5,1568,1760][Math.floor(Math.random()*4)];tone(f,0,1.2,'sine',.04)}
+window.addEventListener('resize',()=>{if(SKY.open)buildSky()});
+
+// ---------- ranks and badges ----------
+const RANKNAME={finance:'Money mind',markets:'Trader',philosophy:'Philosopher',politics:'Politico',psychology:'Mind reader',business:'Strategist',data:'Analyst',history:'Historian',science:'Scientist',tech:'Technologist',skills:'Maker',economics:'Economist',news:'Newshound'};
+const TIERS=[3,8,15,30,50];const ROMAN=['I','II','III','IV','V'];
+function topicDone(){const c={};Object.entries(ST.seen).forEach(([id,r])=>{const l=BYID[id];if(l&&r.done)c[l.topic]=(c[l.topic]||0)+1});return c}
+function rankOf(n){let t=-1;TIERS.forEach((v,i)=>{if(n>=v)t=i});return t}
+function totalDone(){return Object.values(ST.seen).filter(r=>r.done).length}
+const BADGES=[
+ ['first','🌱','First spark','Finish your first lesson',()=>totalDone()>=1],
+ ['ten','✨','Ten bright ideas','Finish 10 lessons',()=>totalDone()>=10],
+ ['fifty','🌟','Half a hundred','Finish 50 lessons',()=>totalDone()>=50],
+ ['hundred','💫','Centurion','Finish 100 lessons',()=>totalDone()>=100],
+ ['s3','🔥','On a roll','3-day streak',()=>streakBest()>=3],
+ ['s7','🔥','Week of wonder','7-day streak',()=>streakBest()>=7],
+ ['s30','☄️','Unstoppable','30-day streak',()=>streakBest()>=30],
+ ['deep','🕳️','Deep diver','Go deeper 5 times',()=>(ST.deepers||0)>=5],
+ ['myth','🧨','Myth buster','Get 10 quick cards right',()=>(ST.qright||0)>=10],
+ ['recall','🧠','Memory palace','Answer 10 recall questions right',()=>(ST.recallRight||0)>=10],
+ ['curious','❓','Curious cat','Open 25 follow-up answers',()=>(ST.fuCount||0)>=25],
+ ['collector','★','Collector','Save 10 lessons',()=>ST.saved.length>=10],
+ ['explorer','🧭','Explorer','Learn in 10 different topics',()=>Object.keys(topicDone()).length>=10],
+ ['owl','🦉','Night owl','Learn something after midnight',()=>!!ST.owl],
+ ['lark','🌅','Early bird','Learn something before 7am',()=>!!ST.lark],
+ ['swap','📵','Scroll swap','Open Curio 25 times',()=>Object.values(ST.days).reduce((a,d)=>a+(d.opens||0),0)>=25],
+ ['hour','⏳','Hour of wonder','Spend 60 minutes learning',()=>Object.values(ST.days).reduce((a,d)=>a+(d.secs||0),0)>=3600],
+ ['sky','🌌','Stargazer','Fill your sky with 30 stars',()=>learnedIds().length>=30]];
+function streakBest(){const ks=Object.keys(ST.days).filter(k=>ST.days[k].secs>=60).sort();let best=0,run=0,prev=null;ks.forEach(k=>{run=(prev&&addDays(prev,1)===k)?run+1:1;best=Math.max(best,run);prev=k});return Math.max(best,ST.bestStreak||0)}
+function checkBadges(){if(!ST.badges)ST.badges={};const fresh=[];BADGES.forEach(([id,ic,nm,ds,fn])=>{try{if(!ST.badges[id]&&fn()){ST.badges[id]=Date.now();fresh.push([ic,nm])}}catch(e){}});
+ const tc=topicDone();if(!ST.ranks)ST.ranks={};Object.entries(tc).forEach(([t,n])=>{const r=rankOf(n);if(r>(ST.ranks[t]??-1)){ST.ranks[t]=r;fresh.push(['🏅',`${RANKNAME[t]||tname(t)} ${ROMAN[r]}`])}});
+ if(fresh.length){save();fresh.slice(0,2).forEach(([ic,nm],i)=>setTimeout(()=>showUnlock(ic,nm),i*1600))}}
+function showUnlock(ic,nm){const d=document.createElement('div');d.className='unlock';d.innerHTML=`<span class="bi">${ic}</span><span>Unlocked: ${esc(nm)}</span>`;document.body.appendChild(d);sfx('right');setTimeout(()=>{const r=d.getBoundingClientRect();sparks(r.left+r.width/2,r.top+r.height/2,'#ffd666',26)},120);setTimeout(()=>d.remove(),3300)}
+function badgesHtml(){const tc=topicDone();const ts=Object.keys(DATA.topics||{}).filter(t=>DATA.lessons.some(l=>l.topic===t));
+ const ranks=ts.map(t=>{const n=tc[t]||0,r=rankOf(n),next=TIERS[r+1];const prev=r>=0?TIERS[r]:0;const pct=next?((n-prev)/(next-prev))*100:100;
+  return `<div class="rank" style="--c:${col(t)}"><div class="rn">${esc(RANKNAME[t]||tname(t))} ${r>=0?ROMAN[r]:''}</div><div class="rl">${r<0?`${n}/${TIERS[0]} to rank I`:next?`${n} learned · ${next-n} to ${ROMAN[r+1]}`:`${n} learned · max rank`}</div><div class="track"><i style="width:${Math.max(3,pct)}%"></i></div></div>`}).join('');
+ const bs=BADGES.map(([id,ic,nm,ds])=>`<div class="bdg ${ST.badges&&ST.badges[id]?'got':''}"><span class="bi">${ic}</span><b>${esc(nm)}</b><span>${esc(ds)}</span></div>`).join('');
+ const got=BADGES.filter(([id])=>ST.badges&&ST.badges[id]).length;
+ return `<h2>Ranks</h2><div class="ranks">${ranks}</div><h2>Badges <span class="mut small">${got}/${BADGES.length}</span></h2><div class="badges">${bs}</div>`}
 
 let flying=false;
 function curTopic(){if(!CUR)return '';return CUR.kind==='quick'?QBYID[CUR.id].topic:(BYID[CUR.id]||{}).topic}
@@ -482,7 +620,7 @@ function quickCard(q){const a=CUR.ans;let body='';
  const rev=(a!=null||q.type==='wow')&&q.why?`<p class="reveal">${a!=null?`<b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Yep.':'Nope.'}</b> `:''}${esc(q.why)}</p>`:'';
  return `<article class="lesson qc sw ${a!=null?'still':''}" id="card" style="--c:${col(q.topic)}"><span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span><span class="tag">${esc(tname(q.topic))}</span>${body}${rev}</article>`}
 V.learn=()=>{
- if(!CUR){const td=day();return barHtml()+`<div class="start"><div class="orbwrap"><div class="orbit" style="animation-duration:7s"><i style="--oc:#ff7a59"></i></div><div class="orbit" style="animation-duration:12s;animation-direction:reverse;inset:-9%"><i style="--oc:#7fe0c2"></i></div><div class="orbit" style="animation-duration:17s;inset:-18%"><i style="--oc:#9d8cff"></i></div><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button></div><p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
+ if(!CUR){const td=day();return barHtml()+`<div class="start" id="startz"><button class="skyhint" data-a="skyOpen"><b>⌄</b>pull down for your sky</button><div class="orbwrap"><div class="orbit" style="animation-duration:7s"><i style="--oc:#ff7a59"></i></div><div class="orbit" style="animation-duration:12s;animation-direction:reverse;inset:-9%"><i style="--oc:#7fe0c2"></i></div><div class="orbit" style="animation-duration:17s;inset:-18%"><i style="--oc:#9d8cff"></i></div><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button></div><p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
  if(CUR.kind==='quick')return barHtml()+quickCard(QBYID[CUR.id]);
  const l=BYID[CUR.id];
  if(CUR.kind==='quiz'){const q=l.quiz,ans=CUR.ans;
@@ -503,6 +641,7 @@ V.learn.after=()=>{
  $('#verdict').innerHTML=qReady?`<div class="verdict"><button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button></div>`:CUR&&CUR.reread?`<div class="verdict"><button class="btn" data-a="backLib" style="min-height:52px;padding:12px 22px">← Back to library</button></div>`:CUR&&(CUR.kind==='lesson'||CUR.ans!=null)?`<div class="verdict">${CUR.kind==='lesson'?'<button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button>':'<button class="vb y" data-a="next" aria-label="Next">→</button>'}</div>`:'';
  if(CUR&&CUR.kind==='lesson'&&!CUR.reread){startTimer();attachSwipe()}
  if(qReady)attachSwipe();
+ if(!CUR)attachPull();
  const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}};
 V.interests=()=>{const ts=Object.keys(DATA.topics||{}).filter(t=>DATA.lessons.some(l=>l.topic===t));const mx=Math.max(5,...ts.map(t=>ST.score[t]||0));const tops=topTopics(3);
  return `<h1>Your interests</h1><section class="panel"><p style="margin:0 0 6px">${tops.length?`You're most into <b>${tops.map(t=>esc(tname(t))).join(', ')}</b>. You'll see more of these, with the odd surprise.`:'Tick and cross a few lessons and this fills in.'}</p>
@@ -523,6 +662,7 @@ V.progress=()=>{const ds=[];for(let i=6;i>=0;i--){const k=addDays(dkey(),-i);ds.
  return `<h1>Progress</h1><div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${mins(weekSecs())}</b><span>min this week</span></div><div class="stat"><b>${les}</b><span>learned this week</span></div></div>
  <section class="panel" style="margin-top:12px"><b>Minutes learning, last 7 days</b><div class="week">${ds.map(([k,s])=>`<div class="${k===dkey()?'t':''}"><span>${mins(s)}</span><i style="height:${s/mx*100}%"></i>${['Su','Mo','Tu','We','Th','Fr','Sa'][new Date(k+'T12:00').getDay()]}</div>`).join('')}</div>
  <p class="mut small" style="margin:10px 0 0">Opened ${opens} time${opens===1?'':'s'} this week instead of scrolling.</p></section>
+ ${badgesHtml()}
  <h2>Feel</h2><section class="panel"><label class="tog"><input type="checkbox" id="snd" ${ST.sound!==false?'checked':''}> Sound effects</label><label class="tog"><input type="checkbox" id="mot" ${ST.motion!==false?'checked':''}> Fly-away cards and sparks</label><label class="tog"><input type="checkbox" id="tlt" ${ST.tilt!==false?'checked':''}> Tilt and shake effects${ST.tiltDenied?' <span class="small" style="color:#ffd666">(motion access was declined: close Curio fully and reopen it to be asked again)</span>':''}</label><label class="tog"><input type="checkbox" id="amb" ${ST.ambient!==false?'checked':''}> Ambient hum around the app (goes quiet while Spotify plays)</label><p class="mut small" style="margin:4px 0 0">Sounds mix with your music. If you hear nothing, check your iPhone's silent switch.</p></section>
  <h2>Learning song</h2><section class="panel"><p style="margin:0 0 6px">${SONG.blob?`🎵 <b>${esc(SONG.name)}</b>`:'No song chosen'}</p>
  <p class="mut small" style="margin:0 0 10px">Loops softly while you're on the cards, fading in, and replaces the orb's hum there (the hum stays on the home screen). It only plays when Spotify isn't playing on your phone. The file stays on this phone.</p>
@@ -540,7 +680,7 @@ function musicPanel(){
  <input class="inp" id="cid" placeholder="Paste Client ID" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn" data-a="saveCid" style="margin-top:8px">Save and connect</button>`;
  if(!spOn())return `${SP.lastErr?`<p class="small" style="margin:0 0 8px;color:#ffd666">Signed out ${esc(new Date(SP.lastErr.t).toLocaleString('en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'}))}: ${esc(SP.lastErr.why)}. Tell Claude this message if it keeps happening.</p>`:''}<p style="margin:0 0 8px">Client ID saved. Now connect your Spotify account.</p><button class="btn" data-a="spConnect" style="background:#1ed760;color:#05210f;border-color:#1ed760">Connect Spotify</button> <button class="btn" data-a="spForget">Change Client ID</button>`;
  return `<p style="margin:0 0 6px"><b style="color:#1ed760">Connected.</b> Study playlist: <b>${SP.playlist?esc(SP.playlist.name):'not chosen yet'}</b></p>
- <label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="auto" ${SP.auto?'checked':''} style="width:20px;height:20px;accent-color:#1ed760"> Start it when I tap Surprise me</label>
+ <label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="auto" ${SP.auto?'checked':''} style="width:20px;height:20px;accent-color:#1ed760"> Start it when I tap Surprise me${songActive()?' <span class="small mut">(off while a learning song is set)</span>':''}</label>
  <label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="apause" ${SP.autoPause?'checked':''} style="width:20px;height:20px;accent-color:#1ed760"> Pause when I leave Curio, resume when I'm back</label>
  <button class="btn" data-a="loadPl">${PLS?'Refresh playlists':'Choose playlist'}</button> <button class="btn" data-a="spOff">Disconnect</button>
  <div id="pls">${PLS?PLS.map(p=>`<button class="pl ${SP.playlist&&SP.playlist.id===p.id?'on':''}" data-a="pickPl" data-id="${esc(p.id)}">${esc(p.name)}</button>`).join(''):''}</div>`}
@@ -556,7 +696,7 @@ function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML
 // ---------- actions ----------
 const ACT={
  tab:b=>{sfx('tap');if(tab==='learn'&&CUR&&CUR.kind==='lesson'&&!CUR.reread){clearInterval(timer);const r=ST.seen[CUR.id]||(ST.seen[CUR.id]={t:Date.now(),secs:0});r.secs=(r.secs||0)+secs;save()}if(b.dataset.t==='learn'&&(tab==='learn'||(CUR&&CUR.reread))){CUR=null;THREAD=null}tab=b.dataset.t;render();window.scrollTo(0,0)},
- go:()=>{if(flying)return;const o=document.querySelector('.big');const run=()=>{nextCard();if(spOn()&&SP.auto&&SP.playlist&&!(NP&&NP.playing&&isPhone(NP.dev))){if(NP&&NP.playing)toPhone();else spStartPlaylist(true)}};
+ go:()=>{if(flying)return;const o=document.querySelector('.big');const run=()=>{nextCard();if(spOn()&&SP.auto&&!songActive()&&SP.playlist&&!(NP&&NP.playing&&isPhone(NP.dev))){if(NP&&NP.playing)toPhone();else spStartPlaylist(true)}};
   unlockAudio();if(AMB&&AC){AMB.g.gain.cancelScheduledValues(AC.currentTime);AMB.g.gain.setTargetAtTime(.15,AC.currentTime,.15);if(!songActive())AMB.g.gain.setTargetAtTime(.55,AC.currentTime+1.4,1)}sfx('swell');
   if(!o||calm()){run();return}
   flying=true;const r=o.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,rad=r.width/2;
@@ -571,7 +711,7 @@ const ACT={
  ask:b=>{const l=BYID[CUR.id];let q=b.dataset.i!=null?sugsFor(l)[+b.dataset.i]:(($('#askq')||{}).value||'').trim();if(!q){toast('Type a question first');return}
   bump(l.topic,4);save();window.open(claudeLink(`I'm reading a short lesson called "${l.title}" (${tname(l.topic)}): ${l.hook}\n\n${q}\n\nKeep it short and direct, British English.`),'_blank')},
  qans:b=>{if(CUR.ans!=null)return;const l=BYID[CUR.id];CUR.ans=+b.dataset.i;const ok=CUR.ans===l.quiz.a;const q=ST.quiz[l.id]||{step:0};const g=[1,3,7,21,60];
-  if(ok){q.step=Math.min(q.step+1,g.length-1);q.due=addDays(dkey(),g[q.step]);bump(l.topic,1)}else{q.step=0;q.due=addDays(dkey(),1)}ST.quiz[l.id]=q;save();render()},
+  if(ok){q.step=Math.min(q.step+1,g.length-1);q.due=addDays(dkey(),g[q.step]);bump(l.topic,1);ST.recallRight=(ST.recallRight||0)+1;setTimeout(checkBadges,400)}else{q.step=0;q.due=addDays(dkey(),1)}ST.quiz[l.id]=q;save();render()},
 
  copyRedirect:async()=>{try{await navigator.clipboard.writeText(REDIRECT);toast('Copied')}catch(e){toast('Copy failed: select it instead')}},
  saveCid:()=>{const v=($('#cid')||{}).value||'';const id=v.trim();if(!/^[0-9a-f]{32}$/i.test(id)){toast('That doesn\'t look like a Client ID (32 letters and numbers)');return}SP.clientId=id;spSave();spLogin()},
@@ -596,16 +736,20 @@ const ACT={
   ST.tuned=Date.now();save();
   window.open('https://github.com/ryansnakes/flashcards/new/main/learn/interests?filename='+encodeURIComponent('interests-'+stamp+'.json')+'&value='+encodeURIComponent(JSON.stringify(data,null,1)),'_blank');toast('Opening GitHub…')},
  qq:b=>{const q=QBYID[CUR.id];if(CUR.ans!=null)return;const i=+b.dataset.i;CUR.ans=i;CUR.ok=q.type==='myth'?([false,true][i]===q.answer):(i===q.a);sfx(CUR.ok?'right':'wrong');if(CUR.ok)sparksAt(b,'#5fdc9c',22);render()},
- deeper:()=>{sfx('deeper');const l=BYID[CUR.id];bump(l.topic,4);THREAD={topic:l.topic,from:l.id};finishLesson(1);nextCard()},
+ deeper:()=>{sfx('deeper');ST.deepers=(ST.deepers||0)+1;const l=BYID[CUR.id];bump(l.topic,4);THREAD={topic:l.topic,from:l.id};finishLesson(1);nextCard()},
  endThread:()=>{THREAD=null;toast('Back to random');nextCard()},
  remix:b=>{const r=ST.seen[b.dataset.id];if(!r)return;r.remix=true;save();sfx('star');sparksAt(b,'#7fe0c2',12);toast('Back in the mix ↺');setTimeout(render,250)},
  unmix:b=>{const r=ST.seen[b.dataset.id];if(r){r.remix=false;save();render()}},
  songPick:()=>{const f=$('#songf');if(f)f.click()},
  songDel:b=>{if(b.dataset.sure){songRemove().then(()=>{render();toast('Song removed')})}else{b.dataset.sure=1;b.textContent='Tap again to remove'}},
+ skyOpen:()=>openSky(0),
+ skyClose:()=>closeSky(0),
+ skyPopClose:()=>{SKY.sel=null;$('#skypop').innerHTML=''},
+ skyRead:b=>{const id=b.dataset.id;closeSky(0);setTimeout(()=>{CUR={kind:'lesson',id,reread:true};tab='learn';render();window.scrollTo(0,0)},420)},
  reread:b=>{CUR={kind:'lesson',id:b.dataset.id,reread:true};tab='learn';render();window.scrollTo(0,0)},
  backLib:()=>{CUR=null;tab='library';render();window.scrollTo(0,0)},
  seg:b=>{LIBSEG=b.dataset.s;render()},
- fq:b=>{sfx('open');const l=BYID[CUR.id];const k=l.id+b.dataset.i;const was=OPENQ[k];OPENQ[k]=!was;if(!was&&!OPENQ['_b'+l.id]){OPENQ['_b'+l.id]=1;bump(l.topic,4);ST.fu=(ST.fu||[]).filter(x=>x!==l.id).concat(l.id).slice(-40);save()}
+ fq:b=>{sfx('open');const l=BYID[CUR.id];const k=l.id+b.dataset.i;const was=OPENQ[k];OPENQ[k]=!was;if(!was&&!OPENQ['_b'+l.id]){OPENQ['_b'+l.id]=1;bump(l.topic,4);ST.fu=(ST.fu||[]).filter(x=>x!==l.id).concat(l.id).slice(-40);ST.fuCount=(ST.fuCount||0)+1;save();setTimeout(checkBadges,300)}
   const y=window.scrollY;$('#main').innerHTML=V.learn();window.scrollTo(0,y);const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}},
  unsave:b=>{ST.saved=ST.saved.filter(x=>x!==b.dataset.id);save();render()},
  export:async()=>{try{await navigator.clipboard.writeText(JSON.stringify(ST));toast('Backup copied')}catch(e){toast('Copy failed')}},
@@ -613,7 +757,7 @@ const ACT={
  importGo:()=>{try{const j=JSON.parse($('#impT').value);if(!j||typeof j.seen!=='object')throw 0;ST=Object.assign({},BLANK,j);save();toast('Restored');render()}catch(e){toast('That backup could not be read')}},
  reset:b=>{if(b.dataset.sure){ST={...BLANK,lastVisit:dkey()};CUR=null;save();render();toast('Reset')}else{b.dataset.sure=1;b.textContent='Tap again to reset'}}
 };
-document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[b.dataset.a];if(f){e.preventDefault();f(b)}});
+document.addEventListener('click',e=>{if(window.__noClickUntil&&Date.now()<window.__noClickUntil){e.preventDefault();return}const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[b.dataset.a];if(f){e.preventDefault();f(b)}});
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 (async()=>{try{await songLoad()}catch(e){}try{await restoreLogin()}catch(e){}try{await spCallback()}catch(e){}load();spPoll()})();
 }
