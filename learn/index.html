@@ -55,6 +55,15 @@ nav button.on{color:var(--ink)}nav button.on .i{color:var(--acc)}
 .stamp.yes{left:18px;color:var(--ok);border-color:var(--ok);transform:rotate(-12deg)}
 .stamp.no{right:18px;color:var(--bad);border-color:var(--bad);transform:rotate(12deg)}
 .hint{text-align:center;font-size:12px;color:var(--mut);margin:10px 0 0}
+.qc{margin-top:9vh}.qc h3{font-size:clamp(23px,6.4vw,28px)}
+.qk{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--acc2);margin:8px 0 0}
+.mf{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.mf button{padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--bg2);font-weight:700;font-size:17px}
+.mf button.right{border-color:var(--ok);background:rgba(95,220,156,.16)}.mf button.wrong{border-color:var(--bad);background:rgba(255,107,107,.12)}
+.reveal{margin:14px 0 0;font-size:15.5px}
+.deeper{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;padding:13px;border-radius:14px;border:1px dashed rgba(255,122,89,.6);background:rgba(255,122,89,.08);color:#ffd7c9;font-weight:700}
+.thread{display:flex;align-items:center;gap:10px;padding:10px 12px 10px 14px;border-radius:16px;background:rgba(255,122,89,.1);border:1px solid rgba(255,122,89,.4);margin-bottom:12px;font-size:14px}
+.thread span{flex:1}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .lt{display:flex;align-items:center;gap:8px}
 .tag{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--c);flex:1}
@@ -138,10 +147,12 @@ const day=k=>{k=k||dkey();return ST.days[k]||(ST.days[k]={secs:0,lessons:0,opens
 const bump=(t,n)=>{ST.score[t]=(ST.score[t]||0)+n};
 
 // ---------- lessons ----------
-let DATA={topics:{},lessons:[]},BYID={};
+let DATA={topics:{},lessons:[]},BYID={},QUICK=[],QBYID={};
 async function load(){
  try{const r=await fetch('lessons.json',{cache:'no-cache'});DATA=await r.json()}catch(e){try{const c=await caches.match('lessons.json');if(c)DATA=await c.json()}catch(e2){}}
  BYID={};(DATA.lessons||[]).forEach(l=>BYID[l.id]=l);
+ try{const r=await fetch('quick.json',{cache:'no-cache'});QUICK=(await r.json()).quick||[]}catch(e){try{const c=await caches.match('quick.json');if(c)QUICK=(await c.json()).quick||[]}catch(e2){}}
+ QBYID={};QUICK.forEach(q=>QBYID[q.id]=q);if(!ST.qseen)ST.qseen={};
  ST.lastVisit=dkey();day().opens++;save();render();
 }
 const tname=t=>(DATA.topics||{})[t]||t;
@@ -159,21 +170,35 @@ function pickNext(){
   const seenBy={};Object.keys(ST.seen).forEach(id=>{const l=BYID[id];if(l)seenBy[l.topic]=(seenBy[l.topic]||0)+1});
   const t=[...new Set(pool.map(l=>l.topic))].sort((a,b)=>(seenBy[a]||0)-(seenBy[b]||0))[0];const c=pool.filter(l=>l.topic===t);return c[Math.floor(Math.random()*c.length)]}
  const tot=pool.reduce((a,l)=>a+weightOf(l),0);let r=Math.random()*tot;for(const l of pool){r-=weightOf(l);if(r<=0)return l}return pool[0]}
+function pickQuick(){const recent=new Set(QHIST.slice(-8));let pool=QUICK.filter(q=>!ST.qseen[q.id]&&!recent.has(q.id));
+ if(!pool.length)return null;const tot=pool.reduce((a,q)=>a+weightOf({topic:q.topic,level:2}),0);let r=Math.random()*tot;for(const q of pool){r-=weightOf({topic:q.topic,level:2});if(r<=0)return q}return pool[0]}
+function pickThread(){const from=BYID[THREAD.from];const lv=(from&&from.level)||1;
+ const c=DATA.lessons.filter(l=>l.topic===THREAD.topic&&!ST.seen[l.id]&&!HIST.includes(l.id));
+ if(!c.length)return null;c.sort((a,b)=>{const da=(a.level||2)>=lv?Math.abs((a.level||2)-(lv+1)):5,db=(b.level||2)>=lv?Math.abs((b.level||2)-(lv+1)):5;return da-db});return c[0]}
 const dueQuiz=()=>Object.keys(ST.quiz).find(id=>ST.quiz[id].due<=dkey()&&BYID[id]);
 
 // ---------- card flow ----------
-let tab='learn',CUR=null,HIST=[],timer=null,secs=0,sinceQuiz=0;
+let tab='learn',CUR=null,HIST=[],QHIST=[],timer=null,secs=0,sinceQuiz=0,THREAD=null,sinceQuick=0;
 function nextCard(){
+ if(THREAD){const l=pickThread();if(l){CUR={kind:'lesson',id:l.id};HIST.push(l.id);render();window.scrollTo(0,0);return}
+  toast('That\'s the whole thread for now. More lessons arrive twice a day.');THREAD=null}
  const q=dueQuiz();
- if(q&&sinceQuiz>=2){CUR={kind:'quiz',id:q};sinceQuiz=0}
- else{const l=pickNext();if(!l){CUR=null;toast('You\'ve seen everything for now. New lessons arrive daily.');tab='learn';render();return}CUR={kind:'lesson',id:l.id};HIST.push(l.id);sinceQuiz++}
+ if(q&&sinceQuiz>=3){CUR={kind:'quiz',id:q};sinceQuiz=0}
+ else{let qc=null;if(sinceQuick>=1&&Math.random()<.55)qc=pickQuick();
+  if(qc){CUR={kind:'quick',id:qc.id};QHIST.push(qc.id);sinceQuick=0;sinceQuiz++}
+  else{const l=pickNext()||null;if(!l){const q2=pickQuick();if(q2){CUR={kind:'quick',id:q2.id};QHIST.push(q2.id)}else{CUR=null;toast('You\'ve seen everything for now. New cards arrive twice a day.');tab='learn';render();return}}
+   else{CUR={kind:'lesson',id:l.id};HIST.push(l.id);sinceQuiz++;sinceQuick++}}}
  render();window.scrollTo(0,0)}
 function tick(){if(document.visibilityState!=='visible'||tab!=='learn'||!CUR)return;secs++;day().secs++;if(secs%15===0)save()}
 function startTimer(){clearInterval(timer);secs=0;timer=setInterval(tick,1000)}
-function finishLesson(v){clearInterval(timer);const l=BYID[CUR.id];const r=ST.seen[l.id]||(ST.seen[l.id]={t:0,secs:0});
+function finishLesson(v){clearInterval(timer);
+ if(CUR.kind==='quick'){const q=QBYID[CUR.id];const r=ST.qseen[q.id]||(ST.qseen[q.id]={});r.t=Date.now();r.v=v;if(CUR.ans!=null)r.ok=CUR.ok;bump(q.topic,v===1?1.5:-1.5);if(r.ok)bump(q.topic,.5);day().lessons+=0;save();return}
+ const l=BYID[CUR.id];const r=ST.seen[l.id]||(ST.seen[l.id]={t:0,secs:0});
  r.t=Date.now();r.secs=(r.secs||0)+secs;r.v=v;
- bump(l.topic,v===1?3:-3);if(secs>=30)bump(l.topic,1);
+ const inThread=!!THREAD;
+ if(!(inThread&&v===-1))bump(l.topic,v===1?3:-3);if(secs>=30)bump(l.topic,1);
  if(v===1||secs>=30){if(!r.done){r.done=true;day().lessons++}if(!ST.quiz[l.id])ST.quiz[l.id]={due:addDays(dkey(),1),step:0}}
+ if(inThread&&v===-1)THREAD=null;
  save()}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){const h=+sessionStorage.getItem('curio-h')||0;if(h&&Date.now()-h>10*60e3){day().opens++;save()}}else{sessionStorage.setItem('curio-h',Date.now());save()}});
 
@@ -272,24 +297,35 @@ const mins=s=>Math.round(s/60);
 const topTopics=n=>Object.entries(ST.score).filter(([t,s])=>s>0&&(DATA.topics||{})[t]).sort((a,b)=>b[1]-a[1]).slice(0,n).map(([t])=>t);
 function sugsFor(l){return (l.followups&&l.followups.length)?l.followups.map(f=>f.q):[`Explain "${l.title}" more simply`,`Give me a real-life example`,`What do most people get wrong about this?`]}
 let OPENQ={};
+
+function quickCard(q){const a=CUR.ans;let body='';
+ if(q.type==='myth'){body=`<p class="qk">MYTH OR FACT?</p><h3>${esc(q.text)}</h3><div class="mf">${[['Myth',false],['Fact',true]].map(([t,v],i)=>`<button data-a="qq" data-i="${i}" ${a!=null?'disabled':''} class="${a!=null?((v===q.answer)?'right':(a===i?'wrong':'')):''}">${t}</button>`).join('')}</div>`}
+ else if(q.type==='pick'){body=`<p class="qk">QUICK ONE</p><h3>${esc(q.q)}</h3>${q.opts.map((o,i)=>`<button class="opt ${a!=null?(i===q.a?'right':i===a?'wrong':''):''}" data-a="qq" data-i="${i}" ${a!=null?'disabled':''}>${esc(o)}</button>`).join('')}`}
+ else body=`<p class="qk">DID YOU KNOW?</p><h3>${esc(q.text)}</h3>`;
+ const rev=(a!=null||q.type==='wow')&&q.why?`<p class="reveal">${a!=null?`<b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Yep.':'Nope.'}</b> `:''}${esc(q.why)}</p>`:'';
+ return `<article class="lesson qc sw ${a!=null?'still':''}" id="card" style="--c:${col(q.topic)}"><span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span><span class="tag">${esc(tname(q.topic))}</span>${body}${rev}</article>`}
 V.learn=()=>{
  if(!CUR){const td=day();return barHtml()+`<div class="start"><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button><p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
+ if(CUR.kind==='quick')return barHtml()+quickCard(QBYID[CUR.id]);
  const l=BYID[CUR.id];
  if(CUR.kind==='quiz'){const q=l.quiz,ans=CUR.ans;
   return barHtml()+`<article class="lesson ${ans!=null?'still':''}" style="--c:${col(l.topic)}"><span class="tag">Remember this? · ${esc(tname(l.topic))}</span><h3 style="font-size:23px">${esc(q.q)}</h3>
   ${q.opts.map((o,i)=>`<button class="opt ${ans!=null?(i===q.a?'right':i===ans?'wrong':''):''}" data-a="qans" data-i="${i}" ${ans!=null?'disabled':''}>${esc(o)}</button>`).join('')}
   ${ans!=null?`<p style="margin:14px 0 0"><b style="color:${ans===q.a?'var(--ok)':'var(--bad)'}">${ans===q.a?'Locked in.':'Not quite.'}</b> ${esc(q.why)}</p>`:''}</article>`}
  const saved=ST.saved.includes(l.id);
- return barHtml()+`<article class="lesson ${CUR.reread?'':'sw'}" id="card" style="--c:${col(l.topic)}">${CUR.reread?'':'<span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span>'}<div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
+ return barHtml()+(THREAD&&!CUR.reread?`<div class="thread"><span>🕳️ Thread: <b>${esc(tname(THREAD.topic))}</b></span><button class="btn" data-a="endThread" style="min-height:36px;padding:6px 12px;font-size:13px">Back to random</button></div>`:'')+`<article class="lesson ${CUR.reread?'':'sw'}" id="card" style="--c:${col(l.topic)}">${CUR.reread?'':'<span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span>'}<div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
  <h3>${esc(l.title)}</h3><p class="hook">${esc(l.hook)}</p>
  <div class="body">${String(l.body||'').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>
  ${l.fact?`<div class="fact"><b>Huh, cool</b>${esc(l.fact)}</div>`:''}
+ ${CUR.reread?'':`<button class="deeper" data-a="deeper">Go deeper into ${esc(tname(l.topic).toLowerCase())} ↓</button>`}
  ${(l.sources||[]).filter(s=>/^https:\/\//.test(s.url||'')).length?`<p class="src">Sources: ${l.sources.filter(s=>/^https:\/\//.test(s.url||'')).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name||'link')}</a>`).join(', ')}</p>`:''}
  <div class="follow"><b style="font-size:14px">Curious?</b>${(l.followups||[]).length?l.followups.map((f,i)=>`<button class="fq ${OPENQ[l.id+i]?'open':''}" data-a="fq" data-i="${i}">${esc(f.q)}</button>${OPENQ[l.id+i]?`<div class="fa">${esc(f.a)}</div>`:''}`).join(''):`<div class="sugs" style="margin-top:8px">${sugsFor(l).map((s,i)=>`<button class="sug" data-a="ask" data-i="${i}">${esc(s)}</button>`).join('')}</div>`}
  <div class="ask" style="margin-top:12px"><input id="askq" placeholder="Something else? Ask Claude…" enterkeyhint="go"><button class="btn" data-a="ask">Ask</button></div></div></article>${CUR.reread||(ST.swipes||0)>=6?'':'<p class="hint">Tip: swipe the card right for ✓ or left for ✕</p>'}`};
 V.learn.after=()=>{
- $('#verdict').innerHTML=CUR&&CUR.reread?`<div class="verdict"><button class="btn" data-a="backLib" style="min-height:52px;padding:12px 22px">← Back to library</button></div>`:CUR&&(CUR.kind==='lesson'||CUR.ans!=null)?`<div class="verdict">${CUR.kind==='lesson'?'<button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button>':'<button class="vb y" data-a="next" aria-label="Next">→</button>'}</div>`:'';
+ const qReady=CUR&&CUR.kind==='quick'&&(CUR.ans!=null||QBYID[CUR.id].type==='wow');
+ $('#verdict').innerHTML=qReady?`<div class="verdict"><button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button></div>`:CUR&&CUR.reread?`<div class="verdict"><button class="btn" data-a="backLib" style="min-height:52px;padding:12px 22px">← Back to library</button></div>`:CUR&&(CUR.kind==='lesson'||CUR.ans!=null)?`<div class="verdict">${CUR.kind==='lesson'?'<button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button>':'<button class="vb y" data-a="next" aria-label="Next">→</button>'}</div>`:'';
  if(CUR&&CUR.kind==='lesson'&&!CUR.reread){startTimer();attachSwipe()}
+ if(qReady)attachSwipe();
  const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}};
 V.interests=()=>{const ts=Object.keys(DATA.topics||{}).filter(t=>DATA.lessons.some(l=>l.topic===t));const mx=Math.max(5,...ts.map(t=>ST.score[t]||0));const tops=topTopics(3);
  return `<h1>Your interests</h1><section class="panel"><p style="margin:0 0 6px">${tops.length?`You're most into <b>${tops.map(t=>esc(tname(t))).join(', ')}</b>. You'll see more of these, with the odd surprise.`:'Tick and cross a few lessons and this fills in.'}</p>
@@ -333,7 +369,7 @@ function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML
 
 // ---------- actions ----------
 const ACT={
- tab:b=>{if(tab==='learn'&&CUR&&CUR.kind==='lesson'&&!CUR.reread){clearInterval(timer);const r=ST.seen[CUR.id]||(ST.seen[CUR.id]={t:Date.now(),secs:0});r.secs=(r.secs||0)+secs;save()}if(b.dataset.t==='learn'&&(tab==='learn'||(CUR&&CUR.reread))){CUR=null}tab=b.dataset.t;render();window.scrollTo(0,0)},
+ tab:b=>{if(tab==='learn'&&CUR&&CUR.kind==='lesson'&&!CUR.reread){clearInterval(timer);const r=ST.seen[CUR.id]||(ST.seen[CUR.id]={t:Date.now(),secs:0});r.secs=(r.secs||0)+secs;save()}if(b.dataset.t==='learn'&&(tab==='learn'||(CUR&&CUR.reread))){CUR=null;THREAD=null}tab=b.dataset.t;render();window.scrollTo(0,0)},
  go:()=>{nextCard();if(spOn()&&SP.auto&&SP.playlist&&!(NP&&NP.playing&&isPhone(NP.dev))){if(NP&&NP.playing)toPhone();else spStartPlaylist(true)}},
  y:()=>{finishLesson(1);nextCard()},
  x:()=>{finishLesson(-1);nextCard()},
@@ -366,6 +402,9 @@ const ACT={
   const d=new Date(),stamp=dkey(d)+'-'+pad(d.getHours())+pad(d.getMinutes());
   ST.tuned=Date.now();save();
   window.open('https://github.com/ryansnakes/flashcards/new/main/learn/interests?filename='+encodeURIComponent('interests-'+stamp+'.json')+'&value='+encodeURIComponent(JSON.stringify(data,null,1)),'_blank');toast('Opening GitHub…')},
+ qq:b=>{const q=QBYID[CUR.id];if(CUR.ans!=null)return;const i=+b.dataset.i;CUR.ans=i;CUR.ok=q.type==='myth'?([false,true][i]===q.answer):(i===q.a);render()},
+ deeper:()=>{const l=BYID[CUR.id];bump(l.topic,4);THREAD={topic:l.topic,from:l.id};finishLesson(1);nextCard()},
+ endThread:()=>{THREAD=null;toast('Back to random');nextCard()},
  reread:b=>{CUR={kind:'lesson',id:b.dataset.id,reread:true};tab='learn';render();window.scrollTo(0,0)},
  backLib:()=>{CUR=null;tab='library';render();window.scrollTo(0,0)},
  seg:b=>{LIBSEG=b.dataset.s;render()},

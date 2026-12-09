@@ -1,0 +1,530 @@
+{
+"version": 1,
+"updated": "2026-12-09",
+"quick": [
+{
+"id": "qf1",
+"topic": "finance",
+"type": "myth",
+"text": "Paying your credit card off in full every month hurts your credit score.",
+"answer": false,
+"why": "Paying in full and on time is one of the best things for your score, and it avoids interest too.",
+"added": "2026-12-09"
+},
+{
+"id": "qf2",
+"topic": "finance",
+"type": "pick",
+"q": "At 9% a year, roughly how long does money take to double?",
+"opts": [
+"4 years",
+"8 years",
+"12 years"
+],
+"a": 1,
+"why": "Rule of 72: 72 ÷ 9 = 8 years.",
+"added": "2026-12-09"
+},
+{
+"id": "qf3",
+"topic": "finance",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Bank of England",
+"US independence"
+],
+"a": 0,
+"why": "The Bank of England was founded in 1694, 82 years before the US Declaration of Independence in 1776.",
+"added": "2026-12-09"
+},
+{
+"id": "qf4",
+"topic": "finance",
+"type": "wow",
+"text": "Bank of England notes were partly handwritten until 1855, when fully printed notes arrived.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qm1",
+"topic": "markets",
+"type": "myth",
+"text": "When you buy a share on the stock market, the company gets your money.",
+"answer": false,
+"why": "You usually buy from another investor. The company only gets cash when it issues new shares, such as at its stock market debut.",
+"added": "2026-12-09"
+},
+{
+"id": "qm2",
+"topic": "markets",
+"type": "pick",
+"q": "Roughly what share of the world's stock market value comes from US companies?",
+"opts": [
+"About 20%",
+"About 60%",
+"About 90%"
+],
+"a": 1,
+"why": "US companies make up roughly 60% of global stock market value, far more than any other country.",
+"added": "2026-12-09"
+},
+{
+"id": "qm3",
+"topic": "markets",
+"type": "pick",
+"q": "Which stock index is older?",
+"opts": [
+"The Dow Jones",
+"The FTSE 100"
+],
+"a": 0,
+"why": "The Dow Jones Industrial Average started in 1896. The FTSE 100 launched in 1984.",
+"added": "2026-12-09"
+},
+{
+"id": "qm4",
+"topic": "markets",
+"type": "wow",
+"text": "Tesla's share price rose by more than 700% in 2020 alone.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qp1",
+"topic": "philosophy",
+"type": "myth",
+"text": "Socrates wrote lots of books about philosophy.",
+"answer": false,
+"why": "Socrates wrote nothing down. We know his ideas mainly through his student Plato and the writer Xenophon.",
+"added": "2026-12-09"
+},
+{
+"id": "qp2",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who was Aristotle's teacher?",
+"opts": [
+"Socrates",
+"Plato",
+"Confucius"
+],
+"a": 1,
+"why": "Aristotle studied at Plato's Academy for about 20 years. Plato had been taught by Socrates.",
+"added": "2026-12-09"
+},
+{
+"id": "qp3",
+"topic": "philosophy",
+"type": "pick",
+"q": "Roughly how long did Stoic emperor Marcus Aurelius rule Rome?",
+"opts": [
+"5 years",
+"19 years",
+"40 years"
+],
+"a": 1,
+"why": "He ruled from 161 to 180 AD, writing his 'Meditations' partly while on military campaigns.",
+"added": "2026-12-09"
+},
+{
+"id": "qp4",
+"topic": "philosophy",
+"type": "wow",
+"text": "The philosopher Diogenes is said to have lived in a large ceramic jar in the Athens marketplace, to show how little a person needs.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qpo1",
+"topic": "politics",
+"type": "myth",
+"text": "The UK constitution isn't written down anywhere.",
+"answer": false,
+"why": "It's uncodified, not unwritten: it's spread across Acts of Parliament, court rulings and conventions rather than one single document.",
+"added": "2026-12-09"
+},
+{
+"id": "qpo2",
+"topic": "politics",
+"type": "pick",
+"q": "How many MPs sit in the House of Commons?",
+"opts": [
+"450",
+"650",
+"850"
+],
+"a": 1,
+"why": "There are 650 MPs, one for each constituency.",
+"added": "2026-12-09"
+},
+{
+"id": "qpo3",
+"topic": "politics",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The first FA Cup final",
+"Some women getting the vote in UK elections"
+],
+"a": 0,
+"why": "The first FA Cup final was in 1872. Some women over 30 got the vote in 1918.",
+"added": "2026-12-09"
+},
+{
+"id": "qpo4",
+"topic": "politics",
+"type": "wow",
+"text": "Liz Truss was Prime Minister for just 49 days in 2022, the shortest time in office of any UK Prime Minister.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qps1",
+"topic": "psychology",
+"type": "myth",
+"text": "We only use 10% of our brains.",
+"answer": false,
+"why": "Brain scans show activity across virtually the whole brain, just not all at once for every task.",
+"added": "2026-12-09"
+},
+{
+"id": "qps2",
+"topic": "psychology",
+"type": "myth",
+"text": "Goldfish have a three-second memory.",
+"answer": false,
+"why": "Experiments have trained goldfish to remember things for weeks or months.",
+"added": "2026-12-09"
+},
+{
+"id": "qps3",
+"topic": "psychology",
+"type": "pick",
+"q": "In the famous 'invisible gorilla' study, roughly how many viewers missed a person in a gorilla suit walking through a basketball game?",
+"opts": [
+"About 5%",
+"About half",
+"Almost all"
+],
+"a": 1,
+"why": "About half missed it because they were busy counting passes. It's called inattentional blindness.",
+"added": "2026-12-09"
+},
+{
+"id": "qps4",
+"topic": "psychology",
+"type": "wow",
+"text": "The 'Mozart effect' study from 1993 tested university students, not babies, and the small boost it found lasted only minutes.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qb1",
+"topic": "business",
+"type": "myth",
+"text": "Coca-Cola was first sold as a medicine.",
+"answer": true,
+"why": "In 1886 it was sold at a pharmacy soda fountain in Atlanta and marketed as a tonic.",
+"added": "2026-12-09"
+},
+{
+"id": "qb2",
+"topic": "business",
+"type": "pick",
+"q": "Which company was founded first?",
+"opts": [
+"Nintendo",
+"Ford"
+],
+"a": 0,
+"why": "Nintendo started in 1889 making playing cards. Ford was founded in 1903.",
+"added": "2026-12-09"
+},
+{
+"id": "qb3",
+"topic": "business",
+"type": "pick",
+"q": "Amazon was founded in 1994. How many years later did it make its first full-year profit?",
+"opts": [
+"2 years",
+"9 years",
+"20 years"
+],
+"a": 1,
+"why": "Its first full-year profit came in 2003, after years of reinvesting everything in growth.",
+"added": "2026-12-09"
+},
+{
+"id": "qb4",
+"topic": "business",
+"type": "wow",
+"text": "Nokia started out in 1865 as a paper mill in Finland.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qd1",
+"topic": "data",
+"type": "myth",
+"text": "After five heads in a row, a fair coin is more likely to land tails next.",
+"answer": false,
+"why": "Each flip is independent: it's still 50/50. Believing otherwise is the gambler's fallacy.",
+"added": "2026-12-09"
+},
+{
+"id": "qd2",
+"topic": "data",
+"type": "pick",
+"q": "How many people need to be in a room for a better-than-even chance that two share a birthday?",
+"opts": [
+"23",
+"57",
+"183"
+],
+"a": 0,
+"why": "Just 23. There are 253 possible pairs among 23 people, so a match is more likely than not.",
+"added": "2026-12-09"
+},
+{
+"id": "qd3",
+"topic": "data",
+"type": "myth",
+"text": "A bigger sample always fixes a biased survey.",
+"answer": false,
+"why": "If you sample the wrong people, more of them just makes you confidently wrong. A huge 1936 US magazine poll predicted the wrong winner for exactly this reason.",
+"added": "2026-12-09"
+},
+{
+"id": "qd4",
+"topic": "data",
+"type": "wow",
+"text": "Florence Nightingale was a pioneering statistician. Her 'rose diagram' charts helped persuade officials that most soldiers were dying from disease, not wounds.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qh1",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Teaching at Oxford University",
+"The founding of the Aztec capital Tenochtitlan"
+],
+"a": 0,
+"why": "Teaching at Oxford dates back to around 1096. Tenochtitlan was founded around 1325.",
+"added": "2026-12-09"
+},
+{
+"id": "qh2",
+"topic": "history",
+"type": "pick",
+"q": "Cleopatra lived closer in time to…",
+"opts": [
+"The Moon landing",
+"The building of the Great Pyramid"
+],
+"a": 0,
+"why": "The Great Pyramid was built around 2560 BC, about 2,500 years before Cleopatra. She died in 30 BC, about 2,000 years before the Moon landing.",
+"added": "2026-12-09"
+},
+{
+"id": "qh3",
+"topic": "history",
+"type": "myth",
+"text": "Vikings wore horned helmets into battle.",
+"answer": false,
+"why": "There's no evidence of this. The image was popularised by 19th-century costume designs, especially for Wagner's operas.",
+"added": "2026-12-09"
+},
+{
+"id": "qh4",
+"topic": "history",
+"type": "pick",
+"q": "How long did the Hundred Years' War last?",
+"opts": [
+"100 years",
+"116 years",
+"85 years"
+],
+"a": 1,
+"why": "It ran from 1337 to 1453, with long pauses in between.",
+"added": "2026-12-09"
+},
+{
+"id": "qs1",
+"topic": "science",
+"type": "myth",
+"text": "Lightning never strikes the same place twice.",
+"answer": false,
+"why": "Tall buildings get hit again and again. New York's Empire State Building is struck around 20 times a year.",
+"added": "2026-12-09"
+},
+{
+"id": "qs2",
+"topic": "science",
+"type": "pick",
+"q": "How long does sunlight take to reach Earth?",
+"opts": [
+"8 seconds",
+"8 minutes",
+"8 hours"
+],
+"a": 1,
+"why": "About 8 minutes, so you always see the Sun as it was a few minutes ago.",
+"added": "2026-12-09"
+},
+{
+"id": "qs3",
+"topic": "science",
+"type": "myth",
+"text": "Botanically, bananas are berries but strawberries aren't.",
+"answer": true,
+"why": "A botanical berry forms from a single flower's ovary with seeds inside. Bananas qualify; strawberries, with seeds on the outside, don't.",
+"added": "2026-12-09"
+},
+{
+"id": "qs4",
+"topic": "science",
+"type": "wow",
+"text": "Octopuses have three hearts and blue blood.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qt1",
+"topic": "tech",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"YouTube",
+"The first iPhone"
+],
+"a": 0,
+"why": "YouTube launched in 2005. The first iPhone came out in 2007.",
+"added": "2026-12-09"
+},
+{
+"id": "qt2",
+"topic": "tech",
+"type": "pick",
+"q": "How much storage did the first iPod (2001) have?",
+"opts": [
+"500 MB",
+"5 GB",
+"50 GB"
+],
+"a": 1,
+"why": "5 GB, marketed as '1,000 songs in your pocket'.",
+"added": "2026-12-09"
+},
+{
+"id": "qt3",
+"topic": "tech",
+"type": "myth",
+"text": "Incognito mode hides your browsing from your internet provider.",
+"answer": false,
+"why": "It only stops your browser saving history on your device. Your provider, school or employer network can still see the sites you visit.",
+"added": "2026-12-09"
+},
+{
+"id": "qt4",
+"topic": "tech",
+"type": "wow",
+"text": "One of the first webcams watched a coffee pot at Cambridge University, so researchers could check it was full before walking to it.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qsk1",
+"topic": "skills",
+"type": "myth",
+"text": "Cracking your knuckles causes arthritis.",
+"answer": false,
+"why": "Studies haven't found a link. The pop is gas bubbles in the joint fluid.",
+"added": "2026-12-09"
+},
+{
+"id": "qsk2",
+"topic": "skills",
+"type": "pick",
+"q": "What does F4 do while editing a formula in Excel?",
+"opts": [
+"Locks a cell reference with $ signs",
+"Saves the file",
+"Opens a new sheet"
+],
+"a": 0,
+"why": "It cycles through absolute and relative references, so copied formulas point to the right cells.",
+"added": "2026-12-09"
+},
+{
+"id": "qsk3",
+"topic": "skills",
+"type": "pick",
+"q": "What's the 'two-minute rule' for productivity?",
+"opts": [
+"If a task takes under two minutes, do it now",
+"Work for two minutes, then take a break",
+"Reply to every message within two minutes"
+],
+"a": 0,
+"why": "From David Allen's 'Getting Things Done': small tasks cost more to track than to just do.",
+"added": "2026-12-09"
+},
+{
+"id": "qsk4",
+"topic": "skills",
+"type": "wow",
+"text": "To remember someone's name, say it back straight away and link it to a vivid picture. Repetition plus imagery beats just hearing it.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qe1",
+"topic": "economics",
+"type": "myth",
+"text": "Printing more money always makes a country richer.",
+"answer": false,
+"why": "Creating money without more goods and services to buy mostly raises prices. Taken too far, it leads to hyperinflation.",
+"added": "2026-12-09"
+},
+{
+"id": "qe2",
+"topic": "economics",
+"type": "pick",
+"q": "Which country has the world's largest economy by GDP?",
+"opts": [
+"China",
+"The United States",
+"Germany"
+],
+"a": 1,
+"why": "The US has the largest economy measured at market exchange rates. China is second.",
+"added": "2026-12-09"
+},
+{
+"id": "qe3",
+"topic": "economics",
+"type": "wow",
+"text": "During hyperinflation, Zimbabwe issued a 100 trillion dollar banknote in 2009.",
+"why": "",
+"added": "2026-12-09"
+},
+{
+"id": "qe4",
+"topic": "economics",
+"type": "pick",
+"q": "What does 'opportunity cost' mean?",
+"opts": [
+"The value of the best alternative you give up",
+"The cost of a missed sale",
+"The fee for a business opportunity"
+],
+"a": 0,
+"why": "Choosing one thing means giving up the next best option. That lost option is the opportunity cost.",
+"added": "2026-12-09"
+}
+]
+}
