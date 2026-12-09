@@ -682,6 +682,641 @@
 "added": "2026-12-09",
 "text": "The word 'statistics' comes from 'state': it originally meant facts about a country, like its population and wealth.",
 "why": "It came into English from the German 'Statistik' in the 18th century."
+},
+{
+"id": "w1",
+"topic": "words",
+"type": "word",
+"word": "Ubiquitous",
+"pos": "adjective",
+"defn": "Found everywhere; seeming to be present all the time.",
+"wrong": [
+"Extremely rare and valuable.",
+"Changing shape constantly."
+],
+"example": "Smartphones have become ubiquitous on campus.",
+"added": "2026-12-09",
+"origin": "From Latin 'ubique', meaning everywhere."
+},
+{
+"id": "w2",
+"topic": "words",
+"type": "word",
+"word": "Ephemeral",
+"pos": "adjective",
+"defn": "Lasting for a very short time.",
+"wrong": [
+"Relating to the countryside.",
+"Easily angered."
+],
+"example": "TikTok trends are ephemeral: gone within a week.",
+"added": "2026-12-09",
+"origin": "From Greek 'ephemeros', lasting only a day."
+},
+{
+"id": "w3",
+"topic": "words",
+"type": "word",
+"word": "Pragmatic",
+"pos": "adjective",
+"defn": "Dealing with things sensibly and realistically, based on what works in practice.",
+"wrong": [
+"Following rules exactly, whatever the outcome.",
+"Driven mainly by emotion."
+],
+"example": "She took a pragmatic approach and picked the cheaper option that did the job.",
+"added": "2026-12-09"
+},
+{
+"id": "w4",
+"topic": "words",
+"type": "word",
+"word": "Juxtaposition",
+"pos": "noun",
+"defn": "Placing two things side by side, especially to highlight a contrast.",
+"wrong": [
+"A legal agreement between two parties.",
+"A sudden change of direction."
+],
+"example": "The juxtaposition of luxury flats and food banks on the same street.",
+"added": "2026-12-09"
+},
+{
+"id": "w5",
+"topic": "words",
+"type": "word",
+"word": "Equivocate",
+"pos": "verb",
+"defn": "To use vague or ambiguous language to avoid committing yourself or to hide the truth.",
+"wrong": [
+"To divide something into equal parts.",
+"To make a sound decision quickly."
+],
+"example": "The minister equivocated when asked whether taxes would rise.",
+"added": "2026-12-09",
+"origin": "From Latin 'aequus' (equal) and 'vocare' (to call): calling two things by one name."
+},
+{
+"id": "w6",
+"topic": "words",
+"type": "word",
+"word": "Sycophant",
+"pos": "noun",
+"defn": "Someone who flatters powerful people to gain an advantage.",
+"wrong": [
+"A person who studies ancient languages.",
+"Someone who refuses to follow orders."
+],
+"example": "The CEO was surrounded by sycophants who never challenged her.",
+"added": "2026-12-09"
+},
+{
+"id": "w7",
+"topic": "words",
+"type": "word",
+"word": "Obfuscate",
+"pos": "verb",
+"defn": "To make something unclear or harder to understand, often deliberately.",
+"wrong": [
+"To polish something until it shines.",
+"To explain something step by step."
+],
+"example": "The small print was written to obfuscate the real fees.",
+"added": "2026-12-09"
+},
+{
+"id": "w8",
+"topic": "words",
+"type": "word",
+"word": "Serendipity",
+"pos": "noun",
+"defn": "Finding something good or useful by chance, without looking for it.",
+"wrong": [
+"Calmness in a difficult situation.",
+"A feeling of sadness about the past."
+],
+"example": "Penicillin's discovery was a famous piece of serendipity.",
+"added": "2026-12-09",
+"origin": "Coined by Horace Walpole in 1754, from a fairy tale, 'The Three Princes of Serendip'."
+},
+{
+"id": "w9",
+"topic": "words",
+"type": "word",
+"word": "Hubris",
+"pos": "noun",
+"defn": "Excessive pride or self-confidence, often leading to downfall.",
+"wrong": [
+"A deep fear of failure.",
+"Generosity towards rivals."
+],
+"example": "It was hubris to think the company could never be overtaken.",
+"added": "2026-12-09",
+"origin": "From ancient Greek tragedy, where hubris against the gods was punished."
+},
+{
+"id": "w10",
+"topic": "words",
+"type": "word",
+"word": "Laconic",
+"pos": "adjective",
+"defn": "Using very few words.",
+"wrong": [
+"Extremely talkative.",
+"Slow and lazy."
+],
+"example": "His laconic reply was simply: 'No.'",
+"added": "2026-12-09",
+"origin": "From Laconia, the region of Sparta, whose people were famous for being blunt and brief."
+},
+{
+"id": "w11",
+"topic": "words",
+"type": "word",
+"word": "Magnanimous",
+"pos": "adjective",
+"defn": "Generous and forgiving, especially towards a rival or someone less powerful.",
+"wrong": [
+"Extremely large in size.",
+"Proud and boastful about winning."
+],
+"example": "The winner gave a magnanimous speech praising her opponent.",
+"added": "2026-12-09"
+},
+{
+"id": "w12",
+"topic": "words",
+"type": "word",
+"word": "Mitigate",
+"pos": "verb",
+"defn": "To make something bad less severe or serious.",
+"wrong": [
+"To make something worse.",
+"To officially approve something."
+],
+"example": "Diversification helps mitigate investment risk.",
+"added": "2026-12-09"
+},
+{
+"id": "w13",
+"topic": "words",
+"type": "word",
+"word": "Ostensibly",
+"pos": "adverb",
+"defn": "Apparently, or on the surface, but perhaps not actually.",
+"wrong": [
+"Loudly and in public.",
+"After careful study."
+],
+"example": "The trip was ostensibly for work, but he spent it at the beach.",
+"added": "2026-12-09"
+},
+{
+"id": "w14",
+"topic": "words",
+"type": "word",
+"word": "Perfunctory",
+"pos": "adjective",
+"defn": "Done with minimum effort, as a routine, without real care.",
+"wrong": [
+"Done perfectly, with great skill.",
+"Done in secret."
+],
+"example": "He gave the report a perfunctory glance before signing it.",
+"added": "2026-12-09"
+},
+{
+"id": "w15",
+"topic": "words",
+"type": "word",
+"word": "Pernicious",
+"pos": "adjective",
+"defn": "Harmful, especially in a gradual or hidden way.",
+"wrong": [
+"Extremely precise.",
+"Easily persuaded."
+],
+"example": "Endless scrolling can have a pernicious effect on concentration.",
+"added": "2026-12-09"
+},
+{
+"id": "w16",
+"topic": "words",
+"type": "word",
+"word": "Quintessential",
+"pos": "adjective",
+"defn": "Representing the most perfect or typical example of something.",
+"wrong": [
+"Of minor importance.",
+"Happening five times."
+],
+"example": "Fish and chips by the sea is the quintessential British seaside meal.",
+"added": "2026-12-09",
+"origin": "From medieval 'fifth essence', the substance thought to make up the heavens."
+},
+{
+"id": "w17",
+"topic": "words",
+"type": "word",
+"word": "Ameliorate",
+"pos": "verb",
+"defn": "To make something bad or unsatisfactory better.",
+"wrong": [
+"To divide into smaller parts.",
+"To delay something."
+],
+"example": "New policies aimed to ameliorate the housing shortage.",
+"added": "2026-12-09"
+},
+{
+"id": "w18",
+"topic": "words",
+"type": "word",
+"word": "Esoteric",
+"pos": "adjective",
+"defn": "Understood by only a small group with specialist knowledge.",
+"wrong": [
+"Widely known and popular.",
+"Connected to outer space."
+],
+"example": "The lecture got lost in esoteric details of tax law.",
+"added": "2026-12-09"
+},
+{
+"id": "w19",
+"topic": "words",
+"type": "word",
+"word": "Zeitgeist",
+"pos": "noun",
+"defn": "The general mood, ideas and beliefs of a particular period.",
+"wrong": [
+"A type of German pastry.",
+"A ghost said to haunt old buildings."
+],
+"example": "Remote working captured the zeitgeist of the early 2020s.",
+"added": "2026-12-09",
+"origin": "German: 'Zeit' (time) + 'Geist' (spirit)."
+},
+{
+"id": "w20",
+"topic": "words",
+"type": "word",
+"word": "Cognitive dissonance",
+"pos": "noun",
+"defn": "The discomfort of holding two conflicting beliefs, or acting against your beliefs.",
+"wrong": [
+"A type of hearing loss.",
+"The ability to think about two things at once."
+],
+"example": "Caring about the planet while flying often can create cognitive dissonance.",
+"added": "2026-12-09"
+},
+{
+"id": "w21",
+"topic": "words",
+"type": "word",
+"word": "Paradigm",
+"pos": "noun",
+"defn": "A typical model, pattern or way of thinking about something.",
+"wrong": [
+"A short, witty saying.",
+"A pair of identical objects."
+],
+"example": "Streaming created a new paradigm for how people watch TV.",
+"added": "2026-12-09"
+},
+{
+"id": "w22",
+"topic": "words",
+"type": "word",
+"word": "Nuance",
+"pos": "noun",
+"defn": "A subtle difference in meaning, feeling or expression.",
+"wrong": [
+"A loud disagreement.",
+"A new invention."
+],
+"example": "The debate needs nuance, not slogans.",
+"added": "2026-12-09"
+},
+{
+"id": "pw1",
+"topic": "politics",
+"type": "word",
+"word": "Gerrymandering",
+"pos": "noun",
+"defn": "Drawing electoral boundaries to give one party an unfair advantage.",
+"wrong": [
+"Changing the date of an election.",
+"Counting votes by hand."
+],
+"example": "Critics said the new district map was blatant gerrymandering.",
+"added": "2026-12-09",
+"origin": "Named after US governor Elbridge Gerry, whose 1812 district was said to look like a salamander."
+},
+{
+"id": "pw2",
+"topic": "politics",
+"type": "word",
+"word": "Filibuster",
+"pos": "noun",
+"defn": "Speaking for an extremely long time to delay or block a vote.",
+"wrong": [
+"A secret meeting between party leaders.",
+"A vote of no confidence."
+],
+"example": "The senator's filibuster lasted over 24 hours.",
+"added": "2026-12-09",
+"origin": "From a Dutch word for pirate, via Spanish 'filibustero'."
+},
+{
+"id": "pw3",
+"topic": "politics",
+"type": "word",
+"word": "Populism",
+"pos": "noun",
+"defn": "Politics that claims to represent ordinary people against a corrupt or out-of-touch elite.",
+"wrong": [
+"A system where the most popular celebrity becomes leader.",
+"Government owned by the people through shares."
+],
+"example": "Populism has risen on both the left and the right in many countries.",
+"added": "2026-12-09"
+},
+{
+"id": "pw4",
+"topic": "politics",
+"type": "word",
+"word": "Sovereignty",
+"pos": "noun",
+"defn": "The supreme power of a state to govern itself without outside control.",
+"wrong": [
+"The right of a monarch to own all land.",
+"A country's total wealth."
+],
+"example": "Supporters of Brexit argued it would restore parliamentary sovereignty.",
+"added": "2026-12-09"
+},
+{
+"id": "pw5",
+"topic": "politics",
+"type": "word",
+"word": "Austerity",
+"pos": "noun",
+"defn": "Government spending cuts and/or tax rises to reduce a budget deficit.",
+"wrong": [
+"A period of rapid economic growth.",
+"Strict rules on public behaviour."
+],
+"example": "The UK pursued austerity after the 2008 financial crisis.",
+"added": "2026-12-09"
+},
+{
+"id": "pw6",
+"topic": "politics",
+"type": "word",
+"word": "Devolution",
+"pos": "noun",
+"defn": "Transferring powers from central government to regional or national bodies.",
+"wrong": [
+"The gradual decline of a political party.",
+"Returning to an older system of government."
+],
+"example": "Devolution gave Scotland its own Parliament in 1999.",
+"added": "2026-12-09"
+},
+{
+"id": "pw7",
+"topic": "politics",
+"type": "word",
+"word": "Whip",
+"pos": "noun",
+"defn": "An MP who makes sure party members turn up and vote the party's way.",
+"wrong": [
+"A law that limits how long debates can last.",
+"A vote held in secret."
+],
+"example": "The MP lost the whip after voting against the government.",
+"added": "2026-12-09",
+"origin": "From 'whipper-in', the person who keeps hunting hounds together."
+},
+{
+"id": "pw8",
+"topic": "politics",
+"type": "word",
+"word": "Hung parliament",
+"pos": "noun",
+"defn": "When no single party has an overall majority of seats.",
+"wrong": [
+"When Parliament is suspended by the monarch.",
+"When MPs vote to delay an election."
+],
+"example": "The 2017 UK election produced a hung parliament.",
+"added": "2026-12-09"
+},
+{
+"id": "pw9",
+"topic": "politics",
+"type": "word",
+"word": "Lobbying",
+"pos": "noun",
+"defn": "Trying to influence politicians or officials on behalf of a group or cause.",
+"wrong": [
+"Waiting in a parliament building for a debate to start.",
+"Counting votes in a close election."
+],
+"example": "Tech firms spend millions on lobbying in Brussels and Washington.",
+"added": "2026-12-09",
+"origin": "From the lobbies of Parliament, where people waited to speak to MPs."
+},
+{
+"id": "pw10",
+"topic": "politics",
+"type": "word",
+"word": "Partisan",
+"pos": "adjective",
+"defn": "Strongly supporting one party or cause, often without questioning it.",
+"wrong": [
+"Working part-time in government.",
+"Neutral and independent."
+],
+"example": "The debate became bitterly partisan.",
+"added": "2026-12-09"
+},
+{
+"id": "pw11",
+"topic": "politics",
+"type": "word",
+"word": "Bipartisan",
+"pos": "adjective",
+"defn": "Supported by, or involving, two opposing political parties.",
+"wrong": [
+"Split into two equal halves.",
+"Run by a single party."
+],
+"example": "The bill passed with bipartisan support.",
+"added": "2026-12-09"
+},
+{
+"id": "pw12",
+"topic": "politics",
+"type": "word",
+"word": "Demagogue",
+"pos": "noun",
+"defn": "A leader who wins support by appealing to emotions and prejudices rather than reason.",
+"wrong": [
+"A government official who counts votes.",
+"An expert in population statistics."
+],
+"example": "Historians describe him as a demagogue who stirred up fear.",
+"added": "2026-12-09",
+"origin": "From Greek 'demos' (people) + 'agogos' (leading)."
+},
+{
+"id": "pw13",
+"topic": "politics",
+"type": "word",
+"word": "Hegemony",
+"pos": "noun",
+"defn": "Leadership or dominance of one country or group over others.",
+"wrong": [
+"A type of coalition government.",
+"Equal sharing of power."
+],
+"example": "After the Cold War, many spoke of US hegemony.",
+"added": "2026-12-09"
+},
+{
+"id": "pw14",
+"topic": "politics",
+"type": "word",
+"word": "Realpolitik",
+"pos": "noun",
+"defn": "Politics based on practical power and interests rather than ideals or morals.",
+"wrong": [
+"Politics based only on opinion polls.",
+"Politics focused on local issues."
+],
+"example": "Signing a deal with a rival was pure realpolitik.",
+"added": "2026-12-09",
+"origin": "German: 'real' (practical) + 'Politik' (politics)."
+},
+{
+"id": "pw15",
+"topic": "politics",
+"type": "word",
+"word": "Quango",
+"pos": "noun",
+"defn": "A publicly funded body that operates independently of government ministers.",
+"wrong": [
+"A temporary emergency law.",
+"A cross-party committee of MPs."
+],
+"example": "Ofsted and many regulators are often described as quangos.",
+"added": "2026-12-09",
+"origin": "Short for 'quasi-autonomous non-governmental organisation'."
+},
+{
+"id": "pw16",
+"topic": "politics",
+"type": "word",
+"word": "Backbencher",
+"pos": "noun",
+"defn": "An MP who isn't a government minister or opposition spokesperson.",
+"wrong": [
+"An MP who has been suspended.",
+"A civil servant who advises ministers."
+],
+"example": "A group of backbenchers rebelled against the bill.",
+"added": "2026-12-09",
+"origin": "They sit on the benches behind the front-bench ministers."
+},
+{
+"id": "pw17",
+"topic": "politics",
+"type": "word",
+"word": "Manifesto",
+"pos": "noun",
+"defn": "A party's published list of policies and promises before an election.",
+"wrong": [
+"A legal ruling by the Supreme Court.",
+"The official record of debates in Parliament."
+],
+"example": "The party promised to scrap tuition fees in its manifesto.",
+"added": "2026-12-09"
+},
+{
+"id": "pw18",
+"topic": "politics",
+"type": "word",
+"word": "Fiscal drag",
+"pos": "noun",
+"defn": "When frozen tax thresholds pull more people into higher tax bands as their pay rises.",
+"wrong": [
+"When government spending slows the economy.",
+"A delay in passing the Budget."
+],
+"example": "Fiscal drag means many people pay more tax even though tax rates haven't changed.",
+"added": "2026-12-09"
+},
+{
+"id": "pw19",
+"topic": "politics",
+"type": "word",
+"word": "Dog whistle",
+"pos": "noun",
+"defn": "A coded message that a particular group will understand but others might miss.",
+"wrong": [
+"A loud public protest.",
+"A signal to end a debate."
+],
+"example": "Critics accused the advert of using dog-whistle language.",
+"added": "2026-12-09",
+"origin": "Named after whistles pitched too high for humans to hear, but dogs can."
+},
+{
+"id": "pw20",
+"topic": "politics",
+"type": "word",
+"word": "Overton window",
+"pos": "noun",
+"defn": "The range of policies the public considers acceptable at a given time.",
+"wrong": [
+"The time limit for submitting a petition.",
+"The period before an election when campaigning is restricted."
+],
+"example": "Activists try to shift the Overton window so their ideas seem mainstream.",
+"added": "2026-12-09",
+"origin": "Named after US policy analyst Joseph Overton."
+},
+{
+"id": "pw21",
+"topic": "politics",
+"type": "word",
+"word": "Constituency",
+"pos": "noun",
+"defn": "The area whose voters elect a particular MP.",
+"wrong": [
+"A group of MPs from the same party.",
+"A country's written constitution."
+],
+"example": "She has represented the same constituency for 20 years.",
+"added": "2026-12-09"
+},
+{
+"id": "pw22",
+"topic": "politics",
+"type": "word",
+"word": "Purdah",
+"pos": "noun",
+"defn": "The pre-election period when government avoids announcing new policies.",
+"wrong": [
+"A law banning political adverts on TV.",
+"A vote held entirely by post."
+],
+"example": "Councils can't launch new campaigns during purdah.",
+"added": "2026-12-09",
+"origin": "Borrowed from a Hindi/Urdu word for curtain or seclusion."
 }
 ]
 }
