@@ -106,6 +106,12 @@ main{perspective:1400px}
 .fq::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--acc);font-weight:700;font-size:18px;transition:transform .25s}
 .fq.open{border-color:rgba(127,224,194,.45);background:rgba(127,224,194,.06)}
 .fq.open::after{transform:translateY(-50%) rotate(45deg);color:var(--acc2)}
+.gate{position:fixed;inset:0;z-index:80;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 24px calc(150px + var(--sb));border:0;color:#fff;
+ background:radial-gradient(120% 70% at 50% 42%,rgba(6,13,16,.05),rgba(6,13,16,.78) 70%);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.gate b{font-size:22px;font-weight:700;letter-spacing:.02em;text-shadow:0 0 24px rgba(255,170,130,.6);animation:gatep 2.4s ease-in-out infinite}
+.gate span{margin-top:8px;font-size:13px;color:rgba(255,255,255,.6)}
+@keyframes gatep{50%{opacity:.55;transform:scale(.98)}}
+@supports (-webkit-touch-callout:none){body{cursor:pointer}}
 .faw{overflow:hidden}.faw[hidden]{display:none}
 .fa{padding:6px 14px 4px;font-size:15px;color:#e6efe9;will-change:transform}
 .deeper{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;padding:14px;border-radius:16px;border:1px solid rgba(255,122,89,.45);background:linear-gradient(120deg,rgba(255,122,89,.18),rgba(157,140,255,.14));color:#ffe1d6;font-weight:700;position:relative;overflow:hidden}
@@ -904,8 +910,18 @@ const ACT={
  reset:b=>{if(b.dataset.sure){ST={...BLANK,lastVisit:dkey()};CUR=null;save();render();toast('Reset')}else{b.dataset.sure=1;b.textContent='Tap again to reset'}}
 };
 document.addEventListener('click',e=>{if(window.__noClickUntil&&Date.now()<window.__noClickUntil){e.preventDefault();return}const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[b.dataset.a];if(f){e.preventDefault();f(b)}});
+
+// iPhone only allows sound and the motion prompt after a tap, so the first tap on launch starts both.
+function launchGate(){if(ST.sound===false&&!tiltOn())return;if(AC&&AC.state==='running'&&(!tiltOn()||motionListening))return;
+ const g=document.createElement('button');g.className='gate';g.setAttribute('aria-label','Tap to begin');g.innerHTML='<b>Tap to begin</b><span>'+(ST.sound===false?'':'sound')+(ST.sound!==false&&tiltOn()?' · ':'')+(tiltOn()?'motion':'')+'</span>';
+ const go=e=>{if(e){e.preventDefault();e.stopPropagation()}if(g._done)return;g._done=1;
+  if(tiltOn()){TILT.asked=false;askMotion()}
+  if(ST.sound!==false){if(AC&&AC.state!=='running'){try{AC.close()}catch(x){}AC=null;MASTER=null;ANA=null;AMB=null}unlockAudio();soundScene();sfx('swell')}
+  window.__noClickUntil=Date.now()+350;
+  const a=g.animate([{opacity:1,filter:'blur(0)'},{opacity:0,filter:'blur(6px)'}],{duration:520,easing:'ease-out',fill:'forwards'});a.onfinish=()=>g.remove()};
+ g.addEventListener('click',go);document.body.appendChild(g)}
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
-(async()=>{try{await restoreLocal()}catch(e){}try{await bkRestoreKey()}catch(e){}try{await songLoad()}catch(e){}try{await restoreLogin()}catch(e){}try{await spCallback()}catch(e){}load();spPoll()})();
+(async()=>{try{await restoreLocal()}catch(e){}try{await bkRestoreKey()}catch(e){}try{await songLoad()}catch(e){}try{await restoreLogin()}catch(e){}try{await spCallback()}catch(e){}load();spPoll();launchGate()})();
 }
 </script>
 </body>
