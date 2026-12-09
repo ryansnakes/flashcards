@@ -1,5 +1,5 @@
 // Curio offline support: try the network first so new lessons appear, fall back to the cache offline.
-const CACHE = 'curio-v26';
+const CACHE = 'curio-v27';
 const CORE = ['./', './index.html', './lessons.json', './quick.json', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {

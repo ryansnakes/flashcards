@@ -119,6 +119,31 @@ main{perspective:1400px}
 .vt.yes{color:var(--ok);border:1px solid rgba(95,220,156,.45);background:rgba(95,220,156,.1);text-align:right}
 #verdict{transition:opacity .35s ease,transform .45s cubic-bezier(.22,.9,.24,1)}
 #verdict.hid{opacity:0;transform:translateY(40px);pointer-events:none}#verdict.hid *{pointer-events:none}
+.addw{display:block;width:100%;margin-top:12px;padding:10px 14px;border-radius:14px;border:1px dashed rgba(240,166,255,.55);color:#f0a6ff;font-weight:700;font-size:14px;background:rgba(240,166,255,.06)}
+.addw.on{border-style:solid;background:rgba(240,166,255,.16)}
+.wadd{width:38px;height:38px;flex:none;border-radius:50%;border:1px solid rgba(240,166,255,.5);color:#f0a6ff;font-size:18px;font-weight:700}.wadd.on{background:rgba(240,166,255,.2)}
+.seg.sub{margin-top:-4px}.seg.sub button{font-size:13px}
+.revgo{width:100%;min-height:50px;background:linear-gradient(120deg,#f0a6ff,#9d8cff);color:#1a0b24;border:0;font-weight:800}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fc{position:relative;perspective:1000px;height:168px;cursor:pointer;animation:rise .4s ease both}
+.fc.lg{height:min(56vh,420px);margin:0 auto;max-width:460px}
+.fc .in{position:absolute;inset:0;transition:transform .6s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
+.fc.flip .in{transform:rotateY(180deg)}
+.fc .f,.fc .b{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:20px;padding:14px;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;justify-content:center;
+ background:radial-gradient(120% 90% at 0% 0%,color-mix(in srgb,var(--c) 22%,transparent),transparent 60%),linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));box-shadow:0 18px 40px -24px var(--c)}
+.fc .b{transform:rotateY(180deg);justify-content:flex-start;gap:6px}
+.fk{position:absolute;top:12px;left:14px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.fw{font:700 21px/1.1 var(--serif);word-break:break-word}.fc.lg .fw{font-size:38px;text-align:center}
+.fp{font:italic 13px var(--serif);color:var(--mut);margin-top:4px}.fc.lg .fp{text-align:center;font-size:16px}
+.ft{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:12px;color:var(--mut)}
+.bw{font:700 15px var(--serif);color:var(--c)}.bd{font-size:13px;line-height:1.4}
+.fc.lg .b{justify-content:center;padding:22px;gap:12px}.fc.lg .bw{font-size:24px}.fc.lg .bd{font-size:17px;line-height:1.5}
+.be{font:italic 15px/1.45 var(--serif);color:#e6dccf}.bo{font-size:12.5px;color:var(--mut)}
+.fx{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.35);color:var(--mut);font-size:12px;z-index:2;transform:translateZ(1px)}
+.revtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.revbtns{display:flex;justify-content:center;gap:34px;margin-top:18px;opacity:.35;transition:opacity .3s}.revbtns.on{opacity:1}
+.revhint{text-align:center;transition:opacity .3s}
+.revdone{text-align:center}.revdone .big1{font-size:44px;color:#f0a6ff;text-shadow:0 0 24px #f0a6ff}
 .faw{overflow:hidden}.faw[hidden]{display:none}
 .fa{padding:6px 14px 4px;font-size:15px;color:#e6efe9;will-change:transform}
 .deeper{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;padding:14px;border-radius:16px;border:1px solid rgba(255,122,89,.45);background:linear-gradient(120deg,rgba(255,122,89,.18),rgba(157,140,255,.14));color:#ffe1d6;font-weight:700;position:relative;overflow:hidden}
@@ -605,6 +630,28 @@ window.addEventListener('resize',()=>{if(SKY.open)buildSky()});
 // ---------- ranks and badges ----------
 const RANKNAME={finance:'Money mind',markets:'Trader',philosophy:'Philosopher',politics:'Politico',psychology:'Mind reader',business:'Strategist',data:'Analyst',history:'Historian',science:'Scientist',tech:'Technologist',skills:'Maker',economics:'Economist',news:'Newshound',words:'Wordsmith'};
 const TIERS=[3,8,15,30,50];const ROMAN=['I','II','III','IV','V'];
+
+// ---------- my words: a flashcard list to revise ----------
+let WSEG=null,REV=null;
+const inWL=id=>(ST.wl||[]).includes(id);
+function wlBtn(id){const on=inWL(id);return `<button class="addw ${on?'on':''}" data-a="wl" data-id="${id}">${on?'✓ In my words':'＋ Add to my words'}</button>`}
+function fcard(x,big){return `<div class="fc ${big?'lg':''}" data-a="${big?'revFlip':'flip'}" style="--c:${col(x.topic)}"><div class="in">
+ <div class="f"><span class="fk">${x.topic==='politics'?'Politics':'Word'}</span><b class="fw" style="font-size:${big?(x.word.length>12?28:x.word.length>9?33:38):(x.word.length>12?15:x.word.length>9?18:21)}px">${esc(x.word)}</b><i class="fp">${esc(x.pos||'')}</i>${big?'<span class="ft">tap to flip</span>':''}</div>
+ <div class="b"><b class="bw">${esc(x.word)}</b><span class="bd">${esc(x.defn)}</span>${big?`<span class="be">“${esc(x.example)}”</span>${x.origin?`<span class="bo">Origin: ${esc(x.origin)}</span>`:''}`:''}</div></div>
+ ${big?'':`<button class="fx" data-a="wl" data-id="${x.id}" aria-label="Remove ${esc(x.word)}">✕</button>`}</div>`}
+function wordsView(){const mine=(ST.wl||[]).map(id=>QBYID[id]).filter(Boolean);
+ if(REV)return revView();
+ const seen=QUICK.filter(x=>x.type==='word'&&ST.qseen&&ST.qseen[x.id]).sort((x,y)=>x.word.localeCompare(y.word));
+ const ws=WSEG||(mine.length?'list':'all');
+ const sub=`<div class="seg sub"><button class="${ws==='list'?'on':''}" data-a="wseg" data-s="list">My list ${mine.length}</button><button class="${ws==='all'?'on':''}" data-a="wseg" data-s="all">All seen ${seen.length}</button></div>`;
+ if(ws==='list')return sub+(mine.length?`<button class="btn revgo" data-a="revStart">Revise ${mine.length} word${mine.length>1?'s':''} →</button><p class="mut small" style="margin:4px 0 12px;text-align:center">Tap a card to flip it</p><div class="fgrid">${mine.map(x=>fcard(x)).join('')}</div>`
+  :'<section class="panel empty">Your list is empty. On a word card, tap <b>＋ Add to my words</b> after you answer, or add any word from <b>All seen</b>.</section>');
+ return sub+(seen.length?`<section class="panel">${seen.map(x=>`<div class="li"><div class="d"><span class="tag" style="--c:${col(x.topic)}">${esc(x.topic==='politics'?'Politics':'Word')}</span><b style="font:700 19px var(--serif)">${esc(x.word)} <span class="mut" style="font:italic 13px var(--serif)">${esc(x.pos||'')}</span></b><span class="small">${esc(x.defn)}</span><span class="small mut" style="display:block;font-style:italic;margin-top:3px">“${esc(x.example)}”</span></div><button class="wadd ${inWL(x.id)?'on':''}" data-a="wl" data-id="${x.id}" aria-label="${inWL(x.id)?'Remove from':'Add to'} my words">${inWL(x.id)?'✓':'＋'}</button></div>`).join('')}</section>`
+  :'<section class="panel empty">Word cards you\'ve seen will build your own dictionary here.</section>')}
+function revView(){if(REV.i>=REV.q.length){return `<section class="panel revdone"><div class="big1">✦</div><h2>Revision done</h2><p class="mut">${REV.got} of ${REV.n} known first time${REV.got===REV.n?' — perfect.':'.'}</p><button class="btn revgo" data-a="revStart">Go again</button><button class="btn" data-a="revEnd" style="width:100%;margin-top:8px">Back to my list</button></section>`}
+ const x=QBYID[REV.q[REV.i]];const pct=Math.round(REV.i/REV.q.length*100);
+ return `<div class="revtop"><button class="btn" data-a="revEnd">✕ Stop</button><span class="mut small">${Math.min(REV.i+1,REV.q.length)} / ${REV.q.length}</span></div><div class="track" style="height:6px;margin:0 0 16px"><i style="width:${pct}%"></i></div>
+ ${fcard(x,true)}<div class="revbtns" id="revbtns"><button class="vb x" data-a="revAns" data-g="0" aria-label="Again">↺</button><button class="vb y" data-a="revAns" data-g="1" aria-label="Got it">✓</button></div><p class="mut small revhint" id="revhint">Say the meaning out loud, then flip</p>`}
 function hasContent(t){return DATA.lessons.some(l=>l.topic===t)||QUICK.some(q=>q.topic===t&&(t==='words'||q.type==='word'))}
 function topicDone(){const c={};Object.entries(ST.seen).forEach(([id,r])=>{const l=BYID[id];if(l&&r.done)c[l.topic]=(c[l.topic]||0)+1});Object.entries(ST.qseen||{}).forEach(([id,r])=>{const q=QBYID[id];if(q&&q.type==='word')c.words=(c.words||0)+1});return c}
 function rankOf(n){let t=-1;TIERS.forEach((v,i)=>{if(n>=v)t=i});return t}
@@ -754,7 +801,7 @@ function quickCard(q){const a=CUR.ans;let body='';
   body=`<p class="qk">WORD</p><h3 class="wd">${esc(q.word)}</h3><p class="pos">${esc(q.pos||'')}</p><p class="mut small" style="margin:12px 0 0">What does it mean?</p>${CUR.order.map(i=>`<button class="opt ${a!=null?(i===0?'right':i===a?'wrong':''):''}" data-a="qq" data-i="${i}" ${a!=null?'disabled':''}>${esc(opts[i])}</button>`).join('')}`}
  else body=`<p class="qk">DID YOU KNOW?</p><h3>${esc(q.text)}</h3>`;
  let rev=(a!=null||q.type==='wow')&&q.why?`<p class="reveal">${a!=null?`<b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Yep.':'Nope.'}</b> `:''}${esc(q.why)}</p>`:'';
- if(q.type==='word'&&a!=null)rev=`<div class="reveal"><b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Nailed it.':'Not quite.'}</b> <b>${esc(q.word)}</b>: ${esc(q.defn)}<p class="wex">“${esc(q.example)}”</p>${q.origin?`<p class="mut small" style="margin:6px 0 0">Origin: ${esc(q.origin)}</p>`:''}</div>`;
+ if(q.type==='word'&&a!=null)rev=`<div class="reveal"><b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Nailed it.':'Not quite.'}</b> <b>${esc(q.word)}</b>: ${esc(q.defn)}<p class="wex">“${esc(q.example)}”</p>${q.origin?`<p class="mut small" style="margin:6px 0 0">Origin: ${esc(q.origin)}</p>`:''}${wlBtn(q.id)}</div>`;
  return `<article class="lesson qc ${a!=null?'still':''}" id="card" style="--c:${col(q.topic)}"><span class="tag">${esc(tname(q.topic))}</span>${body}${rev}</article>`}
 V.learn=()=>{
  if(!CUR){const td=day();return barHtml()+`<div class="start" id="startz"><button class="skyhint" data-a="skyOpen"><b>⌄</b>pull down for your sky</button><div class="orbwrap"><div class="orbit" style="animation-duration:7s"><i style="--oc:#ff7a59"></i></div><div class="orbit" style="animation-duration:12s;animation-direction:reverse;inset:-9%"><i style="--oc:#7fe0c2"></i></div><div class="orbit" style="animation-duration:17s;inset:-18%"><i style="--oc:#9d8cff"></i></div><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button></div>${wrapReady()?'<button class="wrapready" data-a="wrapOpen">✨ Your week in Curio is ready</button>':''}<p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
@@ -787,9 +834,8 @@ V.interests=()=>{const ts=Object.keys(DATA.topics||{}).filter(t=>hasContent(t));
 let LIBSEG='history';
 function libItem(l,extra){const r=ST.seen[l.id]||{};return `<div class="li"><div class="d"><span class="tag" style="--c:${col(l.topic)}">${esc(tname(l.topic))}${r.v===1?'<span class="v" style="color:var(--ok)">✓</span>':r.v===-1?'<span class="v" style="color:var(--bad)">✕</span>':''}</span><b>${esc(l.title)}</b><span class="small mut">${esc(l.hook)}</span><div style="margin-top:8px;display:flex;gap:8px"><button class="btn" data-a="reread" data-id="${l.id}">Read again</button>${extra!==undefined?extra:(r.remix?'<button class="btn mix" data-a="unmix" data-id="'+l.id+'">↺ In the mix</button>':'<button class="btn" data-a="remix" data-id="'+l.id+'">↺ Back in the mix</button>')}</div></div></div>`}
 function dayLabel(t){const k=dkey(new Date(t));if(k===dkey())return 'Today';if(k===addDays(dkey(),-1))return 'Yesterday';return new Date(t).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}
-V.library=()=>{const seg=`<div class="seg"><button class="${LIBSEG==='history'?'on':''}" data-a="seg" data-s="history">History</button><button class="${LIBSEG==='saved'?'on':''}" data-a="seg" data-s="saved">Saved ☆ ${ST.saved.length}</button><button class="${LIBSEG==='words'?'on':''}" data-a="seg" data-s="words">Words</button></div>`;
- if(LIBSEG==='words'){const L=QUICK.filter(x=>x.type==='word'&&ST.qseen&&ST.qseen[x.id]).sort((x,y)=>x.word.localeCompare(y.word));
-  return `<h1>Library</h1>${seg}${L.length?`<p class="mut small" style="margin:0 0 8px">${L.length} word${L.length>1?'s':''} learned</p><section class="panel">${L.map(x=>`<div class="li"><div class="d"><span class="tag" style="--c:${col(x.topic)}">${esc(x.topic==='politics'?'Politics':'Word')}</span><b style="font:700 19px var(--serif)">${esc(x.word)} <span class="mut" style="font:italic 13px var(--serif)">${esc(x.pos||'')}</span></b><span class="small">${esc(x.defn)}</span><span class="small mut" style="display:block;font-style:italic;margin-top:3px">“${esc(x.example)}”</span></div></div>`).join('')}</section>`:'<section class="panel empty">Word cards you\'ve seen will build your own dictionary here.</section>'}`}
+V.library=()=>{const seg=`<div class="seg"><button class="${LIBSEG==='history'?'on':''}" data-a="seg" data-s="history">History</button><button class="${LIBSEG==='saved'?'on':''}" data-a="seg" data-s="saved">Saved ☆ ${ST.saved.length}</button><button class="${LIBSEG==='words'?'on':''}" data-a="seg" data-s="words">Words ${(ST.wl||[]).length?'· '+ST.wl.length:''}</button></div>`;
+ if(LIBSEG==='words')return `<h1>Library</h1>${seg}${wordsView()}`;
  if(LIBSEG==='saved'){const L=ST.saved.map(id=>BYID[id]).filter(Boolean);
   return `<h1>Library</h1>${seg}${L.length?`<section class="panel">${L.map(l=>libItem(l,`<button class="btn" data-a="unsave" data-id="${l.id}">Remove</button>`)).join('')}</section>`:'<section class="panel empty">Tap ☆ on any lesson to keep it here.</section>'}`}
  const H=Object.entries(ST.seen).filter(([id,r])=>BYID[id]&&r.t).sort((a,b)=>b[1].t-a[1].t);
@@ -911,7 +957,23 @@ const ACT={
  wrapShare:()=>shareWrap(),
  reread:b=>{CUR={kind:'lesson',id:b.dataset.id,reread:true};tab='learn';render();window.scrollTo(0,0)},
  backLib:()=>{CUR=null;tab='library';render();window.scrollTo(0,0)},
- seg:b=>{LIBSEG=b.dataset.s;render()},
+ seg:b=>{LIBSEG=b.dataset.s;REV=null;render()},
+ wseg:b=>{WSEG=b.dataset.s;sfx('tap');render()},
+ wl:b=>{const id=b.dataset.id;ST.wl=ST.wl||[];const on=inWL(id);if(on)ST.wl=ST.wl.filter(x=>x!==id);else ST.wl.unshift(id);save();
+  if(!on){sfx('star');sparksAt(b,'#f0a6ff',10)}else sfx('tap');
+  if(b.classList.contains('addw')){b.classList.toggle('on',!on);b.textContent=!on?'✓ In my words':'＋ Add to my words';toast(!on?'Added to your words':'Removed from your words');return}
+  if(b.classList.contains('fx')){const c=b.closest('.fc');c.animate([{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale(.85)'}],{duration:260,easing:'ease-in'}).onfinish=()=>{const y=scrollY;render();scrollTo(0,y)};return}
+  const y=scrollY;render();scrollTo(0,y)},
+ flip:b=>{b.classList.toggle('flip');sfx('tap')},
+ revStart:()=>{const q=shuffleArr((ST.wl||[]).filter(id=>QBYID[id]));if(!q.length)return;REV={q,i:0,got:0,n:q.length,miss:{}};sfx('swell');render();scrollTo(0,0)},
+ revEnd:()=>{REV=null;sfx('tap');render();scrollTo(0,0)},
+ revFlip:b=>{const f=!b.classList.contains('flip');b.classList.toggle('flip',f);sfx(f?'open':'tap');const r=$('#revbtns');if(r&&f)r.classList.add('on');const h=$('#revhint');if(h&&f)h.style.opacity=0},
+ revAns:b=>{if(!REV||REV.busy)return;const c=$('.fc.lg');if(c&&!c.classList.contains('flip')){ACT.revFlip(c);return}
+  const got=b.dataset.g==='1',id=REV.q[REV.i];ST.wlk=ST.wlk||{};
+  if(got){if(!REV.miss[id])REV.got++;ST.wlk[id]=(ST.wlk[id]||0)+1;sfx('yes');sparksAt(b,'#5fdc9c',10)}else{REV.miss[id]=1;REV.q.push(id);sfx('slide')}save();
+  REV.busy=1;const next=()=>{REV.busy=0;REV.i++;render()};
+  if(c&&!calm())c.animate([{transform:'none',opacity:1},{transform:`translateX(${got?120:-120}%) rotate(${got?8:-8}deg)`,opacity:0}],{duration:320,easing:'cubic-bezier(.5,0,.75,0)',fill:'forwards'}).onfinish=next;else next()},
+
  fq:b=>{const l=BYID[CUR.id];const k=l.id+b.dataset.i;const was=OPENQ[k];OPENQ[k]=!was;sfx(was?'slide':'open');if(!was&&!OPENQ['_b'+l.id]){OPENQ['_b'+l.id]=1;bump(l.topic,4);ST.fu=(ST.fu||[]).filter(x=>x!==l.id).concat(l.id).slice(-40);ST.fuCount=(ST.fuCount||0)+1;save();setTimeout(checkBadges,300)}
   const w=b.nextElementSibling;if(!w||!w.classList.contains('faw'))return;const fa=w.firstElementChild;b.classList.toggle('open',!was);w.getAnimations().forEach(a=>a.cancel());fa.getAnimations().forEach(a=>a.cancel());
   const ease='cubic-bezier(.22,.9,.24,1)';
