@@ -321,21 +321,21 @@ async function phoneId(){try{const d=await api('/me/player/devices');const ok=(d
   if(ph){SP.phoneId=ph.id;SP.phoneName=ph.name;NOPHONE=false;spSave();return ph.id}}catch(e){}return SP.phoneId||null}
 function barHtml(){if(!spOn())return '';const pl=SP.playlist;
  return `<div class="music" id="mbar"><span class="eq ${NP&&NP.playing&&isPhone(NP.dev)?'on':''}"><i></i><i></i><i></i></span><span class="nm">${NP?`<b>${esc(NP.name)}</b> · ${esc(NP.artist)}${NOPHONE?`<br><span style="font-size:12px">Phone not available: <a href="https://open.spotify.com/" target="_blank" rel="noopener">open Spotify once</a></span>`:NP.dev&&!isPhone(NP.dev)?`<br><span class="mut" style="font-size:12px">on ${esc(NP.dev.name)} · tap ▶ to play on your phone</span>`:''}`:NOPHONE?'<b>Open Spotify once</b> so your phone can play<br><a href="https://open.spotify.com/" target="_blank" rel="noopener" style="font-size:12px">Open Spotify</a>':pl?esc(pl.name):'Pick a playlist in Progress → Music'}</span><button class="mb" data-a="mPlay" aria-label="Play or pause">${NP&&NP.playing&&isPhone(NP.dev)?'❚❚':'▶'}</button><button class="mb" data-a="mNext" aria-label="Next song">⏭</button></div>`}
-function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml();if(SONG.playing&&NP&&NP.playing&&isPhone(NP.dev))songStop();else if(!SONG.playing&&songWanted())songStart();if(AMB&&NP&&NP.playing&&isPhone(NP.dev))ambientStop();else if(!AMB&&tab==='learn'&&AC&&!(NP&&NP.playing&&isPhone(NP.dev)))ambientStart()}
-async function spStartPlaylist(quiet){const pl=SP.playlist;if(!pl){if(!quiet)toast('Pick a playlist in Progress → Music');return}
+function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml();if(NP&&NP.playing&&isPhone(NP.dev)){songStop();ambientStop()}else{if(NP&&!NP.playing)SPHUSH=0;if(!SONG.playing&&songWanted())songStart();if(!AMB&&AC&&ambientWanted())ambientStart()}}
+async function spStartPlaylist(quiet){const pl=SP.playlist;if(!pl){if(!quiet)toast('Pick a playlist in Progress → Music');return}hushForSpotify();
  const id=await phoneId();if(!id){NOPHONE=true;drawBar();return}
  try{await api('/me/player/play?device_id='+encodeURIComponent(id),{method:'PUT',body:{context_uri:pl.uri}});NOPHONE=false}
  catch(e){if(e.status===404){NOPHONE=true;drawBar();return}if(!quiet)toast(e.status===403?'Spotify says this needs Premium':'Spotify didn\'t respond. Try again.');return}
  try{await api('/me/player/shuffle?state=true&device_id='+encodeURIComponent(id),{method:'PUT'})}catch(e){}setTimeout(spPoll,900)}
-async function toPhone(){const id=await phoneId();if(!id){NOPHONE=true;drawBar();return false}
+async function toPhone(){hushForSpotify();const id=await phoneId();if(!id){NOPHONE=true;drawBar();return false}
  try{await api('/me/player',{method:'PUT',body:{device_ids:[id],play:true}});NOPHONE=false;setTimeout(spPoll,900);return true}catch(e){if(e.status===404){NOPHONE=true;drawBar()}return false}}
 
 // Pause Spotify when you leave Curio, resume when you come back.
 document.addEventListener('visibilitychange',()=>{if(!spOn()||!SP.autoPause)return;
  if(document.visibilityState==='hidden'){if(NP&&NP.playing&&isPhone(NP.dev)&&SP.access&&Date.now()<SP.exp){SP.pausedByMe=Date.now();spSave();
    try{fetch('https://api.spotify.com/v1/me/player/pause?device_id='+encodeURIComponent(NP.dev.id),{method:'PUT',keepalive:true,headers:{Authorization:'Bearer '+SP.access}})}catch(e){}NP.playing=false}}
- else if(SP.pausedByMe){const t=SP.pausedByMe;SP.pausedByMe=0;spSave();if(Date.now()-t<3*3600e3){(async()=>{try{const id=SP.phoneId||await phoneId();if(id)await api('/me/player/play?device_id='+encodeURIComponent(id),{method:'PUT'})}catch(e){}setTimeout(spPoll,800)})()}}});
-setInterval(spPoll,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')spPoll()});
+ else if(SP.pausedByMe){const t=SP.pausedByMe;SP.pausedByMe=0;spSave();if(Date.now()-t<3*3600e3){hushForSpotify();(async()=>{try{const id=SP.phoneId||await phoneId();if(id)await api('/me/player/play?device_id='+encodeURIComponent(id),{method:'PUT'})}catch(e){}setTimeout(spPoll,800)})()}}});
+setInterval(spPoll,8000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')spPoll()});
 
 
 // ---------- swipe right = ✓, left = ✕ ----------
@@ -362,9 +362,9 @@ function ac(){if(ST.sound===false)return null;try{
 const OUT=()=>MASTER||(AC&&AC.destination);
 // iPhone suspends ("interrupts") web audio after app switches, calls or other audio. Wake it on every touch and when Curio comes back.
 function unlockAudio(){const a=ac();if(!a)return;try{const b=a.createBuffer(1,1,22050),src=a.createBufferSource();src.buffer=b;src.connect(a.destination);src.start(0)}catch(e){}
- if(a.state!=='running'){a.resume().catch(()=>{});setTimeout(()=>{if(AC&&AC.state!=='running'){try{AC.close()}catch(e){}AC=null;MASTER=null;ANA=null;AMB=null;if(tab==='learn')ambientStart()}},400)}}
+ if(a.state!=='running'){a.resume().catch(()=>{});setTimeout(()=>{if(AC&&AC.state!=='running'){try{AC.close()}catch(e){}AC=null;MASTER=null;ANA=null;AMB=null;ambientStart()}},400)}}
 document.addEventListener('pointerdown',unlockAudio,{passive:true});document.addEventListener('touchend',unlockAudio,{passive:true});
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')songStop(true);if(document.visibilityState==='visible'){unlockAudio();if(tab==='learn'&&CUR)setTimeout(songStart,350);if(tab==='learn'){setTimeout(ambientStart,300);if(motionListening&&!TILT.raf)setTimeout(tiltLoop,300)}}else ambientStop(true)});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')songStop(true);if(document.visibilityState==='visible'){unlockAudio();if(tab==='learn'&&CUR)setTimeout(songStart,350);setTimeout(ambientStart,300);if(tab==='learn'&&motionListening&&!TILT.raf)setTimeout(tiltLoop,300)}else ambientStop(true)});
 function tone(f,t0,dur,type,vol,f2){const a=ac();if(!a)return;const t=a.currentTime+t0;const o=a.createOscillator(),g=a.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+dur);
  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol||.1,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);g.connect(OUT());o.start(t);o.stop(t+dur+.03)}
 function noise(t0,dur,vol,from,to){const a=ac();if(!a)return;const t=a.currentTime+t0;const n=a.createBufferSource();const b=a.createBuffer(1,Math.ceil(a.sampleRate*dur),a.sampleRate);const d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;n.buffer=b;
@@ -389,8 +389,10 @@ function sparksAt(el,color,n){if(!el)return;const r=el.getBoundingClientRect();s
 
 // ---------- ambient hum from the orb (home screen only) ----------
 let AMB=null,AMBraf=0;
-function ambientWanted(){return ST.ambient!==false&&ST.sound!==false&&tab==='learn'&&!(CUR&&songActive())&&document.visibilityState==='visible'&&!(NP&&NP.playing&&isPhone(NP.dev))}
-const ambLevel=()=>CUR?.55:.9;
+let SPHUSH=0;const spotifyOn=()=>(NP&&NP.playing&&isPhone(NP.dev))||Date.now()-SPHUSH<7000;
+function hushForSpotify(){SPHUSH=Date.now();ambientStop();songStop()}
+function ambientWanted(){return ST.ambient!==false&&ST.sound!==false&&!(tab==='learn'&&CUR&&songActive())&&document.visibilityState==='visible'&&!spotifyOn()}
+const ambLevel=()=>tab!=='learn'?.6:CUR?.55:.9;
 function ambientStart(){if(!ambientWanted()){ambientStop();return}const a=ac();if(!a)return;if(AMB){AMB.g.gain.cancelScheduledValues(a.currentTime);AMB.g.gain.setTargetAtTime(ambLevel(),a.currentTime,.8);orbLoop();return}
  const g=a.createGain();g.gain.value=0;const lp=a.createBiquadFilter();lp.type='lowpass';lp.frequency.value=900;lp.Q.value=.7;lp.connect(g);g.connect(OUT());
  const lfo=a.createOscillator(),lfoG=a.createGain();lfo.frequency.value=.07;lfoG.gain.value=450;lfo.connect(lfoG);lfoG.connect(lp.frequency);lfo.start();
@@ -447,7 +449,7 @@ async function songLoad(){try{const db=await idb();const rec=await new Promise(r
 async function songSave(file){const db=await idb();await new Promise((res,rej)=>{const tx=db.transaction('kv','readwrite');tx.objectStore('kv').put({blob:file,name:file.name.replace(/\.[^.]+$/,'')},'song');tx.oncomplete=res;tx.onerror=()=>rej(tx.error)});songStop(true);SONG.blob=file;SONG.name=file.name.replace(/\.[^.]+$/,'');SONG.buf=null;SONG.offset=0}
 async function songRemove(){try{const db=await idb();db.transaction('kv','readwrite').objectStore('kv').delete('song')}catch(e){}songStop(true);SONG.blob=null;SONG.buf=null;SONG.name='';SONG.offset=0}
 const songActive=()=>!!SONG.blob&&ST.songOn!==false&&ST.sound!==false;
-function songWanted(){return songActive()&&tab==='learn'&&!!CUR&&document.visibilityState==='visible'&&!(NP&&NP.playing&&isPhone(NP.dev))}
+function songWanted(){return songActive()&&tab==='learn'&&!!CUR&&document.visibilityState==='visible'&&!spotifyOn()}
 async function songDecode(){if(SONG.buf||!SONG.blob)return SONG.buf;const a=ac();if(!a)return null;const ab=await SONG.blob.arrayBuffer();SONG.buf=await new Promise((res,rej)=>a.decodeAudioData(ab,res,rej));return SONG.buf}
 async function songStart(){if(!songWanted()){songStop();return}if(SONG.playing||SONG.loading)return;const a=ac();if(!a)return;SONG.loading=true;let buf=null;try{buf=await songDecode()}catch(e){toast('That song file couldn\'t be played. Try an MP3 or M4A.')}SONG.loading=false;
  if(!buf||!songWanted()||SONG.playing)return;const src=a.createBufferSource();src.buffer=buf;src.loop=true;const g=a.createGain();g.gain.value=0;src.connect(g);g.connect(OUT());
@@ -455,7 +457,8 @@ async function songStart(){if(!songWanted()){songStop();return}if(SONG.playing||
 function songStop(fast){if(!SONG.playing||!AC)return;const a=AC;SONG.offset=a.currentTime-SONG.startAt;const src=SONG.src,g=SONG.g;SONG.playing=false;SONG.src=null;SONG.g=null;
  try{g.gain.cancelScheduledValues(a.currentTime);g.gain.setTargetAtTime(0,a.currentTime,fast?.06:.45);setTimeout(()=>{try{src.stop();g.disconnect()}catch(e){}},fast?350:2400)}catch(e){}}
 function songVol(v){ST.songVol=v;save();if(SONG.playing&&SONG.g&&AC){SONG.g.gain.cancelScheduledValues(AC.currentTime);SONG.g.gain.setTargetAtTime(v,AC.currentTime,.1)}}
-function soundScene(){if(tab==='learn'){setTimeout(ambientStart,60);if(CUR)songStart();else songStop()}else{ambientStop();songStop()}}
+window.__curioDebug=()=>({ambient:!!AMB,song:SONG.playing,spotify:spotifyOn()});
+function soundScene(){setTimeout(ambientStart,60);if(tab==='learn'&&CUR)songStart();else songStop()}
 
 let flying=false;
 function curTopic(){if(!CUR)return '';return CUR.kind==='quick'?QBYID[CUR.id].topic:(BYID[CUR.id]||{}).topic}
@@ -520,7 +523,7 @@ V.progress=()=>{const ds=[];for(let i=6;i>=0;i--){const k=addDays(dkey(),-i);ds.
  return `<h1>Progress</h1><div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${mins(weekSecs())}</b><span>min this week</span></div><div class="stat"><b>${les}</b><span>learned this week</span></div></div>
  <section class="panel" style="margin-top:12px"><b>Minutes learning, last 7 days</b><div class="week">${ds.map(([k,s])=>`<div class="${k===dkey()?'t':''}"><span>${mins(s)}</span><i style="height:${s/mx*100}%"></i>${['Su','Mo','Tu','We','Th','Fr','Sa'][new Date(k+'T12:00').getDay()]}</div>`).join('')}</div>
  <p class="mut small" style="margin:10px 0 0">Opened ${opens} time${opens===1?'':'s'} this week instead of scrolling.</p></section>
- <h2>Feel</h2><section class="panel"><label class="tog"><input type="checkbox" id="snd" ${ST.sound!==false?'checked':''}> Sound effects</label><label class="tog"><input type="checkbox" id="mot" ${ST.motion!==false?'checked':''}> Fly-away cards and sparks</label><label class="tog"><input type="checkbox" id="tlt" ${ST.tilt!==false?'checked':''}> Tilt and shake effects${ST.tiltDenied?' <span class="small" style="color:#ffd666">(motion access was declined: close Curio fully and reopen it to be asked again)</span>':''}</label><label class="tog"><input type="checkbox" id="amb" ${ST.ambient!==false?'checked':''}> Ambient hum while you learn (goes quiet while Spotify plays)</label><p class="mut small" style="margin:4px 0 0">Sounds mix with your music. If you hear nothing, check your iPhone's silent switch.</p></section>
+ <h2>Feel</h2><section class="panel"><label class="tog"><input type="checkbox" id="snd" ${ST.sound!==false?'checked':''}> Sound effects</label><label class="tog"><input type="checkbox" id="mot" ${ST.motion!==false?'checked':''}> Fly-away cards and sparks</label><label class="tog"><input type="checkbox" id="tlt" ${ST.tilt!==false?'checked':''}> Tilt and shake effects${ST.tiltDenied?' <span class="small" style="color:#ffd666">(motion access was declined: close Curio fully and reopen it to be asked again)</span>':''}</label><label class="tog"><input type="checkbox" id="amb" ${ST.ambient!==false?'checked':''}> Ambient hum around the app (goes quiet while Spotify plays)</label><p class="mut small" style="margin:4px 0 0">Sounds mix with your music. If you hear nothing, check your iPhone's silent switch.</p></section>
  <h2>Learning song</h2><section class="panel"><p style="margin:0 0 6px">${SONG.blob?`🎵 <b>${esc(SONG.name)}</b>`:'No song chosen'}</p>
  <p class="mut small" style="margin:0 0 10px">Loops softly while you're on the cards, fading in, and replaces the orb's hum there (the hum stays on the home screen). It only plays when Spotify isn't playing on your phone. The file stays on this phone.</p>
  <input type="file" id="songf" accept="audio/*,.mp3,.m4a,.aac,.wav" hidden>
@@ -578,9 +581,9 @@ const ACT={
  loadPl:async()=>{try{const j=await api('/me/playlists?limit=50');PLS=(j.items||[]).filter(Boolean).map(p=>({id:p.id,name:p.name,uri:p.uri}));if(!PLS.length)toast('No playlists found');render()}catch(e){toast(e.code==='auth'?'Reconnect Spotify first':'Couldn\'t load playlists')}},
  pickPl:b=>{const p=(PLS||[]).find(x=>x.id===b.dataset.id);if(!p)return;SP.playlist=p;spSave();render();toast('Study playlist: '+p.name)},
  mPlay:async()=>{if(spBusy)return;spBusy=true;try{
-  if(NP&&NP.playing&&isPhone(NP.dev)){await api('/me/player/pause?device_id='+encodeURIComponent(NP.dev.id),{method:'PUT'});NP.playing=false;drawBar()}
+  if(NP&&NP.playing&&isPhone(NP.dev)){await api('/me/player/pause?device_id='+encodeURIComponent(NP.dev.id),{method:'PUT'});NP.playing=false;SPHUSH=0;drawBar()}
   else if(NP&&NP.playing){await toPhone()}
-  else if(NP&&isPhone(NP.dev)){try{await api('/me/player/play?device_id='+encodeURIComponent(NP.dev.id),{method:'PUT'});NP.playing=true;drawBar()}catch(e){await spStartPlaylist(false)}}
+  else if(NP&&isPhone(NP.dev)){hushForSpotify();try{await api('/me/player/play?device_id='+encodeURIComponent(NP.dev.id),{method:'PUT'});NP.playing=true;drawBar()}catch(e){await spStartPlaylist(false)}}
   else await spStartPlaylist(false)}catch(e){toast('Spotify didn\'t respond')}spBusy=false;setTimeout(spPoll,800)},
  mNext:async()=>{const id=NP&&isPhone(NP.dev)?NP.dev.id:await phoneId();if(!id){NOPHONE=true;drawBar();return}
   try{await api('/me/player/next?device_id='+encodeURIComponent(id),{method:'POST'});setTimeout(spPoll,700)}catch(e){if(e.status===404){await spStartPlaylist(false)}else toast('Spotify didn\'t respond')}},
