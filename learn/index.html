@@ -70,6 +70,12 @@ nav button.on .i{color:var(--acc);transform:translateY(-1px) scale(1.1);text-sha
 .orbit{position:absolute;inset:0;animation:spin linear infinite;pointer-events:none}
 .orbit i{position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#fff;box-shadow:0 0 12px 3px var(--oc)}
 .today{color:var(--mut);font-size:14px;letter-spacing:.01em}
+.orbwrap{--amp:0;transform:scale(calc(1 + var(--amp)*.05));transition:transform .12s linear}
+.orbwrap .big{filter:brightness(calc(1 + var(--amp)*.35)) saturate(calc(1 + var(--amp)*.3))}
+.orbwrap::before{opacity:calc(.75 + var(--amp)*.6)}
+.orbwrap.flare .big{animation:breathe 4.5s ease-in-out infinite,flare 1.4s ease-out}
+@keyframes flare{20%{box-shadow:inset -18px -26px 50px rgba(120,20,0,.4),inset 14px 18px 40px rgba(255,255,255,.5),0 0 110px rgba(255,170,140,.9),0 0 220px rgba(255,122,89,.55)}}
+.flood{position:fixed;inset:0;z-index:55;pointer-events:none;background:radial-gradient(circle at var(--x) var(--y),#fff6ef 0,#ffc7ad 9%,#ff8a66 22%,#e2573a 38%,#5b1f2a 62%,#0b1216 92%)}
 /* cards */
 .lesson{position:relative;padding:22px 20px 20px;border-radius:28px;background:linear-gradient(165deg,rgba(255,255,255,.085),rgba(255,255,255,.025) 60%);border:1px solid var(--line);
  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 40px 90px -40px var(--c),0 10px 30px rgba(0,0,0,.35);animation:deal .5s cubic-bezier(.2,.85,.25,1) both;overflow:hidden}
@@ -314,7 +320,7 @@ async function phoneId(){try{const d=await api('/me/player/devices');const ok=(d
   if(ph){SP.phoneId=ph.id;SP.phoneName=ph.name;NOPHONE=false;spSave();return ph.id}}catch(e){}return SP.phoneId||null}
 function barHtml(){if(!spOn())return '';const pl=SP.playlist;
  return `<div class="music" id="mbar"><span class="eq ${NP&&NP.playing&&isPhone(NP.dev)?'on':''}"><i></i><i></i><i></i></span><span class="nm">${NP?`<b>${esc(NP.name)}</b> · ${esc(NP.artist)}${NOPHONE?`<br><span style="font-size:12px">Phone not available: <a href="https://open.spotify.com/" target="_blank" rel="noopener">open Spotify once</a></span>`:NP.dev&&!isPhone(NP.dev)?`<br><span class="mut" style="font-size:12px">on ${esc(NP.dev.name)} · tap ▶ to play on your phone</span>`:''}`:NOPHONE?'<b>Open Spotify once</b> so your phone can play<br><a href="https://open.spotify.com/" target="_blank" rel="noopener" style="font-size:12px">Open Spotify</a>':pl?esc(pl.name):'Pick a playlist in Progress → Music'}</span><button class="mb" data-a="mPlay" aria-label="Play or pause">${NP&&NP.playing&&isPhone(NP.dev)?'❚❚':'▶'}</button><button class="mb" data-a="mNext" aria-label="Next song">⏭</button></div>`}
-function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml()}
+function drawBar(){const b=$('#mbar');if(b)b.outerHTML=barHtml();if(AMB&&NP&&NP.playing&&isPhone(NP.dev))ambientStop();else if(!AMB&&tab==='learn'&&!CUR&&AC)ambientStart()}
 async function spStartPlaylist(quiet){const pl=SP.playlist;if(!pl){if(!quiet)toast('Pick a playlist in Progress → Music');return}
  const id=await phoneId();if(!id){NOPHONE=true;drawBar();return}
  try{await api('/me/player/play?device_id='+encodeURIComponent(id),{method:'PUT',body:{context_uri:pl.uri}});NOPHONE=false}
@@ -345,15 +351,27 @@ function attachSwipe(){const c=$('#card');if(!c)return;let x0=0,y0=0,dx=0,on=fal
 
 
 // ---------- sound effects (made in the browser, no files) ----------
-let AC=null;
-function ac(){if(ST.sound===false)return null;try{if(!AC){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;try{if(navigator.audioSession)navigator.audioSession.type='ambient'}catch(e){}AC=new C()}if(AC.state==='suspended')AC.resume();return AC}catch(e){return null}}
+let AC=null,MASTER=null,ANA=null;
+function ac(){if(ST.sound===false)return null;try{
+ if(AC&&AC.state==='closed'){AC=null}
+ if(!AC){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;try{if(navigator.audioSession)navigator.audioSession.type='ambient'}catch(e){}
+  AC=new C();const comp=AC.createDynamicsCompressor();comp.threshold.value=-18;comp.ratio.value=4;MASTER=AC.createGain();MASTER.gain.value=1;ANA=AC.createAnalyser();ANA.fftSize=256;MASTER.connect(comp);comp.connect(ANA);ANA.connect(AC.destination)}
+ if(AC.state!=='running'){AC.resume().catch(()=>{})}
+ return AC}catch(e){return null}}
+const OUT=()=>MASTER||(AC&&AC.destination);
+// iPhone suspends ("interrupts") web audio after app switches, calls or other audio. Wake it on every touch and when Curio comes back.
+function unlockAudio(){const a=ac();if(!a)return;try{const b=a.createBuffer(1,1,22050),src=a.createBufferSource();src.buffer=b;src.connect(a.destination);src.start(0)}catch(e){}
+ if(a.state!=='running'){a.resume().catch(()=>{});setTimeout(()=>{if(AC&&AC.state!=='running'){try{AC.close()}catch(e){}AC=null;MASTER=null;ANA=null;AMB=null;if(tab==='learn'&&!CUR)ambientStart()}},400)}}
+document.addEventListener('pointerdown',unlockAudio,{passive:true});document.addEventListener('touchend',unlockAudio,{passive:true});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){unlockAudio();if(tab==='learn'&&!CUR)setTimeout(ambientStart,300)}else ambientStop(true)});
 function tone(f,t0,dur,type,vol,f2){const a=ac();if(!a)return;const t=a.currentTime+t0;const o=a.createOscillator(),g=a.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+dur);
- g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol||.1,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+dur+.03)}
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol||.1,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);g.connect(OUT());o.start(t);o.stop(t+dur+.03)}
 function noise(t0,dur,vol,from,to){const a=ac();if(!a)return;const t=a.currentTime+t0;const n=a.createBufferSource();const b=a.createBuffer(1,Math.ceil(a.sampleRate*dur),a.sampleRate);const d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;n.buffer=b;
- const f=a.createBiquadFilter();f.type='bandpass';f.Q.value=1.1;f.frequency.setValueAtTime(from,t);f.frequency.exponentialRampToValueAtTime(to,t+dur);const g=a.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+dur*.3);g.gain.exponentialRampToValueAtTime(.0001,t+dur);n.connect(f);f.connect(g);g.connect(a.destination);n.start(t)}
+ const f=a.createBiquadFilter();f.type='bandpass';f.Q.value=1.1;f.frequency.setValueAtTime(from,t);f.frequency.exponentialRampToValueAtTime(to,t+dur);const g=a.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+dur*.3);g.gain.exponentialRampToValueAtTime(.0001,t+dur);n.connect(f);f.connect(g);g.connect(OUT());n.start(t)}
 const SFX={
  yes:()=>{noise(0,.24,.045,600,2600);tone(880,.02,.2,'sine',.08);tone(1318.5,.1,.32,'sine',.07)},
  no:()=>{noise(0,.24,.045,2200,450);tone(240,0,.24,'sine',.09,140)},
+ swell:()=>{noise(0,1.1,.06,180,5200);[220,277.18,329.63,440,554.37].forEach((f,i)=>{const a=ac();if(!a)return;const t=a.currentTime+i*.04;const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.045,t+.55);g.gain.exponentialRampToValueAtTime(.0001,t+1.6);o.connect(g);g.connect(OUT());o.start(t);o.stop(t+1.7)});[1760,1318.5,1108.7].forEach((f,i)=>tone(f,.75+i*.09,.7,'sine',.025))},
  launch:()=>{noise(0,.5,.05,250,4200);[523.3,659.3,784,1046.5].forEach((f,i)=>tone(f,.05+i*.055,.55,'sine',.045))},
  right:()=>{[659.3,830.6,987.8,1318.5].forEach((f,i)=>tone(f,i*.06,.32,'triangle',.06))},
  wrong:()=>{tone(311,0,.2,'triangle',.075);tone(233,.11,.28,'triangle',.075)},
@@ -367,6 +385,27 @@ const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||ST.motion
 function sparks(x,y,color,n){if(calm())return;n=n||18;for(let i=0;i<n;i++){const p=document.createElement('i');p.className='spark';p.style.left=x+'px';p.style.top=y+'px';p.style.background=i%3?color:'#fff';p.style.boxShadow='0 0 10px '+color;document.body.appendChild(p);
  const a=Math.random()*Math.PI*2,d=40+Math.random()*100;const an=p.animate([{transform:'translate(-50%,-50%) scale(1)',opacity:1},{transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d}px)) scale(.15)`,opacity:0}],{duration:650+Math.random()*350,easing:'cubic-bezier(.2,.8,.2,1)'});an.onfinish=()=>p.remove()}}
 function sparksAt(el,color,n){if(!el)return;const r=el.getBoundingClientRect();sparks(r.left+r.width/2,r.top+r.height/2,color,n)}
+
+// ---------- ambient hum from the orb (home screen only) ----------
+let AMB=null,AMBraf=0;
+function ambientWanted(){return ST.ambient!==false&&ST.sound!==false&&tab==='learn'&&!CUR&&document.visibilityState==='visible'&&!(NP&&NP.playing&&isPhone(NP.dev))}
+function ambientStart(){if(!ambientWanted()){ambientStop();return}const a=ac();if(!a)return;if(AMB){AMB.g.gain.cancelScheduledValues(a.currentTime);AMB.g.gain.setTargetAtTime(.9,a.currentTime,.8);orbLoop();return}
+ const g=a.createGain();g.gain.value=0;const lp=a.createBiquadFilter();lp.type='lowpass';lp.frequency.value=900;lp.Q.value=.7;lp.connect(g);g.connect(OUT());
+ const lfo=a.createOscillator(),lfoG=a.createGain();lfo.frequency.value=.07;lfoG.gain.value=450;lfo.connect(lfoG);lfoG.connect(lp.frequency);lfo.start();
+ const oscs=[[110,'sine',.05],[164.81,'sine',.035],[220.6,'triangle',.018],[277.18,'sine',.02],[329.63,'sine',.014]].map(([f,ty,v],i)=>{const o=a.createOscillator(),og=a.createGain();o.type=ty;o.frequency.value=f;o.detune.value=(i%2?6:-5);og.gain.value=v;
+  const tr=a.createOscillator(),trg=a.createGain();tr.frequency.value=.05+i*.031;trg.gain.value=v*.6;tr.connect(trg);trg.connect(og.gain);tr.start();o.connect(og);og.connect(lp);o.start();return [o,tr]});
+ g.gain.setTargetAtTime(.9,a.currentTime,1.2);AMB={g,lp,lfo,oscs,next:a.currentTime+2.5};orbLoop()}
+function ambientStop(now){cancelAnimationFrame(AMBraf);AMBraf=0;if(!AMB||!AC)return;const a=AC,m=AMB;AMB=null;try{m.g.gain.cancelScheduledValues(a.currentTime);m.g.gain.setTargetAtTime(0,a.currentTime,now?.05:.35)}catch(e){}
+ setTimeout(()=>{try{m.lfo.stop();m.oscs.forEach(([o,tr])=>{o.stop();tr.stop()});m.g.disconnect()}catch(e){}},now?300:2000)}
+const TWINK=[880,1108.73,1318.51,1479.98,1760];
+function twinkle(){const a=AC;if(!a||!AMB)return;const f=TWINK[Math.floor(Math.random()*TWINK.length)];const t=a.currentTime;const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.022,t+.04);g.gain.exponentialRampToValueAtTime(.0001,t+2.4);
+ const d=a.createDelay();d.delayTime.value=.33;const fb=a.createGain();fb.gain.value=.35;o.connect(g);g.connect(AMB.lp.context?OUT():OUT());g.connect(d);d.connect(fb);fb.connect(d);d.connect(OUT());o.start(t);o.stop(t+2.5);setTimeout(()=>{try{d.disconnect();fb.disconnect()}catch(e){}},3500);
+ const w=document.querySelector('.orbwrap');if(w&&!calm()){w.classList.remove('flare');void w.offsetWidth;w.classList.add('flare');const r=w.getBoundingClientRect();const ang=Math.random()*Math.PI*2;sparks(r.left+r.width/2+Math.cos(ang)*r.width*.42,r.top+r.height/2+Math.sin(ang)*r.height*.42,'#ffd2c2',6)}}
+const abuf=new Uint8Array(128);
+function orbLoop(){cancelAnimationFrame(AMBraf);const w=document.querySelector('.orbwrap');if(!w||!AMB){return}
+ const step=()=>{if(!AMB)return;const w2=document.querySelector('.orbwrap');if(!w2)return;let amp=0;if(ANA){ANA.getByteTimeDomainData(abuf);let sum=0;for(let i=0;i<abuf.length;i++){const v=(abuf[i]-128)/128;sum+=v*v}amp=Math.min(1,Math.sqrt(sum/abuf.length)*9)}
+  w2.style.setProperty('--amp',amp.toFixed(3));if(AC&&AC.currentTime>AMB.next){twinkle();AMB.next=AC.currentTime+3+Math.random()*4.5}AMBraf=requestAnimationFrame(step)};AMBraf=requestAnimationFrame(step)}
+
 let flying=false;
 function curTopic(){if(!CUR)return '';return CUR.kind==='quick'?QBYID[CUR.id].topic:(BYID[CUR.id]||{}).topic}
 function rate(v,already){if(flying)return;sfx(v===1?'yes':'no');if(v===1)sparksAt(document.querySelector('.vb.y'),col(curTopic()));
@@ -430,7 +469,7 @@ V.progress=()=>{const ds=[];for(let i=6;i>=0;i--){const k=addDays(dkey(),-i);ds.
  return `<h1>Progress</h1><div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${mins(weekSecs())}</b><span>min this week</span></div><div class="stat"><b>${les}</b><span>learned this week</span></div></div>
  <section class="panel" style="margin-top:12px"><b>Minutes learning, last 7 days</b><div class="week">${ds.map(([k,s])=>`<div class="${k===dkey()?'t':''}"><span>${mins(s)}</span><i style="height:${s/mx*100}%"></i>${['Su','Mo','Tu','We','Th','Fr','Sa'][new Date(k+'T12:00').getDay()]}</div>`).join('')}</div>
  <p class="mut small" style="margin:10px 0 0">Opened ${opens} time${opens===1?'':'s'} this week instead of scrolling.</p></section>
- <h2>Feel</h2><section class="panel"><label class="tog"><input type="checkbox" id="snd" ${ST.sound!==false?'checked':''}> Sound effects</label><label class="tog"><input type="checkbox" id="mot" ${ST.motion!==false?'checked':''}> Fly-away cards and sparks</label><p class="mut small" style="margin:4px 0 0">Sounds mix with your music. If you hear nothing, check your iPhone's silent switch.</p></section>
+ <h2>Feel</h2><section class="panel"><label class="tog"><input type="checkbox" id="snd" ${ST.sound!==false?'checked':''}> Sound effects</label><label class="tog"><input type="checkbox" id="mot" ${ST.motion!==false?'checked':''}> Fly-away cards and sparks</label><label class="tog"><input type="checkbox" id="amb" ${ST.ambient!==false?'checked':''}> Ambient hum from the orb (goes quiet while Spotify plays)</label><p class="mut small" style="margin:4px 0 0">Sounds mix with your music. If you hear nothing, check your iPhone's silent switch.</p></section>
  <h2>Music</h2><section class="panel">${musicPanel()}</section>
  <h2>Backup</h2><section class="panel"><p class="small mut" style="margin:0 0 8px">Your progress lives on this device. Copy a backup to move it or keep it safe.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-a="export">Copy backup</button><button class="btn" data-a="importShow">Restore</button><button class="btn" data-a="reset" style="color:var(--bad)">Reset</button></div><div id="imp"></div></section>`};
 
@@ -446,16 +485,24 @@ function musicPanel(){
  <label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="apause" ${SP.autoPause?'checked':''} style="width:20px;height:20px;accent-color:#1ed760"> Pause when I leave Curio, resume when I'm back</label>
  <button class="btn" data-a="loadPl">${PLS?'Refresh playlists':'Choose playlist'}</button> <button class="btn" data-a="spOff">Disconnect</button>
  <div id="pls">${PLS?PLS.map(p=>`<button class="pl ${SP.playlist&&SP.playlist.id===p.id?'on':''}" data-a="pickPl" data-id="${esc(p.id)}">${esc(p.name)}</button>`).join(''):''}</div>`}
-V.progress_after=()=>{const sn=$('#snd');if(sn)sn.onchange=()=>{ST.sound=sn.checked;save();if(sn.checked)sfx('right')};const mo=$('#mot');if(mo)mo.onchange=()=>{ST.motion=mo.checked;save()};const a=$('#auto');if(a)a.onchange=()=>{SP.auto=a.checked;spSave()};const p=$('#apause');if(p)p.onchange=()=>{SP.autoPause=p.checked;spSave()}};
+V.progress_after=()=>{const sn=$('#snd');if(sn)sn.onchange=()=>{ST.sound=sn.checked;save();if(sn.checked)sfx('right')};const mo=$('#mot');if(mo)mo.onchange=()=>{ST.motion=mo.checked;save()};const am=$('#amb');if(am)am.onchange=()=>{ST.ambient=am.checked;save()};const a=$('#auto');if(a)a.onchange=()=>{SP.auto=a.checked;spSave()};const p=$('#apause');if(p)p.onchange=()=>{SP.autoPause=p.checked;spSave()}};
 const TABS=[['learn','✦','Learn'],['interests','◎','Interests'],['library','☰','Library'],['progress','▲','Progress']];
 function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML=''}
+ if(tab==='learn'&&!CUR)setTimeout(ambientStart,60);else ambientStop();
  $('#nav').innerHTML=TABS.map(([k,i,l])=>`<button class="${tab===k?'on':''}" data-a="tab" data-t="${k}"><span class="i">${i}</span>${l}</button>`).join('');
  $('#main').innerHTML=V[tab]();if(V[tab].after)V[tab].after();if(tab==='progress')V.progress_after()}
 
 // ---------- actions ----------
 const ACT={
  tab:b=>{sfx('tap');if(tab==='learn'&&CUR&&CUR.kind==='lesson'&&!CUR.reread){clearInterval(timer);const r=ST.seen[CUR.id]||(ST.seen[CUR.id]={t:Date.now(),secs:0});r.secs=(r.secs||0)+secs;save()}if(b.dataset.t==='learn'&&(tab==='learn'||(CUR&&CUR.reread))){CUR=null;THREAD=null}tab=b.dataset.t;render();window.scrollTo(0,0)},
- go:()=>{const o=document.querySelector('.big');sfx('launch');const run=()=>{nextCard();if(spOn()&&SP.auto&&SP.playlist&&!(NP&&NP.playing&&isPhone(NP.dev))){if(NP&&NP.playing)toPhone();else spStartPlaylist(true)}};if(o&&!calm()){o.classList.add('launch');setTimeout(run,330)}else run()},
+ go:()=>{if(flying)return;const o=document.querySelector('.big');const run=()=>{nextCard();if(spOn()&&SP.auto&&SP.playlist&&!(NP&&NP.playing&&isPhone(NP.dev))){if(NP&&NP.playing)toPhone();else spStartPlaylist(true)}};
+  unlockAudio();ambientStop();sfx('swell');
+  if(!o||calm()){run();return}
+  flying=true;const r=o.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,rad=r.width/2;
+  const f=document.createElement('div');f.className='flood';f.style.setProperty('--x',x+'px');f.style.setProperty('--y',y+'px');document.body.appendChild(f);
+  const grow=f.animate([{clipPath:`circle(${rad}px at ${x}px ${y}px)`},{clipPath:`circle(160vmax at ${x}px ${y}px)`}],{duration:700,easing:'cubic-bezier(.65,0,.25,1)',fill:'forwards'});
+  o.animate([{transform:'scale(1)'},{transform:'scale(1.08)'}],{duration:700,fill:'forwards'});
+  grow.onfinish=()=>{flying=false;run();const fade=f.animate([{opacity:1,filter:'blur(0px)'},{opacity:0,filter:'blur(12px)'}],{duration:650,easing:'cubic-bezier(.2,.6,.2,1)',fill:'forwards'});fade.onfinish=()=>f.remove()}},
  y:()=>rate(1),
  x:()=>rate(-1),
  next:()=>nextCard(),
