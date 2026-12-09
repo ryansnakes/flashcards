@@ -636,7 +636,7 @@ async function backupNow(manual){if(!BK.token||BKBUSY)return;BKBUSY=true;
  try{const data=JSON.stringify({app:'curio',v:1,at:new Date().toISOString(),state:ST});const put=sha=>gh('/contents/curio-backup.json',{method:'PUT',body:Object.assign({message:'Curio backup '+dkey(),content:b64e(data)},sha?{sha}:{})});
   let sha=BK.sha;if(!sha){try{sha=(await gh('/contents/curio-backup.json')).sha}catch(e){if(e.status!==404)throw e}}
   let res;try{res=await put(sha)}catch(e){if(e.status===409||e.status===422){const cur=await gh('/contents/curio-backup.json');res=await put(cur.sha)}else throw e}
-  BK.sha=res.content.sha;BK.at=Date.now();BK.err='';if(manual)toast('Backed up ✓');if(manual||Date.now()-(BK.tunedAt||0)>4*3600e3)autoTune()}
+  BK.sha=res.content.sha;BK.at=Date.now();BK.err='';if(manual)toast('Backed up ✓');autoTune(manual)}
  catch(e){BK.err=bkErr(e);if(manual)toast('Backup failed: '+BK.err)}
  BKBUSY=false;bkSave();if(tab==='progress')drawBackup()}
 
@@ -644,12 +644,13 @@ function tuneData(){const seen=Object.entries(ST.seen).filter(([id,r])=>BYID[id]
  const pick=v=>seen.filter(([,r])=>r.v===v).slice(0,40).map(([id])=>BYID[id].title);const sc={};Object.entries(ST.score).forEach(([t,v])=>{if((DATA.topics||{})[t])sc[t]=Math.round(v*10)/10});
  const words=Object.entries(ST.qseen||{}).filter(([id])=>QBYID[id]&&QBYID[id].type==='word').map(([id])=>QBYID[id].word);
  return {sent:new Date().toISOString(),topicScores:sc,liked:pick(1),disliked:pick(-1),followUpsOpened:(ST.fu||[]).map(id=>BYID[id]&&BYID[id].title).filter(Boolean),saved:ST.saved.map(id=>BYID[id]&&BYID[id].title).filter(Boolean).slice(0,30),wordsAlreadySeen:words.slice(-200)}}
-async function autoTune(){if(!BK.token)return;const url='https://api.github.com/repos/ryansnakes/flashcards/contents/learn/interests/interests-auto.json';
- const H={Authorization:'Bearer '+BK.token,Accept:'application/vnd.github+json'};
- try{let sha;const g=await fetch(url,{headers:H,cache:'no-store'});if(g.ok)sha=(await g.json()).sha;else if(g.status!==404)throw{status:g.status};
-  const r=await fetch(url,{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},H),body:JSON.stringify(Object.assign({message:'Curio: update interests',content:b64e(JSON.stringify(tuneData(),null,1))},sha?{sha}:{}))});
-  if(!r.ok)throw{status:r.status};BK.tunedAt=Date.now();BK.tuneErr='';ST.tuned=Date.now();save()}
- catch(e){BK.tuneErr=(e.status===403||e.status===404)?'noaccess':'offline'}bkSave();if(tab==='progress')drawBackup()}
+async function autoTune(force){if(!BK.token)return;const d=tuneData(),sig=JSON.stringify(Object.assign({},d,{sent:0}));
+ if(!force&&sig===BK.tuneSig&&Date.now()-(BK.tunedAt||0)<24*3600e3)return;
+ try{let sha;try{sha=(await gh('/contents/interests-auto.json')).sha}catch(e){if(e.status!==404)throw e}
+  const put=sh=>gh('/contents/interests-auto.json',{method:'PUT',body:Object.assign({message:'Curio: update interests',content:b64e(JSON.stringify(d,null,1))},sh?{sha:sh}:{})});
+  try{await put(sha)}catch(e){if(e.status===409||e.status===422){await put((await gh('/contents/interests-auto.json')).sha)}else throw e}
+  BK.tunedAt=Date.now();BK.tuneSig=sig;BK.tuneErr='';ST.tuned=Date.now();save()}
+ catch(e){BK.tuneErr='offline'}bkSave();if(tab==='progress')drawBackup()}
 async function fetchBackup(){const f=await gh('/contents/curio-backup.json');const j=JSON.parse(b64d(f.content));BK.sha=f.sha;return j}
 setInterval(()=>{if(BK.token&&document.visibilityState==='visible'&&DIRTY>(BK.at||0)&&Date.now()-(BK.at||0)>15*60e3)backupNow(false)},60e3);
 setTimeout(()=>{if(BK.token&&Date.now()-(BK.at||0)>3*3600e3)backupNow(false)},6000);
@@ -664,7 +665,7 @@ function backupHtml(){
  return `<p style="margin:0 0 6px"><b style="color:var(--ok)">Automatic backup is on.</b> Last backed up ${esc(ago)}.</p>
  ${BK.err?`<p class="small" style="color:#ffd666;margin:0 0 8px">Last try failed: ${esc(BK.err)}.</p>`:''}
  <p class="mut small" style="margin:0 0 10px">Backs up every 15 minutes while you use Curio, and whenever you come back to it.</p>
- ${BK.tuneErr==='noaccess'?`<div style="margin:0 0 10px;font-size:13px;padding:10px 12px;border-radius:12px;background:rgba(255,214,102,.1);border:1px solid rgba(255,214,102,.35);color:#ffe7b0"><b>Turn on automatic tuning:</b> on GitHub, open Settings → Developer settings → Fine-grained tokens → <i>Curio backup</i> → Edit. Under Repository access, add <b>flashcards</b> as well, and keep Contents on Read and write. Save, then tap Back up now.</div>`:BK.tunedAt?`<p class="small" style="margin:0 0 10px;color:var(--acc2)">Daily lessons tune themselves to your ticks automatically · last sent ${esc(fmtAgoMs(BK.tunedAt))}</p>`:''}
+ ${BK.tunedAt?`<p class="small" style="margin:0 0 10px;color:var(--acc2)">Daily lessons tune themselves to your ticks automatically · last sent ${esc(fmtAgoMs(BK.tunedAt))}</p>`:''}
  ${BKFOUND?`<div class="starpop" style="position:static;margin:0 0 10px"><b>Backup found</b><p>From ${esc(new Date(BKFOUND.at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))} with ${Object.values(BKFOUND.state.seen||{}).filter(r=>r.done).length} lessons learned. Restore it onto this phone?</p><div style="display:flex;gap:8px"><button class="btn" data-a="bkApply" style="background:var(--acc);color:#2a0d05;border-color:var(--acc)">Restore</button><button class="btn" data-a="bkDismiss">Not now</button></div></div>`:''}
  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-a="bkNow">${BKBUSY?'Backing up…':'Back up now'}</button><button class="btn" data-a="bkCheck">Restore from backup</button><button class="btn" data-a="bkOff">Disconnect</button></div>`}
 function fmtAgoMs(t){const m=Math.round((Date.now()-t)/6e4);if(m<1)return 'just now';if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<24)return h+' h ago';return Math.round(h/24)+' days ago'}
@@ -762,7 +763,7 @@ V.learn.after=()=>{
  const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}};
 V.interests=()=>{const ts=Object.keys(DATA.topics||{}).filter(t=>hasContent(t));const mx=Math.max(5,...ts.map(t=>ST.score[t]||0));const tops=topTopics(3);
  return `<h1>Your interests</h1><section class="panel"><p style="margin:0 0 6px">${tops.length?`You're most into <b>${tops.map(t=>esc(tname(t))).join(', ')}</b>. You'll see more of these, with the odd surprise.`:'Tick and cross a few lessons and this fills in.'}</p>
- ${BK.token&&BK.tunedAt&&BK.tuneErr!=='noaccess'?`<p class="small" style="margin:6px 0;color:var(--acc2)">✓ Your daily lessons tune themselves to what you like, automatically (last sent ${esc(fmtAgoMs(BK.tunedAt))}).</p>`:`<button class="btn" data-a="tune" style="width:100%;margin:6px 0 4px;background:var(--acc);color:#2a0d05;border-color:var(--acc)">Tune my daily lessons</button><p class="mut small" style="margin:0 0 6px">${ST.tuned?`Last sent ${esc(new Date(ST.tuned).toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}. `:''}Sends your ticks and crosses so new lessons match what you like. Opens GitHub: tap <b>Commit changes</b> twice. To make this automatic, set up Backup in Progress.</p>`}
+ ${BK.token?`<p class="small" style="margin:6px 0;color:var(--acc2)">✓ Your daily lessons tune themselves to what you like, automatically ${BK.tunedAt?` (last sent ${esc(fmtAgoMs(BK.tunedAt))})`:' (sends with your next backup)'}.</p>`:`<button class="btn" data-a="tune" style="width:100%;margin:6px 0 4px;background:var(--acc);color:#2a0d05;border-color:var(--acc)">Tune my daily lessons</button><p class="mut small" style="margin:0 0 6px">${ST.tuned?`Last sent ${esc(new Date(ST.tuned).toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}. `:''}Sends your ticks and crosses so new lessons match what you like. Opens GitHub: tap <b>Commit changes</b> twice. To make this automatic, set up Backup in Progress.</p>`}
  <div class="bars">${ts.sort((a,b)=>(ST.score[b]||0)-(ST.score[a]||0)).map(t=>`<div class="br" style="--c:${col(t)}"><span>${esc(tname(t))}</span><div class="track"><i style="width:${Math.max(0,ST.score[t]||0)/mx*100}%"></i></div></div>`).join('')}</div></section>`};
 let LIBSEG='history';
 function libItem(l,extra){const r=ST.seen[l.id]||{};return `<div class="li"><div class="d"><span class="tag" style="--c:${col(l.topic)}">${esc(tname(l.topic))}${r.v===1?'<span class="v" style="color:var(--ok)">✓</span>':r.v===-1?'<span class="v" style="color:var(--bad)">✕</span>':''}</span><b>${esc(l.title)}</b><span class="small mut">${esc(l.hook)}</span><div style="margin-top:8px;display:flex;gap:8px"><button class="btn" data-a="reread" data-id="${l.id}">Read again</button>${extra!==undefined?extra:(r.remix?'<button class="btn mix" data-a="unmix" data-id="'+l.id+'">↺ In the mix</button>':'<button class="btn" data-a="remix" data-id="'+l.id+'">↺ Back in the mix</button>')}</div></div></div>`}
