@@ -525,6 +525,163 @@
 "a": 0,
 "why": "Choosing one thing means giving up the next best option. That lost option is the opportunity cost.",
 "added": "2026-12-09"
+},
+{
+"id": "q20261209a",
+"topic": "finance",
+"type": "myth",
+"added": "2026-12-09",
+"text": "The Bank of England is owned by the government.",
+"answer": true,
+"why": "It was nationalised in 1946, though it sets interest rates independently since 1997."
+},
+{
+"id": "q20261209b",
+"topic": "markets",
+"type": "pick",
+"added": "2026-12-09",
+"q": "On the London Stock Exchange, most share prices are quoted in…",
+"opts": [
+"Pounds",
+"Pence",
+"Euros"
+],
+"a": 1,
+"why": "UK share prices are usually quoted in pence, so a price of 250 means £2.50."
+},
+{
+"id": "q20261209c",
+"topic": "philosophy",
+"type": "wow",
+"added": "2026-12-09",
+"text": "Descartes' 'I think, therefore I am' first appeared in French ('Je pense, donc je suis') in 1637, not in Latin.",
+"why": "The Latin 'cogito, ergo sum' became famous later."
+},
+{
+"id": "q20261209d",
+"topic": "psychology",
+"type": "pick",
+"added": "2026-12-09",
+"q": "In psychologist George Miller's famous 1956 paper, roughly how many items can we hold in short-term memory?",
+"opts": [
+"About 3",
+"About 7, give or take 2",
+"About 20"
+],
+"a": 1,
+"why": "Miller called it 'the magical number seven, plus or minus two'. Later research suggests it may be closer to four chunks."
+},
+{
+"id": "q20261209e",
+"topic": "psychology",
+"type": "myth",
+"added": "2026-12-09",
+"text": "People are either 'left-brained' logical types or 'right-brained' creative types.",
+"answer": false,
+"why": "Brain scans show people don't have a dominant side like this; both hemispheres work together on most tasks."
+},
+{
+"id": "q20261209f",
+"topic": "business",
+"type": "wow",
+"added": "2026-12-09",
+"text": "LEGO's name comes from the Danish 'leg godt', meaning 'play well'."
+},
+{
+"id": "q20261209g",
+"topic": "business",
+"type": "pick",
+"added": "2026-12-09",
+"q": "Which came first?",
+"opts": [
+"Tesco",
+"Sainsbury's"
+],
+"a": 1,
+"why": "Sainsbury's opened in 1869; Tesco was founded in 1919."
+},
+{
+"id": "q20261209h",
+"topic": "history",
+"type": "myth",
+"added": "2026-12-09",
+"text": "Napoleon was unusually short.",
+"answer": false,
+"why": "He was about 5 ft 7 in, roughly average for a Frenchman of his time. Confusion between French and English inches helped the myth."
+},
+{
+"id": "q20261209i",
+"topic": "history",
+"type": "pick",
+"added": "2026-12-09",
+"q": "Which came first?",
+"opts": [
+"Teaching at Oxford University",
+"The founding of the Aztec city Tenochtitlan"
+],
+"a": 0,
+"why": "Teaching at Oxford began by 1096; Tenochtitlan was founded around 1325."
+},
+{
+"id": "q20261209j",
+"topic": "science",
+"type": "myth",
+"added": "2026-12-09",
+"text": "You can see the Great Wall of China from the Moon with the naked eye.",
+"answer": false,
+"why": "It's far too narrow. Even from low Earth orbit, astronauts say it's very hard to spot."
+},
+{
+"id": "q20261209k",
+"topic": "science",
+"type": "wow",
+"added": "2026-12-09",
+"text": "A teaspoon of neutron star material would weigh around a billion tonnes on Earth.",
+"why": "Neutron stars pack more mass than the Sun into a ball about the size of a city."
+},
+{
+"id": "q20261209l",
+"topic": "tech",
+"type": "pick",
+"added": "2026-12-09",
+"q": "Which was invented first?",
+"opts": [
+"The fax machine",
+"The telephone"
+],
+"a": 0,
+"why": "Alexander Bain patented an early fax in 1843, over 30 years before Bell's telephone patent in 1876."
+},
+{
+"id": "q20261209m",
+"topic": "skills",
+"type": "myth",
+"added": "2026-12-09",
+"text": "You must wait an hour after eating before swimming or you'll get cramp and drown.",
+"answer": false,
+"why": "There's no evidence that normal meals make swimming dangerous; the rule is folklore."
+},
+{
+"id": "q20261209n",
+"topic": "economics",
+"type": "pick",
+"added": "2026-12-09",
+"q": "What inflation rate is the Bank of England told to target?",
+"opts": [
+"1%",
+"2%",
+"3%"
+],
+"a": 1,
+"why": "The government sets a 2% CPI inflation target for the Bank's Monetary Policy Committee."
+},
+{
+"id": "q20261209o",
+"topic": "data",
+"type": "wow",
+"added": "2026-12-09",
+"text": "The word 'statistics' comes from 'state': it originally meant facts about a country, like its population and wealth.",
+"why": "It came into English from the German 'Statistik' in the 18th century."
 }
 ]
 }

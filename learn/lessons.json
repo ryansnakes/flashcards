@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-08",
+"updated": "2026-12-09",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -2197,6 +2197,380 @@
 "a": "Reforming planning, building more social housing, changing property taxes, and help for first-time buyers. Each has supporters and critics, and economists disagree on how much each would help."
 }
 ]
+},
+{
+"id": "x20261209a",
+"topic": "news",
+"title": "Why Britain's grid keeps sending 'tight supply' alerts",
+"level": 1,
+"hook": "The National Energy System Operator has issued six power warnings in two weeks, yet none of them means the lights are about to go out.",
+"body": "On Monday night NESO, which balances Britain's electricity system, issued two 'electricity margin notices' for Tuesday 8 December. It forecast a shortfall of up to 1,346 MW in its spare cushion between noon and 9pm, and about 700 MW in the morning. Reports put it at the sixth notice in a fortnight.\n\nA margin notice isn't a blackout warning. It's a market signal asking generators to offer more power, and suppliers to offer demand cuts, so the safety buffer stays healthy. Most are cancelled before they take effect.\n\nThe cause is a familiar winter mix: cold weather pushing up demand, low wind cutting output, and network bottlenecks that stop power reaching where it's needed. One side argues this shows the risk of leaning on wind; the other says the fix is more grid, storage and interconnectors.",
+"example": "Picture a lorry with a weight limit: a margin notice is the operator saying 'we're closer to the limit than we'd like', not 'the lorry is about to break'.",
+"fact": "NESO issued 16 electricity margin notices in the year to 8 December 2026, and 14 of them were cancelled.",
+"quiz": {
+"q": "What does an electricity margin notice actually do?",
+"opts": [
+"Orders homes to switch off appliances",
+"Asks the market for more generation or less demand",
+"Announces planned power cuts",
+"Raises household bills straight away"
+],
+"a": 1,
+"why": "It's a signal to generators and suppliers to boost the spare cushion, not a warning of cuts."
+},
+"followups": [
+{
+"q": "Why does low wind cause so much trouble?",
+"a": "Wind can supply a large share of Britain's power on a breezy day. In a still, cold spell, demand rises just as wind output collapses, so gas plants, imports through interconnectors and batteries must fill a big gap at short notice. If some of those are unavailable, the spare margin shrinks."
+},
+{
+"q": "What are 'network bottlenecks'?",
+"a": "Much of Britain's wind power is in Scotland and offshore, while demand is concentrated further south. Transmission lines between them have limited capacity, so even when power exists, it can't always be moved. Operators then pay some wind farms to switch off and others elsewhere to switch on."
+},
+{
+"q": "What happens if the margin gets really tight?",
+"a": "NESO can escalate. After a margin notice comes a 'capacity market notice' and, in rare cases, warnings of a high risk of demand reduction. Controlled rotating cuts are a last resort and haven't been needed for decades. Most local power cuts are caused by faults, not national shortages."
+}
+],
+"added": "2026-12-09",
+"sources": [
+{
+"name": "Prepared Britain grid warnings tracker",
+"url": "https://www.preparedbritain.co.uk/trackers/grid-warnings"
+},
+{
+"name": "PiQ Markets",
+"url": "https://piqmarkets.com/story/uk-grid-operator-issues-sixth-tight-supply-notice-in-two-weeks"
+},
+{
+"name": "Particle",
+"url": "https://particle.news/story/neso-issues-electricity-margin-notice-for-monday-morning"
+}
+]
+},
+{
+"id": "x20261209b",
+"topic": "finance",
+"title": "Your student loan is really a graduate tax",
+"level": 2,
+"hook": "Most English students who start uni today will never repay their loan in full, and that's how the system is designed.",
+"body": "If you started an English undergraduate course from August 2023, you're on a 'Plan 5' loan. You repay 9% of whatever you earn above the repayment threshold, taken through payroll like tax. Earn below it and you pay nothing.\n\nAfter 40 years, whatever is left is written off. So the total you owe matters less than you'd think: what you actually pay depends mostly on your future salary.\n\nThat's why economists often call it a graduate tax with an end date. A high earner clears it; a modest earner pays 9% above the threshold for decades and then has the rest cancelled. Overpaying early can be money you'd never have needed to pay.",
+"example": "Two graduates with identical £50,000 loans: one becomes a banker and pays it off in 15 years; one becomes a teacher and pays for 40 years, then has the balance written off.",
+"fact": "Interest on Plan 5 loans is set at RPI inflation only, with no extra percentage added on top, unlike older Plan 2 loans.",
+"quiz": {
+"q": "How much of your earnings above the threshold goes on a Plan 5 repayment?",
+"opts": [
+"5%",
+"9%",
+"12%",
+"20%"
+],
+"a": 1,
+"why": "Repayments are 9% of income above the threshold."
+},
+"followups": [
+{
+"q": "Does the loan affect my credit score?",
+"a": "No. Student loans in England don't appear on your credit file, so they don't directly affect your credit score. Mortgage lenders may still ask about them, though, because the monthly repayment reduces how much of your income is free to cover a mortgage."
+},
+{
+"q": "Should I ever overpay?",
+"a": "Only if you're confident you'd repay the whole loan anyway, typically because you expect a high salary for a long time. For many graduates, overpaying just reduces a balance that would have been written off, so the money does more good elsewhere."
+},
+{
+"q": "What happens if I move abroad?",
+"a": "You still have to repay. The Student Loans Company sets thresholds for each country and you repay it directly rather than through payroll. If you don't send income details, you can be put on a fixed, higher repayment amount."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209c",
+"topic": "markets",
+"title": "Options: buying the right, not the obligation",
+"level": 3,
+"hook": "An option lets you lock in a price without committing to use it, which is why it can be insurance or a lottery ticket.",
+"body": "A call option gives you the right, but not the obligation, to buy something at a set price (the 'strike') before a date. A put gives the right to sell. You pay a fee up front, called the premium, and that's the most a buyer can lose.\n\nThe premium has two parts. 'Intrinsic value' is what the option is worth if used now. 'Time value' is the extra paid for the chance things move in your favour before expiry. Time value melts away as expiry approaches, which is called time decay.\n\nThe same tool works opposite ways. A fund owning shares can buy puts as insurance against a crash, while a speculator buying cheap calls is usually betting on a big move that often never comes.",
+"example": "A share trades at £100. A call with a £110 strike costs £2. If the share hits £120 by expiry, the option is worth about £10; if it stays at £105, it expires worthless and the £2 is gone.",
+"fact": "The Black–Scholes formula for pricing options, published in 1973, helped earn Myron Scholes and Robert Merton the 1997 Nobel prize in economics.",
+"quiz": {
+"q": "What is the most the buyer of an option can lose?",
+"opts": [
+"Nothing",
+"The premium paid",
+"The strike price",
+"Unlimited"
+],
+"a": 1,
+"why": "A buyer can walk away, so their loss is capped at the premium."
+},
+"followups": [
+{
+"q": "Why is selling options riskier than buying them?",
+"a": "The seller collects the premium but takes on the obligation. Someone who sells a call without owning the shares must deliver them at the strike however high the price goes, so their potential loss is unlimited, while their gain is capped at the premium received."
+},
+{
+"q": "What makes an option more expensive?",
+"a": "Mainly volatility and time. The more the price is expected to swing, and the longer until expiry, the bigger the chance the option ends up valuable, so the premium rises. The VIX 'fear index' is built from the prices of S&P 500 options."
+},
+{
+"q": "Are options new?",
+"a": "No. Aristotle tells of Thales of Miletus paying in advance for the use of olive presses, then renting them out at a profit after a big harvest. Organised options trading in its modern form began on the Chicago Board Options Exchange in 1973."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209d",
+"topic": "philosophy",
+"title": "The veil of ignorance",
+"level": 2,
+"hook": "How would you design society if you didn't know whether you'd be born rich, poor, healthy or ill?",
+"body": "In 1971 the philosopher John Rawls proposed a thought experiment. Imagine choosing the rules for a society from behind a 'veil of ignorance': you don't know your future talents, class, gender, race or health. Whatever rules you pick, you might end up anywhere.\n\nRawls argued you'd protect basic liberties for everyone, and only accept inequalities if they make the worst-off better off. He called that the 'difference principle'. If you might be at the bottom, you care a lot about the bottom.\n\nCritics push back. Robert Nozick argued fairness depends on how wealth was acquired, not on the final pattern. Others say people who enjoy gambling might pick a riskier, more unequal society for the chance of a big win.",
+"example": "Cutting a cake fairly: if you cut but someone else picks first, you'll cut evenly. The veil applies the same logic to a whole society.",
+"fact": "Rawls's book 'A Theory of Justice' (1971) is one of the most cited works of political philosophy of the 20th century.",
+"quiz": {
+"q": "What do you NOT know behind Rawls's veil of ignorance?",
+"opts": [
+"The rules you're choosing",
+"Your own place in society",
+"That society needs rules",
+"Basic facts about economics"
+],
+"a": 1,
+"why": "You choose rules without knowing your own position, talents or background."
+},
+"followups": [
+{
+"q": "Is the veil of ignorance used in real life?",
+"a": "As a reasoning tool, yes. People use it to test policies on healthcare, tax or school admissions: would you accept this rule if you didn't know which side you'd land on? It's also a classic interview and essay question in politics, philosophy and economics courses."
+},
+{
+"q": "What was Nozick's alternative?",
+"a": "Nozick's 'entitlement theory' says a distribution is just if people acquired things fairly and traded them voluntarily. His famous example: if millions freely pay to watch a star athlete, the athlete becoming rich is fair, even though it creates inequality."
+},
+{
+"q": "Does the difference principle mean everyone gets equal pay?",
+"a": "No. Rawls accepted inequality if it benefits the worst-off, for example higher pay that encourages doctors to train, as long as the least advantaged end up better off than they would under strict equality."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209e",
+"topic": "psychology",
+"title": "The IKEA effect",
+"level": 1,
+"hook": "You'll value a wonky shelf you built yourself more than a better one you bought assembled.",
+"body": "In a study published in 2012, researchers Michael Norton, Daniel Mochon and Dan Ariely asked people to build IKEA boxes, fold origami or assemble LEGO. Builders were willing to pay more for their own creations than for identical items built by others, and rated their amateur origami almost as highly as experts' work.\n\nThey called it the IKEA effect: effort creates love. But it only worked when people finished the task. Builders who stopped halfway didn't get the boost.\n\nBusinesses use this all the time. Build-A-Bear charges more for a bear you stuff yourself. Meal kits leave the final cooking to you. And at work, people defend ideas they helped shape, which is why good managers let teams co-design plans instead of handing them down.",
+"example": "A start-up founder can be so attached to a product they built that they ignore customers saying they don't want it.",
+"fact": "In the origami study, non-builders saw the amateur creations as 'crumpled paper' while the builders valued them highly.",
+"quiz": {
+"q": "When did the IKEA effect disappear in the experiments?",
+"opts": [
+"When items were expensive",
+"When people didn't finish building",
+"When people worked in teams",
+"When items were made by experts"
+],
+"a": 1,
+"why": "Effort only increased value when the task was completed."
+},
+"followups": [
+{
+"q": "Is this linked to the sunk cost fallacy?",
+"a": "Related, but different. The IKEA effect is about valuing what you made; sunk cost is continuing something because you've already invested in it. Both can combine: you keep pouring time into a project partly because you built it and partly because quitting feels like waste."
+},
+{
+"q": "Can I use it to my advantage?",
+"a": "Yes. Involving people in decisions makes them more committed, from flatmates drawing up a cleaning rota to colleagues designing a project plan. Just watch your own bias when judging your work, and get outside opinions before you overvalue it."
+},
+{
+"q": "Does it work for digital products?",
+"a": "It seems to. Apps that let you customise a profile, playlist or workspace create attachment, which makes switching to a rival feel like losing something you built. That's one reason companies want you to set things up early."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209f",
+"topic": "business",
+"title": "Razors and blades: sell cheap, profit forever",
+"level": 2,
+"hook": "Some of the world's most profitable products are sold at a loss on purpose.",
+"body": "The 'razor and blades' model sells the main item cheaply, sometimes below cost, then makes money on refills you have to keep buying. Gillette is the classic example: cheap handles, pricey replacement blades.\n\nPrinters are the extreme case. Home printers can cost less than a set of replacement ink cartridges, and manufacturers fight hard against third-party ink. Games consoles have often been sold at a loss, with profit coming from games and subscriptions.\n\nThe model only works with lock-in: refills must fit only that product, or switching must be a hassle. That's why companies use patents, chips in cartridges and ecosystems. When rivals crack the lock-in, the model breaks, as Gillette found when cheap subscription razor brands appeared.",
+"example": "Nespresso sold machines cheaply and earned on pods. After key patents expired, rival compatible pods flooded supermarket shelves.",
+"fact": "Measured per millilitre, branded printer ink can cost more than vintage champagne.",
+"quiz": {
+"q": "What must a razor-and-blades business have to work?",
+"opts": [
+"Very high prices for the main product",
+"Customer lock-in on the refills",
+"No competitors at all",
+"Free delivery"
+],
+"a": 1,
+"why": "Without lock-in, customers just buy cheaper refills from rivals."
+},
+"followups": [
+{
+"q": "Is the subscription model the same idea?",
+"a": "It's a cousin. Both rely on recurring revenue from a customer you've already won. Subscriptions charge directly for ongoing access; razor and blades disguises it as repeat purchases. Many firms now blend both, like printer ink subscriptions that post cartridges automatically."
+},
+{
+"q": "Why don't customers just avoid it?",
+"a": "People focus on the upfront price and underestimate future costs, a form of present bias. Comparing a £60 printer with a £200 one is easy; working out the cost per page over five years is effort most people skip."
+},
+{
+"q": "Is there a reverse model?",
+"a": "Yes, sometimes called 'reverse razor and blades'. Apple sells expensive iPhones but makes many apps and updates cheap or free. The profit is in the hardware, and the cheap add-ons make it more valuable to own."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209g",
+"topic": "history",
+"title": "The Medici: bankers who dodged a ban on interest",
+"level": 2,
+"hook": "Florence's most famous family got rich lending money at a time when charging interest was a sin.",
+"body": "The Church banned usury, which meant charging interest on loans. That was a problem for bankers. Giovanni di Bicci de' Medici founded the Medici Bank in Florence in 1397, and it grew by working around the rule.\n\nTheir trick was the bill of exchange. A merchant got florins in Florence and repaid in another currency in, say, Bruges months later. The exchange rate quietly built in the bank's profit, so it counted as currency trading, not lending.\n\nThe Medici also ran branches across Europe as semi-independent partnerships, an early version of a holding company. Their biggest client was the papacy itself. Their wealth then funded artists like Botticelli and Michelangelo, and their political grip on Florence lasted for generations.",
+"example": "Lend 100 florins in Florence, get repaid in Bruges in local currency at a rate that works out to more than 100 florins: no 'interest', but profit all the same.",
+"fact": "The Medici produced four popes, including Leo X, who excommunicated Martin Luther.",
+"quiz": {
+"q": "How did the Medici profit without openly charging interest?",
+"opts": [
+"By minting their own coins",
+"Through bills of exchange across currencies",
+"By taxing Florentine merchants",
+"By selling art"
+],
+"a": 1,
+"why": "The exchange rate on bills of exchange hid the cost of the loan."
+},
+"followups": [
+{
+"q": "Did the Medici invent double-entry bookkeeping?",
+"a": "No. Italian merchants were already using it before the Medici Bank. The Medici used it carefully across their branches, and Luca Pacioli described the method in print in 1494, which helped spread it across Europe."
+},
+{
+"q": "Why did the Medici Bank collapse?",
+"a": "By the late 1400s, branches made bad loans to rulers, including English and Burgundian ones who struggled to repay. Management grew weaker after Cosimo de' Medici's death, and the bank collapsed in 1494 when the family was driven from Florence."
+},
+{
+"q": "Is 'bank' really from the Italian word for bench?",
+"a": "Yes. 'Banca' or 'banco' means bench, from the tables money-changers worked at. 'Bankrupt' is often linked to 'banca rotta', a broken bench, though the story of benches being smashed is probably more legend than fact."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209h",
+"topic": "science",
+"title": "Tides: the Moon moving the sea",
+"level": 1,
+"hook": "The Moon pulls two bulges of water around the Earth, and Britain has some of the biggest tides on the planet.",
+"body": "The Moon's gravity pulls slightly harder on the side of Earth facing it than on the far side. That difference stretches the oceans into two bulges, one towards the Moon and one away from it. As Earth spins through them, most coasts get two high tides and two low tides a day, roughly 12 hours 25 minutes apart.\n\nThe Sun adds its own, weaker pull. When Sun and Moon line up, at new and full moon, you get big 'spring' tides. When they're at right angles, you get smaller 'neap' tides.\n\nCoastline shape matters hugely. Funnel-shaped estuaries amplify the tide, which is why the Severn Estuary's range can be around 14 metres.",
+"example": "Surfers in Cornwall check the tide as closely as the swell: some reefs only work at low tide, while some beaches close out completely at high.",
+"fact": "The Severn Estuary has one of the largest tidal ranges in the world, second only to Canada's Bay of Fundy.",
+"quiz": {
+"q": "When do the biggest 'spring' tides happen?",
+"opts": [
+"Only in spring",
+"At new and full moon",
+"At half moon",
+"When the Moon is furthest away"
+],
+"a": 1,
+"why": "Sun and Moon line up at new and full moon, adding their pulls together."
+},
+"followups": [
+{
+"q": "Why is the gap about 12 hours 25 minutes, not 12?",
+"a": "The Moon orbits Earth in the same direction Earth spins, so Earth has to turn a bit extra each day to catch up with it. A full tidal day is about 24 hours 50 minutes, which is why high tide is roughly 50 minutes later each day."
+},
+{
+"q": "What's the Severn Bore?",
+"a": "On big spring tides, the incoming sea is funnelled into the narrowing Severn and forms a wave that travels upriver. Surfers have ridden it for long distances, and it's one of the best-known tidal bores in the world."
+},
+{
+"q": "Are tides slowing the Earth down?",
+"a": "Yes, very slightly. Tidal friction is gradually lengthening the day and pushing the Moon away from Earth by about 3.8 centimetres a year, measured by bouncing lasers off reflectors left by Apollo astronauts."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209i",
+"topic": "tech",
+"title": "How contactless payments work",
+"level": 2,
+"hook": "When you tap your card, the shop never actually sees your real card number.",
+"body": "Contactless cards and phones use NFC, near-field communication, which only works over a few centimetres. Tapping powers a tiny chip in the card using the reader's own radio field, so the card needs no battery.\n\nThe chip doesn't just send your card number. It creates a one-off cryptogram for that transaction, which the bank checks. Copy it and replay it, and it's rejected. Phones go further with tokenisation: Apple Pay and Google Pay store a substitute number, so the shop never gets your real one.\n\nThe UK's contactless limit rose to £100 in October 2021. Above that, or after several taps in a row, you'll be asked for a PIN, a check on the card being stolen.",
+"example": "Pay for coffee with your phone, and the café's system records a token number. If the café is hacked, your actual card number wasn't there to steal.",
+"fact": "NFC works only within about 4 centimetres, which is part of why accidental payments are so rare.",
+"quiz": {
+"q": "What stops someone replaying a recorded contactless payment?",
+"opts": [
+"The card's battery",
+"A one-off cryptogram for each transaction",
+"The shop's CCTV",
+"A 10-second timeout"
+],
+"a": 1,
+"why": "Each tap creates a unique code the bank checks, so a copy fails."
+},
+"followups": [
+{
+"q": "Can someone skim my card in a crowd?",
+"a": "In theory a reader can grab some data from very close range, but it lacks the one-off cryptogram needed for a new payment, and readers must be registered with the card networks. Fraudsters find stolen card details online far easier, which is why skimming is rare."
+},
+{
+"q": "Why is paying by phone safer than by card?",
+"a": "Your phone needs your face, fingerprint or passcode, and uses a token rather than your card number. Lose your phone and the token can be cancelled without replacing your card. Phone payments also often aren't capped at the £100 limit because they're already verified."
+},
+{
+"q": "Is NFC used for anything else?",
+"a": "Yes: transport cards, building passes, pairing headphones, and digital car keys. It's the same short-range, low-power idea: bring two devices very close and they exchange a small amount of data securely."
+}
+],
+"added": "2026-12-09"
+},
+{
+"id": "x20261209j",
+"topic": "skills",
+"title": "How to spot and escape a rip current",
+"level": 1,
+"hook": "The calmest-looking patch of sea at a surf beach can be the most dangerous.",
+"body": "A rip is a strong channel of water flowing back out to sea after waves pile water onto the beach. They're often found near piers, rocks and gaps in sandbanks, and they can pull even strong swimmers away from shore.\n\nLook for a darker, deeper strip of water with fewer breaking waves, sometimes rippled or carrying foam and sand out past the surf. Swimmers often head for that calm gap, which is exactly the wrong spot.\n\nIf you're caught, don't swim straight back against it; you'll tire fast. The RNLI's advice is to float to regain your breath, then swim parallel to the shore to escape, and raise a hand and shout if you need help. On patrolled beaches, swim between the red and yellow flags.",
+"example": "Surfers actually use rips as a free ride out past the breaking waves, because they know where the channel ends.",
+"fact": "Many rips spit you out just beyond the breaking waves, where you can float, then swim sideways and come back in with the surf.",
+"quiz": {
+"q": "You're caught in a rip. What should you avoid doing?",
+"opts": [
+"Floating to catch your breath",
+"Swimming straight back to shore against it",
+"Swimming parallel to the beach",
+"Raising a hand and shouting"
+],
+"a": 1,
+"why": "Fighting the current directly exhausts you; escape sideways instead."
+},
+"followups": [
+{
+"q": "Why do rips form at gaps in sandbanks?",
+"a": "Waves break over sandbanks and push water towards the shore. That water has to escape, and it flows back out through the deepest, easiest route, usually a gap or channel. The deeper water there also means fewer breaking waves, which is why it looks calm."
+},
+{
+"q": "What do the beach flags mean?",
+"a": "On RNLI-patrolled beaches in the UK, swim and bodyboard between red and yellow flags. Black and white chequered flags mark zones for surfboards and other craft. A red flag means danger: don't go in the water at all."
+},
+{
+"q": "How fast can a rip move?",
+"a": "Strong rips can flow at around 1–2 metres per second, faster than an Olympic swimmer can sustain over distance. That's why trying to beat one head-on fails, while moving sideways out of a narrow channel works."
+}
+],
+"added": "2026-12-09"
 }
 ]
 }
