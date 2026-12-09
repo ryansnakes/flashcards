@@ -24,7 +24,7 @@
  --serif:"Fraunces",Georgia,serif;--sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;min-width:0}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:hidden}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
 button,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none;transition:transform .15s ease}
 button:active{transform:scale(.95)}
@@ -215,8 +215,8 @@ textarea{width:100%;min-height:110px;background:rgba(0,0,0,.28);border:1px solid
 .skyhint b{font-size:18px;line-height:1;color:#cfe2ff;text-shadow:0 0 12px rgba(180,200,255,.8)}
 @keyframes hintb{50%{transform:translateY(-5px);opacity:1}}
 .start{touch-action:none;-webkit-user-select:none;user-select:none}
-#ksky{position:fixed;inset:0;z-index:40;transform:translateY(-100%);visibility:hidden;background:radial-gradient(120% 80% at 50% 0%,#14234a 0%,#0a1230 40%,#04070f 100%);overflow:hidden;touch-action:none}
-#ksky.on{visibility:visible}
+#ksky{position:fixed;inset:0;z-index:40;transform:translateY(-100%);visibility:hidden;background:radial-gradient(120% 80% at 50% 0%,#14234a 0%,#0a1230 40%,#04070f 100%);overflow:hidden}
+#ksky.on{visibility:visible;touch-action:none}
 #ksky canvas{position:absolute;inset:0;width:100%;height:100%}
 .skytop{position:absolute;left:0;right:0;top:0;padding:calc(18px + var(--st)) 20px 10px;text-align:center;pointer-events:none}
 .skytop h2{margin:0;font:700 26px/1.1 var(--serif);background:linear-gradient(100deg,#fff,#cfe2ff 60%,#9d8cff);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -590,7 +590,7 @@ function attachPull(){const z=$('#startz');if(!z||z._pull)return;z._pull=1;let y
   const e2=dy*.85;k.style.transform=`translateY(calc(-100% + ${e2}px))`;m.style.transform=`translateY(${e2*.6}px)`;m.style.opacity=String(Math.max(.2,1-dy/420))},{passive:true});
  const end=()=>{if(!on)return;on=false;if(lock!=='y'){lock=null;return}lock=null;const e2=dy*.85;k.style.transform='';m.style.transform='';m.style.opacity='';
   window.__noClickUntil=Date.now()+400;if(dy>110){SKY.open=false;openSky(e2)}else{k.animate([{transform:`translateY(calc(-100% + ${e2}px))`},{transform:'translateY(-100%)'}],{duration:300,easing:'ease-out'}).onfinish=()=>{if(!SKY.open){k.classList.remove('on');cancelAnimationFrame(SKY.raf)}};m.animate([{transform:`translateY(${e2*.6}px)`},{transform:'none'}],{duration:300,easing:'ease-out'})}};
- z.addEventListener('pointerup',end);z.addEventListener('pointercancel',end)}
+ window.addEventListener('pointerup',end);window.addEventListener('pointercancel',end)}
 // on the sky: drag up to go back, tap a star to see it
 (()=>{const k=document.getElementById('ksky');let y0=0,x0=0,dy=0,on=false,moved=false;
  k.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;on=true;moved=false;y0=e.clientY;x0=e.clientX;dy=0},{passive:true});
@@ -831,7 +831,11 @@ const TABS=[['learn','✦','Learn'],['interests','◎','Interests'],['library','
 function verdictVis(){const v=$('#verdict');if(!v)return;const lesson=tab==='learn'&&CUR&&CUR.kind==='lesson'&&!CUR.reread;
  const end=innerHeight+scrollY>=document.documentElement.scrollHeight-70;v.classList.toggle('hid',!!lesson&&!end)}
 window.addEventListener('scroll',verdictVis,{passive:true});window.addEventListener('resize',verdictVis);
-function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML=''}
+function unstick(){if(SKY.open)return;const k=$('#ksky');if(k&&k.classList.contains('on')){k.getAnimations().forEach(a=>a.cancel());k.classList.remove('on');k.style.transform='';cancelAnimationFrame(SKY.raf)}
+ const m=$('#main');if(m){m.getAnimations().forEach(a=>a.cancel());m.style.transform='';m.style.opacity=''}const n=$('#nav');if(n)n.getAnimations().forEach(a=>a.cancel());
+ document.querySelectorAll('.gate').forEach(g=>{if(g._done)g.remove()});document.querySelectorAll('.flood').forEach(f=>{if(!flying&&!f.getAnimations().length)f.remove()})}
+document.addEventListener('touchstart',()=>{if(tab==='learn'&&CUR)unstick()},{passive:true});
+function render(){if(tab!=='learn'||CUR)unstick();if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML=''}
  soundScene();if(tab==='learn'&&tiltOn()&&(motionListening||!TILT.dev)&&!TILT.raf)setTimeout(tiltLoop,80);
  $('#nav').innerHTML=TABS.map(([k,i,l])=>`<button class="${tab===k?'on':''}" data-a="tab" data-t="${k}"><span class="i">${i}</span>${l}</button>`).join('');
  $('#main').innerHTML=V[tab]();if(V[tab].after)V[tab].after();if(tab==='progress')V.progress_after()}
@@ -929,7 +933,7 @@ function launchGate(){if(ST.sound===false&&!tiltOn())return;if(AC&&AC.state==='r
   if(tiltOn()){TILT.asked=false;askMotion()}
   if(ST.sound!==false){if(AC&&AC.state!=='running'){try{AC.close()}catch(x){}AC=null;MASTER=null;ANA=null;AMB=null}unlockAudio();soundScene();sfx('swell')}
   window.__noClickUntil=Date.now()+350;
-  const a=g.animate([{opacity:1,filter:'blur(0)'},{opacity:0,filter:'blur(6px)'}],{duration:520,easing:'ease-out',fill:'forwards'});a.onfinish=()=>g.remove()};
+  const a=g.animate([{opacity:1,filter:'blur(0)'},{opacity:0,filter:'blur(6px)'}],{duration:520,easing:'ease-out',fill:'forwards'});a.onfinish=()=>g.remove();setTimeout(()=>g.remove(),700)};
  g.addEventListener('click',go);document.body.appendChild(g)}
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 (async()=>{try{await restoreLocal()}catch(e){}try{await bkRestoreKey()}catch(e){}try{await songLoad()}catch(e){}try{await restoreLogin()}catch(e){}try{await spCallback()}catch(e){}load();spPoll();launchGate()})();
