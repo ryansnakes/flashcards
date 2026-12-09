@@ -178,6 +178,23 @@ textarea{width:100%;min-height:110px;background:rgba(0,0,0,.28);border:1px solid
 .pl{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);margin-top:6px;font-size:14px}
 .pl.on{border-color:#1ed760;background:rgba(30,215,96,.12)}
 .tog{display:flex;gap:10px;align-items:center;margin:8px 0}
+#wrap{position:fixed;inset:0;z-index:50;display:none;color:#fff;overflow:hidden;transition:background .6s}
+#wrap.on{display:block}
+.wbars{position:absolute;left:12px;right:12px;top:calc(12px + var(--st));display:flex;gap:4px;z-index:3}
+.wbars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.25);overflow:hidden}.wbars b{display:block;height:100%;width:0;background:#fff}
+.wx{position:absolute;right:14px;top:calc(26px + var(--st));z-index:4;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.25);color:#fff;font-size:16px}
+.wslide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 28px;z-index:2;pointer-events:none}
+.wslide button{pointer-events:auto}
+.wtap{position:absolute;top:70px;bottom:0;z-index:1}.wtap.l{left:0;width:35%}.wtap.r{right:0;width:65%}
+.wk{font-size:15px;letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin:0 0 10px}
+.wt{font:700 clamp(40px,12vw,58px)/1.02 var(--serif);margin:0;text-wrap:balance;text-shadow:0 6px 40px rgba(0,0,0,.35)}
+.wn{font:800 clamp(90px,30vw,150px)/1 var(--serif);text-shadow:0 0 50px rgba(255,255,255,.35)}
+.ws{font-size:18px;opacity:.9;margin:12px 0 0;max-width:320px}
+.wo{width:150px;height:150px;border-radius:50%;margin-top:34px;background:radial-gradient(circle at 32% 26%,#fff3ea,#ffc2a8 14%,#ff8a66 38%,#f0603d 62%,#a8361f);box-shadow:0 0 80px rgba(255,170,140,.8);animation:breathe 3s ease-in-out infinite}
+.wf{max-width:340px;text-align:left;padding:20px;border-radius:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 70px -30px var(--c)}
+.wf b{display:block;font:700 26px/1.1 var(--serif);margin:10px 0}.wf p{margin:0;opacity:.9}
+.wb{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:8px}.wb div{padding:14px 10px;border-radius:18px;background:rgba(255,255,255,.1)}.wb span{font-size:34px;display:block}.wb b{font-size:13px}
+.wrapready{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:linear-gradient(120deg,rgba(255,214,102,.25),rgba(255,122,89,.2));border:1px solid rgba(255,214,102,.5);color:#ffe7b0;font-weight:700;font-size:14px;animation:hintb 2.6s ease-in-out infinite}
 /* knowledge sky */
 .skyhint{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--mut);font-size:12.5px;letter-spacing:.04em;margin-bottom:-6px;opacity:.85;animation:hintb 2.6s ease-in-out infinite}
 .skyhint b{font-size:18px;line-height:1;color:#cfe2ff;text-shadow:0 0 12px rgba(180,200,255,.8)}
@@ -215,6 +232,7 @@ textarea{width:100%;min-height:110px;background:rgba(0,0,0,.28);border:1px solid
 <body>
 <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div><div class="grain" aria-hidden="true"></div>
 <div id="ksky" aria-label="Knowledge sky"><canvas id="skyc"></canvas><div class="skytop"><h2>Your knowledge sky</h2><p id="skystat"></p></div><div id="skypop"></div><button class="skyback" data-a="skyClose"><b>⌃</b>Back to the orb</button></div>
+<div id="wrap" aria-label="Curio Wrapped"></div>
 <main id="main"><p class="mut">Loading…</p></main>
 <div id="verdict"></div>
 <nav id="nav"></nav>
@@ -235,7 +253,10 @@ const claudeLink=q=>'https://claude.ai/new?q='+encodeURIComponent(q);
 const KEY='curio-v1';
 const BLANK={seen:{},score:{},days:{},quiz:{},saved:[],lastVisit:''};
 let ST;try{ST=Object.assign({},BLANK,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){ST={...BLANK}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}}
+let DIRTY=0,MIRT=0;function save(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}DIRTY=Date.now();clearTimeout(MIRT);MIRT=setTimeout(mirrorState,2500)}
+async function mirrorState(){try{const db=await idb();db.transaction('kv','readwrite').objectStore('kv').put(JSON.stringify(ST),'state')}catch(e){}}
+async function restoreLocal(){try{if(Object.keys(ST.seen||{}).length)return;const db=await idb();const v=await new Promise(r=>{const q=db.transaction('kv').objectStore('kv').get('state');q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)});
+ if(v){const j=JSON.parse(v);if(j&&j.seen&&Object.keys(j.seen).length){ST=Object.assign({},BLANK,j);try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}toast('Progress restored from this phone\'s backup')}}}catch(e){}}
 const day=k=>{k=k||dkey();return ST.days[k]||(ST.days[k]={secs:0,lessons:0,opens:0})};
 const bump=(t,n)=>{ST.score[t]=(ST.score[t]||0)+n};
 
@@ -598,6 +619,84 @@ function badgesHtml(){const tc=topicDone();const ts=Object.keys(DATA.topics||{})
  const got=BADGES.filter(([id])=>ST.badges&&ST.badges[id]).length;
  return `<h2>Ranks</h2><div class="ranks">${ranks}</div><h2>Badges <span class="mut small">${got}/${BADGES.length}</span></h2><div class="badges">${bs}</div>`}
 
+
+// ---------- automatic backup to Ryan's private GitHub repository ----------
+let BK={repo:'ryansnakes/curio-backup'};try{Object.assign(BK,JSON.parse(localStorage.getItem('curio-backup')||'{}'))}catch(e){}
+let BKBUSY=false,BKFOUND=null;
+function bkSave(){const c={...BK};try{localStorage.setItem('curio-backup',JSON.stringify(c))}catch(e){}(async()=>{try{const db=await idb();db.transaction('kv','readwrite').objectStore('kv').put(JSON.stringify(c),'backup')}catch(e){}})()}
+async function bkRestoreKey(){if(BK.token)return;try{const db=await idb();const v=await new Promise(r=>{const q=db.transaction('kv').objectStore('kv').get('backup');q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)});if(v){const j=JSON.parse(v);if(j&&j.token)Object.assign(BK,j)}}catch(e){}}
+const b64e=str=>{const by=new TextEncoder().encode(str);let bin='';for(let i=0;i<by.length;i+=0x8000)bin+=String.fromCharCode.apply(null,by.subarray(i,i+0x8000));return btoa(bin)};
+const b64d=b=>{const bin=atob(String(b).replace(/\s/g,''));const by=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)by[i]=bin.charCodeAt(i);return new TextDecoder().decode(by)};
+async function gh(path,opt={}){const r=await fetch('https://api.github.com/repos/'+BK.repo+path,{method:opt.method||'GET',cache:'no-store',headers:Object.assign({Authorization:'Bearer '+BK.token,Accept:'application/vnd.github+json'},opt.body?{'Content-Type':'application/json'}:{}),body:opt.body?JSON.stringify(opt.body):undefined});
+ let j=null;try{j=await r.json()}catch(e){}if(!r.ok)throw{status:r.status,message:j&&j.message};return j}
+const bkErr=e=>e.status===401?'the key has expired or is wrong':e.status===404?'can\'t find the curio-backup repository (check the key can access it)':e.status===403?'the key doesn\'t have Contents: read and write':'no connection';
+async function backupNow(manual){if(!BK.token||BKBUSY)return;BKBUSY=true;
+ try{const data=JSON.stringify({app:'curio',v:1,at:new Date().toISOString(),state:ST});const put=sha=>gh('/contents/curio-backup.json',{method:'PUT',body:Object.assign({message:'Curio backup '+dkey(),content:b64e(data)},sha?{sha}:{})});
+  let sha=BK.sha;if(!sha){try{sha=(await gh('/contents/curio-backup.json')).sha}catch(e){if(e.status!==404)throw e}}
+  let res;try{res=await put(sha)}catch(e){if(e.status===409||e.status===422){const cur=await gh('/contents/curio-backup.json');res=await put(cur.sha)}else throw e}
+  BK.sha=res.content.sha;BK.at=Date.now();BK.err='';if(manual)toast('Backed up ✓')}
+ catch(e){BK.err=bkErr(e);if(manual)toast('Backup failed: '+BK.err)}
+ BKBUSY=false;bkSave();if(tab==='progress')drawBackup()}
+async function fetchBackup(){const f=await gh('/contents/curio-backup.json');const j=JSON.parse(b64d(f.content));BK.sha=f.sha;return j}
+setInterval(()=>{if(BK.token&&document.visibilityState==='visible'&&DIRTY>(BK.at||0)&&Date.now()-(BK.at||0)>15*60e3)backupNow(false)},60e3);
+setTimeout(()=>{if(BK.token&&Date.now()-(BK.at||0)>3*3600e3)backupNow(false)},6000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&BK.token&&DIRTY>(BK.at||0)&&Date.now()-(BK.at||0)>30*60e3)setTimeout(()=>backupNow(false),2000)});
+function backupHtml(){
+ if(!BK.token)return `<p style="margin:0 0 8px"><b>Automatic backup</b> keeps your progress, stars and badges safe in a private GitHub repository, so you never lose them. One-off setup, about 3 minutes (easiest on your laptop):</p>
+ <ol class="steps"><li><a href="https://github.com/new?name=curio-backup&visibility=private" target="_blank" rel="noopener">Create a repository</a> called <b>curio-backup</b>, set it to <b>Private</b>, and click Create.</li>
+ <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a fine-grained token</a>: name it <i>Curio backup</i>, choose an expiry (up to a year), under <b>Repository access</b> pick <b>Only select repositories → curio-backup</b>, then under <b>Permissions → Repository permissions</b> set <b>Contents</b> to <b>Read and write</b>. Generate it and copy it.</li>
+ <li>Paste it here. It can only touch your curio-backup repository, and it stays on this phone.</li></ol>
+ <input class="inp" id="bktok" placeholder="Paste token (starts github_pat_)" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn" data-a="bkConnect" style="margin-top:8px">Connect and back up</button>`;
+ const ago=BK.at?fmtAgoMs(BK.at):'not yet';
+ return `<p style="margin:0 0 6px"><b style="color:var(--ok)">Automatic backup is on.</b> Last backed up ${esc(ago)}.</p>
+ ${BK.err?`<p class="small" style="color:#ffd666;margin:0 0 8px">Last try failed: ${esc(BK.err)}.</p>`:''}
+ <p class="mut small" style="margin:0 0 10px">Backs up every 15 minutes while you use Curio, and whenever you come back to it.</p>
+ ${BKFOUND?`<div class="starpop" style="position:static;margin:0 0 10px"><b>Backup found</b><p>From ${esc(new Date(BKFOUND.at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))} with ${Object.values(BKFOUND.state.seen||{}).filter(r=>r.done).length} lessons learned. Restore it onto this phone?</p><div style="display:flex;gap:8px"><button class="btn" data-a="bkApply" style="background:var(--acc);color:#2a0d05;border-color:var(--acc)">Restore</button><button class="btn" data-a="bkDismiss">Not now</button></div></div>`:''}
+ <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-a="bkNow">${BKBUSY?'Backing up…':'Back up now'}</button><button class="btn" data-a="bkCheck">Restore from backup</button><button class="btn" data-a="bkOff">Disconnect</button></div>`}
+function fmtAgoMs(t){const m=Math.round((Date.now()-t)/6e4);if(m<1)return 'just now';if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<24)return h+' h ago';return Math.round(h/24)+' days ago'}
+function drawBackup(){const p=$('#bkpanel');if(p)p.innerHTML=backupHtml()}
+
+// ---------- Curio Wrapped: weekly story ----------
+const WR={i:0,slides:[],timer:0,data:null};
+function weekData(){const from=addDays(dkey(),-6);const inW=t=>t&&dkey(new Date(t))>=from;let secs=0,opens=0;for(let i=0;i<7;i++){const d=ST.days[addDays(dkey(),-i)];if(d){secs+=d.secs||0;opens+=d.opens||0}}
+ const fin=Object.entries(ST.seen).filter(([id,r])=>BYID[id]&&r.done&&inW(r.t));const qc=Object.values(ST.qseen||{}).filter(r=>inW(r.t)).length;
+ const byT={};fin.forEach(([id])=>{const t=BYID[id].topic;byT[t]=(byT[t]||0)+1});const top=Object.keys(byT).sort((a,b)=>byT[b]-byT[a]||(ST.score[b]||0)-(ST.score[a]||0))[0]||null;
+ const liked=fin.filter(([id,r])=>r.v===1).sort((a,b)=>(ST.saved.includes(b[0])-ST.saved.includes(a[0]))||(b[1].secs||0)-(a[1].secs||0));const best=(liked[0]||fin[0]||[])[0];
+ const badges=Object.entries(ST.badges||{}).filter(([id,t])=>inW(t)).map(([id])=>BADGES.find(b=>b[0]===id)).filter(Boolean);
+ return {from,mins:Math.round(secs/60),opens,lessons:fin.length,quick:qc,top,topN:top?byT[top]:0,best,badges,streak:streak(),topics:Object.keys(byT).length}}
+function wrapReady(){const d=new Date().getDay();const wk=dkey(new Date(Date.now()-((d+6)%7)*864e5));return (d===0||d===1)&&ST.wrapSeen!==wk&&weekData().mins>=1}
+function openWrap(){const D=weekData();WR.data=D;const rng=`${new Date(D.from+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'})} – ${new Date().toLocaleDateString('en-GB',{day:'numeric',month:'short'})}`;const bl=D.best&&BYID[D.best];
+ WR.slides=[
+  {bg:'radial-gradient(circle at 50% 40%,#ff9a76,#b8432b 45%,#1a0b12 100%)',h:`<p class="wk">${esc(rng)}</p><h2 class="wt">Your week<br>in Curio</h2><div class="wo"></div>`},
+  {bg:'linear-gradient(160deg,#0f3b3a,#06201f)',h:`<p class="wk">You spent</p><div class="wn" data-n="${D.mins}">0</div><p class="ws">minutes learning instead of scrolling</p>`},
+  {bg:'linear-gradient(160deg,#2a1f5c,#0d0a24)',h:`<p class="wk">You learned</p><div class="wn" data-n="${D.lessons}">0</div><p class="ws">lessons${D.quick?` and ${D.quick} quick cards`:''}, across ${D.topics} topic${D.topics===1?'':'s'}</p>`},
+  D.top?{bg:`radial-gradient(circle at 30% 20%,${col(D.top)},#0b1216 75%)`,h:`<p class="wk">Your topic of the week</p><h2 class="wt">${esc(tname(D.top))}</h2><p class="ws">${D.topN} lesson${D.topN>1?'s':''} · ${esc(RANKNAME[D.top]||'')} ${ROMAN[rankOf(topicDone()[D.top]||0)]||''}</p>`}:null,
+  bl?{bg:'linear-gradient(160deg,#3b1d12,#120a08)',h:`<p class="wk">The fact you loved most</p><div class="wf" style="--c:${col(bl.topic)}"><span class="tag">${esc(tname(bl.topic))}</span><b>${esc(bl.title)}</b><p>${esc(bl.fact||bl.hook)}</p></div>`}:null,
+  {bg:'linear-gradient(160deg,#14234a,#04070f)',h:`<p class="wk">You opened Curio</p><div class="wn" data-n="${D.opens}">0</div><p class="ws">times this week${D.streak?` · ${D.streak}-day streak 🔥`:''}</p>`},
+  D.badges.length?{bg:'linear-gradient(160deg,#4a3410,#140d04)',h:`<p class="wk">Badges you earned</p><div class="wb">${D.badges.slice(0,6).map(b=>`<div><span>${b[1]}</span><b>${esc(b[2])}</b></div>`).join('')}</div>`}:null,
+  {bg:'radial-gradient(circle at 50% 35%,#7fe0c2,#1c5a4c 40%,#04110e 100%)',h:`<h2 class="wt">See you<br>next week ✨</h2><p class="ws">Keep the orb glowing.</p><button class="btn" data-a="wrapShare" style="margin-top:18px;background:#f6f1e9;color:#0b1416;border-color:#f6f1e9">Share my week</button>`}
+ ].filter(Boolean);
+ const d=new Date().getDay();ST.wrapSeen=dkey(new Date(Date.now()-((d+6)%7)*864e5));save();
+ const w=$('#wrap');w.innerHTML=`<div class="wbars">${WR.slides.map(()=>'<i><b></b></i>').join('')}</div><button class="wx" data-a="wrapClose" aria-label="Close">✕</button><div class="wslide" id="wslide"></div><div class="wtap l" data-a="wrapPrev"></div><div class="wtap r" data-a="wrapNext"></div>`;
+ w.classList.add('on');w.animate([{opacity:0,transform:'scale(1.04)'},{opacity:1,transform:'none'}],{duration:450,easing:'ease-out'});ambientStop();songStop();sfx('swell');WR.i=0;showSlide()}
+function showSlide(){const sl=WR.slides[WR.i];const w=$('#wrap');w.style.background=sl.bg;const box=$('#wslide');box.innerHTML=sl.h;box.animate([{opacity:0,transform:'translateY(24px)'},{opacity:1,transform:'none'}],{duration:500,easing:'cubic-bezier(.2,.8,.2,1)'});
+ w.querySelectorAll('.wbars i').forEach((b,i)=>{const f=b.firstChild;f.getAnimations().forEach(a=>a.cancel());f.style.width=i<WR.i?'100%':'0%';if(i===WR.i)f.animate([{width:'0%'},{width:'100%'}],{duration:5200,easing:'linear',fill:'forwards'})});
+ box.querySelectorAll('.wn').forEach(n=>{const to=+n.dataset.n;const t0=performance.now();const step=()=>{const k=Math.min(1,(performance.now()-t0)/1200);n.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+ if(WR.i>0)sfx('open');if(WR.i===WR.slides.length-1){sfx('right');setTimeout(()=>sparks(innerWidth/2,innerHeight*.4,'#7fe0c2',30),300)}
+ clearTimeout(WR.timer);if(WR.i<WR.slides.length-1)WR.timer=setTimeout(()=>{WR.i++;showSlide()},5200)}
+function closeWrap(){clearTimeout(WR.timer);const w=$('#wrap');w.animate([{opacity:1},{opacity:0}],{duration:300}).onfinish=()=>{w.classList.remove('on');w.innerHTML='';soundScene()};}
+async function shareWrap(){const D=WR.data;const c=document.createElement('canvas');c.width=1080;c.height=1920;const g=c.getContext('2d');
+ const bg=g.createRadialGradient(540,620,50,540,800,1300);bg.addColorStop(0,'#ff9a76');bg.addColorStop(.35,'#7a2a2a');bg.addColorStop(1,'#060d10');g.fillStyle=bg;g.fillRect(0,0,1080,1920);
+ g.fillStyle='rgba(255,255,255,.9)';for(let i=0;i<120;i++){g.globalAlpha=Math.random()*.7;g.beginPath();g.arc(Math.random()*1080,Math.random()*1920,Math.random()*2.4,0,6.3);g.fill()}g.globalAlpha=1;
+ g.textAlign='center';g.fillStyle='#fff';g.font='700 92px Georgia,serif';g.fillText('My week in Curio',540,300);
+ const rows=[[D.mins,'minutes learning'],[D.lessons,'lessons learned'],[D.opens,'times I opened Curio'],[D.streak,'day streak']];
+ rows.forEach(([n,l],i)=>{g.font='800 150px Georgia,serif';g.fillStyle='#fff';g.fillText(String(n),540,560+i*300);g.font='500 46px system-ui,sans-serif';g.fillStyle='rgba(255,236,226,.85)';g.fillText(l,540,625+i*300)});
+ if(D.top){g.font='600 50px system-ui,sans-serif';g.fillStyle=col(D.top);g.fillText('Top topic: '+tname(D.top),540,1780)}
+ g.font='500 34px system-ui,sans-serif';g.fillStyle='rgba(255,255,255,.6)';g.fillText('learning > scrolling',540,1860);
+ const blob=await new Promise(r=>c.toBlob(r,'image/png'));const file=new File([blob],'my-week-in-curio.png',{type:'image/png'});
+ try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'My week in Curio'});return}}catch(e){if(e&&e.name==='AbortError')return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-week-in-curio.png';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000)}
+
 let flying=false;
 function curTopic(){if(!CUR)return '';return CUR.kind==='quick'?QBYID[CUR.id].topic:(BYID[CUR.id]||{}).topic}
 function rate(v,already){if(flying)return;sfx(v===1?'yes':'no');if(v===1)sparksAt(document.querySelector('.vb.y'),col(curTopic()));
@@ -620,7 +719,7 @@ function quickCard(q){const a=CUR.ans;let body='';
  const rev=(a!=null||q.type==='wow')&&q.why?`<p class="reveal">${a!=null?`<b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Yep.':'Nope.'}</b> `:''}${esc(q.why)}</p>`:'';
  return `<article class="lesson qc sw ${a!=null?'still':''}" id="card" style="--c:${col(q.topic)}"><span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span><span class="tag">${esc(tname(q.topic))}</span>${body}${rev}</article>`}
 V.learn=()=>{
- if(!CUR){const td=day();return barHtml()+`<div class="start" id="startz"><button class="skyhint" data-a="skyOpen"><b>⌄</b>pull down for your sky</button><div class="orbwrap"><div class="orbit" style="animation-duration:7s"><i style="--oc:#ff7a59"></i></div><div class="orbit" style="animation-duration:12s;animation-direction:reverse;inset:-9%"><i style="--oc:#7fe0c2"></i></div><div class="orbit" style="animation-duration:17s;inset:-18%"><i style="--oc:#9d8cff"></i></div><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button></div><p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
+ if(!CUR){const td=day();return barHtml()+`<div class="start" id="startz"><button class="skyhint" data-a="skyOpen"><b>⌄</b>pull down for your sky</button><div class="orbwrap"><div class="orbit" style="animation-duration:7s"><i style="--oc:#ff7a59"></i></div><div class="orbit" style="animation-duration:12s;animation-direction:reverse;inset:-9%"><i style="--oc:#7fe0c2"></i></div><div class="orbit" style="animation-duration:17s;inset:-18%"><i style="--oc:#9d8cff"></i></div><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button></div>${wrapReady()?'<button class="wrapready" data-a="wrapOpen">✨ Your week in Curio is ready</button>':''}<p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
  if(CUR.kind==='quick')return barHtml()+quickCard(QBYID[CUR.id]);
  const l=BYID[CUR.id];
  if(CUR.kind==='quiz'){const q=l.quiz,ans=CUR.ans;
@@ -659,7 +758,7 @@ V.library=()=>{const seg=`<div class="seg"><button class="${LIBSEG==='history'?'
  return `<h1>Library</h1>${seg}<p class="mut small" style="margin:0">${H.length} lesson${H.length>1?'s':''} seen</p>${out}`};
 V.progress=()=>{const ds=[];for(let i=6;i>=0;i--){const k=addDays(dkey(),-i);ds.push([k,(ST.days[k]||{}).secs||0])}const mx=Math.max(60,...ds.map(d=>d[1]));
  let les=0,opens=0;ds.forEach(([k])=>{les+=(ST.days[k]||{}).lessons||0;opens+=(ST.days[k]||{}).opens||0});
- return `<h1>Progress</h1><div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${mins(weekSecs())}</b><span>min this week</span></div><div class="stat"><b>${les}</b><span>learned this week</span></div></div>
+ return `<h1>Progress</h1><button class="btn" data-a="wrapOpen" style="width:100%;margin:0 0 12px;background:linear-gradient(120deg,#ff9a76,#9d8cff);color:#160a12;border:0;font-weight:800">✨ Play my Curio Wrapped</button><div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${mins(weekSecs())}</b><span>min this week</span></div><div class="stat"><b>${les}</b><span>learned this week</span></div></div>
  <section class="panel" style="margin-top:12px"><b>Minutes learning, last 7 days</b><div class="week">${ds.map(([k,s])=>`<div class="${k===dkey()?'t':''}"><span>${mins(s)}</span><i style="height:${s/mx*100}%"></i>${['Su','Mo','Tu','We','Th','Fr','Sa'][new Date(k+'T12:00').getDay()]}</div>`).join('')}</div>
  <p class="mut small" style="margin:10px 0 0">Opened ${opens} time${opens===1?'':'s'} this week instead of scrolling.</p></section>
  ${badgesHtml()}
@@ -670,7 +769,8 @@ V.progress=()=>{const ds=[];for(let i=6;i>=0;i--){const k=addDays(dkey(),-i);ds.
  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-a="songPick">${SONG.blob?'Change song':'Choose song file'}</button>${SONG.blob?'<button class="btn" data-a="songDel">Remove</button>':''}</div>
  ${SONG.blob?`<label class="tog" style="margin-top:10px"><input type="checkbox" id="songon" ${ST.songOn!==false?'checked':''}> Play it while learning</label><label class="small mut">Volume</label><input type="range" id="songvol" min="0.1" max="1" step="0.05" value="${ST.songVol!=null?ST.songVol:.7}" style="width:100%;accent-color:var(--acc)">`:''}</section>
  <h2>Music</h2><section class="panel">${musicPanel()}</section>
- <h2>Backup</h2><section class="panel"><p class="small mut" style="margin:0 0 8px">Your progress lives on this device. Copy a backup to move it or keep it safe.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-a="export">Copy backup</button><button class="btn" data-a="importShow">Restore</button><button class="btn" data-a="reset" style="color:var(--bad)">Reset</button></div><div id="imp"></div></section>`};
+ <h2>Backup</h2><section class="panel" id="bkpanel">${backupHtml()}</section>
+ <details style="margin-top:10px"><summary class="mut small">Manual backup and reset</summary><section class="panel" style="margin-top:8px"><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-a="export">Copy backup</button><button class="btn" data-a="importShow">Paste a backup</button><button class="btn" data-a="reset" style="color:var(--bad)">Reset</button></div><div id="imp"></div></section></details>`};
 
 function musicPanel(){
  if(!SP.clientId)return `<p style="margin:0 0 6px">Control Spotify from Curio: it can start your study playlist when you tap Surprise me, with play, pause and skip at the top. One-off setup, about 5 minutes (needs Premium):</p>
@@ -746,6 +846,20 @@ const ACT={
  skyClose:()=>closeSky(0),
  skyPopClose:()=>{SKY.sel=null;$('#skypop').innerHTML=''},
  skyRead:b=>{const id=b.dataset.id;closeSky(0);setTimeout(()=>{CUR={kind:'lesson',id,reread:true};tab='learn';render();window.scrollTo(0,0)},420)},
+ bkConnect:async()=>{const t=(($('#bktok')||{}).value||'').trim();if(!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(t)){toast('That doesn\'t look like a GitHub token');return}BK.token=t;BK.sha='';BK.err='';
+  try{const r=await gh('');if(!r.private){toast('Make the curio-backup repository Private first');BK.token='';return}}catch(e){toast('Couldn\'t connect: '+bkErr(e));BK.token='';return}
+  bkSave();try{const j=await fetchBackup();if(j&&j.state&&Object.values(j.state.seen||{}).filter(r=>r.done).length>Object.values(ST.seen).filter(r=>r.done).length){BKFOUND=j;drawBackup();toast('Found an existing backup');return}}catch(e){}
+  await backupNow(true);drawBackup()},
+ bkNow:()=>backupNow(true),
+ bkCheck:async()=>{try{BKFOUND=await fetchBackup();drawBackup()}catch(e){toast(e.status===404?'No backup saved yet':'Couldn\'t load: '+bkErr(e))}},
+ bkApply:b=>{if(!BKFOUND)return;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again: replaces this phone\'s progress';return}ST=Object.assign({},BLANK,BKFOUND.state);BKFOUND=null;save();toast('Progress restored ✓');render()},
+ bkDismiss:()=>{BKFOUND=null;drawBackup()},
+ bkOff:b=>{if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to disconnect';return}BK={repo:'ryansnakes/curio-backup'};bkSave();render()},
+ wrapOpen:()=>openWrap(),
+ wrapClose:()=>closeWrap(),
+ wrapNext:()=>{if(WR.i<WR.slides.length-1){WR.i++;showSlide()}else closeWrap()},
+ wrapPrev:()=>{if(WR.i>0){WR.i--;showSlide()}},
+ wrapShare:()=>shareWrap(),
  reread:b=>{CUR={kind:'lesson',id:b.dataset.id,reread:true};tab='learn';render();window.scrollTo(0,0)},
  backLib:()=>{CUR=null;tab='library';render();window.scrollTo(0,0)},
  seg:b=>{LIBSEG=b.dataset.s;render()},
@@ -759,7 +873,7 @@ const ACT={
 };
 document.addEventListener('click',e=>{if(window.__noClickUntil&&Date.now()<window.__noClickUntil){e.preventDefault();return}const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[b.dataset.a];if(f){e.preventDefault();f(b)}});
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
-(async()=>{try{await songLoad()}catch(e){}try{await restoreLogin()}catch(e){}try{await spCallback()}catch(e){}load();spPoll()})();
+(async()=>{try{await restoreLocal()}catch(e){}try{await bkRestoreKey()}catch(e){}try{await songLoad()}catch(e){}try{await restoreLogin()}catch(e){}try{await spCallback()}catch(e){}load();spPoll()})();
 }
 </script>
 </body>
