@@ -50,6 +50,11 @@ nav button.on{color:var(--ink)}nav button.on .i{color:var(--acc)}
 /* card */
 .lesson{padding:22px 20px 20px;border-radius:26px;background:var(--card);border:1px solid var(--line);animation:rise .3s ease}
 .lesson.still{animation:none}
+.lesson.sw{touch-action:pan-y;will-change:transform;position:relative;-webkit-user-select:none;user-select:none}
+.lesson.sw .stamp{position:absolute;top:18px;padding:4px 12px;border-radius:10px;border:3px solid;font:800 20px var(--sans);opacity:0;pointer-events:none;z-index:2}
+.stamp.yes{left:18px;color:var(--ok);border-color:var(--ok);transform:rotate(-12deg)}
+.stamp.no{right:18px;color:var(--bad);border-color:var(--bad);transform:rotate(12deg)}
+.hint{text-align:center;font-size:12px;color:var(--mut);margin:10px 0 0}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .lt{display:flex;align-items:center;gap:8px}
 .tag{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--c);flex:1}
@@ -175,7 +180,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 
 // ---------- Spotify (controls the Spotify app; music plays there, in the background) ----------
 const SPK='curio-spotify';let SP;try{SP=JSON.parse(localStorage.getItem(SPK)||'{}')}catch(e){SP={}}
-if(SP.auto===undefined)SP.auto=true;
+if(SP.auto===undefined)SP.auto=true;if(SP.autoPause===undefined)SP.autoPause=true;
 const DEFAULT_CLIENT_ID='76cfe93570594d5ab6784ae80f2c99e7';if(!SP.clientId)SP.clientId=DEFAULT_CLIENT_ID;
 if(!SP.playlist)SP.playlist={id:'5xHC3mUnUkfJ7XDNavTO8D',name:'Chilled Study Focus',uri:'spotify:playlist:5xHC3mUnUkfJ7XDNavTO8D'};
 const spSave=()=>{SP.saved=Date.now();const j=JSON.stringify(SP);try{localStorage.setItem(SPK,j)}catch(e){}mirrorSave(j)};
@@ -238,7 +243,26 @@ async function spStartPlaylist(quiet){const pl=SP.playlist;if(!pl){if(!quiet)toa
  try{await api('/me/player/shuffle?state=true&device_id='+encodeURIComponent(id),{method:'PUT'})}catch(e){}setTimeout(spPoll,900)}
 async function toPhone(){const id=await phoneId();if(!id){NOPHONE=true;drawBar();return false}
  try{await api('/me/player',{method:'PUT',body:{device_ids:[id],play:true}});NOPHONE=false;setTimeout(spPoll,900);return true}catch(e){if(e.status===404){NOPHONE=true;drawBar()}return false}}
+
+// Pause Spotify when you leave Curio, resume when you come back.
+document.addEventListener('visibilitychange',()=>{if(!spOn()||!SP.autoPause)return;
+ if(document.visibilityState==='hidden'){if(NP&&NP.playing&&isPhone(NP.dev)&&SP.access&&Date.now()<SP.exp){SP.pausedByMe=Date.now();spSave();
+   try{fetch('https://api.spotify.com/v1/me/player/pause?device_id='+encodeURIComponent(NP.dev.id),{method:'PUT',keepalive:true,headers:{Authorization:'Bearer '+SP.access}})}catch(e){}NP.playing=false}}
+ else if(SP.pausedByMe){const t=SP.pausedByMe;SP.pausedByMe=0;spSave();if(Date.now()-t<3*3600e3){(async()=>{try{const id=SP.phoneId||await phoneId();if(id)await api('/me/player/play?device_id='+encodeURIComponent(id),{method:'PUT'})}catch(e){}setTimeout(spPoll,800)})()}}});
 setInterval(spPoll,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')spPoll()});
+
+
+// ---------- swipe right = ✓, left = ✕ ----------
+function attachSwipe(){const c=$('#card');if(!c)return;let x0=0,y0=0,dx=0,on=false,lock=null;
+ const yes=c.querySelector('.stamp.yes'),no=c.querySelector('.stamp.no');
+ const reset=()=>{c.style.transition='transform .2s ease';c.style.transform='';yes.style.opacity=0;no.style.opacity=0;setTimeout(()=>{c.style.transition=''},220)};
+ c.addEventListener('pointerdown',e=>{if(e.target.closest('button,input,a'))return;on=true;lock=null;x0=e.clientX;y0=e.clientY;dx=0},{passive:true});
+ c.addEventListener('pointermove',e=>{if(!on)return;const mx=e.clientX-x0,my=e.clientY-y0;
+  if(lock===null&&(Math.abs(mx)>8||Math.abs(my)>8))lock=Math.abs(mx)>Math.abs(my)*1.2?'x':'y';
+  if(lock!=='x')return;dx=mx;c.style.transform=`translateX(${dx}px) rotate(${dx/22}deg)`;yes.style.opacity=Math.max(0,Math.min(1,dx/90));no.style.opacity=Math.max(0,Math.min(1,-dx/90))},{passive:true});
+ const end=()=>{if(!on)return;on=false;if(lock==='x'&&Math.abs(dx)>90){const dir=dx>0?1:-1;c.style.transition='transform .25s ease-out,opacity .25s';c.style.transform=`translateX(${dir*window.innerWidth*1.2}px) rotate(${dir*20}deg)`;c.style.opacity='0';
+   ST.swipes=(ST.swipes||0)+1;setTimeout(()=>{dir>0?ACT.y():ACT.x()},200)}else if(lock==='x')reset();lock=null};
+ c.addEventListener('pointerup',end);c.addEventListener('pointercancel',()=>{if(lock==='x')reset();on=false;lock=null})}
 
 // ---------- views ----------
 const V={};
@@ -256,19 +280,20 @@ V.learn=()=>{
   ${q.opts.map((o,i)=>`<button class="opt ${ans!=null?(i===q.a?'right':i===ans?'wrong':''):''}" data-a="qans" data-i="${i}" ${ans!=null?'disabled':''}>${esc(o)}</button>`).join('')}
   ${ans!=null?`<p style="margin:14px 0 0"><b style="color:${ans===q.a?'var(--ok)':'var(--bad)'}">${ans===q.a?'Locked in.':'Not quite.'}</b> ${esc(q.why)}</p>`:''}</article>`}
  const saved=ST.saved.includes(l.id);
- return barHtml()+`<article class="lesson" style="--c:${col(l.topic)}"><div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
+ return barHtml()+`<article class="lesson ${CUR.reread?'':'sw'}" id="card" style="--c:${col(l.topic)}">${CUR.reread?'':'<span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span>'}<div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
  <h3>${esc(l.title)}</h3><p class="hook">${esc(l.hook)}</p>
  <div class="body">${String(l.body||'').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>
  ${l.fact?`<div class="fact"><b>Huh, cool</b>${esc(l.fact)}</div>`:''}
  ${(l.sources||[]).filter(s=>/^https:\/\//.test(s.url||'')).length?`<p class="src">Sources: ${l.sources.filter(s=>/^https:\/\//.test(s.url||'')).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name||'link')}</a>`).join(', ')}</p>`:''}
  <div class="follow"><b style="font-size:14px">Curious?</b>${(l.followups||[]).length?l.followups.map((f,i)=>`<button class="fq ${OPENQ[l.id+i]?'open':''}" data-a="fq" data-i="${i}">${esc(f.q)}</button>${OPENQ[l.id+i]?`<div class="fa">${esc(f.a)}</div>`:''}`).join(''):`<div class="sugs" style="margin-top:8px">${sugsFor(l).map((s,i)=>`<button class="sug" data-a="ask" data-i="${i}">${esc(s)}</button>`).join('')}</div>`}
- <div class="ask" style="margin-top:12px"><input id="askq" placeholder="Something else? Ask Claude…" enterkeyhint="go"><button class="btn" data-a="ask">Ask</button></div></div></article>`};
+ <div class="ask" style="margin-top:12px"><input id="askq" placeholder="Something else? Ask Claude…" enterkeyhint="go"><button class="btn" data-a="ask">Ask</button></div></div></article>${CUR.reread||(ST.swipes||0)>=6?'':'<p class="hint">Tip: swipe the card right for ✓ or left for ✕</p>'}`};
 V.learn.after=()=>{
  $('#verdict').innerHTML=CUR&&CUR.reread?`<div class="verdict"><button class="btn" data-a="backLib" style="min-height:52px;padding:12px 22px">← Back to library</button></div>`:CUR&&(CUR.kind==='lesson'||CUR.ans!=null)?`<div class="verdict">${CUR.kind==='lesson'?'<button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button>':'<button class="vb y" data-a="next" aria-label="Next">→</button>'}</div>`:'';
- if(CUR&&CUR.kind==='lesson'&&!CUR.reread)startTimer();
+ if(CUR&&CUR.kind==='lesson'&&!CUR.reread){startTimer();attachSwipe()}
  const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}};
 V.interests=()=>{const ts=Object.keys(DATA.topics||{}).filter(t=>DATA.lessons.some(l=>l.topic===t));const mx=Math.max(5,...ts.map(t=>ST.score[t]||0));const tops=topTopics(3);
  return `<h1>Your interests</h1><section class="panel"><p style="margin:0 0 6px">${tops.length?`You're most into <b>${tops.map(t=>esc(tname(t))).join(', ')}</b>. You'll see more of these, with the odd surprise.`:'Tick and cross a few lessons and this fills in.'}</p>
+ <button class="btn" data-a="tune" style="width:100%;margin:6px 0 4px;background:var(--acc);color:#2a0d05;border-color:var(--acc)">Tune my daily lessons</button><p class="mut small" style="margin:0 0 6px">${ST.tuned?`Last sent ${esc(new Date(ST.tuned).toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}. `:''}Sends your ticks and crosses so tomorrow's new lessons match what you like. Opens GitHub: tap <b>Commit changes</b> twice.</p>
  <div class="bars">${ts.sort((a,b)=>(ST.score[b]||0)-(ST.score[a]||0)).map(t=>`<div class="br" style="--c:${col(t)}"><span>${esc(tname(t))}</span><div class="track"><i style="width:${Math.max(0,ST.score[t]||0)/mx*100}%"></i></div></div>`).join('')}</div></section>`};
 let LIBSEG='history';
 function libItem(l,extra){const r=ST.seen[l.id]||{};return `<div class="li"><div class="d"><span class="tag" style="--c:${col(l.topic)}">${esc(tname(l.topic))}${r.v===1?'<span class="v" style="color:var(--ok)">✓</span>':r.v===-1?'<span class="v" style="color:var(--bad)">✕</span>':''}</span><b>${esc(l.title)}</b><span class="small mut">${esc(l.hook)}</span><div style="margin-top:8px;display:flex;gap:8px"><button class="btn" data-a="reread" data-id="${l.id}">Read again</button>${extra||''}</div></div></div>`}
@@ -297,9 +322,10 @@ function musicPanel(){
  if(!spOn())return `${SP.lastErr?`<p class="small" style="margin:0 0 8px;color:#ffd666">Signed out ${esc(new Date(SP.lastErr.t).toLocaleString('en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'}))}: ${esc(SP.lastErr.why)}. Tell Claude this message if it keeps happening.</p>`:''}<p style="margin:0 0 8px">Client ID saved. Now connect your Spotify account.</p><button class="btn" data-a="spConnect" style="background:#1ed760;color:#05210f;border-color:#1ed760">Connect Spotify</button> <button class="btn" data-a="spForget">Change Client ID</button>`;
  return `<p style="margin:0 0 6px"><b style="color:#1ed760">Connected.</b> Study playlist: <b>${SP.playlist?esc(SP.playlist.name):'not chosen yet'}</b></p>
  <label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="auto" ${SP.auto?'checked':''} style="width:20px;height:20px;accent-color:#1ed760"> Start it when I tap Surprise me</label>
+ <label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="apause" ${SP.autoPause?'checked':''} style="width:20px;height:20px;accent-color:#1ed760"> Pause when I leave Curio, resume when I'm back</label>
  <button class="btn" data-a="loadPl">${PLS?'Refresh playlists':'Choose playlist'}</button> <button class="btn" data-a="spOff">Disconnect</button>
  <div id="pls">${PLS?PLS.map(p=>`<button class="pl ${SP.playlist&&SP.playlist.id===p.id?'on':''}" data-a="pickPl" data-id="${esc(p.id)}">${esc(p.name)}</button>`).join(''):''}</div>`}
-V.progress_after=()=>{const a=$('#auto');if(a)a.onchange=()=>{SP.auto=a.checked;spSave()}};
+V.progress_after=()=>{const a=$('#auto');if(a)a.onchange=()=>{SP.auto=a.checked;spSave()};const p=$('#apause');if(p)p.onchange=()=>{SP.autoPause=p.checked;spSave()}};
 const TABS=[['learn','✦','Learn'],['interests','◎','Interests'],['library','☰','Library'],['progress','▲','Progress']];
 function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML=''}
  $('#nav').innerHTML=TABS.map(([k,i,l])=>`<button class="${tab===k?'on':''}" data-a="tab" data-t="${k}"><span class="i">${i}</span>${l}</button>`).join('');
@@ -332,10 +358,18 @@ const ACT={
   else await spStartPlaylist(false)}catch(e){toast('Spotify didn\'t respond')}spBusy=false;setTimeout(spPoll,800)},
  mNext:async()=>{const id=NP&&isPhone(NP.dev)?NP.dev.id:await phoneId();if(!id){NOPHONE=true;drawBar();return}
   try{await api('/me/player/next?device_id='+encodeURIComponent(id),{method:'POST'});setTimeout(spPoll,700)}catch(e){if(e.status===404){await spStartPlaylist(false)}else toast('Spotify didn\'t respond')}},
+
+ tune:()=>{const seen=Object.entries(ST.seen).filter(([id,r])=>BYID[id]&&r.t).sort((a,b)=>b[1].t-a[1].t);
+  const pick=v=>seen.filter(([,r])=>r.v===v).slice(0,40).map(([id])=>BYID[id].title);
+  const sc={};Object.entries(ST.score).forEach(([t,v])=>{if((DATA.topics||{})[t])sc[t]=v});
+  const data={sent:new Date().toISOString(),topicScores:sc,liked:pick(1),disliked:pick(-1),followUpsOpened:(ST.fu||[]).map(id=>BYID[id]&&BYID[id].title).filter(Boolean),saved:ST.saved.map(id=>BYID[id]&&BYID[id].title).filter(Boolean).slice(0,30)};
+  const d=new Date(),stamp=dkey(d)+'-'+pad(d.getHours())+pad(d.getMinutes());
+  ST.tuned=Date.now();save();
+  window.open('https://github.com/ryansnakes/flashcards/new/main/learn/interests?filename='+encodeURIComponent('interests-'+stamp+'.json')+'&value='+encodeURIComponent(JSON.stringify(data,null,1)),'_blank');toast('Opening GitHub…')},
  reread:b=>{CUR={kind:'lesson',id:b.dataset.id,reread:true};tab='learn';render();window.scrollTo(0,0)},
  backLib:()=>{CUR=null;tab='library';render();window.scrollTo(0,0)},
  seg:b=>{LIBSEG=b.dataset.s;render()},
- fq:b=>{const l=BYID[CUR.id];const k=l.id+b.dataset.i;const was=OPENQ[k];OPENQ[k]=!was;if(!was&&!OPENQ['_b'+l.id]){OPENQ['_b'+l.id]=1;bump(l.topic,4);save()}
+ fq:b=>{const l=BYID[CUR.id];const k=l.id+b.dataset.i;const was=OPENQ[k];OPENQ[k]=!was;if(!was&&!OPENQ['_b'+l.id]){OPENQ['_b'+l.id]=1;bump(l.topic,4);ST.fu=(ST.fu||[]).filter(x=>x!==l.id).concat(l.id).slice(-40);save()}
   const y=window.scrollY;$('#main').innerHTML=V.learn();window.scrollTo(0,y);const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}},
  unsave:b=>{ST.saved=ST.saved.filter(x=>x!==b.dataset.id);save();render()},
  export:async()=>{try{await navigator.clipboard.writeText(JSON.stringify(ST));toast('Backup copied')}catch(e){toast('Copy failed')}},
