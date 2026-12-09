@@ -112,6 +112,13 @@ main{perspective:1400px}
 .gate span{margin-top:8px;font-size:13px;color:rgba(255,255,255,.6)}
 @keyframes gatep{50%{opacity:.55;transform:scale(.98)}}
 @supports (-webkit-touch-callout:none){body{cursor:pointer}}
+.vtop{display:flex;justify-content:space-between;gap:10px;margin:-2px 0 14px;position:relative;z-index:1}
+.vt{flex:1;max-width:48%;padding:9px 12px;border-radius:14px;font-weight:700;font-size:14px;letter-spacing:.02em;transition:transform .15s,background .2s}
+.vt:active{transform:scale(.95)}
+.vt.no{color:var(--bad);border:1px solid rgba(255,107,107,.45);background:rgba(255,107,107,.1);text-align:left}
+.vt.yes{color:var(--ok);border:1px solid rgba(95,220,156,.45);background:rgba(95,220,156,.1);text-align:right}
+#verdict{transition:opacity .35s ease,transform .45s cubic-bezier(.22,.9,.24,1)}
+#verdict.hid{opacity:0;transform:translateY(40px);pointer-events:none}#verdict.hid *{pointer-events:none}
 .faw{overflow:hidden}.faw[hidden]{display:none}
 .fa{padding:6px 14px 4px;font-size:15px;color:#e6efe9;will-change:transform}
 .deeper{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;padding:14px;border-radius:16px;border:1px solid rgba(255,122,89,.45);background:linear-gradient(120deg,rgba(255,122,89,.18),rgba(157,140,255,.14));color:#ffe1d6;font-weight:700;position:relative;overflow:hidden}
@@ -748,7 +755,7 @@ function quickCard(q){const a=CUR.ans;let body='';
  else body=`<p class="qk">DID YOU KNOW?</p><h3>${esc(q.text)}</h3>`;
  let rev=(a!=null||q.type==='wow')&&q.why?`<p class="reveal">${a!=null?`<b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Yep.':'Nope.'}</b> `:''}${esc(q.why)}</p>`:'';
  if(q.type==='word'&&a!=null)rev=`<div class="reveal"><b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Nailed it.':'Not quite.'}</b> <b>${esc(q.word)}</b>: ${esc(q.defn)}<p class="wex">“${esc(q.example)}”</p>${q.origin?`<p class="mut small" style="margin:6px 0 0">Origin: ${esc(q.origin)}</p>`:''}</div>`;
- return `<article class="lesson qc ${a!=null?'still':''}" id="card" style="--c:${col(q.topic)}"><span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span><span class="tag">${esc(tname(q.topic))}</span>${body}${rev}</article>`}
+ return `<article class="lesson qc ${a!=null?'still':''}" id="card" style="--c:${col(q.topic)}"><span class="tag">${esc(tname(q.topic))}</span>${body}${rev}</article>`}
 V.learn=()=>{
  if(!CUR){const td=day();return barHtml()+`<div class="start" id="startz"><button class="skyhint" data-a="skyOpen"><b>⌄</b>pull down for your sky</button><div class="orbwrap"><div class="orbit" style="animation-duration:7s"><i style="--oc:#ff7a59"></i></div><div class="orbit" style="animation-duration:12s;animation-direction:reverse;inset:-9%"><i style="--oc:#7fe0c2"></i></div><div class="orbit" style="animation-duration:17s;inset:-18%"><i style="--oc:#9d8cff"></i></div><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button></div>${wrapReady()?'<button class="wrapready" data-a="wrapOpen">✨ Your week in Curio is ready</button>':''}<p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
  if(CUR.kind==='quick')return barHtml()+quickCard(QBYID[CUR.id]);
@@ -758,7 +765,7 @@ V.learn=()=>{
   ${q.opts.map((o,i)=>`<button class="opt ${ans!=null?(i===q.a?'right':i===ans?'wrong':''):''}" data-a="qans" data-i="${i}" ${ans!=null?'disabled':''}>${esc(o)}</button>`).join('')}
   ${ans!=null?`<p style="margin:14px 0 0"><b style="color:${ans===q.a?'var(--ok)':'var(--bad)'}">${ans===q.a?'Locked in.':'Not quite.'}</b> ${esc(q.why)}</p>`:''}</article>`}
  const saved=ST.saved.includes(l.id);
- return barHtml()+(THREAD&&!CUR.reread?`<div class="thread"><span>🕳️ Thread: <b>${esc(tname(THREAD.topic))}</b></span><button class="btn" data-a="endThread" style="min-height:36px;padding:6px 12px;font-size:13px">Back to random</button></div>`:'')+`<article class="lesson" id="card" style="--c:${col(l.topic)}">${CUR.reread?'':'<span class="stamp yes">INTO IT</span><span class="stamp no">NAH</span>'}<div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
+ return barHtml()+(THREAD&&!CUR.reread?`<div class="thread"><span>🕳️ Thread: <b>${esc(tname(THREAD.topic))}</b></span><button class="btn" data-a="endThread" style="min-height:36px;padding:6px 12px;font-size:13px">Back to random</button></div>`:'')+`<article class="lesson" id="card" style="--c:${col(l.topic)}">${CUR.reread?'':'<div class="vtop"><button class="vt no" data-a="x">✕ Nah</button><button class="vt yes" data-a="y">Into it ✓</button></div>'}<div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
  <h3>${esc(l.title)}</h3><p class="hook">${esc(l.hook)}</p>
  <div class="body">${String(l.body||'').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>
  ${l.fact?`<div class="fact"><b>Huh, cool</b>${esc(l.fact)}</div>`:''}
@@ -770,6 +777,7 @@ V.learn.after=()=>{
  const qReady=CUR&&CUR.kind==='quick'&&(CUR.ans!=null||QBYID[CUR.id].type==='wow');
  $('#verdict').innerHTML=qReady?`<div class="verdict"><button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button></div>`:CUR&&CUR.reread?`<div class="verdict"><button class="btn" data-a="backLib" style="min-height:52px;padding:12px 22px">← Back to library</button></div>`:CUR&&(CUR.kind==='lesson'||CUR.ans!=null)?`<div class="verdict">${CUR.kind==='lesson'?'<button class="vb x" data-a="x" aria-label="Not for me">✕</button><button class="vb y" data-a="y" aria-label="Into it">✓</button>':'<button class="vb y" data-a="next" aria-label="Next">→</button>'}</div>`:'';
  if(CUR&&CUR.kind==='lesson'&&!CUR.reread){startTimer()}
+ verdictVis();setTimeout(verdictVis,450);
  if(!CUR)attachPull();
  const q=$('#askq');if(q)q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ACT.ask({dataset:{}})}}};
 V.interests=()=>{const ts=Object.keys(DATA.topics||{}).filter(t=>hasContent(t));const mx=Math.max(5,...ts.map(t=>ST.score[t]||0));const tops=topTopics(3);
@@ -820,6 +828,9 @@ V.progress_after=()=>{const sn=$('#snd');if(sn)sn.onchange=()=>{ST.sound=sn.chec
  const so=$('#songon');if(so)so.onchange=()=>{ST.songOn=so.checked;save()};const sv=$('#songvol');if(sv)sv.oninput=()=>songVol(+sv.value);
  const tl=$('#tlt');if(tl)tl.onchange=()=>{ST.tilt=tl.checked;save();if(tl.checked){TILT.asked=false;askMotion()}};const am=$('#amb');if(am)am.onchange=()=>{ST.ambient=am.checked;save()};const a=$('#auto');if(a)a.onchange=()=>{SP.auto=a.checked;spSave()};const p=$('#apause');if(p)p.onchange=()=>{SP.autoPause=p.checked;spSave()}};
 const TABS=[['learn','✦','Learn'],['interests','◎','Interests'],['library','☰','Library'],['progress','▲','Progress']];
+function verdictVis(){const v=$('#verdict');if(!v)return;const lesson=tab==='learn'&&CUR&&CUR.kind==='lesson'&&!CUR.reread;
+ const end=innerHeight+scrollY>=document.documentElement.scrollHeight-70;v.classList.toggle('hid',!!lesson&&!end)}
+window.addEventListener('scroll',verdictVis,{passive:true});window.addEventListener('resize',verdictVis);
 function render(){if(tab!=='learn'){clearInterval(timer);$('#verdict').innerHTML=''}
  soundScene();if(tab==='learn'&&tiltOn()&&(motionListening||!TILT.dev)&&!TILT.raf)setTimeout(tiltLoop,80);
  $('#nav').innerHTML=TABS.map(([k,i,l])=>`<button class="${tab===k?'on':''}" data-a="tab" data-t="${k}"><span class="i">${i}</span>${l}</button>`).join('');
