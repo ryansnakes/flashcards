@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-09",
+"updated": "2026-12-10",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -2946,6 +2946,380 @@
 }
 ],
 "added": "2026-12-09"
+},
+{
+"id": "x20261210a",
+"topic": "news",
+"title": "The Fed raises rates again",
+"level": 1,
+"hook": "America's central bank just made borrowing dearer, even though job growth has almost stalled.",
+"body": "On 9 December the US Federal Reserve raised its main interest rate by a quarter of a percentage point, to a range of 4.00–4.25%. It was its second rise in three meetings, and the vote was unanimous.\n\nThe reason is inflation. The Fed's preferred price measure rose 3.8% in the year to October, nearly double its 2% target. Its officials' median forecasts also point to further rises in 2027.\n\nSupporters of the move say inflation must be stamped out before it becomes the norm, and growth has been strong. Critics point to hiring slowing to a crawl, averaging under 50,000 jobs a month, and mortgage rates above 7%, and fear the Fed could tip the economy into a downturn.",
+"example": "Because so much global borrowing is priced in dollars, a Fed rise tends to push up borrowing costs and the dollar far beyond America, including for UK markets.",
+"fact": "The Fed has two goals set by Congress, stable prices and maximum employment, which is why rising inflation and weak hiring pull it in opposite directions.",
+"quiz": {
+"q": "Why did the Fed raise rates this time?",
+"opts": [
+"Inflation is well above its 2% target",
+"Unemployment hit a record high",
+"The government told it to",
+"House prices were falling"
+],
+"a": 0,
+"why": "Its preferred inflation measure was running at 3.8%, nearly double the target."
+},
+"followups": [
+{
+"q": "Why does raising rates bring inflation down?",
+"a": "Higher rates make loans and mortgages dearer and saving more rewarding, so households and firms spend and borrow less. Weaker demand gives businesses less room to raise prices. The catch is that it works with a lag of many months, so central banks are partly steering by forecasts."
+},
+{
+"q": "Does the Fed's decision affect the UK?",
+"a": "Indirectly, yes. US rates influence global bond yields, the value of the dollar against the pound, and investors' appetite for risk. Higher US yields can push up UK borrowing costs too, although the Bank of England sets UK rates independently based on UK conditions."
+},
+{
+"q": "Who decides US interest rates?",
+"a": "The Federal Open Market Committee: the seven Fed governors in Washington plus five of the twelve regional Fed bank presidents, who vote on a rotating basis (New York always votes). It meets eight times a year and publishes a statement after each decision."
+}
+],
+"added": "2026-12-10",
+"sources": [
+{
+"name": "Federal Reserve: Implementation Note, 9 December 2026",
+"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+},
+{
+"name": "StockAnalysis: Fed raises rates by 0.25%",
+"url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+},
+{
+"name": "Stock Titan: Fed rate decision, 9 December 2026",
+"url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+}
+]
+},
+{
+"id": "x20261210b",
+"topic": "history",
+"title": "Black Wednesday: the day Soros beat the Bank",
+"level": 2,
+"hook": "In one day in 1992, a hedge fund manager made around a billion dollars betting against the pound.",
+"body": "In 1990 Britain joined the Exchange Rate Mechanism, promising to keep the pound within a band against the German mark. But Germany was keeping rates high after reunification, and Britain, in recession, couldn't really afford to match them.\n\nTraders spotted the gap. George Soros's fund borrowed huge sums of pounds and sold them, betting the peg would snap. On 16 September 1992 the Bank of England bought pounds and raised rates from 10% to 12%, then announced 15%. It didn't work. That evening Chancellor Norman Lamont pulled sterling out of the ERM.\n\nThe pound fell, rates came down and, awkwardly for the critics, the economy recovered. Within weeks Britain adopted inflation targeting, the system still used today.",
+"example": "Soros's bet was lopsided: if the peg held, the pound would barely rise, but if it broke, it would plunge.",
+"fact": "Treasury papers released in 2005 put the cost of Black Wednesday to taxpayers at about £3.3 billion.",
+"quiz": {
+"q": "Why did Britain struggle to stay in the ERM?",
+"opts": [
+"The pound was rising too fast",
+"The EU banned sterling trading",
+"It had to match Germany's high interest rates during a recession",
+"Soros owned most of the Bank of England's reserves"
+],
+"a": 2,
+"why": "Defending the peg meant painfully high rates at exactly the wrong time for the UK economy."
+},
+"followups": [
+{
+"q": "How exactly did Soros make money?",
+"a": "He borrowed pounds and sold them for marks and other currencies at the pegged rate. Once the pound collapsed, he bought pounds back far more cheaply, repaid the loans and kept the difference. His Quantum Fund's profit is commonly put at around $1 billion."
+},
+{
+"q": "Why couldn't the Bank of England just keep buying pounds?",
+"a": "Buying pounds means spending foreign currency reserves, and those are finite. The amount being sold by speculators worldwide dwarfed what the Bank could absorb, and markets knew it. Once traders believe a central bank will run out, selling only accelerates."
+},
+{
+"q": "What changed after Black Wednesday?",
+"a": "Britain set an explicit inflation target in October 1992. In 1997 the new government made the Bank of England independent to set rates. The episode also hardened British scepticism about joining the euro, which Britain never did."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210c",
+"topic": "history",
+"title": "The first stock market: Dutch East India Company",
+"level": 3,
+"hook": "The world's first big public share sale in 1602 had a twist: you weren't allowed your money back.",
+"body": "In 1602 the Dutch East India Company (VOC) was formed to trade spices from Asia. Unusually, it sold shares to almost anyone, from merchants to maids, and its capital was locked in for years rather than paid out after each voyage.\n\nThat created a problem: what if you needed your cash? The answer was to sell your share to someone else. Buyers and sellers met at Amsterdam's exchange, and the world's first lasting secondary market in shares was born.\n\nNew tricks quickly followed: forward contracts, options and even organised short selling. The VOC became hugely powerful, with its own soldiers and the right to sign treaties, before collapsing in debt and being dissolved in 1799.",
+"example": "Today, when you buy a share on an app, the company doesn't get your money; another investor does. That idea started in Amsterdam.",
+"fact": "In 1609 Isaac Le Maire led a group betting on VOC shares falling, and in 1610 the Dutch introduced what is often called the first ban on short selling.",
+"quiz": {
+"q": "What made VOC shares need a secondary market?",
+"opts": [
+"Shares paid no dividends ever",
+"Investors' capital was locked in for years",
+"Only nobles could buy them",
+"They were traded only in London"
+],
+"a": 1,
+"why": "With no way to withdraw money from the company, investors sold their shares to others instead."
+},
+"followups": [
+{
+"q": "Was the VOC really the first company with shares?",
+"a": "Not quite: earlier ventures, including the English East India Company in 1600, sold shares. The VOC stands out for its permanent capital and wide public ownership, which made continuous trading of its shares normal for the first time."
+},
+{
+"q": "Why did the VOC have its own army?",
+"a": "The Dutch state granted it a monopoly on Asian trade and powers to wage war, build forts and sign treaties. Controlling spice-producing islands by force was central to its business model, often with brutal results for local populations."
+},
+{
+"q": "Why did it eventually fail?",
+"a": "By the late 1700s it was hit by corruption, falling profits, costly wars with Britain and heavy borrowing. The Dutch state took it over and it was formally dissolved in 1799, with its debts and possessions passing to the government."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210d",
+"topic": "philosophy",
+"title": "Nietzsche's test: would you live it again?",
+"level": 2,
+"hook": "Imagine a demon offering you your exact life again, forever. Would you curse it or say yes?",
+"body": "In The Gay Science (1882), Friedrich Nietzsche asks you to picture a demon whispering that you'll relive your life, every joy and every pain, in the same order, infinitely. This is 'eternal recurrence'.\n\nNietzsche wasn't really making a claim about physics. It's a test. If the thought crushes you, maybe you're living for some future reward, or out of habit and fear. If you'd welcome it, you're living a life you genuinely affirm.\n\nHe linked it to amor fati, 'love of fate': not just putting up with what happens, but embracing all of it, setbacks included, as part of what made you. It's existentialism's cousin: there's no external meaning handed down, so the question becomes whether you'd choose your life again.",
+"example": "Before taking a job you'd only do 'for the CV', ask: would I happily repeat this year forever? If not, why choose it once?",
+"fact": "Nietzsche's sister Elisabeth later edited his writings to suit her nationalist and antisemitic politics, views he himself had openly despised.",
+"quiz": {
+"q": "What is eternal recurrence mainly meant to be?",
+"opts": [
+"A scientific theory of time",
+"A religious promise of heaven",
+"A proof that God exists",
+"A test of whether you affirm your life"
+],
+"a": 3,
+"why": "Nietzsche uses it as a thought experiment about how you live, not as physics."
+},
+"followups": [
+{
+"q": "How is this different from Stoicism?",
+"a": "Stoics accept what they can't control with calm. Nietzsche wants more: to actively love and want everything that happens, pain included. Acceptance can be resigned; amor fati is enthusiastic. Both, though, reject wasting energy wishing the past were different."
+},
+{
+"q": "Did Nietzsche say 'God is dead' in the same book?",
+"a": "Yes. The Gay Science contains the famous parable of the madman announcing 'God is dead'. Nietzsche meant that belief in God no longer anchored European values, leaving people to face the risk of nihilism and the challenge of creating new values."
+},
+{
+"q": "Is eternal recurrence meant to be comforting?",
+"a": "Not exactly. Nietzsche calls it the 'greatest weight'. It removes the escape of thinking things will be made up for later. That's frightening, but it also gives each choice enormous significance, since it would repeat forever."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210e",
+"topic": "philosophy",
+"title": "Kant: never treat people merely as tools",
+"level": 3,
+"hook": "Kant thought you shouldn't lie even to a murderer asking where your friend is hiding.",
+"body": "Immanuel Kant argued that morality isn't about outcomes, unlike the trolley problem's 'save the most lives' logic. It's about duty, worked out by reason.\n\nHis test, the categorical imperative, has two famous versions. First: act only on rules you could will everyone to follow. If everyone made promises they meant to break, promising would collapse, so lying promises fail the test. Second: treat people always as ends in themselves, never merely as means to your goals.\n\nThat second idea underpins modern thinking on consent and human rights. But it can feel rigid. In a 1797 essay, Kant argued you must not lie even to a would-be murderer at the door, a conclusion many readers find hard to swallow.",
+"example": "Pushing a man off a bridge to stop a trolley uses him purely as a tool, so Kant's view explains why most people refuse.",
+"fact": "Kant published his most famous works late: the Critique of Pure Reason appeared in 1781, when he was 57.",
+"quiz": {
+"q": "Which follows Kant's 'ends, not merely means' principle?",
+"opts": [
+"Lying if it produces the best result",
+"Sacrificing one to save five",
+"Getting someone's informed consent before involving them",
+"Breaking promises when they become inconvenient"
+],
+"a": 2,
+"why": "Consent respects a person's own choices instead of using them as a tool."
+},
+"followups": [
+{
+"q": "Does 'not merely as means' ban using people at all?",
+"a": "No. You use a barista to get coffee, but you aren't using them merely as a means: they agree, get paid and keep their own goals. It's wrong only when you bypass someone's rational agreement, through deception, coercion or manipulation."
+},
+{
+"q": "Why is it called 'categorical'?",
+"a": "Hypothetical imperatives say 'if you want X, do Y', like 'if you want to be fit, run'. A categorical imperative applies regardless of what you want. Kant thought moral duties bind every rational being, whatever their goals."
+},
+{
+"q": "How do Kantians handle the murderer at the door?",
+"a": "Many modern Kantians break with Kant here. Some argue the murderer has forfeited the right to the truth, or that the duty to protect life can outweigh honesty. Others say you can refuse to answer or mislead without lying outright."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210f",
+"topic": "finance",
+"title": "Duration: why long bonds swing so hard",
+"level": 3,
+"hook": "In 2022, some 'safe' UK government bonds lost more value than many shares ever do.",
+"body": "You know bond prices fall when yields rise. Duration tells you by how much. Roughly, a bond's price moves by its duration times the change in yield. A bond with a duration of 10 drops about 10% if yields rise one percentage point.\n\nDuration is roughly the average time until you get your money back, weighted by how much each payment is worth. A long bond paying tiny coupons returns most of its value at the very end, so its duration is high and it's very sensitive to rates.\n\nThat's what bit investors in 2022. Long-dated gilts bought when yields were near zero had huge durations, so when inflation forced rates up, their prices collapsed. 'Low risk' and 'low volatility' are not the same thing.",
+"example": "A two-year bond barely flinches when rates rise; a 40-year one can lose a big chunk overnight.",
+"fact": "The UK's 0.5% gilt maturing in 2061 lost more than 70% of its value between late 2020 and 2023.",
+"quiz": {
+"q": "Which bond's price is most sensitive to rate changes?",
+"opts": [
+"A 2-year bond with a high coupon",
+"A 40-year bond with a low coupon",
+"A 1-year bond",
+"A 5-year bond with a high coupon"
+],
+"a": 1,
+"why": "Long maturity and small coupons both push duration up."
+},
+"followups": [
+{
+"q": "Why do low coupons raise duration?",
+"a": "With small coupons, almost all your money arrives as the final repayment, far in the future. High coupons pay back more along the way, pulling the average timing of cash flows earlier. Earlier cash is less affected by changes in discount rates."
+},
+{
+"q": "Did any of this cause real trouble?",
+"a": "Yes. In September 2022, gilt yields surged after the mini-budget. Pension funds using liability-driven investment strategies faced urgent cash calls as long gilts plunged, forcing sales. The Bank of England stepped in with temporary gilt purchases to stabilise the market."
+},
+{
+"q": "If you hold a bond to maturity, does duration matter?",
+"a": "If the issuer doesn't default, you get the promised payments regardless of price swings in between. But you're still worse off in real terms if inflation rises, and you lose flexibility, since selling early would lock in the loss."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210g",
+"topic": "psychology",
+"title": "Anchoring: the first number wins",
+"level": 2,
+"hook": "Experienced judges gave longer sentences after rolling higher numbers on loaded dice.",
+"body": "Anchoring is our habit of leaning on the first number we see, even when it's irrelevant. In a classic 1974 study, Amos Tversky and Daniel Kahneman spun a wheel rigged to land on 10 or 65, then asked people what percentage of UN members were African countries. Those who saw 65 guessed much higher.\n\nWe adjust away from the anchor, but not far enough. It shows up everywhere: 'was £200, now £99' signs, salary talks, house listing prices.\n\nIt's also why the first offer in a negotiation matters so much. Make it well-prepared and ambitious, and the whole discussion tends to orbit around it. If the other side anchors first, name the anchor and re-centre the talk on your own evidence.",
+"example": "A watch shop places a £10,000 watch by the door so the £1,500 one beside it feels reasonable.",
+"fact": "In a 2006 German study, judges who rolled loaded dice showing higher numbers proposed longer sentences for the same hypothetical shoplifting case.",
+"quiz": {
+"q": "In the UN study, what influenced people's estimates?",
+"opts": [
+"The real UN membership list",
+"Their geography knowledge only",
+"How long they had to think",
+"A random number from a rigged wheel"
+],
+"a": 3,
+"why": "An obviously random number still dragged estimates towards it."
+},
+"followups": [
+{
+"q": "Does knowing about anchoring protect you?",
+"a": "Only partly. Studies find warnings reduce it a little, but people still drift towards anchors. A better defence is to decide your own estimate, budget or walk-away point before you see anyone else's number, and to deliberately consider reasons the anchor might be wrong."
+},
+{
+"q": "Should you always make the first offer?",
+"a": "Research tends to favour going first when you know the market value well, because you set the anchor. If you're unsure of what something is worth, letting the other side go first can reveal useful information. Preparation matters more than order."
+},
+{
+"q": "How does anchoring link to loss aversion?",
+"a": "Anchors often become reference points. If you anchor on a share's purchase price, selling below it feels like a loss, even though the past price is irrelevant to its future value. That combination makes people cling to losing positions."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210h",
+"topic": "skills",
+"title": "The Feynman technique",
+"level": 1,
+"hook": "If you can't explain it simply, you probably don't understand it yet.",
+"body": "Named after physicist Richard Feynman, famous for explaining hard ideas plainly, this is a four-step way to learn anything properly.\n\nFirst, pick a concept and write its name at the top of a page. Second, explain it in plain words as if teaching a curious 12-year-old, with no jargon allowed. Third, notice where you stall, wave your hands or reach for a technical term: those are your gaps, so go back to the source and fill them. Fourth, simplify again and add an analogy.\n\nIt works because rereading feels productive but mostly builds familiarity, not understanding. Explaining forces you to retrieve and connect ideas, which is exactly what exams, and interviews, test.",
+"example": "Try explaining what a bond's yield is to a friend in three sentences. Where you get stuck is what to revise.",
+"fact": "Feynman shared the 1965 Nobel Prize in Physics, and in 1986 he showed on live TV how the Challenger shuttle's O-ring rubber lost its springiness in iced water.",
+"quiz": {
+"q": "What's the point of step three?",
+"opts": [
+"Memorising technical terms",
+"Making notes look neat",
+"Finding the gaps in your understanding",
+"Reading the textbook again from start"
+],
+"a": 2,
+"why": "Stumbling while explaining reveals exactly what you don't yet understand."
+},
+"followups": [
+{
+"q": "Did Feynman invent this technique?",
+"a": "Not formally. The name was attached later by writers and teachers inspired by how he learned and taught. He was known for rebuilding ideas from scratch and refusing to accept jargon as a substitute for understanding."
+},
+{
+"q": "Why explain to a 12-year-old?",
+"a": "Picturing a smart beginner stops you hiding behind terms they wouldn't know. You have to describe what's actually happening and why. You don't need to dumb ideas down; you need to make each step explicit."
+},
+{
+"q": "How can I use it for exams?",
+"a": "After a lecture, close your notes and explain the key idea aloud or on paper. Check against the slides, fix gaps, then repeat days later. Combining this with spaced repetition gives you both understanding and lasting recall."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210i",
+"topic": "tech",
+"title": "How websites store your password",
+"level": 2,
+"hook": "A well-run website doesn't actually know your password.",
+"body": "Good sites never store your password itself. They run it through a hash function, a one-way scramble that turns 'surfing123' into a long string of gibberish. When you log in, they hash what you type and compare the results. Even the company can't reverse the hash.\n\nBut attackers can guess: hash millions of common passwords and look for matches. So sites add a salt, a random extra string unique to each user, so identical passwords produce different hashes. They also use deliberately slow hashing methods such as bcrypt, making each guess costly.\n\nThis is why a 'forgot password' link sends a reset, not your old password. If a site ever emails your original password back, it's storing it badly.",
+"example": "If two users both pick 'password1', salting gives them completely different stored hashes, so cracking one doesn't crack the other.",
+"fact": "The 2009 RockYou breach exposed about 32 million passwords stored in plain text, and '123456' was the most popular.",
+"quiz": {
+"q": "Why do sites add a salt to passwords?",
+"opts": [
+"To make passwords easier to remember",
+"So identical passwords produce different hashes",
+"So the site can decrypt them later",
+"To speed up logging in"
+],
+"a": 1,
+"why": "A unique salt per user stops attackers cracking many accounts with one precomputed list."
+},
+"followups": [
+{
+"q": "If hashes can't be reversed, how are passwords cracked?",
+"a": "By guessing. Attackers take leaked hashes and try huge lists of likely passwords, hashing each and checking for a match. Short or common passwords fall fast. Long, unique passphrases make the number of guesses astronomically large."
+},
+{
+"q": "Why would anyone want slow hashing?",
+"a": "For you, logging in once, a fraction of a second doesn't matter. For an attacker trying billions of guesses, making each one far slower turns hours of cracking into years. Speed is a feature for most algorithms but a weakness here."
+},
+{
+"q": "Are passkeys better than passwords?",
+"a": "Passkeys use a pair of cryptographic keys: your device keeps the private one and the site stores only the public one. There's no shared secret to leak or phish, so a breached database is far less useful to attackers."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210j",
+"topic": "science",
+"title": "Why your body clock runs late at 19",
+"level": 2,
+"hook": "Struggling with 9am lectures may be partly biology, not laziness.",
+"body": "Your body clock lives in a tiny region of the brain called the suprachiasmatic nucleus. It controls when you release melatonin, the hormone that makes you sleepy, and it's reset each day mainly by light hitting your eyes.\n\nDuring adolescence, that clock shifts later. Melatonin starts flowing later at night, so teenagers and young adults naturally feel sleepy later and struggle to wake early. Large surveys suggest this lateness peaks around age 20, then slowly drifts earlier for the rest of life.\n\nThe practical fix is light. Bright morning light, ideally outdoors, pulls your clock earlier; bright screens late at night push it later. Regular wake times, even at weekends, help more than any single early night.",
+"example": "A surfer up for a dawn session gets a blast of morning light, which actually helps shift their clock earlier for the next night.",
+"fact": "Without daylight cues, the average human body clock runs slightly longer than 24 hours, about 24.2, so it needs daily resetting.",
+"quiz": {
+"q": "What resets your body clock most strongly?",
+"opts": [
+"Caffeine at lunchtime",
+"The time you eat dinner",
+"Room temperature",
+"Light reaching your eyes"
+],
+"a": 3,
+"why": "Light, especially in the morning, is the main signal that keeps the clock in sync."
+},
+"followups": [
+{
+"q": "Why does the clock shift in adolescence?",
+"a": "Researchers think it's linked to the hormonal changes of puberty, which alter both the timing of melatonin and how quickly sleep pressure builds during the day. Social habits like late screens add to it, but the shift is seen across cultures."
+},
+{
+"q": "What is 'social jet lag'?",
+"a": "It's the gap between your body's preferred timing and the schedule you keep. Sleeping until noon at weekends and waking at 7am on weekdays is like flying across time zones every week, leaving you groggy on Mondays."
+},
+{
+"q": "Does the end of this shift mark adulthood?",
+"a": "One large study by Till Roenneberg proposed that the peak in lateness, around age 20 on average and slightly earlier for women, could serve as a biological marker for the end of adolescence."
+}
+],
+"added": "2026-12-10"
 }
 ]
 }

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-09",
+"updated": "2026-12-10",
 "quick": [
 {
 "id": "qf1",
@@ -1562,6 +1562,252 @@
 "example": "Ministers struggled to win over a recalcitrant group of backbenchers.",
 "origin": "From Latin 'recalcitrare', to kick back, as a stubborn horse does.",
 "added": "2026-12-09"
+},
+{
+"id": "q20261210a",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Battle of Hastings",
+"The building of Machu Picchu"
+],
+"a": 0,
+"why": "Hastings was in 1066; Machu Picchu was built by the Inca around the mid-1400s.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210b",
+"topic": "history",
+"type": "myth",
+"text": "The Great Fire of London in 1666 killed thousands of people.",
+"answer": false,
+"why": "Only a handful of deaths were officially recorded, though historians think the real toll was probably higher and simply went unrecorded.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210c",
+"topic": "history",
+"type": "wow",
+"text": "The Anglo-Zanzibar War of 1896 is often called the shortest war in history: it lasted under an hour.",
+"added": "2026-12-10",
+"why": "Britain shelled the sultan's palace and he fled after around 40 minutes."
+},
+{
+"id": "q20261210d",
+"topic": "philosophy",
+"type": "myth",
+"text": "Machiavelli wrote 'the ends justify the means' in The Prince.",
+"answer": false,
+"why": "The exact phrase doesn't appear. It's a later summary of ideas in the book, especially that rulers are judged by results.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210e",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote Thus Spoke Zarathustra?",
+"opts": [
+"Friedrich Nietzsche",
+"Immanuel Kant",
+"David Hume"
+],
+"a": 0,
+"why": "Nietzsche wrote it in the 1880s; it introduced the idea of the Übermensch.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210f",
+"topic": "philosophy",
+"type": "wow",
+"text": "Immanuel Kant spent almost his entire life in and around Königsberg, and his daily walk was said to be so regular that neighbours could set their clocks by it.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210g",
+"topic": "finance",
+"type": "pick",
+"q": "Which came first in the UK?",
+"opts": [
+"Personal Equity Plans (PEPs)",
+"ISAs"
+],
+"a": 0,
+"why": "PEPs launched in 1987; ISAs replaced them in 1999.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210h",
+"topic": "finance",
+"type": "wow",
+"text": "The Bank of England has notes worth £1 million ('giants') and £100 million ('titans'). They never circulate: they back notes issued by Scottish and Northern Irish banks.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210i",
+"topic": "psychology",
+"type": "pick",
+"q": "Kahneman and Tversky spun a rigged wheel before asking about African countries in the UN. People who saw 65 rather than 10 guessed…",
+"opts": [
+"A higher percentage",
+"A lower percentage",
+"The same as everyone else"
+],
+"a": 0,
+"why": "That's anchoring: a random number dragged their estimates upwards.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210j",
+"topic": "psychology",
+"type": "myth",
+"text": "When it comes to relationships, opposites attract.",
+"answer": false,
+"why": "Research consistently finds people tend to pair up with partners who are similar in values, background and attitudes.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210k",
+"topic": "skills",
+"type": "wow",
+"text": "Students told they'll have to teach material to others tend to learn it better than those expecting only a test.",
+"added": "2026-12-10",
+"why": "Psychologists call this the 'protégé effect'."
+},
+{
+"id": "q20261210l",
+"topic": "economics",
+"type": "pick",
+"q": "Guess the number: how many pennies were in a pound before decimalisation in 1971?",
+"opts": [
+"100",
+"240",
+"20"
+],
+"a": 1,
+"why": "There were 12 pence in a shilling and 20 shillings in a pound, so 240 pence.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210m",
+"topic": "politics",
+"type": "myth",
+"text": "The law bans the King from voting in UK general elections.",
+"answer": false,
+"why": "No law forbids it, but by long-standing convention the monarch stays politically neutral and doesn't vote.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210n",
+"topic": "tech",
+"type": "pick",
+"q": "How many possible combinations does a four-digit PIN have?",
+"opts": [
+"1,000",
+"9,999",
+"10,000"
+],
+"a": 2,
+"why": "Each digit has 10 options, from 0000 to 9999, giving 10 × 10 × 10 × 10 = 10,000.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210o",
+"topic": "science",
+"type": "wow",
+"text": "Bananas are very slightly radioactive, because they contain potassium, a small fraction of which is radioactive potassium-40.",
+"added": "2026-12-10",
+"why": "The dose is tiny and harmless."
+},
+{
+"id": "w20261210a",
+"topic": "politics",
+"type": "word",
+"word": "Stagflation",
+"pos": "noun",
+"defn": "An economic situation combining high inflation with stagnant growth and rising unemployment.",
+"wrong": [
+"A period when prices fall steadily while growth stays strong.",
+"A policy of freezing wages and prices by law to stop inflation."
+],
+"example": "The oil shocks of the 1970s left many Western economies struggling with stagflation.",
+"origin": "A blend of 'stagnation' and 'inflation', popularised in Britain in the 1960s.",
+"added": "2026-12-10"
+},
+{
+"id": "w20261210b",
+"topic": "politics",
+"type": "word",
+"word": "Hawkish",
+"pos": "adjective",
+"defn": "Favouring tougher policy, such as higher interest rates to fight inflation or a firmer stance in foreign affairs.",
+"wrong": [
+"Favouring lower interest rates to boost jobs and growth.",
+"Refusing to comment publicly on future policy decisions."
+],
+"example": "Markets fell after the central bank governor struck a more hawkish tone than expected.",
+"origin": "From 'hawk', used for someone favouring a hard line, as opposed to a 'dove'.",
+"added": "2026-12-10"
+},
+{
+"id": "w20261210c",
+"topic": "politics",
+"type": "word",
+"word": "Moral hazard",
+"pos": "noun",
+"defn": "The risk that people take more risks when they're protected from the consequences.",
+"wrong": [
+"A rule that bans politicians from accepting gifts.",
+"The danger that voters punish a party for unpopular decisions."
+],
+"example": "Critics argued that bailing out the banks created moral hazard for the future.",
+"origin": "Originally an insurance term from the 19th century.",
+"added": "2026-12-10"
+},
+{
+"id": "w20261210d",
+"topic": "words",
+"type": "word",
+"word": "Equanimity",
+"pos": "noun",
+"defn": "Calmness and composure, especially under pressure.",
+"wrong": [
+"A strong sense of fairness towards everyone involved.",
+"A state of being perfectly balanced in wealth or status."
+],
+"example": "She handled the tough interview questions with remarkable equanimity.",
+"origin": "From Latin 'aequus' (even) and 'animus' (mind).",
+"added": "2026-12-10"
+},
+{
+"id": "w20261210e",
+"topic": "words",
+"type": "word",
+"word": "Prescient",
+"pos": "adjective",
+"defn": "Having or showing knowledge of events before they happen.",
+"wrong": [
+"Paying close attention to small details in the present.",
+"Relating to an earlier time or something that came before."
+],
+"example": "His prescient warning about the housing bubble was ignored at the time.",
+"origin": "From Latin 'praescire', to know beforehand.",
+"added": "2026-12-10"
+},
+{
+"id": "w20261210f",
+"topic": "words",
+"type": "word",
+"word": "Specious",
+"pos": "adjective",
+"defn": "Seeming reasonable or true at first, but actually wrong or misleading.",
+"wrong": [
+"Relating to a particular species of plant or animal.",
+"Clearly stated with plenty of supporting detail."
+],
+"example": "The essay rested on a specious argument that correlation proved causation.",
+"origin": "From Latin 'speciosus', meaning fair or good-looking.",
+"added": "2026-12-10"
 }
 ]
 }
