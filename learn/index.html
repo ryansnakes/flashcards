@@ -144,6 +144,12 @@ main{perspective:1400px}
 .revbtns{display:flex;justify-content:center;gap:34px;margin-top:18px;opacity:.35;transition:opacity .3s}.revbtns.on{opacity:1}
 .revhint{text-align:center;transition:opacity .3s}
 .revdone{text-align:center}.revdone .big1{font-size:44px;color:#f0a6ff;text-shadow:0 0 24px #f0a6ff}
+.rchead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.rctag{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#9fe8c8;padding:5px 11px;border-radius:999px;border:1px solid rgba(159,232,200,.4);background:rgba(159,232,200,.08);box-shadow:0 0 18px -6px #9fe8c8}
+.lesson.rc{border-color:rgba(159,232,200,.28)}
+.rcfrom{font-size:13px;color:var(--mut);margin:0 0 6px}.rcfrom b{color:#e6efe9;font-weight:600}
+.rcnext{margin:14px 0 0;padding:10px 12px;border-radius:12px;background:rgba(159,232,200,.08);font-size:14px;color:#cfeee0}
+.memrow{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:6px}.memrow b{display:block;font:700 28px var(--serif);color:#9fe8c8}.memrow span{font-size:12px;color:var(--mut)}
 .faw{overflow:hidden}.faw[hidden]{display:none}
 .fa{padding:6px 14px 4px;font-size:15px;color:#e6efe9;will-change:transform}
 .deeper{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;padding:14px;border-radius:16px;border:1px solid rgba(255,122,89,.45);background:linear-gradient(120deg,rgba(255,122,89,.18),rgba(157,140,255,.14));color:#ffe1d6;font-weight:700;position:relative;overflow:hidden}
@@ -306,7 +312,7 @@ async function load(){
  try{const r=await fetch('lessons.json',{cache:'no-cache'});DATA=await r.json()}catch(e){try{const c=await caches.match('lessons.json');if(c)DATA=await c.json()}catch(e2){}}
  BYID={};(DATA.lessons||[]).forEach(l=>BYID[l.id]=l);
  try{const r=await fetch('quick.json',{cache:'no-cache'});QUICK=(await r.json()).quick||[]}catch(e){try{const c=await caches.match('quick.json');if(c)QUICK=(await c.json()).quick||[]}catch(e2){}}
- QBYID={};QUICK.forEach(q=>QBYID[q.id]=q);if(!ST.qseen)ST.qseen={};
+ QBYID={};QUICK.forEach(q=>QBYID[q.id]=q);if(!ST.qseen)ST.qseen={};backfillRecall();
  ST.lastVisit=dkey();day().opens++;save();render();setTimeout(checkBadges,1500);
 }
 const tname=t=>(DATA.topics||{})[t]||t;
@@ -329,15 +335,25 @@ function pickQuick(){const recent=new Set(QHIST.slice(-8));let pool=QUICK.filter
 function pickThread(){const from=BYID[THREAD.from];const lv=(from&&from.level)||1;
  const c=DATA.lessons.filter(l=>l.topic===THREAD.topic&&!ST.seen[l.id]&&!HIST.includes(l.id));
  if(!c.length)return null;c.sort((a,b)=>{const da=(a.level||2)>=lv?Math.abs((a.level||2)-(lv+1)):5,db=(b.level||2)>=lv?Math.abs((b.level||2)-(lv+1)):5;return da-db});return c[0]}
-const dueQuiz=()=>Object.keys(ST.quiz).find(id=>ST.quiz[id].due<=dkey()&&BYID[id]);
+const GAPS=[1,3,7,21,60],RECALL_CAP=5;
+function schedW(id,d){ST.wq=ST.wq||{};if(!ST.wq[id])ST.wq[id]={due:addDays(dkey(),d||1),step:0}}
+function dueList(){const t=dkey(),o=[];Object.entries(ST.quiz||{}).forEach(([id,q])=>{if(q.due<=t&&BYID[id])o.push({id,w:false,due:q.due})});
+ Object.entries(ST.wq||{}).forEach(([id,q])=>{if(q.due<=t&&QBYID[id]&&QBYID[id].type==='word')o.push({id,w:true,due:q.due})});return o.sort((a,b)=>a.due<b.due?-1:a.due>b.due?1:Math.random()-.5)}
+const recallsLeft=()=>Math.max(0,RECALL_CAP-(day().recalls||0));
+function dueRecall(){if(!recallsLeft())return null;const l=dueList().filter(x=>!(CUR&&CUR.id===x.id));return l[0]||null}
+function rememberedCount(){return Object.values(ST.quiz||{}).filter(q=>q.step>=2).length+Object.values(ST.wq||{}).filter(q=>q.step>=2).length}
+function backfillRecall(){let n=0;const gap=()=>1+Math.floor(n++/RECALL_CAP);
+ (ST.wl||[]).forEach(id=>{if(QBYID[id]&&!(ST.wq&&ST.wq[id]))schedW(id,gap())});
+ Object.entries(ST.seen||{}).sort((a,b)=>(a[1].t||0)-(b[1].t||0)).forEach(([id,r])=>{if(r.done&&BYID[id]&&!ST.quiz[id])ST.quiz[id]={due:addDays(dkey(),gap()),step:0}});
+ Object.keys(ST.qseen||{}).forEach(id=>{const q=QBYID[id];if(q&&q.type==='word'&&!(ST.wq&&ST.wq[id]))schedW(id,gap())});if(n)save()}
 
 // ---------- card flow ----------
-let tab='learn',CUR=null,HIST=[],QHIST=[],timer=null,secs=0,sinceQuiz=0,THREAD=null,sinceQuick=0;
+let tab='learn',CUR=null,HIST=[],QHIST=[],timer=null,secs=0,sinceQuiz=2,THREAD=null,sinceQuick=0;
 function nextCard(){
  if(THREAD){const l=pickThread();if(l){CUR={kind:'lesson',id:l.id};HIST.push(l.id);render();window.scrollTo(0,0);return}
   toast('That\'s the whole thread for now. More lessons arrive twice a day.');THREAD=null}
- const q=dueQuiz();
- if(q&&sinceQuiz>=3){CUR={kind:'quiz',id:q};sinceQuiz=0}
+ const rq=dueRecall();
+ if(rq&&sinceQuiz>=2){CUR={kind:'quiz',id:rq.id,w:rq.w};sinceQuiz=0}
  else{let qc=null;if(sinceQuick>=1&&Math.random()<.55)qc=pickQuick();
   if(qc){CUR={kind:'quick',id:qc.id};QHIST.push(qc.id);sinceQuick=0;sinceQuiz++}
   else{const l=pickNext()||null;if(!l){const q2=pickQuick();if(q2){CUR={kind:'quick',id:q2.id};QHIST.push(q2.id)}else{CUR=null;toast('You\'ve seen everything for now. New cards arrive twice a day.');tab='learn';render();return}}
@@ -346,7 +362,7 @@ function nextCard(){
 function tick(){if(document.visibilityState!=='visible'||tab!=='learn'||!CUR)return;secs++;day().secs++;if(secs%15===0)save()}
 function startTimer(){clearInterval(timer);secs=0;timer=setInterval(tick,1000)}
 function finishLesson(v){clearInterval(timer);
- if(CUR.kind==='quick'){const q=QBYID[CUR.id];const r=ST.qseen[q.id]||(ST.qseen[q.id]={});r.t=Date.now();r.v=v;if(CUR.ans!=null){r.ok=CUR.ok;if(CUR.ok)ST.qright=(ST.qright||0)+1}bump(q.topic,v===1?1.5:-1.5);if(r.ok)bump(q.topic,.5);day().lessons+=0;save();return}
+ if(CUR.kind==='quick'){const q=QBYID[CUR.id];const r=ST.qseen[q.id]||(ST.qseen[q.id]={});r.t=Date.now();r.v=v;if(CUR.ans!=null){r.ok=CUR.ok;if(CUR.ok)ST.qright=(ST.qright||0)+1}bump(q.topic,v===1?1.5:-1.5);if(r.ok)bump(q.topic,.5);if(q.type==='word'&&CUR.ans!=null)schedW(q.id);day().lessons+=0;save();return}
  const l=BYID[CUR.id];const r=ST.seen[l.id]||(ST.seen[l.id]={t:0,secs:0});
  r.t=Date.now();r.secs=(r.secs||0)+secs;r.v=v;r.remix=false;
  const inThread=!!THREAD;
@@ -804,13 +820,20 @@ function quickCard(q){const a=CUR.ans;let body='';
  if(q.type==='word'&&a!=null)rev=`<div class="reveal"><b style="color:${CUR.ok?'var(--ok)':'var(--bad)'}">${CUR.ok?'Nailed it.':'Not quite.'}</b> <b>${esc(q.word)}</b>: ${esc(q.defn)}<p class="wex">“${esc(q.example)}”</p>${q.origin?`<p class="mut small" style="margin:6px 0 0">Origin: ${esc(q.origin)}</p>`:''}${wlBtn(q.id)}</div>`;
  return `<article class="lesson qc ${a!=null?'still':''}" id="card" style="--c:${col(q.topic)}"><span class="tag">${esc(tname(q.topic))}</span>${body}${rev}</article>`}
 V.learn=()=>{
- if(!CUR){const td=day();return barHtml()+`<div class="start" id="startz"><button class="skyhint" data-a="skyOpen"><b>⌄</b>pull down for your sky</button><div class="orbwrap"><div class="orbit" style="animation-duration:7s"><i style="--oc:#ff7a59"></i></div><div class="orbit" style="animation-duration:12s;animation-direction:reverse;inset:-9%"><i style="--oc:#7fe0c2"></i></div><div class="orbit" style="animation-duration:17s;inset:-18%"><i style="--oc:#9d8cff"></i></div><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button></div>${wrapReady()?'<button class="wrapready" data-a="wrapOpen">✨ Your week in Curio is ready</button>':''}<p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}</p></div>`}
+ if(!CUR){const td=day();return barHtml()+`<div class="start" id="startz"><button class="skyhint" data-a="skyOpen"><b>⌄</b>pull down for your sky</button><div class="orbwrap"><div class="orbit" style="animation-duration:7s"><i style="--oc:#ff7a59"></i></div><div class="orbit" style="animation-duration:12s;animation-direction:reverse;inset:-9%"><i style="--oc:#7fe0c2"></i></div><div class="orbit" style="animation-duration:17s;inset:-18%"><i style="--oc:#9d8cff"></i></div><button class="big" data-a="go">Surprise me<small>${DATA.lessons.length?'one quick, interesting thing':'loading…'}</small></button></div>${wrapReady()?'<button class="wrapready" data-a="wrapOpen">✨ Your week in Curio is ready</button>':''}<p class="today">${td.secs>=60?`${mins(td.secs)} min today · `:''}${streak()?`${streak()} day streak`:'Tap to learn something new'}${Math.min(dueList().length,recallsLeft())?` · <span style="color:#9fe8c8">↺ ${Math.min(dueList().length,recallsLeft())} to recall</span>`:''}</p></div>`}
  if(CUR.kind==='quick')return barHtml()+quickCard(QBYID[CUR.id]);
  const l=BYID[CUR.id];
- if(CUR.kind==='quiz'){const q=l.quiz,ans=CUR.ans;
-  return barHtml()+`<article class="lesson ${ans!=null?'still':''}" style="--c:${col(l.topic)}"><span class="tag">Remember this? · ${esc(tname(l.topic))}</span><h3 style="font-size:23px">${esc(q.q)}</h3>
+ if(CUR.kind==='quiz'){const ans=CUR.ans,ok=CUR.ok;
+  const head=`<div class="rchead"><span class="rctag">↺ Recall</span><span class="mut small">${recallsLeft()>0||ans==null?`${Math.min(RECALL_CAP,(day().recalls||0)+(ans==null?1:0))} of ${RECALL_CAP} today`:''}</span></div>`;
+  const after=ans!=null?`<p class="rcnext">${ok?`Locked in. Back in <b>${CUR.gap} day${CUR.gap>1?'s':''}</b>.`:'No worries: it\'ll come back <b>tomorrow</b>.'}</p>`:'';
+  if(CUR.w){const x=QBYID[CUR.id];if(!CUR.order)CUR.order=shuffleArr([0,1,2]);const opts=[x.defn,...(x.wrong||[])];
+   return barHtml()+`<article class="lesson rc ${ans!=null?'still':''}" id="card" style="--c:${col(x.topic)}">${head}<p class="qk">WHAT DOES IT MEAN?</p><h3 class="wd">${esc(x.word)}</h3><p class="pos">${esc(x.pos||'')}</p>
+   ${CUR.order.map(i=>`<button class="opt ${ans!=null?(i===0?'right':i===ans?'wrong':''):''}" data-a="qans" data-i="${i}" ${ans!=null?'disabled':''}>${esc(opts[i])}</button>`).join('')}
+   ${ans!=null?`<div class="reveal"><b>${esc(x.word)}</b>: ${esc(x.defn)}<p class="wex">“${esc(x.example)}”</p></div>`:''}${after}</article>`}
+  const q=l.quiz;
+  return barHtml()+`<article class="lesson rc ${ans!=null?'still':''}" id="card" style="--c:${col(l.topic)}">${head}<p class="rcfrom">From <b>${esc(l.title)}</b> · ${esc(tname(l.topic))}</p><h3 style="font-size:23px">${esc(q.q)}</h3>
   ${q.opts.map((o,i)=>`<button class="opt ${ans!=null?(i===q.a?'right':i===ans?'wrong':''):''}" data-a="qans" data-i="${i}" ${ans!=null?'disabled':''}>${esc(o)}</button>`).join('')}
-  ${ans!=null?`<p style="margin:14px 0 0"><b style="color:${ans===q.a?'var(--ok)':'var(--bad)'}">${ans===q.a?'Locked in.':'Not quite.'}</b> ${esc(q.why)}</p>`:''}</article>`}
+  ${ans!=null?`<p class="reveal"><b style="color:${ok?'var(--ok)':'var(--bad)'}">${ok?'Yes.':'Not quite.'}</b> ${esc(q.why)}</p>`:''}${after}</article>`}
  const saved=ST.saved.includes(l.id);
  return barHtml()+(THREAD&&!CUR.reread?`<div class="thread"><span>🕳️ Thread: <b>${esc(tname(THREAD.topic))}</b></span><button class="btn" data-a="endThread" style="min-height:36px;padding:6px 12px;font-size:13px">Back to random</button></div>`:'')+`<article class="lesson" id="card" style="--c:${col(l.topic)}">${CUR.reread?'':'<div class="vtop"><button class="vt no" data-a="x">✕ Nah</button><button class="vt yes" data-a="y">Into it ✓</button></div>'}<div class="lt"><span class="tag">${esc(tname(l.topic))}</span><button class="mark ${saved?'on':''}" data-a="save" aria-label="Save">${saved?'★':'☆'}</button></div>
  <h3>${esc(l.title)}</h3><p class="hook">${esc(l.hook)}</p>
@@ -847,6 +870,8 @@ V.progress=()=>{const ds=[];for(let i=6;i>=0;i--){const k=addDays(dkey(),-i);ds.
  return `<h1>Progress</h1><button class="btn" data-a="wrapOpen" style="width:100%;margin:0 0 12px;background:linear-gradient(120deg,#ff9a76,#9d8cff);color:#160a12;border:0;font-weight:800">✨ Play my Curio Wrapped</button><div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${mins(weekSecs())}</b><span>min this week</span></div><div class="stat"><b>${les}</b><span>learned this week</span></div></div>
  <section class="panel" style="margin-top:12px"><b>Minutes learning, last 7 days</b><div class="week">${ds.map(([k,s])=>`<div class="${k===dkey()?'t':''}"><span>${mins(s)}</span><i style="height:${s/mx*100}%"></i>${['Su','Mo','Tu','We','Th','Fr','Sa'][new Date(k+'T12:00').getDay()]}</div>`).join('')}</div>
  <p class="mut small" style="margin:10px 0 0">Opened ${opens} time${opens===1?'':'s'} this week instead of scrolling.</p></section>
+ <section class="panel mem" style="margin-top:12px"><div class="memrow"><div><b>${rememberedCount()}</b><span>remembered</span></div><div><b>${Object.keys(ST.quiz||{}).length+Object.keys(ST.wq||{}).length}</b><span>in your memory deck</span></div><div><b>${dueList().length}</b><span>to recall now</span></div></div>
+ <p class="mut small" style="margin:10px 0 0">Lessons and words come back as recall cards after 1, 3, 7, 21 and 60 days, up to ${RECALL_CAP} a day. “Remembered” counts what you've recalled after a gap of 3 days or more. Miss one and it comes back tomorrow.</p></section>
  ${badgesHtml()}
  <h2>Feel</h2><section class="panel"><label class="tog"><input type="checkbox" id="snd" ${ST.sound!==false?'checked':''}> Sound effects</label><label class="tog"><input type="checkbox" id="mot" ${ST.motion!==false?'checked':''}> Fly-away cards and sparks</label><label class="tog"><input type="checkbox" id="tlt" ${ST.tilt!==false?'checked':''}> Tilt and shake effects${ST.tiltDenied?' <span class="small" style="color:#ffd666">(motion access was declined: close Curio fully and reopen it to be asked again)</span>':''}</label><label class="tog"><input type="checkbox" id="amb" ${ST.ambient!==false?'checked':''}> Ambient hum around the app (goes quiet while Spotify plays)</label><p class="mut small" style="margin:4px 0 0">Sounds mix with your music. If you hear nothing, check your iPhone's silent switch.</p></section>
  <h2>Learning song</h2><section class="panel"><p style="margin:0 0 6px">${SONG.blob?`🎵 <b>${esc(SONG.name)}</b>`:'No song chosen'}</p>
@@ -903,8 +928,12 @@ const ACT={
  save:b=>{const id=CUR.id;const i=ST.saved.indexOf(id);if(i>=0)ST.saved.splice(i,1);else{ST.saved.unshift(id);bump(BYID[id].topic,2)}save();b.classList.toggle('on',i<0);b.textContent=i<0?'★':'☆';if(i<0){sfx('star');sparksAt(b,'#ffd666',12)}toast(i<0?'Saved':'Removed')},
  ask:b=>{const l=BYID[CUR.id];let q=b.dataset.i!=null?sugsFor(l)[+b.dataset.i]:(($('#askq')||{}).value||'').trim();if(!q){toast('Type a question first');return}
   bump(l.topic,4);save();window.open(claudeLink(`I'm reading a short lesson called "${l.title}" (${tname(l.topic)}): ${l.hook}\n\n${q}\n\nKeep it short and direct, British English.`),'_blank')},
- qans:b=>{if(CUR.ans!=null)return;const l=BYID[CUR.id];CUR.ans=+b.dataset.i;const ok=CUR.ans===l.quiz.a;const q=ST.quiz[l.id]||{step:0};const g=[1,3,7,21,60];
-  if(ok){q.step=Math.min(q.step+1,g.length-1);q.due=addDays(dkey(),g[q.step]);bump(l.topic,1);ST.recallRight=(ST.recallRight||0)+1;setTimeout(checkBadges,400)}else{q.step=0;q.due=addDays(dkey(),1)}ST.quiz[l.id]=q;save();render()},
+ qans:b=>{if(CUR.ans!=null)return;CUR.ans=+b.dataset.i;let ok,store,key,topic;
+  if(CUR.w){const x=QBYID[CUR.id];ok=CUR.ans===0;ST.wq=ST.wq||{};store=ST.wq;topic=x.topic}else{const l=BYID[CUR.id];ok=CUR.ans===l.quiz.a;store=ST.quiz;topic=l.topic}
+  const q=store[CUR.id]||{step:0};
+  if(ok){q.step=Math.min((q.step||0)+1,GAPS.length-1);CUR.gap=GAPS[q.step];bump(topic,1);ST.recallRight=(ST.recallRight||0)+1;setTimeout(checkBadges,400);sfx('right');sparksAt(b,'#5fdc9c',22)}
+  else{q.step=0;CUR.gap=1;sfx('wrong')}
+  q.due=addDays(dkey(),CUR.gap);q.last=Date.now();q.n=(q.n||0)+1;store[CUR.id]=q;CUR.ok=ok;day().recalls=(day().recalls||0)+1;save();render()},
 
  copyRedirect:async()=>{try{await navigator.clipboard.writeText(REDIRECT);toast('Copied')}catch(e){toast('Copy failed: select it instead')}},
  saveCid:()=>{const v=($('#cid')||{}).value||'';const id=v.trim();if(!/^[0-9a-f]{32}$/i.test(id)){toast('That doesn\'t look like a Client ID (32 letters and numbers)');return}SP.clientId=id;spSave();spLogin()},
@@ -959,7 +988,7 @@ const ACT={
  backLib:()=>{CUR=null;tab='library';render();window.scrollTo(0,0)},
  seg:b=>{LIBSEG=b.dataset.s;REV=null;render()},
  wseg:b=>{WSEG=b.dataset.s;sfx('tap');render()},
- wl:b=>{const id=b.dataset.id;ST.wl=ST.wl||[];const on=inWL(id);if(on)ST.wl=ST.wl.filter(x=>x!==id);else ST.wl.unshift(id);save();
+ wl:b=>{const id=b.dataset.id;ST.wl=ST.wl||[];const on=inWL(id);if(on)ST.wl=ST.wl.filter(x=>x!==id);else{ST.wl.unshift(id);schedW(id)}save();
   if(!on){sfx('star');sparksAt(b,'#f0a6ff',10)}else sfx('tap');
   if(b.classList.contains('addw')){b.classList.toggle('on',!on);b.textContent=!on?'✓ In my words':'＋ Add to my words';toast(!on?'Added to your words':'Removed from your words');return}
   if(b.classList.contains('fx')){const c=b.closest('.fc');c.animate([{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale(.85)'}],{duration:260,easing:'ease-in'}).onfinish=()=>{const y=scrollY;render();scrollTo(0,y)};return}
