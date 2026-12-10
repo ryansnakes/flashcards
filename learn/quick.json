@@ -1808,6 +1808,250 @@
 "example": "The essay rested on a specious argument that correlation proved causation.",
 "origin": "From Latin 'speciosus', meaning fair or good-looking.",
 "added": "2026-12-10"
+},
+{
+"id": "q20261210p",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Teaching at Oxford University",
+"The founding of the Aztec capital Tenochtitlan"
+],
+"a": 0,
+"why": "Oxford says teaching existed there in some form by 1096; Tenochtitlan was founded around 1325.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210q",
+"topic": "history",
+"type": "myth",
+"text": "Marie Antoinette said 'Let them eat cake' about starving peasants.",
+"answer": false,
+"why": "There's no evidence she said it. Rousseau wrote a similar line about 'a great princess' when Marie Antoinette was still a child.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210r",
+"topic": "history",
+"type": "wow",
+"text": "Woolly mammoths were still alive when the Great Pyramid of Giza was being built.",
+"added": "2026-12-10",
+"why": "A small population survived on Wrangel Island in the Arctic until around 4,000 years ago."
+},
+{
+"id": "q20261210s",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who said 'The unexamined life is not worth living'?",
+"opts": [
+"Socrates",
+"Aristotle",
+"Marcus Aurelius"
+],
+"a": 0,
+"why": "Plato records Socrates saying it at his trial, in the Apology.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210t",
+"topic": "philosophy",
+"type": "myth",
+"text": "When Nietzsche wrote 'God is dead', he was simply celebrating.",
+"answer": false,
+"why": "He saw it as a crisis: without old beliefs to anchor values, people risked sliding into nihilism unless they created new ones.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210u",
+"topic": "finance",
+"type": "pick",
+"q": "£10,000 earns 5% a year for 20 years. How much more does compound interest give than simple interest?",
+"opts": [
+"About £1,000",
+"About £6,500",
+"About £15,000"
+],
+"a": 1,
+"why": "Simple interest gives £20,000; compounding gives about £26,500.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210v",
+"topic": "finance",
+"type": "myth",
+"text": "UK basic-rate taxpayers pay tax on every pound of savings interest.",
+"answer": false,
+"why": "The Personal Savings Allowance lets basic-rate taxpayers earn up to £1,000 of interest a year tax-free.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210w",
+"topic": "psychology",
+"type": "pick",
+"q": "In a UCL study, roughly how long did a new daily habit take to become automatic, on average?",
+"opts": [
+"21 days",
+"66 days",
+"1 year"
+],
+"a": 1,
+"why": "Phillippa Lally's study found an average of 66 days, with a huge range from 18 to 254 days.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210x",
+"topic": "psychology",
+"type": "wow",
+"text": "Your brain is only about 2% of your body weight but uses roughly 20% of your energy at rest.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210y",
+"topic": "skills",
+"type": "pick",
+"q": "To a surfer, what is an 'offshore' wind?",
+"opts": [
+"Wind blowing from the land out to sea",
+"Wind blowing from the sea onto the land",
+"Wind blowing along the beach"
+],
+"a": 0,
+"why": "Offshore wind holds up the face of the wave, giving clean, well-shaped waves.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210z",
+"topic": "skills",
+"type": "myth",
+"text": "Multitasking helps you get more done.",
+"answer": false,
+"why": "The brain mostly switches between tasks rather than doing them at once, and each switch costs time and accuracy.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210aa",
+"topic": "economics",
+"type": "wow",
+"text": "In March 2020, the Bank of England cut its interest rate to 0.1%, the lowest in its more than 300-year history.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210ab",
+"topic": "markets",
+"type": "pick",
+"q": "What does a 'bear market' usually mean?",
+"opts": [
+"A fall of 20% or more from a recent peak",
+"Any single day when prices fall",
+"A 5% dip in a week"
+],
+"a": 0,
+"why": "A 10% fall is usually called a correction; 20% or more is a bear market.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210ac",
+"topic": "science",
+"type": "myth",
+"text": "All sharks must keep swimming or they'll die.",
+"answer": false,
+"why": "Some species must swim to push water over their gills, but many, like nurse sharks, can pump water while resting.",
+"added": "2026-12-10"
+},
+{
+"id": "q20261210ad",
+"topic": "tech",
+"type": "wow",
+"text": "Nvidia, now central to the AI boom, was founded in 1993 to make graphics chips for video games.",
+"added": "2026-12-10"
+},
+{
+"id": "w20261210g",
+"topic": "politics",
+"type": "word",
+"word": "Protectionism",
+"pos": "noun",
+"defn": "The policy of shielding a country's own industries from foreign competition, for example with tariffs or import quotas.",
+"wrong": [
+"The policy of removing all taxes on trade so that goods move freely between countries.",
+"The policy of guarding a country's borders with extra police and military patrols."
+],
+"example": "Supporters say protectionism saves local jobs, while critics argue it raises prices for consumers.",
+"added": "2026-12-10"
+},
+{
+"id": "w20261210h",
+"topic": "politics",
+"type": "word",
+"word": "Fiscal headroom",
+"pos": "noun",
+"defn": "The margin by which a government is forecast to meet its own borrowing rules, which it could spend or use to cut taxes.",
+"wrong": [
+"The total amount a government has saved in its reserves for use in a national emergency.",
+"The maximum tax rate a government is legally allowed to charge on income."
+],
+"example": "Before each Budget, commentators debate how much fiscal headroom the Chancellor has to play with.",
+"added": "2026-12-10"
+},
+{
+"id": "w20261210i",
+"topic": "politics",
+"type": "word",
+"word": "Quantitative easing",
+"pos": "noun",
+"defn": "A policy where a central bank creates new money to buy assets, usually government bonds, to push down long-term interest rates.",
+"wrong": [
+"A policy where a government lowers income taxes to encourage people to spend more.",
+"A policy where a central bank sells off its bonds to reduce the amount of money in the economy."
+],
+"example": "The Bank of England used quantitative easing after the 2008 crisis and again during the pandemic.",
+"added": "2026-12-10"
+},
+{
+"id": "w20261210j",
+"topic": "words",
+"type": "word",
+"word": "Ineffable",
+"pos": "adjective",
+"defn": "Too great or extreme to be expressed or described in words.",
+"wrong": [
+"Unable to be achieved, however much effort is made.",
+"Lacking any effect or practical result."
+],
+"example": "Watching the sun rise over a perfect empty swell gave her an ineffable sense of calm.",
+"added": "2026-12-10",
+"origin": "From Latin 'ineffabilis', meaning unutterable: 'in-' (not) plus 'effari' (to speak out)."
+},
+{
+"id": "w20261210k",
+"topic": "words",
+"type": "word",
+"word": "Vicissitudes",
+"pos": "noun",
+"defn": "Unwelcome or unpredictable changes of circumstance, especially in someone's fortunes.",
+"wrong": [
+"Small, careful habits that slowly build up a person's wealth.",
+"Formal rules that govern how an organisation makes decisions."
+],
+"example": "Anyone who trades for long enough learns to live with the vicissitudes of the market.",
+"added": "2026-12-10",
+"origin": "From Latin 'vicissitudo', from 'vicis', meaning change or turn."
+},
+{
+"id": "w20261210l",
+"topic": "words",
+"type": "word",
+"word": "Didactic",
+"pos": "adjective",
+"defn": "Intended to teach, often with a moral lesson, sometimes in a way that feels preachy.",
+"wrong": [
+"Written in a deliberately confusing way to impress the reader.",
+"Relating to the study of ancient languages and texts."
+],
+"example": "The film had a strong message, but its didactic final scene felt like a lecture.",
+"added": "2026-12-10",
+"origin": "From Greek 'didaktikos', from 'didaskein', to teach."
 }
 ]
 }

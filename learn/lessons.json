@@ -3320,6 +3320,380 @@
 }
 ],
 "added": "2026-12-10"
+},
+{
+"id": "x20261210k",
+"topic": "news",
+"title": "Why a giant AI data centre just hit pause",
+"level": 1,
+"hook": "A British company building computer power for one of the world's biggest AI firms has stopped work because the money isn't there yet.",
+"body": "Nscale, a UK-based, Nvidia-backed company that rents out AI computing power, said on 9 December it would pause work in stages at Monarch, its huge data-centre campus in West Virginia. The site was meant to host Nvidia chips for Anthropic, which has said it would spend up to $45 billion using them. Nscale says full financing isn't secured and current market conditions are making it take longer; it expects to close the money and restart in early 2027.\n\nWhy it matters: AI data centres cost tens of billions and are often funded with debt, sometimes backed by chipmakers or customers. Sceptics see the pause as a sign that this lending is stretched and that the AI boom could cool. Supporters argue demand for AI computing is real and that financing delays on giant infrastructure projects are normal.",
+"example": "On the morning of 10 December, US tech share futures fell and shares in similar 'neocloud' companies such as CoreWeave and Nebius dropped 3–4%.",
+"fact": "Nvidia has backed so many of its customers' deals that some on Wall Street nicknamed it the 'Bank of Nvidia'.",
+"quiz": {
+"q": "Why did Nscale say it was pausing work?",
+"opts": [
+"A shortage of Nvidia chips",
+"A planning dispute with West Virginia",
+"Full financing isn't secured yet",
+"Anthropic cancelled its order"
+],
+"a": 2,
+"why": "Nscale said financing for Monarch isn't fully in place and market conditions are slowing it down."
+},
+"followups": [
+{
+"q": "What is a 'neocloud'?",
+"a": "It's a newer kind of cloud company that specialises in renting out AI computing power, usually racks of Nvidia chips, rather than offering the full range of services Amazon, Microsoft or Google provide. Nscale, CoreWeave and Nebius are examples. They rely heavily on borrowing to build data centres."
+},
+{
+"q": "What is 'circular financing'?",
+"a": "It's when money flows round in a loop: a chipmaker invests in or guarantees a customer, who then uses that money to buy the chipmaker's chips. Critics worry it can make demand look stronger than it is; defenders say it's a normal way to help fast-growing customers get started."
+},
+{
+"q": "Is the Anthropic deal now off?",
+"a": "Not as things stand. Reports say the deal depends on Nscale funding the chips and data centre, and could be ended if the money doesn't arrive or the site is badly delayed. Nscale says it expects financing to close in the first quarter of 2027."
+}
+],
+"added": "2026-12-10",
+"sources": [
+{
+"name": "Reuters via Investing.com",
+"url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+},
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+},
+{
+"name": "Data Center Dynamics",
+"url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
+}
+]
+},
+{
+"id": "x20261210l",
+"topic": "history",
+"title": "Railway Mania: the bubble that built Britain",
+"level": 2,
+"hook": "Most bubbles leave behind nothing but debts. Britain's 1840s railway craze left behind thousands of miles of track.",
+"body": "In the mid-1840s, railways were the hot new technology and investors piled in. In 1846 alone, Parliament passed 272 Acts authorising new railway companies. Many shares were 'partly paid': you put down a small deposit, and the company could 'call' for the rest later as it built the line. That made speculating cheap, at first.\n\nThen in 1847 interest rates rose and the calls came in. Investors who had bought far more than they could afford had to sell, and prices collapsed. George Hudson, the celebrated 'Railway King', was exposed in 1849 for paying dividends out of capital rather than profits.\n\nYet unlike tulips, the mania left something real. Many of the lines it funded still carry trains today.",
+"example": "Think of it like the late-1990s dot-com boom: investors lost fortunes, but the fibre-optic cables laid back then went on to power the internet.",
+"fact": "The Brontë sisters put some of their savings into railway shares during the mania.",
+"quiz": {
+"q": "What made partly paid shares so dangerous?",
+"opts": [
+"They paid no dividends",
+"Investors could be called on to pay much more later",
+"They could only be sold in London",
+"They were secretly owned by the government"
+],
+"a": 1,
+"why": "A small deposit hid the full cost, which investors had to find when the company made its calls."
+},
+"followups": [
+{
+"q": "Who was George Hudson?",
+"a": "A draper from York who became the most powerful railway promoter of the 1840s, controlling a large share of England's lines and becoming an MP. When the boom ended, investigations found his companies had paid dividends out of new capital, and he fell into disgrace."
+},
+{
+"q": "Why did interest rates matter?",
+"a": "Higher rates made borrowing dearer and made safe assets like government bonds more attractive. In 1847, a financial crisis and rising rates hit just as railway companies demanded more money from shareholders, so many had to dump shares at any price."
+},
+{
+"q": "Is a bubble ever useful?",
+"a": "Some economists argue that manias can speed up the building of new infrastructure, because excited investors fund projects faster than cautious ones would. The cost is that many individual investors lose heavily, and the money is often spent wastefully, such as on duplicate lines."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210m",
+"topic": "history",
+"title": "Bretton Woods: the deal that rebuilt money",
+"level": 2,
+"hook": "In 1944, with the war still raging, 44 countries met in a New Hampshire hotel to design the world's money system.",
+"body": "The Allies wanted to avoid the chaos of the 1930s, when countries devalued their currencies and threw up trade barriers. At the Bretton Woods conference in July 1944, they agreed a new system. The US dollar was tied to gold at $35 an ounce, and other currencies were pegged to the dollar, adjustable only in emergencies.\n\nThe conference also created the International Monetary Fund, to lend to countries in trouble, and what became the World Bank. Britain's John Maynard Keynes pushed for a new world currency, but the American plan, led by Harry Dexter White, largely won.\n\nThe system worked for about 25 years. It ended when the US could no longer keep its gold promise and Nixon cut the link in 1971.",
+"example": "Under Bretton Woods, the pound was fixed at $4.03 until a 1949 devaluation cut it to $2.80.",
+"fact": "Keynes's proposed world currency was to be called the 'bancor'.",
+"quiz": {
+"q": "What was the US dollar tied to under Bretton Woods?",
+"opts": [
+"Gold at $35 an ounce",
+"The British pound",
+"A basket of currencies",
+"Nothing: it floated freely"
+],
+"a": 0,
+"why": "The dollar was convertible into gold at $35 an ounce, and other currencies pegged to the dollar."
+},
+"followups": [
+{
+"q": "Why did the system eventually break?",
+"a": "The US spent heavily abroad and at home in the 1960s, so far more dollars existed than its gold could cover. Other countries began asking for gold, and in 1971 Nixon suspended convertibility rather than run out."
+},
+{
+"q": "What was Keynes's plan?",
+"a": "He proposed an International Clearing Union with its own currency, the bancor, which would penalise countries running big surpluses as well as big deficits. The US, then the world's biggest creditor, preferred a system that put the burden on deficit countries."
+},
+{
+"q": "Do the IMF and World Bank still matter?",
+"a": "Yes. The IMF still lends to countries in crisis, often with conditions such as spending cuts, and the World Bank funds development projects. Both are still based in Washington, a legacy of America's dominance at the conference."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210n",
+"topic": "philosophy",
+"title": "Sartre's bad faith: 'I had no choice'",
+"level": 3,
+"hook": "Sartre thought one of the most common lies is the one we tell ourselves about being trapped.",
+"body": "Jean-Paul Sartre argued that humans are 'condemned to be free': whatever our situation, we always choose how to respond. That freedom can feel frightening, so we often escape it through what he called bad faith, pretending we're fixed objects with no choice.\n\nHis famous example, from Being and Nothingness (1943), is a café waiter whose movements are a little too precise and eager. He's playing at being a waiter, as if that role defined him completely. Bad faith also sounds like 'that's just how I am' or 'my job made me do it'.\n\nSartre wasn't saying circumstances don't matter. He meant that hiding behind them lets us dodge responsibility for what we do with them.",
+"example": "A student who says 'I'm just not a maths person' to avoid trying statistics is, in Sartre's terms, treating a choice as a fixed fact.",
+"fact": "Sartre was awarded the 1964 Nobel Prize in Literature and turned it down.",
+"quiz": {
+"q": "What is 'bad faith' for Sartre?",
+"opts": [
+"Lying to other people for gain",
+"Denying your own freedom by pretending you have no choice",
+"Losing religious belief",
+"Breaking a promise"
+],
+"a": 1,
+"why": "Bad faith is self-deception that treats us as fixed things rather than free choosers."
+},
+"followups": [
+{
+"q": "Isn't 'condemned to be free' a contradiction?",
+"a": "Sartre meant we didn't choose to be free and can't escape it. Even refusing to choose is a choice. The word 'condemned' captures the weight of that: we're responsible for our lives whether we like it or not."
+},
+{
+"q": "What's the opposite of bad faith?",
+"a": "Sartre called it authenticity: acknowledging your situation honestly while owning the choices you make within it. It doesn't mean doing whatever you like, but taking responsibility rather than blaming your role, upbringing or nature."
+},
+{
+"q": "How does this link to Stoicism?",
+"a": "Both focus on what is up to you. The Stoics said your judgements and actions are always in your control; Sartre said your choices always are. The difference is that Stoics believed in a rational order to fit into, while Sartre thought you must create your own values."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210o",
+"topic": "philosophy",
+"title": "Epicurus: happiness is cheaper than you think",
+"level": 1,
+"hook": "The philosopher whose name now means 'lover of fine food' actually lived mostly on bread and water.",
+"body": "Epicurus taught in Athens around 300 BC, at a school called the Garden that unusually welcomed women and slaves. He said pleasure is the goal of life, which sounds like a licence to party. But by pleasure he meant mainly the absence of pain in the body and of anxiety in the mind.\n\nHe split desires into natural and necessary ones (food, shelter, friends), natural but unnecessary ones (luxury food), and empty ones (fame, power, endless wealth). Chase only the first group, he said, and happiness is easy to reach.\n\nHe also tried to cure the fear of death: when death is here, we are not, so it cannot hurt us.",
+"example": "Choosing an evening with close friends over a pricey night out to impress people is a very Epicurean move.",
+"fact": "Epicurus reportedly once asked a friend to send him a little pot of cheese, so he could have a feast whenever he liked.",
+"quiz": {
+"q": "What did Epicurus mean by pleasure?",
+"opts": [
+"Luxury and feasting",
+"Mainly freedom from pain and anxiety",
+"Winning fame and honour",
+"Constant excitement"
+],
+"a": 1,
+"why": "For Epicurus, the highest pleasure was a calm mind and a body free of pain."
+},
+"followups": [
+{
+"q": "How did 'epicurean' come to mean gourmet?",
+"a": "Opponents, especially early Christian writers, caricatured Epicureans as pleasure-seeking gluttons, and the label stuck. It's an irony of history, since Epicurus himself praised simple meals and warned that luxuries create new desires that are hard to satisfy."
+},
+{
+"q": "How is this different from Stoicism?",
+"a": "Both aimed at a calm mind. Stoics said virtue is the only true good and we should do our duty in public life. Epicureans said pleasure, rightly understood, is the good, and advised a quiet life among friends, away from politics."
+},
+{
+"q": "Why did he value friendship so much?",
+"a": "He thought friends were among the greatest sources of security and joy, writing that of all the things wisdom provides for a happy life, friendship is by far the greatest. The Garden was essentially a community of friends living simply together."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210p",
+"topic": "finance",
+"title": "Why early mortgage payments are mostly interest",
+"level": 2,
+"hook": "In the first year of a typical mortgage, most of what you pay doesn't touch the debt at all.",
+"body": "A repayment mortgage has a fixed monthly payment, but what that payment does changes over time. Each month, the bank first charges interest on the balance you still owe. Whatever is left of your payment then reduces the debt.\n\nAt the start the balance is huge, so interest swallows most of the payment. As the debt shrinks, the interest charge falls and more of each payment goes on paying it off. This pattern is called amortisation.\n\nIt explains why overpaying early, when allowed, saves so much: every pound repaid now stops being charged interest for decades. It's the same compound interest that grows savings, working against you.",
+"example": "Borrow £200,000 at 5% over 25 years and you'd pay about £1,169 a month. In month one, about £833 of that is interest, and only about £336 reduces the debt.",
+"fact": "On that £200,000 mortgage, total interest over 25 years comes to roughly £150,000, and after 10 years you'd still owe about £148,000.",
+"quiz": {
+"q": "Why does more of each payment go to the debt over time?",
+"opts": [
+"The bank lowers the interest rate",
+"Interest is charged on a shrinking balance",
+"Payments rise each year",
+"Tax relief kicks in"
+],
+"a": 1,
+"why": "As the balance falls, the interest due falls, leaving more of the fixed payment to repay the debt."
+},
+"followups": [
+{
+"q": "What's an interest-only mortgage?",
+"a": "Your monthly payment covers only the interest, so the debt never shrinks. Payments are lower, but you must repay the whole loan at the end, usually by selling the property or using savings. Many buy-to-let landlords use them."
+},
+{
+"q": "Why do mortgage terms matter so much?",
+"a": "A longer term means lower monthly payments, but you pay interest for more years. Stretching that £200,000 loan from 25 to 35 years cuts the payment, yet adds tens of thousands of pounds of total interest."
+},
+{
+"q": "Can you always overpay?",
+"a": "Many UK fixed-rate deals let you overpay up to around 10% of the balance a year without a penalty. Beyond that, early repayment charges may apply, so it's worth checking the terms of a specific mortgage."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210q",
+"topic": "psychology",
+"title": "The endowment effect: why your stuff feels priceless",
+"level": 2,
+"hook": "The moment something becomes yours, your brain quietly raises its price.",
+"body": "In a famous 1990 experiment, economists Daniel Kahneman, Jack Knetsch and Richard Thaler gave half a class of students coffee mugs. Owners were asked their selling price and the others their buying price. Since mugs were handed out at random, the two groups should have valued them about the same. Instead, owners asked for roughly twice what buyers would pay.\n\nThis is the endowment effect: we value things more simply because we own them. It's closely tied to loss aversion. Giving something up feels like a loss, and losses hurt more than equal gains please.\n\nIt explains why house sellers overprice, why free trials work, and why decluttering is so hard.",
+"example": "Someone who wouldn't pay £40 for a gig ticket may still refuse to sell their own ticket for £60.",
+"fact": "Richard Thaler, who coined the term 'endowment effect', won the Nobel Prize in Economics in 2017.",
+"quiz": {
+"q": "In the mug experiment, what did owners do?",
+"opts": [
+"Gave mugs away freely",
+"Asked about the same as buyers offered",
+"Asked roughly twice what buyers would pay",
+"Refused to name any price"
+],
+"a": 2,
+"why": "Owning the mug made sellers value it far more than buyers did."
+},
+"followups": [
+{
+"q": "Why do free trials exploit this?",
+"a": "Once you've used a service for a month, cancelling feels like losing something you have, not just declining something new. That makes many people keep paying, even if they wouldn't have signed up at the full price in the first place."
+},
+{
+"q": "Does it affect traders?",
+"a": "Yes. Investors often hold on to shares they own longer than makes sense, valuing them more than they'd pay to buy them today. A useful check is asking: if I had cash instead, would I buy this now?"
+},
+{
+"q": "Can you reduce the effect?",
+"a": "Some studies suggest it's weaker among experienced traders and people who think of goods as things to exchange. Imagining you don't own something yet, or setting a selling rule in advance, can help you value it more objectively."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210r",
+"topic": "skills",
+"title": "Interleaving: shuffle your revision",
+"level": 2,
+"hook": "The study method that feels worse while you're doing it can make you remember far more.",
+"body": "Most of us revise in blocks: ten questions on topic A, then ten on topic B. Interleaving means mixing them, so you face A, C, B, A in random order. It feels harder and slower, and you make more mistakes during practice.\n\nBut that struggle is the point. In blocked practice, you know which method to use before you read the question. Interleaving forces you to work out what kind of problem it is, which is exactly what an exam demands.\n\nIn a 2007 maths study by Doug Rohrer and Kelli Taylor, students who practised mixed problems did worse during practice, yet a week later scored about three times higher than those who practised in blocks.",
+"example": "Revising statistics, shuffle questions on regression, hypothesis tests and probability rather than finishing each topic before moving on.",
+"fact": "In one study, students learned to recognise painters' styles better when paintings were mixed, yet most still believed the blocked method had worked better for them.",
+"quiz": {
+"q": "Why does interleaving help?",
+"opts": [
+"It's quicker",
+"It makes practice feel easier",
+"It forces you to choose the right method for each problem",
+"It lets you skip hard topics"
+],
+"a": 2,
+"why": "Mixing topics trains you to identify problem types, as you must in an exam."
+},
+"followups": [
+{
+"q": "Does it work for everything?",
+"a": "It works best when topics are similar enough to be confused, such as different maths formulas or artists' styles. Mixing completely unrelated subjects, like history and chemistry, doesn't bring the same benefit, since there's nothing to tell apart."
+},
+{
+"q": "How does it fit with spaced repetition?",
+"a": "They combine well. Interleaving naturally spaces out practice on each topic, because you return to it after working on others. Together they build memory that lasts and the skill of picking the right approach."
+},
+{
+"q": "Why does it feel worse if it works better?",
+"a": "Psychologists call this a 'desirable difficulty'. Effortful practice feels less fluent, so we judge it as less effective. Smooth, blocked practice creates an illusion of mastery that fades quickly once the exam mixes everything up."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210s",
+"topic": "science",
+"title": "How a wetsuit really keeps you warm",
+"level": 1,
+"hook": "Surfers often say a wetsuit works by warming a layer of water. That's mostly not the secret.",
+"body": "Water pulls heat from your body around 25 times faster than air at the same temperature, which is why cold seas are so draining. A wetsuit is made of neoprene, a synthetic rubber foam full of tiny gas bubbles. Those bubbles are what insulate you, much like double glazing.\n\nSome water does seep in and gets warmed by your body, but that's not the goal. The real enemy is 'flushing', when cold water rushes in and out at the neck, wrists and zip, carrying your heat away. That's why a snug fit matters more than almost anything.\n\nThickness is labelled like '4/3': 4mm on the torso for warmth, 3mm on the arms and legs for movement.",
+"example": "A loose second-hand wetsuit can leave you colder than a well-fitted thinner one, because water keeps flushing through it.",
+"fact": "The neoprene wetsuit was designed in the early 1950s by Hugh Bradner, a physicist who wanted to keep US Navy divers warm.",
+"quiz": {
+"q": "What does most of the insulating in a wetsuit?",
+"opts": [
+"The layer of water inside",
+"Tiny gas bubbles in the neoprene",
+"The zip",
+"A metal lining"
+],
+"a": 1,
+"why": "Neoprene foam's trapped gas bubbles slow heat loss, like insulation."
+},
+"followups": [
+{
+"q": "Why do wetsuits feel thinner after years of use?",
+"a": "Every time neoprene is squashed, by diving deep, folding or general wear, some of its bubbles break down. The foam compresses and loses insulation, so an old suit genuinely becomes colder as well as less stretchy."
+},
+{
+"q": "Why is water so much colder than air?",
+"a": "Water conducts heat far better than air and can absorb a lot more heat. So at 15°C, air feels mild but water steadily drains your body heat, which is why hypothermia can set in even in a British summer sea."
+},
+{
+"q": "Do hoods and boots really matter?",
+"a": "Yes. A lot of heat is lost from the head, hands and feet in cold water, and cold extremities make you clumsy. In UK winter seas, many surfers wear a 5/4 or 5/3 suit with hood, gloves and boots."
+}
+],
+"added": "2026-12-10"
+},
+{
+"id": "x20261210t",
+"topic": "economics",
+"title": "Goodhart's law: when targets backfire",
+"level": 2,
+"hook": "The moment you reward people for hitting a number, the number starts to lie.",
+"body": "In 1975, Bank of England economist Charles Goodhart noticed that any statistical relationship tends to break down once policymakers start targeting it. Its catchier version came later, from anthropologist Marilyn Strathern: 'When a measure becomes a target, it ceases to be a good measure.'\n\nGoodhart was thinking of money supply targets. In the 1970s and 1980s, the UK government tried to control inflation by targeting measures of money. But as soon as those figures were targeted, banks and borrowers changed their behaviour, and the old link with inflation broke.\n\nThe idea now applies everywhere. People find the cheapest way to hit the target, which isn't always the outcome the target was meant to measure.",
+"example": "A call centre that rewards short calls may find staff rushing customers off the phone, so call times fall but problems go unsolved.",
+"fact": "The famous one-line version of Goodhart's law isn't Goodhart's wording at all: it's Marilyn Strathern's 1997 paraphrase.",
+"quiz": {
+"q": "Which statement sums up Goodhart's law?",
+"opts": [
+"Prices rise when money is printed",
+"When a measure becomes a target, it ceases to be a good measure",
+"Bad money drives out good",
+"Supply creates its own demand"
+],
+"a": 1,
+"why": "Targeting a measure changes behaviour, so the measure stops reflecting what it used to."
+},
+"followups": [
+{
+"q": "Is it the same as Campbell's law?",
+"a": "They're cousins. Psychologist Donald Campbell argued in the 1970s that the more a numerical indicator is used for social decision-making, the more it gets corrupted and distorts what it measures. Goodhart came from economics, Campbell from social science, but the insight is similar."
+},
+{
+"q": "Does this mean targets are useless?",
+"a": "No. Targets can focus effort, but they work best combined with several measures, human judgement and changes over time. Relying on a single number invites gaming, so many organisations pair hard targets with quality checks."
+},
+{
+"q": "What does the Bank of England target now?",
+"a": "Inflation itself, at 2% on the consumer prices index, rather than money supply. That's partly a lesson from the 1980s: targeting the final goal directly proved more reliable than targeting an indicator thought to predict it."
+}
+],
+"added": "2026-12-10"
 }
 ]
 }
