@@ -4068,6 +4068,376 @@
 }
 ],
 "added": "2026-12-11"
+},
+{
+"id": "x20261211k",
+"topic": "news",
+"title": "UK growth stalls in October",
+"level": 1,
+"hook": "Britain's economy did precisely nothing in October, and that zero could shape next week's interest rate decision.",
+"body": "Official figures from the ONS on 11 December showed UK GDP grew 0.0% in October, after 0.2% in September. Economists had expected 0.1%. The biggest drag was car sales and repairs, down 4.6%, as the usual September new-plates boost faded. Services slipped 0.1%, while production rose 0.3% and construction 0.7%.\n\nIt matters because the Bank of England raised rates to 4% in November, its first rise since 2023, after energy costs linked to the Iran war pushed inflation to 3.6%. Markets see a high chance of another rise on 17 December.\n\nOne side argues the Bank must keep squeezing inflation before it becomes entrenched. The other argues that raising rates into a flat economy risks tipping it into a downturn. Chancellor John Healey said the figures confirm global pressures but that the economy has shown 'real resilience'.",
+"example": "A month of zero growth after a car-buying spike is a bit like a shop's quiet week after a sale: it can be noise, or an early sign of weaker demand.",
+"fact": "A new ONS index found services linked to AI, like software and cloud computing, grew 2.2% in the three months to October, against 0.4% for other services.",
+"quiz": {
+"q": "What was the single biggest drag on UK growth in October?",
+"opts": [
+"Construction",
+"Car sales and repairs",
+"Manufacturing",
+"Financial services"
+],
+"a": 1,
+"why": "Motor vehicle sales and repairs fell 4.6% as the September new-plate boost faded."
+},
+"followups": [
+{
+"q": "Why do car sales jump in September?",
+"a": "UK number plates change twice a year, in March and September. Many buyers wait for the new plate so their car looks newer, so sales spike in those months and fall back the month after. That swing can move monthly GDP figures on its own."
+},
+{
+"q": "Does one flat month mean a recession?",
+"a": "No. A common rule of thumb defines a recession as two consecutive quarters of falling GDP. The economy still grew 0.6% over the three months to October, so one flat month is a warning light rather than a recession."
+},
+{
+"q": "How would a rate rise affect a student like me?",
+"a": "Higher Bank Rate tends to push up savings rates, which helps savers, but also mortgage, loan and credit card costs. Plan 2 and Plan 5 student loan interest is set differently, linked to RPI inflation, so it isn't directly tied to Bank Rate."
+}
+],
+"added": "2026-12-11",
+"sources": [
+{
+"name": "Euronews: UK economy fails to grow as car sales fall back",
+"url": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi"
+},
+{
+"name": "Global Banking & Finance Review (Reuters): UK economy shows no growth in October",
+"url": "https://www.globalbankingandfinance.com/uk-economy-shows-growth-october/"
+}
+]
+},
+{
+"id": "x20261211l",
+"topic": "history",
+"title": "The Wall Street Crash of 1929",
+"level": 2,
+"hook": "Americans bought shares with 10% of their own money and 90% borrowed, and it worked brilliantly until it didn't.",
+"body": "In the 1920s, shares seemed to only go up. Ordinary people bought 'on margin': put down a small deposit and borrow the rest from a broker. If prices rose, gains were magnified. If they fell, brokers demanded more cash, a 'margin call'.\n\nIn October 1929 prices began to slide. Margin calls forced investors to sell, which pushed prices down further, which triggered more margin calls. On Black Tuesday, 29 October, panic selling swamped the market.\n\nThe Dow Jones peaked at 381 in September 1929 and bottomed at 41 in July 1932, a fall of almost 90%. Bank failures and collapsing spending helped turn a crash into the Great Depression.",
+"example": "With £100 of your own and £900 borrowed, a 10% fall in a £1,000 position wipes out your entire £100.",
+"fact": "The Dow didn't climb back above its 1929 peak until November 1954, a quarter of a century later.",
+"quiz": {
+"q": "What is a 'margin call'?",
+"opts": [
+"A broker demanding more cash when borrowed-money positions fall",
+"A government order to close the stock market",
+"A bank paying interest to savers",
+"A company announcing its profits"
+],
+"a": 0,
+"why": "Margin calls force borrowers to top up or sell, which can turn a dip into a spiral."
+},
+"followups": [
+{
+"q": "Did bankers really jump out of windows?",
+"a": "It's mostly myth. There were some suicides, but studies found no real spike in New York right after the crash. The image stuck because of jokes and newspaper stories at the time, not because of a wave of leaping financiers."
+},
+{
+"q": "Could the same spiral happen today?",
+"a": "Margin borrowing still exists and can still cause forced selling, as seen in some crypto crashes. But there are now circuit breakers that pause trading after big falls, deposit insurance for savers, and central banks that act as lenders of last resort, which make a 1929-style cascade less likely."
+},
+{
+"q": "Why did the crash turn into a depression?",
+"a": "Economists stress policy mistakes: thousands of US banks failed, the money supply shrank by about a third, and the Federal Reserve didn't step in. Tariffs like Smoot-Hawley in 1930 also hit world trade. The crash was the spark; the banking collapse was the fire."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211m",
+"topic": "history",
+"title": "The Great Inflation and the Volcker shock",
+"level": 3,
+"hook": "To kill 1970s inflation, one central banker pushed interest rates to about 20% and took the blame for a recession.",
+"body": "In the 1970s prices ran wild across the West. Oil shocks in 1973 and 1979 played a part, but so did loose money and the expectation that prices would keep rising, which made workers demand bigger pay rises and firms raise prices in turn. UK inflation peaked at around 27% in 1975; US inflation hit nearly 15% in 1980.\n\nPaul Volcker, chair of the US Federal Reserve from 1979, decided the only cure was brutal. He let short-term interest rates soar to about 20%. Borrowing seized up, unemployment passed 10% and angry farmers drove tractors to the Fed's building.\n\nBut it worked. By 1983 US inflation was under 4%, and the episode taught central banks that credibility, not just rates, controls inflation.",
+"example": "If everyone expects 10% inflation, they build it into wages and prices, so it happens. Volcker's job was to make people stop expecting it.",
+"fact": "Builders hit by high rates mailed Volcker pieces of wood: two-by-fours for houses they couldn't afford to build.",
+"quiz": {
+"q": "Why did Volcker raise rates so high?",
+"opts": [
+"To boost house prices",
+"To break inflation and the expectation of more inflation",
+"To weaken the dollar",
+"To fund government spending"
+],
+"a": 1,
+"why": "He needed to convince people inflation would fall, so they'd stop building it into prices and wages."
+},
+"followups": [
+{
+"q": "What's a wage-price spiral?",
+"a": "Prices rise, so workers demand higher pay. Firms pay more and raise prices to cover it, which prompts the next round of pay demands. Once expectations lock in, inflation feeds itself, which is why central banks worry so much about them."
+},
+{
+"q": "Did Britain do the same?",
+"a": "Partly. Margaret Thatcher's government from 1979 tried monetarism, targeting money supply growth, and Bank Rate peaked at 17% in late 1979. Inflation fell from around 22% in 1980 to under 5% in 1983, alongside a deep recession and high unemployment."
+},
+{
+"q": "Is this why central banks are independent today?",
+"a": "Largely, yes. The lesson was that politicians are tempted to keep rates low before elections. The Bank of England gained independence over rates in 1997, so that decisions are made by a committee with an inflation target rather than by ministers."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211n",
+"topic": "philosophy",
+"title": "Aristotle: virtue is a habit, not a feeling",
+"level": 2,
+"hook": "Aristotle thought you become brave the same way you become a good guitarist: by practising.",
+"body": "For Aristotle, the goal of life is eudaimonia, often translated as 'flourishing'. It isn't a mood; it's living well over a whole life, using your abilities at their best.\n\nHis route there is virtue, and his big idea is the 'golden mean'. Each virtue sits between two vices: courage lies between cowardice and recklessness, generosity between stinginess and wastefulness. The right point depends on the situation, which is why you need practical wisdom, not a rulebook.\n\nCrucially, virtues are built by doing. You become just by doing just acts and brave by doing brave acts, until it becomes your character. Unlike the Stoics, Aristotle also thought luck matters: friends, health and some money help you flourish.",
+"example": "Speaking up in a seminar when you're nervous is practising courage. Interrupting everyone to show off overshoots into recklessness.",
+"fact": "The famous line 'We are what we repeatedly do. Excellence, then, is not an act, but a habit' is Will Durant's 1926 summary of Aristotle, not Aristotle's own words.",
+"quiz": {
+"q": "In Aristotle's golden mean, courage lies between…",
+"opts": [
+"Fear and anger",
+"Cowardice and recklessness",
+"Pride and shame",
+"Wisdom and ignorance"
+],
+"a": 1,
+"why": "Each virtue is a mean between a vice of too little and a vice of too much."
+},
+"followups": [
+{
+"q": "How is this different from Stoicism?",
+"a": "The Stoics said virtue alone is enough for a good life, and external things like wealth are 'indifferent'. Aristotle disagreed: he thought a person who is virtuous but friendless, sick and poor can't fully flourish, so good fortune plays a part."
+},
+{
+"q": "Does the mean mean always being moderate?",
+"a": "No. The mean is relative to the situation. Sometimes the right response is strong anger, like at a serious injustice. The point is feeling and acting 'at the right times, about the right things, towards the right people', not always staying lukewarm."
+},
+{
+"q": "Who uses virtue ethics today?",
+"a": "It had a big revival after Elizabeth Anscombe's 1958 essay criticised rule-based ethics. Philosophers like Alasdair MacIntyre and Philippa Foot built on it, and it shapes modern discussions of professional ethics and character education."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211o",
+"topic": "philosophy",
+"title": "Utilitarianism: doing the maths of happiness",
+"level": 1,
+"hook": "Jeremy Bentham believed every moral question could be settled by adding up pleasure and pain.",
+"body": "Utilitarianism says the right action is the one that produces the greatest happiness for the greatest number. Everyone's happiness counts equally, including strangers'. Bentham, writing in the late 1700s, even sketched a 'felicific calculus' to score pleasures by intensity, duration and certainty.\n\nHis follower John Stuart Mill refined it, arguing some pleasures are higher than others: 'better to be Socrates dissatisfied than a fool satisfied.'\n\nIts appeal is that it's practical and impartial, which is why it shapes policy tools like cost-benefit analysis. Its problem is that it can seem to justify terrible acts if the sums work out, like punishing an innocent person to calm a riot. That's exactly the tension the trolley problem exposes.",
+"example": "Pulling the lever in the trolley problem to save five at the cost of one is the classic utilitarian answer.",
+"fact": "Bentham's preserved skeleton, dressed in his own clothes and topped with a wax head, sits in a glass case at University College London.",
+"quiz": {
+"q": "According to utilitarianism, the right action is the one that…",
+"opts": [
+"Follows God's commands",
+"Produces the greatest happiness overall",
+"Respects every rule without exception",
+"Benefits yourself most"
+],
+"a": 1,
+"why": "Utilitarians judge actions purely by their consequences for overall wellbeing."
+},
+"followups": [
+{
+"q": "How is this different from Kant?",
+"a": "Kant judged actions by duty and intention, saying some things, like lying or using people merely as tools, are wrong whatever the results. Utilitarians judge only outcomes. The trolley problem pits these views against each other."
+},
+{
+"q": "Where does utilitarianism show up in real life?",
+"a": "The NHS uses QALYs, quality-adjusted life years, to decide which treatments give the most health per pound. Cost-benefit analysis in government and the 'effective altruism' movement in charity also draw heavily on utilitarian reasoning."
+},
+{
+"q": "What's 'rule utilitarianism'?",
+"a": "It says we should follow the rules that, if generally followed, produce the most happiness, rather than calculating each act. That helps avoid nasty conclusions: a rule against punishing the innocent produces more happiness overall, even if breaking it once might seem to pay."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211p",
+"topic": "finance",
+"title": "The ISA: a tax wrapper, not an investment",
+"level": 1,
+"hook": "An ISA isn't something you invest in: it's a box that hides your investments from the taxman.",
+"body": "ISA stands for Individual Savings Account. Introduced in April 1999, it lets UK adults put up to £20,000 a year into an account where interest, dividends and investment gains are free of UK tax.\n\nThe key idea is that an ISA is a wrapper. Inside a cash ISA you hold savings; inside a stocks and shares ISA you can hold funds or shares. The wrapper doesn't decide your returns, it just shields them from tax.\n\nThe allowance is use-it-or-lose-it: unused space doesn't roll over to next year. There's also the Lifetime ISA for under-40s, where the government adds a 25% bonus on up to £4,000 a year, but only for a first home or retirement after 60, with penalties for other withdrawals.",
+"example": "Put £4,000 in a Lifetime ISA and the government adds £1,000, before any interest or growth.",
+"fact": "ISAs replaced two older schemes, PEPs and TESSAs, which is why the name sounds so plain.",
+"quiz": {
+"q": "What happens to unused ISA allowance at the end of the tax year?",
+"opts": [
+"It rolls over to next year",
+"It's lost",
+"It's paid out as cash",
+"It doubles"
+],
+"a": 1,
+"why": "The ISA allowance resets each April and can't be carried forward."
+},
+"followups": [
+{
+"q": "When does the tax year start?",
+"a": "The UK tax year runs from 6 April to 5 April. The odd date dates back to the switch from the Julian to the Gregorian calendar in 1752, when 11 days were dropped and the year-end shifted to keep tax collection fair."
+},
+{
+"q": "What's the Lifetime ISA withdrawal penalty?",
+"a": "If you withdraw for anything other than a first home, terminal illness or after age 60, you pay a 25% charge on the amount withdrawn. Because that's taken from the total including the bonus, you end up with less than you put in."
+},
+{
+"q": "Can I have more than one ISA?",
+"a": "Yes. You can split your £20,000 allowance across different types, such as cash and stocks and shares, and the rules now allow more than one of the same type in a year, as long as the total stays within the allowance."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211q",
+"topic": "psychology",
+"title": "The bystander effect, and its famous myth",
+"level": 2,
+"hook": "The more people who see an emergency, the less likely any one of them is to help, at least in the lab.",
+"body": "In 1968 John Darley and Bibb Latané filled a room with smoke while students filled in questionnaires. Alone, about 75% reported it. With two calm strangers who ignored it, only about 10% did. People look to others to decide if something is serious, and responsibility feels shared out: someone else will act.\n\nThe research was sparked by the 1964 murder of Kitty Genovese in New York, reported as watched by 38 silent witnesses. Later investigations found that figure was badly exaggerated; some neighbours did call police.\n\nAnd real life is more hopeful. A 2019 study of CCTV from public fights in Amsterdam, Lancaster and Cape Town found someone stepped in about 90% of the time.",
+"example": "In an emergency, point at one person: 'You in the blue jacket, call 999.' It breaks the diffusion of responsibility.",
+"fact": "In the 2019 CCTV study, more bystanders actually made it more likely that at least one person would help.",
+"quiz": {
+"q": "What did the 1968 smoke-filled room study find?",
+"opts": [
+"People reported smoke faster in groups",
+"People alone reported smoke far more often than those with passive strangers",
+"Nobody noticed the smoke",
+"Everyone fled immediately"
+],
+"a": 1,
+"why": "Around 75% of lone participants reported it, against about 10% sitting with passive strangers."
+},
+"followups": [
+{
+"q": "Why does a crowd make us freeze?",
+"a": "Two forces: pluralistic ignorance, where everyone looks calm so each person assumes it's fine, and diffusion of responsibility, where the duty to act feels split between many people. Both fade when the danger is obvious."
+},
+{
+"q": "How was the Genovese story distorted?",
+"a": "The New York Times' 1964 report of 38 witnesses who did nothing became legend. Later reporting, including by the Times itself, found far fewer saw the attack clearly, and at least one person called police while a neighbour went to help her."
+},
+{
+"q": "So is the bystander effect fake?",
+"a": "No. It's well replicated in lab settings and for ambiguous situations. But in clear, dangerous emergencies people often help, and larger groups raise the odds that at least one person steps in, even if each individual is slightly less likely to."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211r",
+"topic": "psychology",
+"title": "The replication crisis: when famous findings vanished",
+"level": 3,
+"hook": "When scientists re-ran 100 published psychology studies, only around a third gave the same result.",
+"body": "In 2015 the Open Science Collaboration repeated 100 studies from top psychology journals. About 36% produced statistically significant results again, and effects were typically about half as big.\n\nSome headline ideas took a hit. 'Power posing' was said to change hormones in two minutes; later studies didn't find the hormone effect. 'Ego depletion', the idea that willpower runs out like a battery, found almost no effect in a large 2016 multi-lab test.\n\nWhy? Small samples, pressure to publish exciting results, and flexible analysis, trying many tests until one works. The fixes now spreading include pre-registration, where researchers publish their plan before collecting data, and much bigger samples. It's not that psychology is broken; it's that science is learning to check itself.",
+"example": "If you test 20 random ideas, one will usually look 'significant' at the 5% level by pure luck. Publish only that one and you've produced a false finding.",
+"fact": "Psychologists have launched 'Many Labs' projects in which dozens of labs around the world run the same study at once to see what really holds up.",
+"quiz": {
+"q": "What is pre-registration?",
+"opts": [
+"Signing up participants in advance",
+"Publishing your hypothesis and analysis plan before collecting data",
+"Registering a study with the police",
+"Paying a journal before submission"
+],
+"a": 1,
+"why": "Committing to a plan in advance stops researchers fishing for a result after seeing the data."
+},
+"followups": [
+{
+"q": "Did anything replicate well?",
+"a": "Yes. Many classic findings held up strongly, including anchoring, loss aversion-style framing effects and the Stroop effect, where naming the ink colour of a word like 'RED' printed in blue is slower. Robust effects tend to be large and easy to reproduce."
+},
+{
+"q": "What is p-hacking?",
+"a": "It's trying lots of analyses, such as dropping outliers, adding controls or stopping data collection at a convenient point, until a result dips below p = 0.05. Each choice seems innocent, but together they make false positives far more likely."
+},
+{
+"q": "Is this only a psychology problem?",
+"a": "No. Similar issues have been found in medicine, economics and cancer biology. In 2012 researchers at the biotech firm Amgen reported they could confirm only 6 of 53 landmark cancer studies they tried to reproduce."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211s",
+"topic": "tech",
+"title": "How a QR code works",
+"level": 1,
+"hook": "A QR code can still scan with nearly a third of it torn off, thanks to some clever maths.",
+"body": "QR, short for Quick Response, was invented in 1994 by Masahiro Hara at Denso Wave, a Japanese car-parts company, to track components in factories faster than barcodes allowed.\n\nA barcode stores data in one direction. A QR code uses a grid of black and white squares in two directions, so it holds far more. The three big squares in the corners tell your camera where the code is and which way up it is, so you can scan it at any angle.\n\nThe clever bit is error correction. The code stores extra, redundant data using Reed–Solomon codes, the same family of maths used on CDs. At the highest setting, about 30% of the code can be damaged or covered and it still scans, which is why brands can put logos in the middle.",
+"example": "A restaurant menu QR code usually just stores a web address; your phone reads it and opens the page.",
+"fact": "Hara has said the design was inspired by the black and white stones of the board game Go.",
+"quiz": {
+"q": "What do the three large corner squares do?",
+"opts": [
+"Store the web address",
+"Help the scanner find the code and its orientation",
+"Show the brand logo",
+"Encrypt the data"
+],
+"a": 1,
+"why": "They're 'finder patterns' that let a camera locate the code at any angle."
+},
+"followups": [
+{
+"q": "Can a QR code be dangerous?",
+"a": "The code itself is just data, but it can point to a malicious website, a scam known as 'quishing'. Criminals sometimes stick fake codes over real ones on parking meters. Checking the web address your phone shows before opening it is a sensible habit."
+},
+{
+"q": "How much data can one QR code hold?",
+"a": "The largest standard version, a 177 by 177 grid, can hold up to 7,089 digits or about 4,296 letters and numbers. Most codes you see are far smaller because they only need to hold a short link."
+},
+{
+"q": "Why didn't QR codes catch on earlier in the UK?",
+"a": "For years you needed a separate scanning app. Once iPhone and Android cameras began reading them natively, around 2017 and 2018, using them became effortless, and the pandemic's contactless menus and check-ins made them everywhere."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211t",
+"topic": "science",
+"title": "Why the sea is salty",
+"level": 1,
+"hook": "Every river on Earth is slowly salting the sea, using rain and rocks as its tools.",
+"body": "Rain is very slightly acidic because it absorbs carbon dioxide from the air. As it falls on land and runs over rocks, it slowly dissolves minerals, carrying tiny amounts of salts down rivers to the ocean.\n\nWhen seawater evaporates, the water leaves but the salts stay behind. Over hundreds of millions of years this has built up to about 3.5% salt, mostly sodium and chloride. Hydrothermal vents on the sea floor add more dissolved minerals from Earth's crust.\n\nSo why isn't river water salty? It is, just very slightly, because it's constantly being refreshed by new rain. The sea is where the salts end up, with no exit except being locked into sediments on the sea floor.",
+"example": "Lakes with no outflow, like the Dead Sea, get extremely salty: around 34%, roughly ten times saltier than the ocean.",
+"fact": "If all the salt in the ocean were spread over Earth's land, it would form a layer more than 150 metres thick.",
+"quiz": {
+"q": "Why does salt build up in the sea?",
+"opts": [
+"Fish produce it",
+"Water evaporates but the dissolved salts stay behind",
+"Salt falls in rain",
+"Icebergs melt into it"
+],
+"a": 1,
+"why": "Evaporation removes water but leaves dissolved minerals, concentrating them over time."
+},
+"followups": [
+{
+"q": "Why does salt water float you better?",
+"a": "Dissolved salt makes seawater denser than fresh water, so it pushes up on you more. That's why you float more easily in the sea and almost effortlessly in the Dead Sea, where the water is far denser still."
+},
+{
+"q": "Is the sea getting saltier?",
+"a": "Overall, salinity appears to be roughly stable over long timescales, because salts are removed as they are buried in sediments and drawn into rocks at the sea floor. Locally, saltiness shifts with evaporation, rainfall and melting ice."
+},
+{
+"q": "Why can't we drink seawater?",
+"a": "Your kidneys can only make urine that's less salty than seawater. To get rid of the salt from drinking it, you'd lose more water than you took in, so seawater actually dehydrates you."
+}
+],
+"added": "2026-12-11"
 }
 ]
 }

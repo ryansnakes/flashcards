@@ -2297,6 +2297,253 @@
 "example": "The truculent minister refused to answer any of the committee's questions.",
 "added": "2026-12-11",
 "origin": "From Latin 'truculentus', from 'trux', 'fierce'."
+},
+{
+"id": "q20261211p",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Teaching at Oxford University",
+"The founding of the Aztec capital Tenochtitlan"
+],
+"a": 0,
+"why": "Teaching at Oxford was under way by 1096; Tenochtitlan was founded around 1325.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211q",
+"topic": "history",
+"type": "myth",
+"text": "Albert Einstein failed maths at school.",
+"answer": false,
+"why": "A long-running myth. Einstein excelled at maths and had mastered calculus by about 15.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211r",
+"topic": "history",
+"type": "wow",
+"text": "Isaac Newton reportedly lost around £20,000, a fortune at the time, in the South Sea Bubble of 1720.",
+"why": "He's said to have remarked he could calculate the motion of heavenly bodies, but not the madness of people.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211s",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which Roman emperor wrote Meditations, a private journal never meant for publication?",
+"opts": [
+"Marcus Aurelius",
+"Nero",
+"Julius Caesar"
+],
+"a": 0,
+"why": "Marcus Aurelius wrote it to himself as Stoic practice, partly while on military campaigns.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211t",
+"topic": "philosophy",
+"type": "myth",
+"text": "Confucius wrote the Analects himself.",
+"answer": false,
+"why": "The Analects were compiled by his followers and their students after his death.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211u",
+"topic": "finance",
+"type": "pick",
+"q": "Which is older?",
+"opts": [
+"The Royal Mint",
+"The Bank of England"
+],
+"a": 0,
+"why": "The Royal Mint dates back over 1,100 years; the Bank of England was founded in 1694.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211v",
+"topic": "finance",
+"type": "wow",
+"text": "Codebreaker and computing pioneer Alan Turing has been the face of the Bank of England £50 note since 2021.",
+"why": "The note includes his signature and a ticker tape spelling his birth date in binary.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211w",
+"topic": "psychology",
+"type": "myth",
+"text": "A polygraph can reliably tell whether someone is lying.",
+"answer": false,
+"why": "It measures signs of arousal like heart rate and sweating, which nerves can trigger too, so it's generally not admissible evidence in UK criminal trials.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211x",
+"topic": "psychology",
+"type": "pick",
+"q": "Who came up with the theory of 'cognitive dissonance'?",
+"opts": [
+"Leon Festinger",
+"Sigmund Freud",
+"B. F. Skinner"
+],
+"a": 0,
+"why": "Festinger proposed it in 1957, after studying a group whose prophecy of the end of the world failed.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211y",
+"topic": "skills",
+"type": "myth",
+"text": "You lose most of your body heat through your head.",
+"answer": false,
+"why": "Heat loss is roughly in proportion to exposed skin, and your head is only about a tenth of it. A hat helps, but so does covering everything else.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211z",
+"topic": "skills",
+"type": "pick",
+"q": "For surfers, which swell usually packs more power?",
+"opts": [
+"Long period (about 15 seconds)",
+"Short period (about 6 seconds)"
+],
+"a": 0,
+"why": "Long-period swell carries more energy from distant storms, so waves hit harder than their height suggests.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211aa",
+"topic": "tech",
+"type": "wow",
+"text": "The first text message, sent in December 1992, read simply 'Merry Christmas'.",
+"why": "Engineer Neil Papworth sent it from a computer to a Vodafone director's phone.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211ab",
+"topic": "science",
+"type": "pick",
+"q": "Guess the number: roughly how much of Earth's water is fresh water?",
+"opts": [
+"About 3%",
+"About 15%",
+"About 30%"
+],
+"a": 0,
+"why": "About 97% is salty ocean, and most fresh water is locked in ice caps and glaciers.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211ac",
+"topic": "economics",
+"type": "myth",
+"text": "Most of the UK's national debt is owed to foreign countries.",
+"answer": false,
+"why": "Most UK government debt is held at home, by pension funds, insurers, banks and the Bank of England. Overseas investors hold a minority.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211ad",
+"topic": "markets",
+"type": "wow",
+"text": "On 'Black Monday', 19 October 1987, the Dow Jones fell about 22.6% in one day, still its biggest one-day percentage drop.",
+"why": "Computer-driven 'portfolio insurance' selling helped deepen the fall.",
+"added": "2026-12-11"
+},
+{
+"id": "w20261211g",
+"topic": "politics",
+"type": "word",
+"word": "Mandate",
+"pos": "noun",
+"defn": "The authority a government or leader claims to carry out policies, based on having won an election.",
+"wrong": [
+"A law passed without a vote in Parliament, using emergency powers.",
+"A formal written complaint sent by voters to their elected representative."
+],
+"example": "After a landslide win, the new government said it had a clear mandate to reform planning rules.",
+"origin": "From Latin 'mandatum', meaning something commanded or entrusted.",
+"added": "2026-12-11"
+},
+{
+"id": "w20261211h",
+"topic": "politics",
+"type": "word",
+"word": "Incumbency",
+"pos": "noun",
+"defn": "The state of currently holding an elected office, often seen as giving an advantage at the next election.",
+"wrong": [
+"The period between an election being called and polling day.",
+"The practice of a party choosing candidates without a local vote."
+],
+"example": "Her incumbency gave her name recognition that her challengers struggled to match.",
+"origin": "From Latin 'incumbere', to lean or lie upon.",
+"added": "2026-12-11"
+},
+{
+"id": "w20261211i",
+"topic": "politics",
+"type": "word",
+"word": "Nationalisation",
+"pos": "noun",
+"defn": "The transfer of a private company or industry into government ownership.",
+"wrong": [
+"The process of granting citizenship to people born abroad.",
+"The merging of several local councils into one national authority."
+],
+"example": "Supporters and critics of rail nationalisation disagree about whether public ownership improves services.",
+"added": "2026-12-11"
+},
+{
+"id": "w20261211j",
+"topic": "words",
+"type": "word",
+"word": "Sagacious",
+"pos": "adjective",
+"defn": "Having or showing keen judgement and good sense, especially from experience.",
+"wrong": [
+"Tending to talk at length about unimportant matters.",
+"Easily persuaded to change one's mind by others."
+],
+"example": "Her sagacious advice saved the team from an expensive mistake.",
+"origin": "From Latin 'sagax', meaning keen-scented or shrewd.",
+"added": "2026-12-11"
+},
+{
+"id": "w20261211k",
+"topic": "words",
+"type": "word",
+"word": "Pellucid",
+"pos": "adjective",
+"defn": "Very clear, either in transparency or in being easy to understand.",
+"wrong": [
+"Deliberately vague so as to avoid commitment.",
+"Gloomy and lacking in light or energy."
+],
+"example": "His pellucid explanation made a confusing topic suddenly simple.",
+"origin": "From Latin 'pellucidus', from 'per' (through) and 'lucere' (to shine).",
+"added": "2026-12-11"
+},
+{
+"id": "w20261211l",
+"topic": "words",
+"type": "word",
+"word": "Loquacious",
+"pos": "adjective",
+"defn": "Tending to talk a great deal, often freely and easily.",
+"wrong": [
+"Unwilling to share information or feelings with others.",
+"Quick to take offence at small remarks."
+],
+"example": "The loquacious tour guide had a story about every building we passed.",
+"origin": "From Latin 'loqui', to speak.",
+"added": "2026-12-11"
 }
 ]
 }
