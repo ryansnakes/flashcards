@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-10",
+"updated": "2026-12-11",
 "quick": [
 {
 "id": "qf1",
@@ -2052,6 +2052,251 @@
 "example": "The film had a strong message, but its didactic final scene felt like a lecture.",
 "added": "2026-12-10",
 "origin": "From Greek 'didaktikos', from 'didaskein', to teach."
+},
+{
+"id": "q20261211a",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Bank of England",
+"The Bank of Scotland"
+],
+"a": 0,
+"why": "The Bank of England was founded in 1694; the Bank of Scotland followed in 1695.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211b",
+"topic": "history",
+"type": "myth",
+"text": "The Egyptian pyramids were built by slaves.",
+"answer": false,
+"why": "Evidence from workers' villages and tombs suggests most builders were paid labourers, not slaves.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211c",
+"topic": "history",
+"type": "wow",
+"text": "The pound sterling is often described as the world's oldest currency still in use, dating back more than 1,200 years to Anglo-Saxon England.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211d",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who said humans are 'condemned to be free'?",
+"opts": [
+"Jean-Paul Sartre",
+"Søren Kierkegaard",
+"Albert Camus"
+],
+"a": 0,
+"why": "Sartre used the phrase to argue we can't escape responsibility for our choices.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211e",
+"topic": "philosophy",
+"type": "wow",
+"text": "Philosopher Ludwig Wittgenstein was born into one of Europe's richest families, then gave his entire inheritance away to his siblings.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211f",
+"topic": "finance",
+"type": "myth",
+"text": "Checking your own credit score lowers it.",
+"answer": false,
+"why": "Checking your own score is a 'soft search', which lenders can't see and which doesn't affect it.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211g",
+"topic": "finance",
+"type": "wow",
+"text": "The world's first government-issued paper money appeared in China around 1,000 years ago, during the Song dynasty.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211h",
+"topic": "psychology",
+"type": "pick",
+"q": "In Milgram's 1960s obedience study, roughly what share of participants went all the way to the maximum 450 volts?",
+"opts": [
+"About 10%",
+"About 65%",
+"About 95%"
+],
+"a": 1,
+"why": "In the best-known version, 26 of 40 participants (65%) obeyed to the end. No real shocks were given.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211i",
+"topic": "psychology",
+"type": "myth",
+"text": "We tend to remember the first and last items on a list better than the middle ones.",
+"answer": true,
+"why": "It's called the serial position effect: the primacy and recency effects boost the start and end.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211j",
+"topic": "skills",
+"type": "pick",
+"q": "Which knot makes a fixed loop that won't slip?",
+"opts": [
+"Bowline",
+"Reef knot",
+"Clove hitch"
+],
+"a": 0,
+"why": "The bowline forms a secure loop and is easy to untie, which is why sailors love it.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211k",
+"topic": "skills",
+"type": "myth",
+"text": "Peeing on a jellyfish sting helps.",
+"answer": false,
+"why": "It doesn't help and can make it worse. Rinsing with seawater (not fresh water) is the usual advice.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211l",
+"topic": "business",
+"type": "pick",
+"q": "Costco's US hot dog and drink combo has cost $1.50 since…",
+"opts": [
+"1985",
+"2005",
+"2015"
+],
+"a": 0,
+"why": "The price has stayed at $1.50 since 1985, becoming a symbol of Costco's low prices.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211m",
+"topic": "markets",
+"type": "myth",
+"text": "The FTSE 100 is made up of the 100 UK-listed companies with the highest revenues.",
+"answer": false,
+"why": "It's ranked by market value (share price times number of shares), not by revenue.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211n",
+"topic": "science",
+"type": "pick",
+"q": "Which is hotter?",
+"opts": [
+"The surface of the Sun",
+"A lightning bolt"
+],
+"a": 1,
+"why": "Lightning can reach around 30,000°C, several times hotter than the Sun's surface at about 5,500°C.",
+"added": "2026-12-11"
+},
+{
+"id": "q20261211o",
+"topic": "politics",
+"type": "myth",
+"text": "The Speaker of the House of Commons stays an MP but gives up their party.",
+"answer": true,
+"why": "The Speaker must be politically impartial, so they leave their party but still represent their constituency.",
+"added": "2026-12-11"
+},
+{
+"id": "w20261211a",
+"topic": "politics",
+"type": "word",
+"word": "Lame duck",
+"pos": "noun",
+"defn": "A politician or government still in office but with little real power, usually because they're about to leave.",
+"wrong": [
+"A politician who changes party halfway through a term in office.",
+"A bill that passes one chamber but is never debated in the other."
+],
+"example": "With an election weeks away, the outgoing president was widely seen as a lame duck.",
+"added": "2026-12-11",
+"origin": "It began as 18th-century London Stock Exchange slang for a trader who couldn't pay their debts."
+},
+{
+"id": "w20261211b",
+"topic": "politics",
+"type": "word",
+"word": "Tactical voting",
+"pos": "noun",
+"defn": "Voting for a candidate who isn't your first choice in order to stop a less-preferred candidate from winning.",
+"wrong": [
+"Voting in several elections on the same day to save time and money.",
+"Spoiling a ballot paper on purpose to protest against every candidate."
+],
+"example": "Polls suggested tactical voting could decide several close seats.",
+"added": "2026-12-11"
+},
+{
+"id": "w20261211c",
+"topic": "politics",
+"type": "word",
+"word": "Windfall tax",
+"pos": "noun",
+"defn": "A one-off extra tax on companies that earn unusually large profits from events outside their control.",
+"wrong": [
+"A tax charged on money people inherit from a relative's estate.",
+"A tax added to fuel prices during periods of stormy weather."
+],
+"example": "After energy prices soared, the government introduced a windfall tax on oil and gas producers.",
+"added": "2026-12-11"
+},
+{
+"id": "w20261211d",
+"topic": "words",
+"type": "word",
+"word": "Inveterate",
+"pos": "adjective",
+"defn": "Having a long-standing habit or trait that is unlikely to change.",
+"wrong": [
+"Showing deep respect towards people in positions of authority.",
+"Being unable to make a firm decision when under pressure."
+],
+"example": "An inveterate note-taker, she filled three notebooks every term.",
+"added": "2026-12-11",
+"origin": "From Latin 'inveteratus', meaning 'made old', from 'vetus', 'old'."
+},
+{
+"id": "w20261211e",
+"topic": "words",
+"type": "word",
+"word": "Circumlocution",
+"pos": "noun",
+"defn": "The use of many words where fewer would do, especially to avoid saying something directly.",
+"wrong": [
+"The act of travelling all the way around a place or region.",
+"A formal speech given at the opening of a public ceremony."
+],
+"example": "His email was pure circumlocution: three paragraphs to say the deadline had slipped.",
+"added": "2026-12-11",
+"origin": "From Latin 'circum', 'around', and 'locutio', 'speaking'."
+},
+{
+"id": "w20261211f",
+"topic": "words",
+"type": "word",
+"word": "Truculent",
+"pos": "adjective",
+"defn": "Eager to argue or fight; aggressively defiant.",
+"wrong": [
+"Slow, careful and reluctant to take risks.",
+"Openly cheerful even in difficult circumstances."
+],
+"example": "The truculent minister refused to answer any of the committee's questions.",
+"added": "2026-12-11",
+"origin": "From Latin 'truculentus', from 'trux', 'fierce'."
 }
 ]
 }

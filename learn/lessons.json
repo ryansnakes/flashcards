@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-10",
+"updated": "2026-12-11",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -3694,6 +3694,380 @@
 }
 ],
 "added": "2026-12-10"
+},
+{
+"id": "x20261211a",
+"topic": "news",
+"title": "Why US shares slid 3% in a day",
+"level": 1,
+"hook": "Almost every company in America's biggest share index fell on the same day, and inflation news wasn't the trigger.",
+"body": "On Thursday 10 December, the S&P 500 fell 2.9% and the Dow Jones dropped about 1,500 points. It was the broadest fall of the year: 474 of the index's 503 members ended lower. Asian markets followed on Friday morning, with South Korea's Kospi down around 4%.\n\nThe main reason given was the Federal Reserve. A day earlier it raised interest rates to 4–4.25% and signalled more rises in 2027. Higher rates make borrowing dearer and make future profits worth less today. US inflation figures out the same day came in at 3.7%, exactly as expected. Worries about AI spending also weighed, after a big data-centre project paused.\n\nSupporters of the Fed say rates must rise while inflation stays high. Critics, including President Trump, say the hikes risk hurting growth.",
+"example": "Nvidia fell 5.5%, and an index of US bank shares slipped into a 'bear market', more than 20% below its August peak.",
+"fact": "A share index can fall sharply even when the economic data come in exactly as forecast, because prices react to expectations about the future.",
+"quiz": {
+"q": "Why do higher interest rates tend to push share prices down?",
+"opts": [
+"They ban companies from borrowing",
+"Future profits are worth less today and safer assets pay more",
+"They force companies to cut dividends to zero",
+"They make shares illegal to buy on credit"
+],
+"a": 1,
+"why": "Higher rates raise the return on safe assets and shrink the present value of future earnings."
+},
+"followups": [
+{
+"q": "Why did inflation data not cause the fall?",
+"a": "November's figures matched forecasts: prices fell 0.1% on the month and were up 3.7% on the year. Markets had already priced that in. The surprise was the Fed's signal of further rises next year, which shifted expectations about where rates are heading."
+},
+{
+"q": "What is a 'bear market'?",
+"a": "It usually means a fall of 20% or more from a recent peak. US bank shares hit that threshold this week. It describes what prices have done, not what they will do next, and some bear markets reverse quickly."
+},
+{
+"q": "Does this affect the UK?",
+"a": "Often, yes. Global investors react to the Fed, so falls on Wall Street tend to spread to London and Asia. The Bank of England also meets on 17 December, and markets expect it to raise rates too."
+}
+],
+"added": "2026-12-11",
+"sources": [
+{
+"name": "Saxo: Asia market quick take, 11 December 2026",
+"url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+},
+{
+"name": "Newsquawk via StockNow: Asia-Pac opening news, 11 December 2026",
+"url": "https://stocknow.ai/en/breaking-news/oi44pzbganqc75ghtcqwxfo3/newsquawk-daily-asia-pac-opening-news-11th-december-2026"
+},
+{
+"name": "Rio Times: global economy briefing, 11 December 2026",
+"url": "https://www.riotimesonline.com/global-economy-briefing-december-11-2026"
+}
+]
+},
+{
+"id": "x20261211b",
+"topic": "history",
+"title": "The Panic of 1907: one banker saves Wall Street",
+"level": 2,
+"hook": "Before America had a central bank, its financial system was rescued by a 70-year-old man in his private library.",
+"body": "In October 1907, a failed attempt to corner the shares of a copper company dragged down bankers linked to it. Depositors panicked and queued to pull money out of the Knickerbocker Trust, one of New York's biggest trust companies. It collapsed, and fear spread to other banks and to the stock market.\n\nThe US had no central bank to lend in a crisis. So J. P. Morgan, the country's most powerful banker, stepped in. He gathered bank and trust bosses, pushed them to pool money to prop up weaker firms, and decided which ones to save.\n\nIt worked, but it shocked politicians that the system depended on one private citizen. That fear led to the Federal Reserve Act of 1913, which created America's central bank.",
+"example": "Morgan reportedly locked bankers inside his library overnight in November 1907 until they agreed to a rescue fund for the trust companies.",
+"fact": "The Federal Reserve, now the world's most watched central bank, was born largely out of the Panic of 1907.",
+"quiz": {
+"q": "What lasting change did the Panic of 1907 lead to?",
+"opts": [
+"The end of the gold standard",
+"The creation of the Federal Reserve",
+"The founding of the New York Stock Exchange",
+"A ban on trust companies"
+],
+"a": 1,
+"why": "The panic convinced Congress that the US needed a central bank, created by the Federal Reserve Act of 1913."
+},
+"followups": [
+{
+"q": "What was a trust company?",
+"a": "A financial firm that took deposits and made loans like a bank, but with lighter rules and smaller cash reserves. That made them profitable in good times and fragile in a panic, because they had less to pay out when depositors rushed in."
+},
+{
+"q": "Why did Morgan get to decide who survived?",
+"a": "He controlled enormous capital and was trusted by other bankers, so his word could unlock funds. He saved firms he judged sound and let others fail. Many people thought that much private power over the economy was dangerous."
+},
+{
+"q": "How is a modern central bank different?",
+"a": "It can create money and lend it to banks in a crisis, so it doesn't depend on rich individuals. In 2008, the Fed and Bank of England played the role Morgan played in 1907, but on a far larger scale."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211c",
+"topic": "history",
+"title": "Overend Gurney and the birth of the rescue rulebook",
+"level": 3,
+"hook": "A London bank's collapse in 1866 produced the rules central banks still follow when panic strikes.",
+"body": "Overend, Gurney and Co was so big that it was called 'the bankers' bank'. It discounted bills for other firms, but made risky bets on railways and shipping. On 10 May 1866 it stopped paying, and a panic known as 'Black Friday' swept the City. The Bank of England pushed its interest rate to 10%.\n\nA few years later, journalist Walter Bagehot, editor of The Economist, wrote Lombard Street (1873). He argued that in a panic the central bank should act as 'lender of last resort': lend freely, at a high rate, against good collateral.\n\nThe idea is to stop sound banks failing just because everyone wants cash at once, while making help costly enough that no one relies on it.",
+"example": "In 2008, central banks lent huge sums to banks against collateral, a modern version of Bagehot's rule.",
+"fact": "Overend Gurney had become a public company less than a year before it collapsed, so thousands of new shareholders were caught out.",
+"quiz": {
+"q": "Bagehot's rule says a central bank in a panic should lend…",
+"opts": [
+"Nothing, to punish risk-takers",
+"Freely, at a high rate, against good collateral",
+"Only to the government",
+"At zero interest to everyone"
+],
+"a": 1,
+"why": "That's Bagehot's 'lender of last resort' principle from Lombard Street (1873)."
+},
+"followups": [
+{
+"q": "Why lend at a high rate?",
+"a": "A penalty rate means banks only borrow when they truly need to, and repay quickly. It also limits moral hazard: if emergency money were cheap, banks might take bigger risks, expecting a bailout."
+},
+{
+"q": "Why insist on good collateral?",
+"a": "It separates banks that are short of cash from banks that are truly bust. A solvent bank has decent assets to pledge; an insolvent one doesn't. The central bank aims to save the first kind, not prop up the second."
+},
+{
+"q": "Did the Bank of England save Overend Gurney?",
+"a": "No. It refused to rescue the firm, judging it insolvent, but it did lend heavily to other banks during the panic that followed. That helped stop the crisis spreading further."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211d",
+"topic": "philosophy",
+"title": "Hume's problem: why the sun might not rise",
+"level": 2,
+"hook": "You're certain the sun will rise tomorrow, but David Hume showed you can't actually prove it.",
+"body": "In the 18th century, Scottish philosopher David Hume asked a simple question: how do we know the future will be like the past? We assume it because it always has been. But that's circular: we're using past experience to justify trusting past experience.\n\nThis is the problem of induction. Science, habits and everyday life all rely on it, yet no logical proof backs it up. Hume concluded that we trust patterns out of custom, not reason.\n\nBertrand Russell later gave a darker example: a chicken fed every day by the farmer grows confident that food will keep coming, until the day the farmer wrings its neck. Long patterns can feel like guarantees when they're not.",
+"example": "For centuries Europeans assumed all swans were white, until Dutch explorers saw black swans in Australia in 1697.",
+"fact": "Nassim Taleb's book The Black Swan (2007) used Hume's problem to argue that rare, unpredictable events drive much of history and markets.",
+"quiz": {
+"q": "What does the problem of induction question?",
+"opts": [
+"Whether maths is true",
+"Whether past patterns justify beliefs about the future",
+"Whether other people have minds",
+"Whether we can trust our senses at all"
+],
+"a": 1,
+"why": "Hume asked how we can justify expecting the future to resemble the past."
+},
+"followups": [
+{
+"q": "Did Hume think we should stop trusting patterns?",
+"a": "No. He thought we can't help it, and that it's how humans survive. His point was humbler: our confidence comes from habit, not from a proof, so we should hold it a little more loosely."
+},
+{
+"q": "How does this apply to markets?",
+"a": "Models built on past data assume the future looks similar. Before 2008, many risk models treated a nationwide US house price fall as extremely unlikely because it hadn't happened recently. The pattern broke, and so did the models."
+},
+{
+"q": "Has anyone solved it?",
+"a": "Not to everyone's satisfaction. Karl Popper argued science doesn't prove theories by induction but tests them and tries to falsify them. Others defend probability-based reasoning. It remains one of philosophy's great open problems."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211e",
+"topic": "philosophy",
+"title": "Kierkegaard: anxiety is the dizziness of freedom",
+"level": 3,
+"hook": "A Danish philosopher argued that the queasy feeling of too many choices is the price of being free.",
+"body": "Søren Kierkegaard (1813–1855) is often called the father of existentialism. In The Concept of Anxiety (1844), he separated fear from anxiety. Fear has an object, like a dog or an exam. Anxiety has none: it's the unease of facing open possibilities.\n\nHis image is someone at the edge of a cliff. They're afraid of falling, but also unsettled by the realisation that they could jump. That, he wrote, is 'the dizziness of freedom'.\n\nFor Kierkegaard, anxiety isn't simply a problem to remove. It shows that you are free and responsible for who you become. Avoiding every choice to escape the feeling means letting others, or the crowd, decide for you.",
+"example": "Choosing a degree, a city or a career can feel dizzying because every option closes off others, which is exactly what Kierkegaard described.",
+"fact": "Kierkegaard published many of his books under made-up names, such as Johannes Climacus, so different 'authors' could argue with each other.",
+"quiz": {
+"q": "How did Kierkegaard distinguish anxiety from fear?",
+"opts": [
+"Anxiety is stronger than fear",
+"Fear has a specific object; anxiety faces open possibility",
+"Fear is mental; anxiety is physical",
+"They are exactly the same"
+],
+"a": 1,
+"why": "Fear is about something definite; anxiety is the unease of freedom and possibility."
+},
+"followups": [
+{
+"q": "How does this link to Sartre?",
+"a": "Sartre built on Kierkegaard, arguing we're 'condemned to be free' and that pretending we have no choice is bad faith. Kierkegaard was Christian and saw the answer in faith; Sartre was an atheist and saw it in owning your choices."
+},
+{
+"q": "What did he mean by 'the crowd'?",
+"a": "He distrusted public opinion as a way to dodge personal responsibility. Hiding in the crowd lets you avoid the anxiety of deciding for yourself, but at the cost of never really becoming yourself."
+},
+{
+"q": "Is his anxiety the same as clinical anxiety?",
+"a": "No. He was describing a basic feature of human freedom, not a medical condition. Clinical anxiety is a health issue that can be treated, and his ideas aren't a substitute for professional help."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211f",
+"topic": "finance",
+"title": "Banks don't lend your savings: they create money",
+"level": 3,
+"hook": "When a bank gives you a loan, it doesn't hand over someone else's deposit: it types new money into existence.",
+"body": "The textbook story says banks collect savings and lend them out. In 2014, the Bank of England published a paper, 'Money creation in the modern economy', explaining that it mostly works the other way round.\n\nWhen a bank makes a loan, it credits the borrower's account with a new deposit. That deposit is new money. Repaying the loan destroys it again. Most money in the UK today isn't notes and coins but bank deposits created this way.\n\nBanks can't create money without limit. They're constrained by whether loans will be profitable, by rules on capital and liquidity, and by interest rates set by the central bank, which affect how much people want to borrow.",
+"example": "When you take out a £10,000 car loan, your bank account rises by £10,000 the moment the loan is approved; no one else's balance falls.",
+"fact": "Notes and coins make up only around 3% of the money in the UK economy; the rest is mostly bank deposits.",
+"quiz": {
+"q": "According to the Bank of England, what happens when a bank makes a loan?",
+"opts": [
+"It lends out another customer's savings",
+"It creates a new deposit, which is new money",
+"It borrows the cash from the government",
+"It prints new banknotes"
+],
+"a": 1,
+"why": "Loans create deposits: the act of lending adds new money to the economy."
+},
+"followups": [
+{
+"q": "So why do banks want deposits at all?",
+"a": "Once you spend the loan, the money usually moves to another bank, and your bank must settle that transfer. Deposits give banks a stable, cheap source of funding to cover those outflows, which is why they compete for savers."
+},
+{
+"q": "What stops banks lending too much?",
+"a": "Regulators require them to hold capital to absorb losses, and enough liquid assets to survive outflows. Banks also need borrowers who can repay. Before 2008, weak limits let lending grow too fast, with painful results."
+},
+{
+"q": "Does this mean the central bank isn't in charge?",
+"a": "It still matters a lot. By setting interest rates, it influences how much people and firms want to borrow, and so how much money banks create. It just doesn't fix the quantity of money directly."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211g",
+"topic": "psychology",
+"title": "The peak-end rule: why endings matter most",
+"level": 2,
+"hook": "Your memory of an experience can improve if it lasts longer, as long as it ends better.",
+"body": "Daniel Kahneman and colleagues asked volunteers to hold a hand in painfully cold water. In one trial it was 60 seconds at 14°C. In another it was the same 60 seconds, then 30 more while the water warmed slightly. Asked which to repeat, most chose the longer one, even though it contained more pain in total.\n\nThe reason is the peak-end rule. We judge experiences mostly by their most intense moment and how they end, and largely ignore how long they lasted. Psychologists call that last part duration neglect.\n\nIt means the 'remembering self' and the 'experiencing self' can disagree. What felt worse moment by moment can be remembered as better.",
+"example": "A holiday with a miserable final day can be remembered worse than a shorter trip that ended on a high.",
+"fact": "In a 1990s study of colonoscopy patients, memories of discomfort tracked the worst moment and the final minutes far more than the length of the procedure.",
+"quiz": {
+"q": "Under the peak-end rule, what do we largely ignore when remembering an experience?",
+"opts": [
+"Its best moment",
+"Its worst moment",
+"How long it lasted",
+"How it ended"
+],
+"a": 2,
+"why": "Duration neglect means length barely affects how we remember an experience."
+},
+"followups": [
+{
+"q": "How do businesses use this?",
+"a": "Theme parks, restaurants and shops try to end on a high: a free sweet with the bill, a fun final ride, a smooth checkout. A good ending can lift the whole memory, even if the middle had queues or delays."
+},
+{
+"q": "Can I use it myself?",
+"a": "Yes. End revision sessions or workouts with something easier or enjoyable, and you'll remember them more fondly and be likelier to return. In a presentation, finish with your strongest point rather than trailing off."
+},
+{
+"q": "Is the rule always true?",
+"a": "It's a strong tendency, not a law. Some studies find duration matters more in certain situations, and personal meaning also shapes memory. But peaks and endings reliably carry outsized weight."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211h",
+"topic": "skills",
+"title": "The rule of twelfths: read the tide like a local",
+"level": 2,
+"hook": "The sea doesn't rise at a steady pace, and a simple counting trick tells you when it moves fastest.",
+"body": "On most coasts, tides go from low to high in about six hours. The rule of twelfths splits that into hourly chunks of the total range: 1/12 in hour one, 2/12 in hour two, 3/12 in hours three and four, 2/12 in hour five and 1/12 in hour six.\n\nSo the water changes slowly near high and low tide, and fastest in the middle hours. If the range is 6 metres, it rises 1.5 metres in the third hour alone.\n\nFor surfers and swimmers this matters. Some breaks only work at certain depths, and fast-changing middle tides can also mean stronger currents. It's only a rough guide, so check a proper tide table for the details.",
+"example": "If low tide is at 9am with a 4-metre range, by noon the water will be about half way up, roughly 2 metres higher.",
+"fact": "Some places don't follow the rule at all: Southampton, for example, has an unusual double high tide.",
+"quiz": {
+"q": "Under the rule of twelfths, when does the tide change fastest?",
+"opts": [
+"In the first hour",
+"In the third and fourth hours",
+"In the sixth hour",
+"It's steady throughout"
+],
+"a": 1,
+"why": "The middle hours each move 3/12 of the range, the most of any hour."
+},
+"followups": [
+{
+"q": "Why is it shaped like that?",
+"a": "The tide rises and falls roughly like a smooth wave. Near the top and bottom, the curve flattens, so the change is slow; in the middle, it's steepest. The twelfths are a handy approximation of that curve."
+},
+{
+"q": "What is tidal range?",
+"a": "It's the height difference between high and low water. It's biggest on spring tides, around new and full moons, and smallest on neap tides. Bigger ranges mean faster-moving water in the middle hours."
+},
+{
+"q": "Does it matter for beach walks?",
+"a": "Yes. People get cut off by rising tides because the water seems to creep in slowly at first, then moves much faster. Knowing the middle hours are quickest helps you plan when to head back."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211i",
+"topic": "politics",
+"title": "What the House of Lords actually does",
+"level": 1,
+"hook": "Britain's second chamber is unelected, yet it can make the government think twice about its laws.",
+"body": "The House of Lords is the UK Parliament's upper chamber. Most members are life peers appointed for their careers or by party leaders, alongside 26 Church of England bishops. Nobody is elected to it.\n\nIts main job is scrutiny. Bills pass through the Lords line by line, and peers can propose amendments, which the Commons then accepts or rejects. Many members are experts, such as former judges, scientists or doctors.\n\nIts power is limited. Under the Parliament Acts of 1911 and 1949, it can delay most bills for about a year but not block them for good. Supporters say it adds expertise and a check on hasty laws. Critics say unelected members shouldn't shape laws at all.",
+"example": "The Hunting Act 2004 became law using the Parliament Acts, after the Lords refused to pass it.",
+"fact": "By convention (the Salisbury convention), the Lords doesn't block bills that carry out the governing party's election manifesto.",
+"quiz": {
+"q": "What can the House of Lords do to most bills passed by the Commons?",
+"opts": [
+"Block them permanently",
+"Delay them for about a year",
+"Nothing at all",
+"Send them to the courts"
+],
+"a": 1,
+"why": "The Parliament Acts let the Lords delay but not ultimately block most bills."
+},
+"followups": [
+{
+"q": "What about tax and spending bills?",
+"a": "Money bills, certified by the Speaker of the Commons, can only be delayed by the Lords for one month. This rule came from the 1911 Parliament Act, after the Lords rejected the 1909 'People's Budget'."
+},
+{
+"q": "Why not just elect it?",
+"a": "Reform has been debated for over a century. Supporters of elections say it would be more democratic. Opponents worry an elected chamber might challenge the Commons more often and lose its independent experts."
+},
+{
+"q": "What's a crossbencher?",
+"a": "A member of the Lords who doesn't belong to any political party. Crossbenchers are often experts from fields like law, medicine or the military, and they sit on benches that cross the chamber between the government and opposition sides."
+}
+],
+"added": "2026-12-11"
+},
+{
+"id": "x20261211j",
+"topic": "business",
+"title": "Costco: the shop that profits from its door",
+"level": 1,
+"hook": "Costco makes surprisingly little on what it sells; a big chunk of its profit comes from charging you to walk in.",
+"body": "Most retailers profit by marking up products. Costco flips that. It reportedly caps the markup on branded goods at around 14%, keeping prices low and stocking far fewer product lines than a normal supermarket, which gives it huge buying power for each one.\n\nThe real engine is membership fees. Members pay every year just to shop there, and those fees bring in a large share of Costco's profit. Low prices keep members renewing, and renewals keep fees flowing.\n\nIt's a loop: cheap prices attract members, members' fees let Costco keep prices cheap. Rivals find it hard to copy because they'd have to give up profits on products first.",
+"example": "Costco's hot dog and drink combo has cost $1.50 in the US since 1985, a famous symbol of its low-price promise.",
+"fact": "In the US and Canada, around 90% of Costco members renew their memberships each year.",
+"quiz": {
+"q": "Where does Costco earn a large share of its profit?",
+"opts": [
+"High markups on luxury goods",
+"Membership fees",
+"Advertising sold in its stores",
+"Selling customer data"
+],
+"a": 1,
+"why": "Membership fees are a major profit source, letting Costco keep product markups low."
+},
+"followups": [
+{
+"q": "Why stock so few products?",
+"a": "Fewer lines mean Costco buys each one in enormous volume, so suppliers give better prices. It also makes stores simpler to run. The trade-off is less choice, which Costco offsets with low prices and its own Kirkland brand."
+},
+{
+"q": "Is Costco in the UK?",
+"a": "Yes. It opened its first UK warehouse in 1993 and now has stores across the country. As in the US, shoppers need a membership, available to businesses and, in the UK, to certain eligible individuals."
+},
+{
+"q": "Do other firms use the same model?",
+"a": "Amazon Prime is similar in spirit: an annual fee builds loyalty and encourages more buying. Gyms and some software firms also earn steady income from memberships rather than individual sales."
+}
+],
+"added": "2026-12-11"
 }
 ]
 }
