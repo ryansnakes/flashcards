@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "quick": [
 {
 "id": "qf1",
@@ -2544,6 +2544,251 @@
 "example": "The loquacious tour guide had a story about every building we passed.",
 "origin": "From Latin 'loqui', to speak.",
 "added": "2026-12-11"
+},
+{
+"id": "q20261212a",
+"topic": "philosophy",
+"type": "wow",
+"text": "The followers of Pythagoras reportedly had a strict rule against eating beans.",
+"added": "2026-12-12",
+"why": "Ancient writers gave various explanations, from beliefs about souls to digestion, and nobody knows for sure why."
+},
+{
+"id": "q20261212b",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Confucius's death",
+"Plato writing the Republic"
+],
+"a": 0,
+"why": "Confucius died in 479 BC; Plato wrote the Republic around a century later.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212c",
+"topic": "philosophy",
+"type": "myth",
+"text": "Occam's razor says the simplest explanation is always true.",
+"answer": false,
+"why": "It's a rule of thumb: don't add assumptions you don't need. Simpler explanations are preferred, not guaranteed correct.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212d",
+"topic": "history",
+"type": "pick",
+"q": "Which is older?",
+"opts": [
+"The University of Oxford",
+"The Aztec city of Tenochtitlan"
+],
+"a": 0,
+"why": "Teaching at Oxford existed by 1096, while Tenochtitlan was founded around 1325.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212e",
+"topic": "history",
+"type": "myth",
+"text": "Ancient Romans used rooms called vomitoriums to throw up during feasts.",
+"answer": false,
+"why": "A vomitorium was a passageway that let crowds 'spew out' of an amphitheatre quickly.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212f",
+"topic": "history",
+"type": "wow",
+"text": "The 'Great Stink' of 1858, when the Thames smelled so bad that Parliament struggled to work, helped push MPs to fund Joseph Bazalgette's London sewers.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212g",
+"topic": "finance",
+"type": "pick",
+"q": "Your savings earn 3% while inflation is 4%. Roughly what's your real return?",
+"opts": [
+"-1%",
+"1%",
+"7%"
+],
+"a": 0,
+"why": "Real return is roughly interest minus inflation, so your money buys about 1% less each year.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212h",
+"topic": "finance",
+"type": "myth",
+"text": "Higher-rate taxpayers pay 40% income tax on all their income.",
+"answer": false,
+"why": "UK income tax is banded: 40% applies only to the slice of income above the higher-rate threshold.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212i",
+"topic": "finance",
+"type": "wow",
+"text": "The world's first cash machine opened at a Barclays branch in Enfield, London, in June 1967. Comedy actor Reg Varney made the first withdrawal.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212j",
+"topic": "psychology",
+"type": "pick",
+"q": "In Kahneman and Tversky's famous 'Linda problem', most people judged which more likely?",
+"opts": [
+"Linda is a bank teller",
+"Linda is a bank teller and active in the feminist movement"
+],
+"a": 1,
+"why": "Most chose the second, though two things being true together can't be more likely than one of them alone: the conjunction fallacy.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212k",
+"topic": "psychology",
+"type": "myth",
+"text": "You learn best when taught in your preferred 'learning style', such as visual or auditory.",
+"answer": false,
+"why": "Studies testing this have found little evidence that matching teaching to a supposed learning style improves results.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212l",
+"topic": "skills",
+"type": "pick",
+"q": "In surf etiquette, who usually has priority on a wave?",
+"opts": [
+"The surfer closest to the peak",
+"The first to stand up",
+"Whoever paddles hardest"
+],
+"a": 0,
+"why": "The surfer nearest where the wave starts breaking has right of way; taking it from them is 'dropping in'.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212m",
+"topic": "skills",
+"type": "wow",
+"text": "Fall into cold water? The RNLI's advice is to 'float to live': lean back and float for about 60 to 90 seconds while the initial cold shock and gasping pass.",
+"added": "2026-12-12",
+"why": "Cold water shock can make people inhale water if they panic and thrash."
+},
+{
+"id": "q20261212n",
+"topic": "tech",
+"type": "pick",
+"q": "Roughly how often is a new block added to the Bitcoin blockchain?",
+"opts": [
+"Every 10 seconds",
+"Every 10 minutes",
+"Once a day"
+],
+"a": 1,
+"why": "The network adjusts its puzzle difficulty to keep blocks coming about every 10 minutes.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212o",
+"topic": "science",
+"type": "myth",
+"text": "Lactic acid causes the muscle soreness you feel a day or two after exercise.",
+"answer": false,
+"why": "Lactate clears within about an hour; delayed soreness comes from tiny muscle damage and repair.",
+"added": "2026-12-12"
+},
+{
+"id": "w20261212a",
+"topic": "politics",
+"type": "word",
+"word": "Brinkmanship",
+"pos": "noun",
+"defn": "The tactic of pushing a dangerous situation close to disaster to force the other side to back down.",
+"wrong": [
+"The practice of setting firm limits on government spending to reduce national debt.",
+"The process of redrawing borders between countries after a war has ended."
+],
+"example": "Both parties accused each other of brinkmanship as the budget deadline approached.",
+"added": "2026-12-12",
+"origin": "Popularised during the Cold War in the 1950s, from the idea of going to the brink of war."
+},
+{
+"id": "w20261212b",
+"topic": "politics",
+"type": "word",
+"word": "Continuing resolution",
+"pos": "noun",
+"defn": "A temporary US law that keeps government departments funded at existing levels until a full budget is passed.",
+"wrong": [
+"A permanent change to the US Constitution approved by a majority of state legislatures.",
+"A formal vote by Congress to remove a sitting official from office."
+],
+"example": "Congress passed a continuing resolution hours before the deadline to avoid a government shutdown.",
+"added": "2026-12-12"
+},
+{
+"id": "w20261212c",
+"topic": "politics",
+"type": "word",
+"word": "Technocrat",
+"pos": "noun",
+"defn": "A person chosen to govern or advise because of technical expertise rather than political allegiance.",
+"wrong": [
+"A politician who wins office mainly by promising to cut taxes for businesses.",
+"An official who oversees the counting of votes during national elections."
+],
+"example": "After the crisis, a former central banker was appointed to lead a government of technocrats.",
+"added": "2026-12-12",
+"origin": "From Greek tekhnē, 'skill' or 'craft', and kratos, 'power'."
+},
+{
+"id": "w20261212d",
+"topic": "words",
+"type": "word",
+"word": "Mendacious",
+"pos": "adjective",
+"defn": "Not telling the truth; habitually lying.",
+"wrong": [
+"Showing great generosity towards people who have wronged you.",
+"Extremely careful and precise about small details."
+],
+"example": "The inquiry found the company's statements to investors had been mendacious.",
+"added": "2026-12-12",
+"origin": "From Latin mendax, meaning 'lying'."
+},
+{
+"id": "w20261212e",
+"topic": "words",
+"type": "word",
+"word": "Insouciant",
+"pos": "adjective",
+"defn": "Showing a relaxed lack of concern about something.",
+"wrong": [
+"Easily irritated by small inconveniences or delays.",
+"Eager to please people in positions of authority."
+],
+"example": "He strolled into the exam with an insouciant grin, as if he'd revised for weeks.",
+"added": "2026-12-12",
+"origin": "From French, literally 'not caring', from souci, 'care' or 'worry'."
+},
+{
+"id": "w20261212f",
+"topic": "words",
+"type": "word",
+"word": "Prosaic",
+"pos": "adjective",
+"defn": "Ordinary and unimaginative; lacking excitement or poetic beauty.",
+"wrong": [
+"Expressed with unusual elegance and emotional depth.",
+"Deliberately confusing in order to mislead people."
+],
+"example": "The truth behind the 'haunted' house was prosaic: a loose window frame rattling in the wind.",
+"added": "2026-12-12",
+"origin": "From Latin prosa, 'prose', as opposed to poetry."
 }
 ]
 }

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -4438,6 +4438,376 @@
 }
 ],
 "added": "2026-12-11"
+},
+{
+"id": "x20261212a",
+"topic": "news",
+"title": "Trump announces holiday ceasefires in Ukraine",
+"level": 1,
+"hook": "After nearly five years of war, Russia and Ukraine may get two short pauses in the fighting over the New Year.",
+"body": "On 11 December, President Trump said that Vladimir Putin had agreed in a phone call to two holiday ceasefires: from 31 December to 2 January, and from 6 to 8 January, covering New Year and Orthodox Christmas on 7 January. A pause over 24 to 26 December was still 'being considered'. Trump also said negotiators in Abu Dhabi had finalised a swap of 3,404 prisoners, split evenly between the two sides.\n\nIt matters because it is one of the few concrete steps in US-led peace efforts. At the time of reporting, neither Kyiv nor Moscow had confirmed the terms, and the news came hours after a car bomb in central Kyiv killed a Ukrainian general.\n\nSupporters argue small truces and swaps build trust for a wider deal. Sceptics argue short pauses leave the hardest questions, like territory, untouched and are easily broken.",
+"example": "A prisoner swap is a bit like a deposit in negotiations: it costs each side something, but shows the other that deals can actually be delivered.",
+"fact": "Orthodox Christmas falls on 7 January because many Orthodox churches still date religious festivals using the old Julian calendar, now 13 days behind ours.",
+"quiz": {
+"q": "How many prisoners did Trump say would be exchanged?",
+"opts": [
+"340",
+"1,000",
+"3,404",
+"10,000"
+],
+"a": 2,
+"why": "Trump said 3,404 prisoners would be swapped, half from each side."
+},
+"followups": [
+{
+"q": "Why announce short ceasefires rather than a full peace deal?",
+"a": "Full deals need agreement on borders, security guarantees and sanctions, which are the hardest issues. Short, dated pauses are easier to agree and to check. Negotiators often use them to test whether each side keeps its word before attempting bigger steps."
+},
+{
+"q": "Have holiday truces worked before?",
+"a": "The most famous is the unofficial Christmas truce of 1914 on the Western Front, when some British and German soldiers met in no man's land. It was local and short-lived. More recent short truces in various conflicts have often been accused of being broken within hours."
+},
+{
+"q": "Why do prisoner swaps happen even while fighting continues?",
+"a": "Both sides want their people home, and each released prisoner is a visible win for a government at home. Swaps can be arranged through mediators without either side giving up military ground, which is why they have continued throughout this war."
+}
+],
+"added": "2026-12-12",
+"sources": [
+{
+"name": "CBS News: Trump says Putin agreed to holiday ceasefire and prisoner swap",
+"url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+},
+{
+"name": "ABC News (AP): Trump says Putin agreed to 2 holiday ceasefires",
+"url": "https://abcnews.com/US/wireStory/trump-putin-agreed-2-holiday-ceasefires-ukraine-finalized-138851513"
+}
+]
+},
+{
+"id": "x20261212b",
+"topic": "philosophy",
+"title": "Seneca: life isn't short, we waste it",
+"level": 2,
+"hook": "A Roman multimillionaire wrote one of history's sharpest essays on how people throw their time away.",
+"body": "Around 49 AD, the Stoic Seneca wrote On the Shortness of Life. His argument: 'It is not that we have a short time to live, but that we waste a lot of it.' People guard their money fiercely, he noted, yet hand over their hours to anyone who asks.\n\nSeneca's targets were people who are always busy but never present: chasing status, pleasing others, postponing real living until retirement. He called planning to live 'later' a gamble on a future nobody is promised.\n\nHis fix is very Stoic. Treat time as your most valuable asset, spend it deliberately, and give your attention to thinking, learning and people who matter. The past, he said, is the one part of life that can't be taken from you, so a well-spent day is never lost.",
+"example": "Scrolling for an hour feels free, but Seneca would ask: would you hand a stranger £50 as easily as you just handed them that hour?",
+"fact": "Seneca preached simple living while being one of the richest men in Rome, partly through his role as adviser to the Emperor Nero.",
+"quiz": {
+"q": "What does Seneca say is the real problem with life's length?",
+"opts": [
+"Life is genuinely too short",
+"We waste much of the time we have",
+"We sleep too much",
+"Fate decides it for us"
+],
+"a": 1,
+"why": "His key claim is that life is long enough if we use it well."
+},
+"followups": [
+{
+"q": "Isn't it hypocritical for a rich man to preach simplicity?",
+"a": "Critics in his own time said so. Seneca replied that a wise person can own wealth without being owned by it, and that he was still a student of philosophy rather than a finished sage. Whether that defence convinces you is a classic debate about Stoicism."
+},
+{
+"q": "How does this connect to the dichotomy of control?",
+"a": "Stoics say only our choices and attention are truly ours. Time is where those choices show up. Seneca is applying the dichotomy of control to the calendar: you can't control how long you live, but you can control how you spend today."
+},
+{
+"q": "Is there a modern version of this idea?",
+"a": "Oliver Burkeman's book Four Thousand Weeks, named after the length of an average life, draws on similar thinking. It argues that productivity tricks can't save you, because you'll never get everything done, so you should choose what matters and accept missing out on the rest."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212c",
+"topic": "philosophy",
+"title": "Pascal's wager: betting on belief",
+"level": 2,
+"hook": "A 17th-century maths genius turned the question of God into a bet with a payoff table.",
+"body": "Blaise Pascal, who helped invent probability theory, made an argument published after his death in Pensées (1670). Treat belief in God like a wager. If you believe and God exists, the reward is infinite. If you believe and God doesn't exist, you lose a little. If you don't believe and God exists, the loss is enormous. So, he argued, belief is the rational bet.\n\nIt's really an expected-value calculation: even a tiny chance multiplied by an infinite payoff swamps everything else.\n\nCritics have pushed back for centuries. Which god should you bet on, when religions make rival claims? Can you actually choose to believe something just because it pays? And would a god reward belief adopted as a calculation? Whatever your view, the wager is a famous test case for reasoning about tiny probabilities and huge stakes.",
+"example": "Buying insurance on your phone uses similar logic: a small, certain cost to guard against an unlikely but painful loss.",
+"fact": "At about 19, Pascal built one of the first mechanical calculators, the Pascaline, to help his father with tax calculations.",
+"quiz": {
+"q": "What kind of reasoning sits at the heart of Pascal's wager?",
+"opts": [
+"Expected value",
+"Historical evidence",
+"Personal experience",
+"Scientific experiment"
+],
+"a": 0,
+"why": "Pascal weighs probabilities against payoffs, the basis of expected value."
+},
+"followups": [
+{
+"q": "What is the 'many gods' objection?",
+"a": "The wager assumes a simple choice between one god and none. But if many possible gods exist, each with different demands, betting on one might anger another. Critics say the payoff table falls apart once there are many rival options, each with infinite stakes."
+},
+{
+"q": "Does this idea show up outside religion?",
+"a": "Yes. Similar reasoning appears in debates about rare catastrophic risks, such as pandemics or extreme climate outcomes: if the damage would be enormous, some argue it's worth paying to reduce even a small chance of it. Others warn this logic can justify almost anything."
+},
+{
+"q": "What did Pascal contribute to probability?",
+"a": "In 1654, Pascal and Pierre de Fermat exchanged letters about how to fairly split the stakes of an unfinished gambling game. Their solution laid foundations of probability theory, including the idea of expected value that his wager relies on."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212d",
+"topic": "history",
+"title": "Charles Ponzi: the man who became a scam",
+"level": 2,
+"hook": "In 1920 a Boston clerk promised 50% returns in 45 days, and his name has meant fraud ever since.",
+"body": "Charles Ponzi spotted a real quirk: international reply coupons, which could be bought cheaply in some countries and swapped for US stamps worth more. On paper that was a small arbitrage. In practice, the paperwork made it impossible to do at scale.\n\nSo Ponzi paid early investors with money from newer ones. Promising 50% in 45 days, he drew in thousands of people. Word-of-mouth from those being paid brought more cash in. By August 1920, newspaper investigations and auditors exposed him, and investors lost around $20 million.\n\nEvery Ponzi scheme shares one weakness: it needs ever more new money. When inflows slow, it collapses. That's why unusually high, steady returns with vague explanations are a classic warning sign.",
+"example": "If an 'investment' pays you 5% a month like clockwork while the market swings wildly, ask where the money actually comes from.",
+"fact": "Bernie Madoff's scheme, exposed in December 2008, is the largest known Ponzi fraud, with about $65 billion in fake account balances.",
+"quiz": {
+"q": "How did Ponzi actually pay his early investors?",
+"opts": [
+"Profits from stamp coupons",
+"Money from newer investors",
+"Bank loans",
+"Gold reserves"
+],
+"a": 1,
+"why": "The coupon trade couldn't scale, so new deposits funded old payouts."
+},
+"followups": [
+{
+"q": "What's the difference between a Ponzi scheme and a pyramid scheme?",
+"a": "In a Ponzi scheme, one operator secretly pays old investors with new money, and investors think it's a real business. In a pyramid scheme, members openly recruit others and earn from their joining fees. Both collapse when recruitment dries up."
+},
+{
+"q": "Why did Madoff survive so much longer than Ponzi?",
+"a": "Madoff promised modest, steady returns of around 10% a year instead of absurd ones, which drew less suspicion. He was also a respected Wall Street figure. Analyst Harry Markopolos warned regulators for years that the returns were mathematically implausible, but was largely ignored."
+},
+{
+"q": "How can you spot a Ponzi-style scam today?",
+"a": "Watch for guaranteed high returns, unusually smooth performance, pressure to recruit friends, vague or secret strategies, and trouble withdrawing money. In the UK, the FCA keeps a register of authorised firms and a warning list of known scams that anyone can check."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212e",
+"topic": "history",
+"title": "Mansa Musa: so rich he crashed gold's price",
+"level": 3,
+"hook": "A 14th-century king spent so much gold on one journey that he caused inflation in Cairo for years.",
+"body": "Mansa Musa ruled the Mali Empire in West Africa, which controlled huge gold fields. In 1324 he went on pilgrimage to Mecca with a caravan said to include thousands of people and camels carrying gold.\n\nPassing through Cairo, he gave gold away generously and spent heavily in its markets. The sudden flood of gold reduced its value. The Arab historian al-Umari, writing years later, reported that gold's price in Cairo still hadn't recovered over a decade on.\n\nIt's a vivid lesson in inflation: money is only worth what it can buy. Dump a lot more of it into a market without more goods to match, and each unit buys less, whether it's gold coins in medieval Cairo or printed notes today.",
+"example": "Imagine a billionaire handing out £1,000 to every shopper in Exeter for a month: prices in the city would quickly rise.",
+"fact": "The Catalan Atlas of 1375, a famous European map, shows Mansa Musa on a throne holding a gold nugget.",
+"quiz": {
+"q": "Why did gold lose value in Cairo after Mansa Musa's visit?",
+"opts": [
+"The mines ran out",
+"A sudden flood of gold increased its supply",
+"Egypt banned gold",
+"Silver became fashionable"
+],
+"a": 1,
+"why": "More gold chasing the same goods meant each piece bought less."
+},
+"followups": [
+{
+"q": "Was Mansa Musa really the richest person ever?",
+"a": "He's often called that, but his wealth can't be measured in modern terms. He controlled much of the world's gold supply, which makes comparison with today's billionaires almost meaningless. 'Richest ever' lists that put a figure on him are educated guesses at best."
+},
+{
+"q": "Did the same thing happen anywhere else?",
+"a": "Yes. In the 1500s, huge amounts of silver from Spanish-controlled mines in the Americas, such as Potosí, flowed into Europe. Historians link it to a long period of rising prices known as the 'price revolution'."
+},
+{
+"q": "What else is Mali remembered for?",
+"a": "Timbuktu, within Mali's empire, became a famous centre of learning, with mosques and large collections of manuscripts. Mansa Musa is credited with bringing scholars and architects back from his pilgrimage, helping build its reputation."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212f",
+"topic": "finance",
+"title": "Credit spreads: the price of risk",
+"level": 3,
+"hook": "Bond markets put an exact price on how scared investors are, and you can read it every day.",
+"body": "A credit spread is the extra yield a company's bond pays compared with a government bond of the same length. If a five-year UK gilt yields 4% and a company's five-year bond yields 6%, the spread is 2 percentage points.\n\nThat gap pays investors for two risks: the company might default, and its bonds may be harder to sell quickly. Safer firms with high credit ratings have narrow spreads. Riskier 'high-yield' or 'junk' bonds, rated below BBB-, pay much wider ones.\n\nSpreads move with mood. In calm times investors accept little extra. In a panic, they demand far more, so spreads widen sharply, and companies find borrowing expensive just when they need cash. That's why traders and central banks watch spreads as a real-time stress gauge.",
+"example": "When a retailer's results disappoint, its bond yields can jump even while gilt yields stay flat: its spread has widened.",
+"fact": "During the 2008 crisis, the average US high-yield bond spread rose above 20 percentage points over Treasuries.",
+"quiz": {
+"q": "What does a widening credit spread usually signal?",
+"opts": [
+"Investors see more default risk",
+"Inflation is falling",
+"Companies are paying lower interest",
+"Government bonds are riskier"
+],
+"a": 0,
+"why": "Investors demand more extra yield when they fear defaults."
+},
+"followups": [
+{
+"q": "How does this link to bond prices moving opposite to yields?",
+"a": "If a company's spread widens, its bond's yield rises. Since the bond's fixed payments are now worth less relative to that higher required yield, its price falls. So bad news about a company shows up as both a wider spread and a lower bond price."
+},
+{
+"q": "Who decides credit ratings?",
+"a": "Mainly three agencies: S&P, Moody's and Fitch. They grade borrowers from AAA downwards. Their ratings were heavily criticised after 2008 for giving top grades to mortgage securities that later collapsed, partly because issuers paid for the ratings."
+},
+{
+"q": "Why do central banks care about spreads?",
+"a": "When spreads blow out, firms struggle to borrow, which can deepen a downturn. In 2020, the Bank of England and the US Federal Reserve bought corporate bonds partly to calm spreads and keep credit flowing to businesses."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212g",
+"topic": "psychology",
+"title": "Hyperbolic discounting: why future you loses",
+"level": 2,
+"hook": "You'd rather have £100 today than £110 tomorrow, but flip that when both are a month away.",
+"body": "Ask people: £100 now or £110 tomorrow? Many take the £100. Now ask: £100 in 30 days or £110 in 31 days? Most wait for the £110. It's the same one-day wait for the same £10, yet the choice flips.\n\nThat's hyperbolic discounting. We heavily devalue rewards that are delayed even slightly from now, but treat delays far in the future as fairly minor. So 'future you' is always going to start revising, save, or go to the gym, while 'present you' keeps choosing the sofa.\n\nThe fix is to make choices in advance, while the reward is still distant and you're thinking clearly. Automatic savings, pre-booked study sessions and deadlines with friends all lock in the decision before temptation arrives.",
+"example": "Setting £50 to move into savings the day your loan or wages land beats deciding each month whether to save.",
+"fact": "In Thaler and Benartzi's 'Save More Tomorrow' study, where workers pre-committed future pay rises to savings, average savings rates rose from about 3.5% to 13.6%.",
+"quiz": {
+"q": "Which tactic best beats hyperbolic discounting?",
+"opts": [
+"Relying on willpower in the moment",
+"Committing to the choice in advance",
+"Waiting until you feel motivated",
+"Rewarding yourself first"
+],
+"a": 1,
+"why": "Pre-commitment decides while the reward is still distant."
+},
+"followups": [
+{
+"q": "Why is it called 'hyperbolic'?",
+"a": "Plotting how much people value a reward against delay gives a curve shaped like a hyperbola: it drops steeply over the first short delays, then flattens. A perfectly consistent person would discount at a steady rate, which wouldn't produce preference flips."
+},
+{
+"q": "How is this used in UK pensions?",
+"a": "Since 2012, auto-enrolment has put most eligible workers into a workplace pension by default, and they must actively opt out. It uses inertia rather than willpower, and has greatly increased the number of private-sector workers saving into pensions."
+},
+{
+"q": "What's a Ulysses contract?",
+"a": "Named after Ulysses tying himself to the mast to hear the Sirens without steering onto the rocks. It means binding your future self, for example using an app that blocks social media during revision hours, so the tempting choice simply isn't available."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212h",
+"topic": "skills",
+"title": "Beach, reef or point: why waves break where they do",
+"level": 1,
+"hook": "Two spots a mile apart can serve totally different waves, and it's all about what's under the water.",
+"body": "A wave breaks when it reaches water shallow enough, roughly when the depth is similar to the wave's height. The seabed shapes how that happens.\n\nBeach breaks form over sandbanks. They're common, forgiving for learners, but change as storms shift the sand, so the best peaks move around. Fistral in Newquay is a famous one. Reef breaks happen over rock or coral. The bottom doesn't move, so waves break in the same place reliably, often more powerfully, but falling on a shallow reef hurts. Point breaks form where swell wraps around a headland and peels along it, giving long, predictable rides.\n\nKnowing the type tells you where to sit, what tide works, and how careful to be.",
+"example": "At a beach break, check where waves are peeling consistently before paddling out, because last week's sandbank might be gone.",
+"fact": "Chicama in Peru is famous as one of the longest left-hand waves in the world, with rides of well over a kilometre.",
+"quiz": {
+"q": "Why do beach breaks change from week to week?",
+"opts": [
+"The moon changes the sand",
+"Storms and currents shift the sandbanks",
+"Reefs grow quickly",
+"Wind changes the water depth"
+],
+"a": 1,
+"why": "Sandbanks move, so where waves break moves too."
+},
+"followups": [
+{
+"q": "Which type is best for beginners?",
+"a": "Usually a gentle beach break with a sandy bottom and lifeguards, ideally on smaller days. Reefs are shallow and hard, and points can be crowded with experienced surfers who expect you to know priority rules."
+},
+{
+"q": "How does the tide affect each break?",
+"a": "Tide changes the depth over the sandbank or reef, so some spots only work at low, mid or high tide. A reef might be too shallow at low tide and too deep to break at high. Local knowledge or surf forecasts usually say which tide suits a spot."
+},
+{
+"q": "What's a 'peak' and a 'shoulder'?",
+"a": "The peak is where a wave first starts to break. The shoulder is the unbroken, sloping part to either side, where surfers ride. 'Left' and 'right' describe which way the wave peels from the surfer's view as they ride it."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212i",
+"topic": "tech",
+"title": "How a blockchain actually works",
+"level": 2,
+"hook": "Bitcoin's real invention wasn't digital money but a way to agree on a record nobody can secretly edit.",
+"body": "A blockchain is a shared ledger, copied across thousands of computers. Transactions are grouped into blocks. Each block contains a 'hash' of the previous block: a short digital fingerprint that changes completely if even one character changes.\n\nThat's what makes it hard to tamper with. Alter an old transaction and its block's fingerprint changes, breaking the link to every block after it. Everyone else's copy would instantly disagree.\n\nTo add a block, Bitcoin uses 'proof of work': computers compete to solve a puzzle that takes huge computing effort, and the winner earns new bitcoin. Rewriting history would mean redoing all that work faster than the rest of the network, which is almost impossible. The cost is that it uses vast amounts of electricity.",
+"example": "Think of a group chat where every message quotes a fingerprint of the one before: deleting an old message would visibly break the chain for everyone.",
+"fact": "Bitcoin's first block, mined in January 2009, contains a Times headline: 'Chancellor on brink of second bailout for banks'.",
+"quiz": {
+"q": "What links each block to the one before it?",
+"opts": [
+"A password",
+"The previous block's hash",
+"A bank's approval",
+"The time of day"
+],
+"a": 1,
+"why": "Each block stores the previous block's fingerprint, chaining them together."
+},
+"followups": [
+{
+"q": "Who created Bitcoin?",
+"a": "Someone using the name Satoshi Nakamoto published the Bitcoin white paper in October 2008 and launched the network in 2009. Nakamoto stopped communicating publicly around 2010, and their real identity has never been confirmed."
+},
+{
+"q": "Is 'proof of stake' different?",
+"a": "Yes. Instead of burning electricity on puzzles, validators lock up their own coins as a deposit and can lose them if they cheat. Ethereum switched to proof of stake in 2022, cutting its energy use by over 99%, according to the Ethereum Foundation."
+},
+{
+"q": "Are blockchains useful outside crypto?",
+"a": "Companies have tested them for tracking supply chains and settling trades, but many projects found an ordinary shared database was cheaper and simpler. Blockchains mainly help when parties don't trust any single organisation to keep the record."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212j",
+"topic": "science",
+"title": "Why you ache two days after the gym",
+"level": 1,
+"hook": "That soreness isn't lactic acid, and it often peaks two days after you train.",
+"body": "Many people blame lactic acid for post-workout aches, but lactate is cleared from muscles within about an hour of exercise. The real cause of delayed onset muscle soreness, or DOMS, is tiny damage to muscle fibres and the inflammation and repair that follow.\n\nDOMS typically peaks 24 to 72 hours after exercise. It's worst after new movements and 'eccentric' work, where a muscle lengthens under load: lowering a heavy weight, running downhill, or your first surf session of the season.\n\nThe good news is the 'repeated bout effect'. After one tough session, the same exercise causes much less soreness next time, as muscles adapt. Gentle movement often eases it, and soreness alone isn't a reliable sign of a good workout.",
+"example": "Squats after months off can leave stairs feeling brutal on day two, while the same session a week later barely registers.",
+"fact": "Lactate isn't just waste: your heart and other muscles can use it as fuel.",
+"quiz": {
+"q": "When does delayed onset muscle soreness usually peak?",
+"opts": [
+"During exercise",
+"Within an hour",
+"24 to 72 hours after",
+"About a week later"
+],
+"a": 2,
+"why": "DOMS builds over a day or two as repair and inflammation develop."
+},
+"followups": [
+{
+"q": "Does stretching prevent soreness?",
+"a": "Research reviews have found that stretching before or after exercise has little to no effect on later soreness. Building up gradually is far more effective, because the repeated bout effect protects you as your body adapts."
+},
+{
+"q": "Is it OK to train while sore?",
+"a": "Usually, for normal DOMS. Light activity can even help. But sharp pain, swelling or pain in a joint rather than a muscle may be an injury. Very severe pain with dark urine after extreme exercise needs urgent medical help."
+},
+{
+"q": "Why does downhill running cause more soreness?",
+"a": "Going downhill, your thigh muscles work eccentrically: they lengthen while braking your body. Eccentric contractions put high strain on fewer muscle fibres, causing more microscopic damage, which is why downhill legs often hurt more than uphill ones."
+}
+],
+"added": "2026-12-12"
 }
 ]
 }
