@@ -2789,6 +2789,247 @@
 "example": "The truth behind the 'haunted' house was prosaic: a loose window frame rattling in the wind.",
 "added": "2026-12-12",
 "origin": "From Latin prosa, 'prose', as opposed to poetry."
+},
+{
+"id": "q20261212p",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote Leviathan (1651), describing life without government as 'nasty, brutish, and short'?",
+"opts": [
+"Thomas Hobbes",
+"John Locke",
+"Jean-Jacques Rousseau"
+],
+"a": 0,
+"why": "Hobbes argued people accept a powerful ruler to escape the chaos of a 'war of all against all'.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212q",
+"topic": "philosophy",
+"type": "wow",
+"text": "Philosopher Jeremy Bentham's preserved skeleton, dressed in his own clothes and topped with a wax head, sits on public display at University College London.",
+"added": "2026-12-12",
+"why": "He asked for it in his will; it's called the 'auto-icon'."
+},
+{
+"id": "q20261212r",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Teaching at Oxford University",
+"The founding of the Aztec capital Tenochtitlan"
+],
+"a": 0,
+"why": "Teaching at Oxford existed by 1096; Tenochtitlan was founded around 1325.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212s",
+"topic": "history",
+"type": "myth",
+"text": "Emperor Nero played the fiddle while Rome burned in AD 64.",
+"answer": false,
+"why": "The fiddle didn't exist yet, and the historian Tacitus says Nero was away in Antium when the fire started.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212t",
+"topic": "history",
+"type": "wow",
+"text": "Barings, the bank that collapsed in 1995, had helped finance the Louisiana Purchase in 1803, when the US bought a vast territory from France.",
+"added": "2026-12-12",
+"why": "It was one of the biggest financial deals of its era."
+},
+{
+"id": "q20261212u",
+"topic": "finance",
+"type": "pick",
+"q": "£10,000 grows at 6% a year for 40 years. Roughly how much does a 1% yearly fee cost you?",
+"opts": [
+"About £4,000",
+"About £32,000",
+"About £10,000"
+],
+"a": 1,
+"why": "At 6% you'd have about £103,000; at 5% after fees, about £70,000. Small fees compound too.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212v",
+"topic": "finance",
+"type": "myth",
+"text": "In the UK, the FSCS protects savings only up to £85,000 per person per bank.",
+"answer": false,
+"why": "The limit rose to £120,000 per person, per banking licence, from 1 December 2025.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212w",
+"topic": "psychology",
+"type": "myth",
+"text": "Experts can reliably read your personality from your handwriting.",
+"answer": false,
+"why": "Studies of graphology find it does no better than chance at predicting personality or job performance.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212x",
+"topic": "psychology",
+"type": "wow",
+"text": "Archive recordings later showed that guards in the famous 1971 Stanford Prison Experiment were encouraged by the researchers to act tough, undermining its classic conclusion.",
+"added": "2026-12-12",
+"why": "Historian Thibault Le Texier's 2018 archive research brought this to wide attention."
+},
+{
+"id": "q20261212y",
+"topic": "skills",
+"type": "pick",
+"q": "In the Pomodoro technique, how long is a standard focused work block?",
+"opts": [
+"25 minutes",
+"45 minutes",
+"60 minutes"
+],
+"a": 0,
+"why": "Francesco Cirillo named it after his tomato-shaped kitchen timer; each block is followed by a short break.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212z",
+"topic": "markets",
+"type": "myth",
+"text": "When a company does a 2-for-1 stock split, its shareholders become richer.",
+"answer": false,
+"why": "You get twice as many shares at half the price each, so your stake is worth the same.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212aa",
+"topic": "markets",
+"type": "wow",
+"text": "The New York Stock Exchange traces its origins to the Buttonwood Agreement of 1792, signed by 24 brokers, according to legend under a buttonwood tree on Wall Street.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212ab",
+"topic": "politics",
+"type": "pick",
+"q": "What's the minimum age to stand as an MP in the UK?",
+"opts": [
+"18",
+"21",
+"25"
+],
+"a": 0,
+"why": "It was lowered from 21 to 18 in 2006.",
+"added": "2026-12-12"
+},
+{
+"id": "q20261212ac",
+"topic": "science",
+"type": "wow",
+"text": "A day on Venus is longer than its year: it takes about 243 Earth days to spin once, but only about 225 to orbit the Sun.",
+"added": "2026-12-12",
+"why": "It also spins backwards compared with most planets."
+},
+{
+"id": "q20261212ad",
+"topic": "tech",
+"type": "myth",
+"text": "Deleting a file and emptying the bin instantly wipes its data from your drive.",
+"answer": false,
+"why": "Usually the system just marks the space as free, so data can linger until overwritten; SSDs often clear it sooner.",
+"added": "2026-12-12"
+},
+{
+"id": "w20261212g",
+"topic": "politics",
+"type": "word",
+"word": "Dovish",
+"pos": "adjective",
+"defn": "Favouring lower interest rates or a softer, more cautious policy approach, especially in central banking.",
+"wrong": [
+"Favouring rapid interest rate rises to fight inflation quickly, even at the cost of growth.",
+"Describing a government that avoids passing any new laws during an election year."
+],
+"example": "Markets rallied after the Bank of England's governor struck a dovish tone on future rate rises.",
+"added": "2026-12-12",
+"origin": "From 'dove', a symbol of peace, the opposite of 'hawk'."
+},
+{
+"id": "w20261212h",
+"topic": "politics",
+"type": "word",
+"word": "Pork barrel",
+"pos": "noun",
+"defn": "Government spending targeted at a politician's own area or supporters to win votes.",
+"wrong": [
+"A tax on luxury goods introduced to fund national infrastructure projects.",
+"A cross-party agreement to freeze public spending until the next election."
+],
+"example": "Critics dismissed the new bypass as pork barrel politics in marginal seats.",
+"added": "2026-12-12"
+},
+{
+"id": "w20261212i",
+"topic": "politics",
+"type": "word",
+"word": "Reshuffle",
+"pos": "noun",
+"defn": "A reorganisation in which a leader changes which ministers hold which government jobs.",
+"wrong": [
+"A recount of votes ordered when an election result is extremely close.",
+"The process of redrawing constituency boundaries to reflect population changes."
+],
+"example": "Three cabinet ministers lost their jobs in the Prime Minister's autumn reshuffle.",
+"added": "2026-12-12"
+},
+{
+"id": "w20261212j",
+"topic": "words",
+"type": "word",
+"word": "Obsequious",
+"pos": "adjective",
+"defn": "Excessively eager to please or obey others, often in a fawning way.",
+"wrong": [
+"Stubbornly refusing to follow instructions or accept advice from others.",
+"Quietly confident and unbothered by what other people think of you."
+],
+"example": "The obsequious intern laughed at every one of the manager's jokes.",
+"added": "2026-12-12",
+"origin": "From Latin 'obsequiosus', compliant, from 'obsequi', to comply."
+},
+{
+"id": "w20261212k",
+"topic": "words",
+"type": "word",
+"word": "Pusillanimous",
+"pos": "adjective",
+"defn": "Lacking courage or determination; timid.",
+"wrong": [
+"Showing great generosity, especially towards rivals or enemies.",
+"Speaking in a deliberately vague way to avoid committing to a view."
+],
+"example": "Fans accused the manager of a pusillanimous approach after he played for a draw.",
+"added": "2026-12-12",
+"origin": "From Latin 'pusillus', very small, and 'animus', mind or spirit."
+},
+{
+"id": "w20261212l",
+"topic": "words",
+"type": "word",
+"word": "Ebullient",
+"pos": "adjective",
+"defn": "Cheerful and full of energy and enthusiasm.",
+"wrong": [
+"Calm, serious and slow to show any emotion in public.",
+"Easily irritated and quick to start arguments with others."
+],
+"example": "She was ebullient after landing the internship, telling everyone she met.",
+"added": "2026-12-12",
+"origin": "From Latin 'ebullire', to boil over."
 }
 ]
 }

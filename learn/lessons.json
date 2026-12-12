@@ -4808,6 +4808,380 @@
 }
 ],
 "added": "2026-12-12"
+},
+{
+"id": "x20261212k",
+"topic": "news",
+"title": "Royal passports exposed by foreign visa systems",
+"level": 1,
+"hook": "A security researcher says he could see passport scans of Prince Harry, Tony Blair and Sam Altman, without hacking a single British computer.",
+"body": "On 10 December, researcher Eaton Zveare presented findings at the Black Hat Europe conference in London. He said immigration and visa systems in six countries (Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka) had admin pages open to the internet and missing login checks. Visa applicants hand over passport copies, so the data included royals, former UK prime ministers, Bill Gates and Sam Altman.\n\nThe UK government says it is urgently investigating and that the images did not come from UK systems. Prime Minister Andy Burnham said it still has implications for British security. Zveare says he told each country first and the flaws were fixed.\n\nThe debate: some experts say publishing redacted passport images made victims part of the proof; Zveare says he was careful and wanted to push governments to act.",
+"example": "If you apply for a visa abroad, that country keeps a copy of your passport, and you have no say in how well it protects it.",
+"fact": "Zveare says the work took him months, but warned that today's AI tools could do similar probing in about a day.",
+"quiz": {
+"q": "Where did the exposed passport data come from, according to the UK government?",
+"opts": [
+"The UK Passport Office",
+"A hacked airline",
+"Other countries' visa and immigration systems",
+"Leaked NHS records"
+],
+"a": 2,
+"why": "The government said the images did not come from UK systems; they came from foreign visa portals that kept applicants' passport copies."
+},
+"followups": [
+{
+"q": "Do affected Britons need new passports?",
+"a": "The government said British passport holders whose data may have been in those countries' systems do not need to replace their passports, citing a range of safeguards against a stolen passport being used to create a false identity. Experts still warn that leaked details can help with scams, because your birth date and face can't be changed."
+},
+{
+"q": "Why are visa systems such an easy target?",
+"a": "Many governments outsource visa portals to private IT suppliers, and some go live without strict security testing. Experts quoted on the story said criminals and hostile states look for exactly these gaps, and that some back-office systems should never have been reachable from the open internet at all."
+},
+{
+"q": "Is it legal to find flaws like this?",
+"a": "It depends on the country and on what the researcher accessed. 'Ethical' hackers usually follow responsible disclosure: report the flaw privately, give time to fix it, then publish. Zveare says he did that. Critics accept the fixes but argue that showing real people's documents went further than needed."
+}
+],
+"added": "2026-12-12",
+"sources": [
+{
+"name": "The Irish Times (Guardian): British royals among millions whose passport data may have been breached",
+"url": "https://www.irishtimes.com/world/uk/2026/12/11/british-royals-among-millions-whose-passport-data-may-have-been-breached/"
+},
+{
+"name": "ITPro: cyber experts sound alarm after immigration system flaws",
+"url": "https://www.itpro.com/cyber-resilience/data-breaches/you-can-be-sure-that-criminals-and-hostile-states-are-looking-for-the-exact-same-gaps-cyber-experts-sound-alarm-after-immigration-system-flaws-expose-passport-info-on-royals-ex-pms"
+},
+{
+"name": "The Independent via AOL: Burnham warns of cyber threat after passports exposed",
+"url": "https://www.aol.com/articles/urgent-probe-claims-prince-harry-075638000.html"
+}
+]
+},
+{
+"id": "x20261212l",
+"topic": "philosophy",
+"title": "Descartes' evil demon",
+"level": 2,
+"hook": "What if everything you've ever seen was faked by a demon, and how could you prove it wasn't?",
+"body": "In his Meditations (1641), René Descartes tried to doubt everything that could possibly be doubted. Senses trick us, dreams feel real, so maybe a powerful, evil demon is feeding him a fake world, maths included.\n\nIt sounds paranoid, but it's a method: knock down every belief, then see what survives. One thing does. Even if he's being fooled, he must exist to be fooled. That's his famous 'I think, therefore I am'.\n\nThe hard part is getting back out. Descartes used an argument for a good God who wouldn't deceive him, and most philosophers think that step fails. So his doubt outlived his answer, which is why the demon still haunts philosophy.",
+"example": "Plato's cave asks if we mistake shadows for reality; Descartes asks if we can ever prove we're not in the cave at all.",
+"fact": "In 1981 Hilary Putnam updated the demon into the 'brain in a vat', an idea echoed by films like The Matrix.",
+"quiz": {
+"q": "What does Descartes think survives even the evil demon?",
+"opts": [
+"That maths is certain",
+"That he exists, because he is thinking",
+"That his senses are reliable",
+"That the outside world is real"
+],
+"a": 1,
+"why": "Even a perfect deceiver needs someone to deceive, so his own thinking proves he exists."
+},
+"followups": [
+{
+"q": "So can we ever know we're not in a simulation?",
+"a": "Not with certainty, most philosophers admit. Some reply that certainty is too high a bar: we can know things the way a court does, beyond reasonable doubt. Others, like Putnam, argue the sceptic's scenario undermines itself, because a vat-brain couldn't even mean 'vat' properly."
+},
+{
+"q": "Didn't someone say this before Descartes?",
+"a": "Yes, in pieces. Ancient sceptics doubted the senses, and the Chinese thinker Zhuangzi famously dreamt he was a butterfly, then wondered if he was a butterfly dreaming he was a man. Descartes' twist was using doubt systematically to find one unshakeable foundation."
+},
+{
+"q": "Why does this matter outside philosophy?",
+"a": "It's the root of a practical habit: ask what you'd believe if your main source were wrong. Scientists use controls, traders stress-test assumptions and journalists verify sources for the same reason. Descartes made 'how do I know?' the first question, not an afterthought."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212m",
+"topic": "philosophy",
+"title": "Moral luck: judged by what you can't control",
+"level": 3,
+"hook": "Two drivers drink the same amount and drive home the same way. Only one hits a child. Is he more to blame?",
+"body": "Most people say yes, and the law agrees: the unlucky driver faces a far worse charge. Yet both made the same choice. The only difference was a child stepping out, which neither controlled.\n\nIn 1976 Bernard Williams and Thomas Nagel named this 'moral luck'. We claim people should only be judged on what's in their control, but we constantly judge outcomes. Luck shapes your character, your circumstances (would you have resisted in Nazi Germany?) and the results of your actions.\n\nThe problem is that if you strip out everything luck touches, almost nothing is left to judge. So either our blame is less fair than we think, or control isn't the whole story.",
+"example": "A trader who takes a reckless bet and wins is called bold; the same bet losing gets him called a gambler.",
+"fact": "Williams' famous example is the painter Gauguin, who abandoned his family for Tahiti: whether he was justified, Williams argued, partly depended on whether he became a great painter.",
+"quiz": {
+"q": "What is 'moral luck'?",
+"opts": [
+"Getting away with doing wrong",
+"Believing good people get rewarded",
+"Choosing ethics at random",
+"Being judged for things outside your control"
+],
+"a": 3,
+"why": "Nagel and Williams used it for cases where how we judge someone depends on factors they didn't control."
+},
+"followups": [
+{
+"q": "How does this link to the trolley problem?",
+"a": "Both test whether morality is about intentions or outcomes. The trolley problem asks if causing a death can be right when it saves more lives. Moral luck asks why the same intention gets judged differently once outcomes differ. Utilitarians care about results; Kantians mostly about the will behind them."
+},
+{
+"q": "Is outcome bias the same thing?",
+"a": "Close cousins. Outcome bias is the psychology finding that people rate a decision as worse when it turned out badly, even with identical information. Moral luck is the philosophical question of whether that reaction is ever justified. Poker players call the habit 'resulting'."
+},
+{
+"q": "So should the law stop punishing outcomes?",
+"a": "Some philosophers argue attempted crimes should be punished the same as completed ones. Defenders of current law say outcomes matter to victims, carry real harm and need to be acknowledged. Most legal systems split the difference: attempts are crimes, but completed harm is punished more."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212n",
+"topic": "history",
+"title": "Nick Leeson: one trader sinks a 233-year-old bank",
+"level": 2,
+"hook": "In 1995 one of Britain's oldest banks was sold for £1 because of a single trader's hidden account.",
+"body": "Barings was founded in 1762 and was one of Britain's oldest merchant banks. In Singapore, 28-year-old Nick Leeson traded Japanese futures and appeared to make big profits. Really, he was hiding losses in an error account numbered 88888.\n\nThe flaw was simple: he ran both the trading desk and the back office that checked his trades. Nobody independent was looking. When the Kobe earthquake hit on 17 January 1995, the Nikkei slumped and his bets on it rising blew up. He doubled down.\n\nBy February the losses reached about £827 million, more than the bank's capital. Barings collapsed and Dutch bank ING bought it for £1. Leeson fled, was arrested in Germany and jailed in Singapore.",
+"example": "Banks now separate 'front office' traders from the 'back office' that settles and checks their trades, largely because of cases like Leeson's.",
+"fact": "Leeson reportedly chose 88888 because eight is considered a lucky number in Chinese culture.",
+"quiz": {
+"q": "What weakness let Leeson hide his losses?",
+"opts": [
+"He controlled both trading and the checks on his trades",
+"Computers didn't exist yet",
+"Futures were unregulated",
+"The Bank of England approved them"
+],
+"a": 0,
+"why": "With no one independent reviewing his books, fake profits went unchallenged."
+},
+"followups": [
+{
+"q": "Why did he keep doubling down?",
+"a": "It's loss aversion in action: realising the loss meant ruin and disgrace, while one more bet might win it all back. Traders call it 'martingaling'. Each bet got bigger as he tried to escape, which is why a manageable loss became a bank-destroying one."
+},
+{
+"q": "Why didn't the Bank of England rescue Barings?",
+"a": "It considered a rescue but decided Barings' failure didn't threaten the wider financial system, and that bailing it out would encourage reckless risk-taking: moral hazard. Other banks also declined to cover open-ended losses whose final size was still unknown."
+},
+{
+"q": "Has anything like it happened since?",
+"a": "Yes. Jérôme Kerviel lost Société Générale about €4.9 billion in 2008, and Kweku Adoboli lost UBS about $2.3 billion in London in 2011. Both, like Leeson, used knowledge of internal controls to hide positions, showing how hard the problem is to stamp out."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212o",
+"topic": "history",
+"title": "LTCM: when the geniuses needed rescuing",
+"level": 3,
+"hook": "A hedge fund run by two Nobel prize winners lost about $4.6 billion in months and nearly froze Wall Street.",
+"body": "Long-Term Capital Management launched in 1994, founded by star bond trader John Meriwether, with economists Myron Scholes and Robert Merton as partners. Its strategy was to bet that tiny price gaps between similar bonds would close, using huge borrowing to make small gains large.\n\nIt worked brilliantly at first. Then, in August 1998, Russia defaulted on its debt. Panicked investors fled to the safest assets, and the gaps LTCM bet would shrink grew wider instead. Its leverage turned small moves into enormous losses.\n\nFearing a fire sale would hit markets everywhere, the New York Fed brought 14 banks together in September 1998 to put in about $3.6 billion and take over the fund. No public money was used.",
+"example": "LTCM's models said a loss this large was almost impossible; the lesson traders took is that 'once in a lifetime' events happen far more often than models assume.",
+"fact": "Scholes and Merton won the Nobel prize in economics in 1997, less than a year before the fund's collapse.",
+"quiz": {
+"q": "What turned LTCM's small price bets into huge losses?",
+"opts": [
+"Insider trading",
+"A computer glitch",
+"Massive leverage",
+"Buying tech shares"
+],
+"a": 2,
+"why": "Borrowing many times its capital meant a modest market move could wipe out the fund."
+},
+"followups": [
+{
+"q": "How is LTCM linked to the 2008 crisis?",
+"a": "It was a warning that went largely unheeded: heavy leverage, models assuming calm markets and a firm too connected to fail. A decade later, banks like Lehman Brothers combined the same ingredients on a much bigger scale, and this time the losses spread across the whole system."
+},
+{
+"q": "What is 'picking up pennies in front of a steamroller'?",
+"a": "It's traders' slang for strategies that earn small, steady profits most of the time but carry a rare risk of a huge loss. LTCM's bets on narrowing price gaps were a textbook example: years of smooth gains, then one crisis that flattened them."
+},
+{
+"q": "Why did other banks agree to rescue a rival?",
+"a": "Many held trades with LTCM. If it collapsed, they'd suffer losses and the fund's forced selling could crash prices they also owned. Chipping in to wind it down slowly was cheaper than chaos. Bear Stearns notably refused to join, which some remembered when it got into trouble in 2008."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212p",
+"topic": "finance",
+"title": "CDOs: how risky loans became 'AAA'",
+"level": 3,
+"hook": "Before 2008, Wall Street took piles of shaky mortgages and turned most of them into top-rated bonds. Here's the trick.",
+"body": "A CDO (collateralised debt obligation) pools lots of loans, like mortgages, then sells slices called tranches. Payments flow in like a waterfall: the senior tranche gets paid first, then the middle (mezzanine), and the equity tranche last.\n\nLosses hit in reverse. The equity slice absorbs the first defaults, so the senior slice only suffers if losses are very large. That's why ratings agencies gave senior tranches AAA, even when the underlying mortgages were weak.\n\nThe catch was correlation. The models assumed homeowners wouldn't all default together. But when US house prices fell nationwide, defaults rose everywhere at once, burning through the lower slices and reaching the 'safe' ones. Many AAA tranches were later downgraded to junk.",
+"example": "Imagine 100 people promise to repay you; if you're first in the queue, you're fine unless dozens default at once. In 2008, dozens did.",
+"fact": "Banks even built 'CDO-squared' products, made by pooling the riskier tranches of other CDOs and slicing them up again.",
+"quiz": {
+"q": "Why could a CDO's senior tranche be rated AAA despite weak mortgages?",
+"opts": [
+"The government guaranteed it",
+"It contained only gold",
+"It had no borrowers",
+"It was paid first, so losses hit lower slices before it"
+],
+"a": 3,
+"why": "The waterfall meant lower tranches absorbed early losses, protecting the senior slice unless defaults were widespread."
+},
+"followups": [
+{
+"q": "Why did ratings agencies get it so wrong?",
+"a": "Their models leaned on recent history, when US house prices hadn't fallen nationwide, so they underestimated how correlated defaults could be. Critics also point to a conflict of interest: the banks creating the CDOs paid for the ratings, and could take their business to a rival agency."
+},
+{
+"q": "Who bought the risky equity tranches?",
+"a": "Often hedge funds chasing high returns, and sometimes the banks themselves. Some investors bought them while also betting against the senior slices, profiting if the whole structure failed. Selling these riskiest slices was key to getting deals done at all."
+},
+{
+"q": "Do CDOs still exist?",
+"a": "Yes, though mortgage CDOs largely vanished after 2008. Collateralised loan obligations (CLOs), which pool loans to companies, are a big market today. Supporters say they performed far better through the crisis; sceptics watch them closely as company debt has grown."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212q",
+"topic": "psychology",
+"title": "The spotlight effect: nobody's looking (much)",
+"level": 1,
+"hook": "You're sure everyone noticed your stain, your stumble or your awkward comment. Most didn't.",
+"body": "The spotlight effect is our tendency to overestimate how much other people notice us. Because we're at the centre of our own experience, we assume we're at the centre of everyone else's too.\n\nIn a famous 2000 study, Thomas Gilovich and colleagues asked students to walk into a room wearing a T-shirt of the singer Barry Manilow, then considered deeply uncool. Wearers guessed about half the room would notice. In reality, only about a quarter did.\n\nThe effect cuts both ways: people also notice your bad hair day and your brilliant point in a seminar less than you think. Knowing this is freeing: others are mostly busy worrying about their own spotlight.",
+"example": "Wiping out on a wave feels like the whole beach saw it; most people were watching their own sets.",
+"fact": "The same researchers found people also overestimate how clearly others can read their nerves, which they called the 'illusion of transparency'.",
+"quiz": {
+"q": "In the Barry Manilow T-shirt study, how did wearers' guesses compare with reality?",
+"opts": [
+"They guessed exactly right",
+"They guessed about twice as many people noticed as actually did",
+"They underestimated who noticed",
+"Nobody noticed at all"
+],
+"a": 1,
+"why": "Wearers expected about half to notice; only about a quarter did."
+},
+"followups": [
+{
+"q": "How can I use this before a presentation?",
+"a": "Remind yourself that the audience can't see your nerves as clearly as you feel them. In one study, simply telling speakers about the illusion of transparency made them appear more relaxed and their talks were rated better. Focus on your message, not on being watched."
+},
+{
+"q": "Does it affect how we remember mistakes?",
+"a": "Yes. We replay our embarrassing moments far more than anyone else does, so they feel bigger. Others forget them quickly because they weren't paying that much attention to begin with. Asking 'will they remember this in a week?' usually gives a reassuring answer."
+},
+{
+"q": "Is this linked to social media anxiety?",
+"a": "Plausibly. Posting can feel like standing under a spotlight, with likes as a scoreboard. But most people scroll quickly and judge lightly. Researchers caution that the spotlight effect is one factor among many in online anxiety, not the whole explanation."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212r",
+"topic": "skills",
+"title": "The pre-mortem: imagine it already failed",
+"level": 2,
+"hook": "Before starting a project, pretend it's a year later and it has flopped. Now explain why.",
+"body": "Psychologist Gary Klein popularised the pre-mortem in a 2007 Harvard Business Review article. A post-mortem studies why something died; a pre-mortem does it before you begin, while you can still change course.\n\nThe method is simple. Gather the team, announce that the project has failed spectacularly, and give everyone a few minutes to write down every reason why. Then share them and fix the biggest risks.\n\nIt works because it flips the social pressure. In normal planning, raising doubts looks negative. In a pre-mortem, finding problems is the task, so quieter people speak up. It also uses 'prospective hindsight': imagining an event has already happened makes it easier to think of causes.",
+"example": "Before a group assignment, a 10-minute pre-mortem might reveal that 'someone disappears in week three' is the biggest risk, so you set clear deadlines early.",
+"fact": "Klein cited research from 1989 finding that imagining an outcome had already happened increased people's ability to identify reasons for it by about 30%.",
+"quiz": {
+"q": "Why do pre-mortems surface more problems than normal planning?",
+"opts": [
+"They make finding flaws the goal, so doubters speak up",
+"They take longer",
+"Managers decide everything",
+"They ignore risks"
+],
+"a": 0,
+"why": "Framing failure as given turns criticism into the task rather than disloyalty."
+},
+"followups": [
+{
+"q": "How long should a pre-mortem take?",
+"a": "Often 20 to 30 minutes is enough. Spend a few minutes writing reasons silently so people don't anchor on the first idea, then go round the room sharing one reason each, and finish by picking the two or three risks worth acting on."
+},
+{
+"q": "Can I do one alone?",
+"a": "Yes. Before a big decision, like a summer job choice or an exam plan, write 'It's six months later and this went badly. Why?' then list every cause you can. It pairs well with Stoic negative visualisation, which rehearses setbacks to reduce their sting."
+},
+{
+"q": "Does it make teams too pessimistic?",
+"a": "It can if it's all you do. Klein's aim is to spot fixable risks, not kill projects. Good teams follow the exercise with concrete fixes and then commit. Some also run a 'pre-parade': imagining wild success and asking what made it happen."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212s",
+"topic": "markets",
+"title": "Auctions: how the stock market opens and closes",
+"level": 2,
+"hook": "Every trading day in London begins and ends not with frantic trading, but with a quiet auction.",
+"body": "On the London Stock Exchange, major shares don't just start trading at 8am. From 7:50, buyers and sellers submit orders without any trades happening. At 8:00, the system finds the single price where the most shares can change hands, and matches everyone at once. The same happens in a closing auction from 16:30 to 16:35.\n\nWhy bother? Pooling orders gives a fairer, more stable price than whoever happens to trade first. The closing price matters most: funds value their holdings with it, and index trackers aim to trade at it.\n\nThat's why the closing auction has become one of the busiest moments of the day, as big investors try to buy or sell at exactly the official close.",
+"example": "If a FTSE 100 tracker gets £100 million of new money, it will often buy in the closing auction so its price matches the index it copies.",
+"fact": "To stop anyone gaming the final second, the London auctions end at a random moment within a short window rather than at a fixed time.",
+"quiz": {
+"q": "How does an opening auction set the price?",
+"opts": [
+"It uses yesterday's close",
+"The exchange chooses a fair price",
+"The first order sets it",
+"It picks the price where the most shares can trade"
+],
+"a": 3,
+"why": "Collected orders are matched at the single price that maximises the volume traded."
+},
+"followups": [
+{
+"q": "What happens if a share has huge news overnight?",
+"a": "The auction absorbs it. If a company announces bad results at 7am, sellers pile in during the auction period and the matching price lands much lower. Everyone gets the same price at 8:00, rather than a handful of fast traders reacting first in a chaotic open."
+},
+{
+"q": "Why do index funds love the close?",
+"a": "An index's daily value is calculated from closing prices. A fund that trades at the close gets the same price the index uses, so it tracks it more closely. With passive investing growing, more and more money now trades in those few minutes."
+},
+{
+"q": "What's the link to the bid-ask spread?",
+"a": "During normal trading you pay the spread to trade instantly. In an auction, buyers and sellers meet at one price, so there's no spread between them. That can make auctions cheaper for large orders, though you don't know the exact price until the auction ends."
+}
+],
+"added": "2026-12-12"
+},
+{
+"id": "x20261212t",
+"topic": "politics",
+"title": "Votes of no confidence: how governments fall",
+"level": 1,
+"hook": "In 1979 a British government was brought down by a single vote, 311 to 310.",
+"body": "A UK government survives only while it has the 'confidence' of the House of Commons. If MPs pass a motion saying they have no confidence in the government, convention says it must either resign or ask the King to dissolve Parliament for a general election.\n\nThat's what happened to James Callaghan's Labour government on 28 March 1979. It lost by one vote, an election followed, and Margaret Thatcher became Prime Minister. It's the last time a UK government has lost a confidence vote.\n\nDon't confuse it with party confidence votes. Theresa May in 2018 and Boris Johnson in 2022 each survived votes by their own Conservative MPs. Those decide a party's leader, not whether the government survives.",
+"example": "If a minority government lost a key Commons vote on a no-confidence motion, it would face resigning or calling an election, even mid-term.",
+"fact": "The 1979 vote was so close that one MP who might have backed the government was reportedly too ill to travel to Westminster.",
+"quiz": {
+"q": "What happened after Callaghan's government lost the 1979 no-confidence vote?",
+"opts": [
+"The King chose a new PM",
+"A general election, won by Margaret Thatcher",
+"Nothing changed",
+"Labour picked a new leader"
+],
+"a": 1,
+"why": "Callaghan called an election, which the Conservatives under Thatcher won in May 1979."
+},
+"followups": [
+{
+"q": "Can the opposition call one whenever it likes?",
+"a": "The Leader of the Opposition can table a no-confidence motion, and by convention the government gives time to debate it. Oppositions often do it to make a point rather than to win, because a government with a working majority will almost always survive."
+},
+{
+"q": "What did the Fixed-term Parliaments Act change?",
+"a": "From 2011 it set out a formal no-confidence process and fixed election dates. It was repealed in 2022, restoring the older system where the Prime Minister can ask the monarch to dissolve Parliament and confidence rests on convention."
+},
+{
+"q": "Do other countries do it differently?",
+"a": "Germany uses a 'constructive' vote of no confidence: MPs can only remove the chancellor by electing a replacement at the same time. It's meant to prevent a government falling with nothing to replace it. It has succeeded only once, in 1982, when Helmut Kohl replaced Helmut Schmidt."
+}
+],
+"added": "2026-12-12"
 }
 ]
 }
