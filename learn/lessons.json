@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-12",
+"updated": "2026-12-13",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -5182,6 +5182,376 @@
 }
 ],
 "added": "2026-12-12"
+},
+{
+"id": "x20261213a",
+"topic": "news",
+"title": "Why the UK played down China's defence talks",
+"level": 1,
+"hook": "After talks on Friday, Beijing said the UK had agreed to expand military ties; London said nothing had changed.",
+"body": "On 11 December, UK and Chinese defence officials held talks in China. Afterwards China's defence ministry said both sides had agreed to strengthen strategic communication and expand defence exchanges and cooperation. UK defence officials called it a 'routine' strategic dialogue, saying no agreements were signed, no new commitments were made and the relationship hadn't changed.\n\nIt matters because the UK is trying to balance competing goals. China is one of its biggest trading partners, and ministers argue that regular military contact lowers the risk of a dangerous miscalculation. The talks came three weeks after China's defence minister visited London.\n\nSupporters say engagement isn't agreement and keeps vital channels open. Critics, including a parliamentary committee, argue the government hasn't done enough to reassure people on national security, pointing to human rights concerns and alleged intimidation of protesters in the UK.",
+"example": "Both accounts can be partly true: China can describe the talks as an agreement to 'strengthen communication' while the UK stresses that nothing binding was signed.",
+"fact": "Admiral Dong Jun's visit to the UK in November was reported as the first by a Chinese defence minister in 26 years.",
+"quiz": {
+"q": "How did UK officials describe the talks?",
+"opts": [
+"A new defence pact",
+"A routine strategic dialogue",
+"An arms sales deal",
+"A joint military exercise"
+],
+"a": 1,
+"why": "UK defence officials said it was a routine dialogue with no agreements signed and no new commitments made."
+},
+"followups": [
+{
+"q": "Why would two rivals hold defence talks at all?",
+"a": "Military-to-military channels let each side explain its positions and red lines directly. The UK's stated reason is to reduce the risk of miscalculation, where an accident or misread signal at sea or in the air escalates because nobody has a line to the other side."
+},
+{
+"q": "Why did China and the UK describe it so differently?",
+"a": "Each government speaks to different audiences. Beijing benefits from showing a US ally deepening ties with it, while London wants to avoid alarming allies and critics at home, so it stresses that nothing was signed. Both descriptions can be partly accurate at once."
+},
+{
+"q": "What are the main tensions between the UK and China?",
+"a": "Reported issues include Hong Kong's national security law, the treatment of Uyghurs in Xinjiang, Taiwan, cyber-security, the ban on Huawei in UK 5G networks and China's planned new London embassy. On 1 December the UK summoned China's ambassador over alleged threats to protesters."
+}
+],
+"added": "2026-12-13",
+"sources": [
+{
+"name": "Euronews: UK plays down Chinese claim of closer military ties",
+"url": "https://www.euronews.com/2026/12/11/china-says-it-has-agreed-to-expand-military-ties-with-uk"
+},
+{
+"name": "Al Jazeera: UK downplays China's suggestions of new military ties",
+"url": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means"
+}
+]
+},
+{
+"id": "x20261213b",
+"topic": "philosophy",
+"title": "Nozick's experience machine",
+"level": 2,
+"hook": "Would you plug into a machine that gave you a perfect, blissful life, if none of it was real?",
+"body": "In 1974 the American philosopher Robert Nozick, in his book Anarchy, State, and Utopia, imagined a machine run by neuroscientists that could give you any experiences you wanted: writing a great novel, making friends, winning gold. While plugged in, you'd believe it was all really happening.\n\nMost people say they wouldn't plug in for life. Nozick argued this shows we care about more than how life feels from the inside. We want to actually do things, to be a certain kind of person, and to be in touch with reality.\n\nThat's a problem for hedonism, the view that pleasure is the only thing that ultimately matters. If it were, the machine would be an easy yes. Critics reply that our reluctance may partly be status quo bias: we fear leaving the life we know.",
+"example": "Scrolling a perfectly tuned feed can feel great, yet many people still feel the hour was wasted: a small, everyday version of Nozick's worry.",
+"fact": "In a 2010 twist on the experiment, philosopher Felipe De Brigard told people they were already in a machine; many chose to stay rather than return to 'reality'.",
+"quiz": {
+"q": "Which view is the experience machine mainly used to challenge?",
+"opts": [
+"Stoicism",
+"Determinism",
+"Hedonism",
+"Nihilism"
+],
+"a": 2,
+"why": "If pleasure were all that mattered, plugging in would be the obvious choice, yet most people refuse."
+},
+"followups": [
+{
+"q": "Isn't this just The Matrix?",
+"a": "It's similar, but Nozick got there 25 years earlier. In The Matrix (1999) people don't know they're plugged in. Nozick's version is sharper because you choose knowingly, so your answer reveals what you really value beyond pleasant feelings."
+},
+{
+"q": "What does status quo bias have to do with it?",
+"a": "When De Brigard reversed the setup and told people their current life was already simulated, many preferred to stay put. That suggests part of our refusal is reluctance to swap the life we have, not purely a love of reality for its own sake."
+},
+{
+"q": "Does this matter for VR and AI companions?",
+"a": "Yes. Debates about virtual worlds and AI relationships often echo it: if an achievement or friendship feels real but isn't, is something lost? Nozick would say yes, because value comes from actually doing and being, not just from the experience."
+}
+],
+"added": "2026-12-13"
+},
+{
+"id": "x20261213c",
+"topic": "philosophy",
+"title": "Marcus Aurelius: the view from above",
+"level": 2,
+"hook": "A Roman emperor's trick for calming down: zoom out until your problem is a speck.",
+"body": "In his Meditations, Marcus Aurelius repeatedly imagines looking down on human life from a great height: armies, farms, weddings and quarrels all happening at once on a small patch of Earth. Modern writers call this exercise 'the view from above'.\n\nThe point isn't that nothing matters. It's perspective. From high enough, an argument or an embarrassing moment shrinks to its true size, and you see yourself as one small part of a vast, connected whole. Marcus also reminded himself how quickly fame fades, even for the most celebrated names.\n\nIt pairs neatly with the dichotomy of control. Once a worry looks smaller, it's easier to ask the Stoic question: is this up to me? If not, let it go. If it is, act.",
+"example": "Before a stressful exam, picture the hall from above, then the city, then the country, then Earth. The stakes stay real, but the panic tends to shrink.",
+"fact": "Astronauts describe a similar shift called the 'overview effect', a term coined by writer Frank White in 1987 after interviewing people who had seen Earth from space.",
+"quiz": {
+"q": "What is the main aim of the 'view from above'?",
+"opts": [
+"To feel superior to others",
+"To gain perspective on your problems",
+"To plan military campaigns",
+"To prove nothing matters"
+],
+"a": 1,
+"why": "Zooming out shrinks worries to their true size so you can focus on what's in your control."
+},
+"followups": [
+{
+"q": "Was Meditations meant to be published?",
+"a": "No. It was a private journal, written in Greek, largely while Marcus was on military campaigns in the 170s AD. He wrote notes to himself, which is why it repeats ideas so often: he was rehearsing them, not arguing for readers."
+},
+{
+"q": "Isn't zooming out a way to dodge responsibility?",
+"a": "The Stoics would say no. Marcus believed we're part of a whole and owe duties to others. Perspective is meant to strip away panic and ego so you can act well, not to excuse doing nothing."
+},
+{
+"q": "How can I practise it?",
+"a": "Close your eyes and picture yourself in the room, then rise slowly over the building, town, country and planet. Pause there, then come back down and ask which one action is actually in your control. Two minutes is plenty."
+}
+],
+"added": "2026-12-13"
+},
+{
+"id": "x20261213d",
+"topic": "history",
+"title": "Enron: profits that existed on paper",
+"level": 3,
+"hook": "Fortune named Enron America's most innovative company six years running. Then it collapsed in weeks.",
+"body": "Enron began as a Texas gas pipeline company and reinvented itself as an energy trader. A key tool was mark-to-market accounting: when it signed a long-term deal, it could book the estimated future profit straight away, based on its own forecasts.\n\nWhen those forecasts proved too rosy, Enron hid losses and debt in off-balance-sheet companies called special purpose entities, some run by its own finance chief, Andrew Fastow. On paper, Enron looked like a profit machine.\n\nIn October 2001 it revealed a large loss and a cut to shareholders' equity. Confidence vanished, the share price fell from about $90 in 2000 to under $1, and on 2 December 2001 Enron filed for what was then the biggest bankruptcy in US history. Many staff lost their jobs and pension savings held in its shares.",
+"example": "Imagine booking ten years of expected profit from a deal on the day you sign it, then hiding the losses when the deal goes wrong.",
+"fact": "Enron's auditor, Arthur Andersen, one of the world's 'Big Five' accounting firms, collapsed after being convicted of obstruction of justice in 2002, a conviction the US Supreme Court overturned in 2005.",
+"quiz": {
+"q": "What did mark-to-market accounting let Enron do?",
+"opts": [
+"Avoid paying any tax",
+"Print its own currency",
+"Hide its share price",
+"Book estimated future profits immediately"
+],
+"a": 3,
+"why": "It let Enron record forecast profits from long-term deals up front, based on its own optimistic models."
+},
+"followups": [
+{
+"q": "What changed after Enron?",
+"a": "In 2002 the US passed the Sarbanes-Oxley Act. Chief executives and finance chiefs must personally certify their accounts, companies must maintain internal controls, and a new board was created to oversee auditors. It's a big reason auditing is stricter today."
+},
+{
+"q": "Did anyone go to prison?",
+"a": "Yes. Andrew Fastow pleaded guilty and was sentenced to six years. Former chief executive Jeffrey Skilling was convicted in 2006 and served around 12 years. Founder Kenneth Lay was also convicted but died before sentencing, so his conviction was vacated."
+},
+{
+"q": "Is mark-to-market accounting bad in itself?",
+"a": "No. It's standard for things with clear market prices, like traded shares, and gives a more current picture than historic cost. The danger comes when there's no real market and a company values deals using its own optimistic models, as Enron did."
+}
+],
+"added": "2026-12-13"
+},
+{
+"id": "x20261213e",
+"topic": "history",
+"title": "The dot-com bubble",
+"level": 2,
+"hook": "In 2000 a company selling pet food online floated on the stock market, and was gone within the year.",
+"body": "In the late 1990s, investors were convinced the internet would change everything. They were right, just not on their timetable. Start-ups with little revenue raised fortunes, judged on 'eyeballs' and growth rather than profits.\n\nThe tech-heavy Nasdaq index rose roughly fivefold between 1995 and its peak on 10 March 2000. Then reality arrived: rising interest rates, cash-burning companies running out of money, and investors asking when profits would come. By October 2002 the Nasdaq had fallen about 78%.\n\nPets.com became the symbol: it listed in February 2000 and shut down that November. Yet the boom also funded cables and ideas that powered the next era. Amazon's shares fell more than 90%, but the company survived.",
+"example": "A company with a million users and no profits could be valued above an old firm with steady earnings, purely on its growth story.",
+"fact": "The Nasdaq didn't close above its March 2000 peak again until 2015, around 15 years later.",
+"quiz": {
+"q": "Roughly how far did the Nasdaq fall from its 2000 peak to its 2002 low?",
+"opts": [
+"About 20%",
+"About 40%",
+"About 78%",
+"About 95%"
+],
+"a": 2,
+"why": "The index lost around three-quarters of its value as the bubble deflated."
+},
+"followups": [
+{
+"q": "Why did Amazon survive when Pets.com didn't?",
+"a": "Amazon had raised money before the crash, including through bonds, and kept growing real sales, so it had cash to get through. Pets.com sold heavy, low-value goods with expensive shipping, often below cost, and couldn't raise more once investors turned cautious."
+},
+{
+"q": "What did Greenspan mean by 'irrational exuberance'?",
+"a": "Fed chair Alan Greenspan used the phrase in a December 1996 speech, asking how we'd know when asset prices had been pushed too high. Markets dipped briefly, then kept rising for more than three years, showing how hard bubbles are to time."
+},
+{
+"q": "Is today's AI boom another dot-com bubble?",
+"a": "Nobody can know in advance. Some see parallels: huge spending and lofty valuations built on future promise. Others note that today's biggest AI spenders earn large real profits, unlike many dot-com start-ups. Bubbles are usually only obvious afterwards."
+}
+],
+"added": "2026-12-13"
+},
+{
+"id": "x20261213f",
+"topic": "finance",
+"title": "Index-linked gilts: bonds that track inflation",
+"level": 3,
+"hook": "Some UK government bonds rise with prices, so their payouts keep their buying power.",
+"body": "An ordinary gilt pays a fixed coupon, so inflation quietly eats its value. An index-linked gilt adjusts both its interest payments and its final repayment in line with inflation, currently measured by the Retail Prices Index (RPI). If prices rise 10%, so does what you're owed.\n\nBecause inflation is handled, these bonds trade on a 'real yield': the return above inflation. Real yields can even be negative, meaning investors accept a guaranteed loss of buying power in exchange for safety.\n\nThe UK first issued them in 1981, when inflation was high. Today they matter hugely to pension funds, which owe pensions that rise with prices. But they still carry duration risk: when real yields jump, long index-linked gilt prices can fall sharply, as they did in 2022.",
+"example": "If you hold £1,000 of an index-linked gilt and RPI rises 5%, the amount it's based on becomes roughly £1,050, and coupons are paid on that larger sum.",
+"fact": "The UK was one of the first major economies to issue inflation-linked government bonds, in 1981; the US didn't issue its version, TIPS, until 1997.",
+"quiz": {
+"q": "What is a bond's 'real yield'?",
+"opts": [
+"Its coupon before tax",
+"Its return above inflation",
+"Its price when first issued",
+"Its yield in pounds rather than dollars"
+],
+"a": 1,
+"why": "Real yield strips out inflation, showing the return in terms of buying power."
+},
+"followups": [
+{
+"q": "Why would anyone accept a negative real yield?",
+"a": "Safety and certainty. A pension fund that must pay inflation-linked pensions values a guaranteed match, even at a small real loss. Investors also accept it when they fear other assets could do worse, or expect real yields to fall further."
+},
+{
+"q": "What's happening to RPI?",
+"a": "RPI has long been criticised for overstating inflation. The government and the UK Statistics Authority plan to align it with CPIH, a measure that includes housing costs, from 2030. That will reduce future payouts on index-linked gilts."
+},
+{
+"q": "How does this connect to the 2022 gilt crisis?",
+"a": "After the September 2022 mini-budget, gilt yields shot up. Pension funds using leveraged liability-driven investment strategies faced cash calls and had to sell gilts, including index-linked ones, pushing prices down further. The Bank of England stepped in with temporary gilt purchases."
+}
+],
+"added": "2026-12-13"
+},
+{
+"id": "x20261213g",
+"topic": "psychology",
+"title": "The fundamental attribution error",
+"level": 2,
+"hook": "When someone cuts you up in traffic, they're a jerk. When you do it, you were in a rush.",
+"body": "We tend to explain other people's behaviour by their character, while underestimating the power of their situation. Psychologist Lee Ross named this the fundamental attribution error in 1977.\n\nIn a classic 1967 study, Edward Jones and Victor Harris asked people to read essays for or against Fidel Castro. Even when readers were told the writers had been assigned their side, they still judged pro-Castro writers as more pro-Castro. They knew it wasn't a free choice, yet credited the person anyway.\n\nWe're far kinder to ourselves: our own slip-ups get explained by circumstances. The bias appears weaker in some more collectivist cultures, where people pay more attention to context. A useful habit: before judging, ask what situation might make a reasonable person act this way.",
+"example": "A teammate misses a deadline and you assume they're lazy, without knowing they were covering for a sick colleague.",
+"fact": "In a 1977 study by Ross and colleagues, observers rated randomly chosen quizmasters as more knowledgeable than contestants, even though the quizmasters had written their own questions.",
+"quiz": {
+"q": "What does the fundamental attribution error describe?",
+"opts": [
+"Remembering only the start and end of events",
+"Valuing things more once we own them",
+"Overrating character and underrating situation when judging others",
+"Seeking information that confirms our beliefs"
+],
+"a": 2,
+"why": "We blame or credit people's character while overlooking the circumstances shaping their behaviour."
+},
+"followups": [
+{
+"q": "Why do we do it?",
+"a": "Partly because the person is what we see, while their situation is often invisible. Judging character is also a quick mental shortcut. Correcting for context takes effort, and studies suggest people who are rushed or distracted lean on character explanations even more."
+},
+{
+"q": "Is it linked to confirmation bias?",
+"a": "Often. Once we've decided someone is careless, we tend to notice evidence that fits and explain away what doesn't. Together the two biases can turn one bad moment into a lasting reputation that's hard to shift."
+},
+{
+"q": "How does it show up in debates?",
+"a": "People often attribute opponents' views to bad character, like stupidity or malice, while seeing their own side's views as reasonable responses to circumstances. Noticing this on every side can make disagreements calmer and more productive."
+}
+],
+"added": "2026-12-13"
+},
+{
+"id": "x20261213h",
+"topic": "skills",
+"title": "ZOPA: finding the deal zone",
+"level": 3,
+"hook": "Every negotiation has an invisible overlap where a deal is possible, or it doesn't.",
+"body": "Each side in a negotiation has a reservation point: the worst deal they'll accept before walking away, usually set by their BATNA. A seller might not go below £800; a buyer might not pay above £1,000. The overlap, £800 to £1,000, is the zone of possible agreement, or ZOPA.\n\nIf there's no overlap, no amount of charm will produce a deal, and spotting that early saves time. If there is one, the real contest is over where in the zone you land.\n\nSkilled negotiators try to estimate the other side's reservation point while hiding their own. Opening offers matter because they anchor expectations. And adding issues, like delivery dates or payment terms, can widen the ZOPA by creating trades each side values differently.",
+"example": "Selling a used bike: you'd accept £150 and the buyer would pay up to £220. Any price in between is a deal; your aim is to land near £220.",
+"fact": "The term BATNA was coined by Roger Fisher and William Ury in their 1981 bestseller Getting to Yes.",
+"quiz": {
+"q": "A seller's minimum is £500 and a buyer's maximum is £450. What's the ZOPA?",
+"opts": [
+"£450 to £500",
+"There isn't one",
+"£0 to £500",
+"Exactly £475"
+],
+"a": 1,
+"why": "The buyer's top price is below the seller's minimum, so there's no overlap and no deal on price alone."
+},
+"followups": [
+{
+"q": "Should I reveal my reservation point?",
+"a": "Usually not. Once the other side knows your limit, they can push you right to it. Share your reasons and interests instead: that helps uncover creative trades without giving away exactly where you'd walk away."
+},
+{
+"q": "How do I estimate theirs?",
+"a": "Research market prices and their alternatives. Ask open questions about timelines and constraints, and watch how they respond to offers: shrinking concessions near the end often signal you're approaching their limit."
+},
+{
+"q": "What does 'widening the pie' mean?",
+"a": "Instead of only arguing over price, bring in other issues each side values differently, like start dates, extras or flexibility. Giving something cheap for you but valuable to them, in exchange for the reverse, creates value and can make a deal possible where price alone couldn't."
+}
+],
+"added": "2026-12-13"
+},
+{
+"id": "x20261213i",
+"topic": "tech",
+"title": "How noise-cancelling headphones work",
+"level": 1,
+"hook": "Your headphones fight noise by making more noise, perfectly timed.",
+"body": "Sound is a wave of pressure. Active noise-cancelling headphones use tiny microphones to listen to the sound around you, then a chip generates a mirror-image wave: where the noise pushes, the anti-noise pulls. When the two meet, they largely cancel out. Physicists call this destructive interference.\n\nIt works best on low, steady sounds like engine drone or air conditioning, because they're predictable and their long waves are easier to match in time. Sudden, high-pitched sounds, like chatter or a baby crying, are much harder, so headphones rely on physical padding to block those.\n\nThe processing has to be very fast. If the anti-noise arrives out of step, it stops cancelling and can even add to the noise.",
+"example": "On a train, the low rumble almost disappears with noise cancelling on, but a nearby conversation still comes through.",
+"fact": "Bose founder Amar Bose began working on noise cancelling in 1978 after being frustrated by airline headphones on a flight; early versions were built for pilots.",
+"quiz": {
+"q": "Why do noise-cancelling headphones struggle more with voices than engine hum?",
+"opts": [
+"Voices are louder",
+"Microphones can't hear voices",
+"Engines produce no sound waves",
+"Voices are higher-pitched and less predictable"
+],
+"a": 3,
+"why": "Steady low-frequency sound is easy to predict and match; irregular, higher-pitched sound isn't."
+},
+"followups": [
+{
+"q": "What is 'transparency mode'?",
+"a": "It uses the same microphones the other way round: instead of cancelling outside sound, the headphones play it into your ears, so you can hear announcements or traffic without taking them off. Some models boost voices to make conversation easier."
+},
+{
+"q": "Why do some people feel pressure in their ears?",
+"a": "Cancelling low-frequency sound can create a feeling like the pressure change on a plane, even though the air pressure in your ear hasn't actually changed. Many people get used to it; others prefer a weaker setting."
+},
+{
+"q": "Is the same idea used anywhere else?",
+"a": "Yes. Some cars use their speakers to cancel engine and road drone inside the cabin. Destructive interference also explains anti-reflective coatings on glasses and camera lenses, which cancel out reflected light waves."
+}
+],
+"added": "2026-12-13"
+},
+{
+"id": "x20261213j",
+"topic": "science",
+"title": "Why leap years exist",
+"level": 1,
+"hook": "In 1752, Britain went to bed on 2 September and woke up on 14 September.",
+"body": "A calendar year has 365 days, but Earth takes about 365.2422 days to go round the Sun relative to the seasons. Without a fix, the calendar would drift by about a day every four years.\n\nJulius Caesar's calendar added a leap day every four years, which assumes a year of 365.25 days. That's slightly too long, so by the 1500s the calendar had drifted about ten days. In 1582 Pope Gregory XIII introduced a sharper rule: century years are leap years only if divisible by 400. So 2000 was a leap year, but 1900 wasn't, and 2100 won't be.\n\nBritain held out until 1752, by which time it had to skip 11 days to catch up.",
+"example": "That's why 2028 will be a leap year, but 2100, despite being divisible by four, won't be.",
+"fact": "The UK tax year starts on 6 April because of the switch: the old year began on 25 March, and the skipped days, plus a later adjustment in 1800, pushed the start to 6 April.",
+"quiz": {
+"q": "Which of these years was NOT a leap year?",
+"opts": [
+"1600",
+"1900",
+"2000",
+"2024"
+],
+"a": 1,
+"why": "1900 is a century year not divisible by 400, so it skipped its leap day."
+},
+"followups": [
+{
+"q": "Did people really riot over 'lost days'?",
+"a": "Stories of 'give us our eleven days' riots are popular, but historians have found little evidence for them. The slogan seems to trace back to a satirical Hogarth painting of an election, which helped spread the myth."
+},
+{
+"q": "Is the Gregorian calendar perfect?",
+"a": "Not quite. Its average year is 365.2425 days, about 26 seconds longer than the seasonal year, so it drifts by roughly a day every 3,000 years. Nobody has needed to fix that yet."
+},
+{
+"q": "Why do some countries use other calendars?",
+"a": "Many religious and cultural calendars follow the Moon, or the Moon and Sun together. The Islamic calendar is purely lunar, about 354 days, so Ramadan moves through the seasons. Russia only switched to the Gregorian calendar in 1918."
+}
+],
+"added": "2026-12-13"
 }
 ]
 }

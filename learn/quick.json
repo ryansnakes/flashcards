@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-12",
+"updated": "2026-12-13",
 "quick": [
 {
 "id": "qf1",
@@ -3030,6 +3030,253 @@
 "example": "She was ebullient after landing the internship, telling everyone she met.",
 "added": "2026-12-12",
 "origin": "From Latin 'ebullire', to boil over."
+},
+{
+"id": "q20261213a",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Teaching at Oxford University",
+"The founding of the Aztec capital Tenochtitlan"
+],
+"a": 0,
+"why": "There was teaching at Oxford by 1096; Tenochtitlan was founded around 1325.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213b",
+"topic": "history",
+"type": "myth",
+"text": "The Eiffel Tower was originally meant to be temporary.",
+"answer": true,
+"why": "Built for the 1889 World's Fair, it had a 20-year permit. Its usefulness as a radio antenna helped save it.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213c",
+"topic": "history",
+"type": "wow",
+"text": "In 1919 a giant tank of molasses burst in Boston, sending a wave of syrup through the streets that killed 21 people.",
+"why": "It's known as the Great Molasses Flood.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213d",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote 'Man is born free, and everywhere he is in chains'?",
+"opts": [
+"John Locke",
+"Jean-Jacques Rousseau",
+"Voltaire"
+],
+"a": 1,
+"why": "It's the opening of Rousseau's The Social Contract (1762).",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213e",
+"topic": "philosophy",
+"type": "myth",
+"text": "According to ancient tradition, 'Plato' was a nickname, possibly referring to his broad build.",
+"answer": true,
+"why": "Ancient biographers said his real name was Aristocles, though modern historians debate the story.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213f",
+"topic": "philosophy",
+"type": "wow",
+"text": "Thales of Miletus, often called the first Western philosopher, is said to have predicted a solar eclipse in 585 BC.",
+"why": "The story comes from the Greek historian Herodotus.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213g",
+"topic": "finance",
+"type": "pick",
+"q": "Guess the number: £1 compounding at 10% a year for 30 years grows to roughly…",
+"opts": [
+"£4",
+"£17",
+"£30"
+],
+"a": 1,
+"why": "1.1 to the power of 30 is about 17.4. Compounding beats the £4 that simple interest would give.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213h",
+"topic": "finance",
+"type": "myth",
+"text": "In the UK, you pay Capital Gains Tax on profits made inside a Stocks and Shares ISA.",
+"answer": false,
+"why": "Gains and income inside an ISA are free of UK tax.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213i",
+"topic": "psychology",
+"type": "myth",
+"text": "Vivid 'flashbulb' memories of shocking events, like 9/11, stay accurate over time.",
+"answer": false,
+"why": "Studies found these memories change as much as ordinary ones; what stays high is people's confidence in them.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213j",
+"topic": "psychology",
+"type": "pick",
+"q": "In Solomon Asch's 1950s line experiments, roughly what share of participants went along with an obviously wrong majority at least once?",
+"opts": [
+"About 5%",
+"About 35%",
+"About 75%"
+],
+"a": 2,
+"why": "Around three-quarters conformed at least once, though most answers overall were still correct.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213k",
+"topic": "skills",
+"type": "wow",
+"text": "A 52-card deck can be arranged in about 8 × 10^67 orders, so a well-shuffled deck is almost certainly in an order no one has ever seen.",
+"why": "That's 52 factorial: 52 × 51 × 50 and so on down to 1.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213l",
+"topic": "skills",
+"type": "pick",
+"q": "In surfing, what is a 'duck dive'?",
+"opts": [
+"Pushing your board under an oncoming wave",
+"Falling off headfirst",
+"Catching a wave very late"
+],
+"a": 0,
+"why": "It lets shortboarders get through breaking waves on the paddle out.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213m",
+"topic": "tech",
+"type": "myth",
+"text": "You should fully drain your phone's battery before charging it.",
+"answer": false,
+"why": "Modern lithium-ion batteries have no 'memory effect', and regular deep discharges actually wear them faster.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213n",
+"topic": "science",
+"type": "pick",
+"q": "Which is bigger?",
+"opts": [
+"The number of stars in the Milky Way",
+"The number of trees on Earth"
+],
+"a": 1,
+"why": "A 2015 study estimated around 3 trillion trees; the Milky Way has roughly 100 to 400 billion stars.",
+"added": "2026-12-13"
+},
+{
+"id": "q20261213o",
+"topic": "economics",
+"type": "wow",
+"text": "The Big Mac Index was invented by The Economist in 1986 as a light-hearted way to judge whether currencies are over- or undervalued.",
+"why": "It compares burger prices worldwide, based on the idea of purchasing power parity.",
+"added": "2026-12-13"
+},
+{
+"id": "w20261213a",
+"topic": "politics",
+"type": "word",
+"word": "Ultra vires",
+"pos": "adjective",
+"defn": "Describing an action taken by a public body or official that goes beyond the legal powers they have.",
+"wrong": [
+"Describing a law that has been approved by both Houses of Parliament.",
+"Describing a policy that applies equally across every part of the country."
+],
+"example": "The court ruled the council's decision ultra vires because the law gave it no power to charge the fee.",
+"origin": "Latin for 'beyond the powers'.",
+"added": "2026-12-13"
+},
+{
+"id": "w20261213b",
+"topic": "politics",
+"type": "word",
+"word": "Sunset clause",
+"pos": "noun",
+"defn": "A provision in a law that makes it expire automatically on a set date unless it is renewed.",
+"wrong": [
+"A provision that lets a law take effect only after the next general election.",
+"A provision allowing ministers to delay a law's start date indefinitely."
+],
+"example": "The emergency powers came with a sunset clause, so Parliament had to vote again to keep them.",
+"added": "2026-12-13"
+},
+{
+"id": "w20261213c",
+"topic": "politics",
+"type": "word",
+"word": "Moral suasion",
+"pos": "noun",
+"defn": "The use of persuasion and public pressure, rather than legal force, to get people or institutions to act in a certain way.",
+"wrong": [
+"A legal requirement for banks to hold a minimum amount of capital.",
+"A tax designed to discourage harmful behaviour such as smoking."
+],
+"example": "Rather than passing new rules, the central bank relied on moral suasion to get lenders to pass on the rate cut.",
+"added": "2026-12-13"
+},
+{
+"id": "w20261213d",
+"topic": "words",
+"type": "word",
+"word": "Anodyne",
+"pos": "adjective",
+"defn": "Bland and inoffensive, chosen to avoid causing any controversy or strong reaction.",
+"wrong": [
+"Angry and confrontational, intended to provoke a heated reaction.",
+"Highly technical and difficult for non-experts to follow."
+],
+"example": "The press release was so anodyne that it said almost nothing at all.",
+"origin": "From Greek 'anōdunos', meaning painless; it originally described a painkilling medicine.",
+"added": "2026-12-13"
+},
+{
+"id": "w20261213e",
+"topic": "words",
+"type": "word",
+"word": "Pyrrhic",
+"pos": "adjective",
+"defn": "Describing a victory won at such great cost that it is barely worth having.",
+"wrong": [
+"Describing a victory won unexpectedly against much stronger opponents.",
+"Describing a defeat that later turns out to have been beneficial."
+],
+"example": "Winning the argument was a Pyrrhic victory: he was right, but the friendship never recovered.",
+"origin": "Named after King Pyrrhus of Epirus, whose costly wins against Rome in 280–279 BC left his army badly depleted.",
+"added": "2026-12-13"
+},
+{
+"id": "w20261213f",
+"topic": "words",
+"type": "word",
+"word": "Proclivity",
+"pos": "noun",
+"defn": "A natural tendency or inclination to behave in a particular way.",
+"wrong": [
+"A formal agreement made between two rival parties.",
+"A sudden and complete change of opinion."
+],
+"example": "Her proclivity for asking awkward questions made her a brilliant analyst.",
+"origin": "From Latin 'proclivis', meaning sloping downwards.",
+"added": "2026-12-13"
 }
 ]
 }
