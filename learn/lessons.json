@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-13",
+"updated": "2026-12-14",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -5552,6 +5552,376 @@
 }
 ],
 "added": "2026-12-13"
+},
+{
+"id": "x20261214a",
+"topic": "news",
+"title": "Burnham's plan to tax empty shops harder",
+"level": 1,
+"hook": "The government wants councils to be able to charge landlords more for leaving a shop boarded up.",
+"body": "Downing Street has briefed that Prime Minister Andy Burnham's 10-year plan, due to be published on Thursday 17 December, will give councils in England powers to charge higher business rates on empty shops. Today most owners get three months rate-free after a unit empties, then pay normal rates. The plan would let councils go above that. No rate or start date has been given yet.\n\nThe same plan pledges a youth club, library and good green space within reach of every community by 2036, with funding aimed at the most deprived areas.\n\nThe government argues boarded-up units drag whole high streets down and that a higher charge will push landlords to re-let them. Opposition critics call it another stealth tax and say high streets need lower taxes, not higher ones. Others question whether owners who can't find tenants will simply face extra costs.",
+"example": "A unit left empty for a year on a struggling high street could, under the plan, cost its landlord more in rates than an occupied shop pays.",
+"fact": "Business rates are based on a property's 'rateable value', an estimate of its yearly rent, not on how much profit the business inside makes.",
+"quiz": {
+"q": "Under current rules, how long do most empty shops go before full business rates apply?",
+"opts": [
+"Three months",
+"One month",
+"Two years",
+"They never pay while empty"
+],
+"a": 0,
+"why": "Most empty commercial property gets three months' relief, after which full rates are due."
+},
+"followups": [
+{
+"q": "Why not just force landlords to cut rents?",
+"a": "Rents are set by private contracts, so governments rarely cap them. Some landlords keep units empty rather than cut rent, because a lower rent can reduce the property's valuation and affect their loans. A higher empty-property charge tries to change that calculation without setting rents directly."
+},
+{
+"q": "Does this apply in Scotland and Wales?",
+"a": "Reports say the powers would apply to England only. Business rates are devolved, so the Scottish and Welsh governments set their own rules for empty properties, and they would decide separately whether to copy anything similar."
+},
+{
+"q": "Could it backfire?",
+"a": "Critics warn that if demand is simply weak in a town, owners may not find tenants whatever the charge, so they just lose money. Supporters reply that councils get a power, not a duty, so they can use it only where landlords are holding out."
+}
+],
+"added": "2026-12-14",
+"sources": [
+{
+"name": "London Loves Business",
+"url": "https://londonlovesbusiness.com/cant-go-a-single-day-without-finding-a-new-tax-burnhams-high-street-crackdown-sparks-tory-revolt/"
+},
+{
+"name": "Nacionale",
+"url": "https://www.nacionale.com/en/articles/will-councils-charge-more-tax-empty-shops-burnham-10-year-plan-business-rates"
+}
+]
+},
+{
+"id": "x20261214b",
+"topic": "philosophy",
+"title": "The ring of Gyges: would you be good if invisible?",
+"level": 2,
+"hook": "Plato asked a brutal question: are you honest because it's right, or because you might get caught?",
+"body": "In Plato's Republic, Glaucon tells the story of Gyges, a shepherd who finds a ring that makes him invisible. Within days he seduces the queen, kills the king and takes the throne. Glaucon's challenge: give the same ring to a 'just' man and he'd behave exactly the same. People are only good because they fear punishment and bad reputations.\n\nSocrates spends most of the rest of the book answering him. His reply is that injustice wrecks the person who commits it: a soul ruled by greed is like a city in civil war, never at peace with itself.\n\nThe test still bites. Anonymous comment sections, unwatched expense claims and 'nobody will notice' shortcuts are tiny rings of Gyges handed out every day.",
+"example": "Studies of honesty boxes, where people pay for goods without a cashier, find that even a picture of watching eyes can increase payments.",
+"fact": "The Republic is mostly about justice, but its title in Greek, Politeia, means something closer to 'constitution' or 'way of governing a city'.",
+"quiz": {
+"q": "What does Glaucon claim the ring of Gyges shows?",
+"opts": [
+"People are just only out of fear of being caught",
+"Invisibility is morally neutral",
+"Kings deserve to be overthrown",
+"Shepherds are more honest than rulers"
+],
+"a": 0,
+"why": "Glaucon argues anyone, given invisibility, would act unjustly, so justice is just fear of consequences."
+},
+"followups": [
+{
+"q": "How does Socrates actually answer?",
+"a": "He argues the soul has three parts, reason, spirit and appetite, and justice is when reason rules the others. An unjust person is ruled by appetite, so they're inwardly chaotic and unhappy even if they're never caught. Being just is good for you in itself, not just for its results."
+},
+{
+"q": "Is there modern evidence either way?",
+"a": "Psychology suggests both sides have a point. Anonymity tends to make people behave worse online, supporting Glaucon. But many people still return lost wallets: a 2019 study across 40 countries found wallets with more money in them were returned more often, suggesting people care about seeing themselves as honest."
+},
+{
+"q": "What's the link to the veil of ignorance?",
+"a": "Both are thought experiments that strip away normal self-interest. Gyges removes consequences to test whether morality survives. Rawls's veil removes knowledge of who you'll be, to test whether rules are fair. One asks why be moral; the other asks what fairness requires."
+}
+],
+"added": "2026-12-14"
+},
+{
+"id": "x20261214c",
+"topic": "history",
+"title": "Herstatt: the bank collapse that named a risk",
+"level": 3,
+"hook": "In 1974 a small German bank shut mid-afternoon, and traders in New York learnt the hard way that time zones can lose you money.",
+"body": "On 26 June 1974, German regulators closed Bankhaus Herstatt in Cologne after huge losses on currency bets. The timing was the problem. Banks had already paid Herstatt Deutsche Marks in Frankfurt that day, expecting US dollars back in New York a few hours later. Those dollars never arrived: the bank was shut before New York's business day finished.\n\nThe danger of paying your half of a trade before receiving the other half is now called 'Herstatt risk', or settlement risk. The shock pushed central bank governors of the G10 to set up what became the Basel Committee on Banking Supervision at the end of 1974.\n\nThe longer-term fix came in 2002 with CLS, a system that settles both legs of a currency trade at the same moment, so neither side is left exposed.",
+"example": "If you send a seller £500 for a used laptop before it's posted, you're carrying Herstatt risk: you've paid, they haven't delivered.",
+"fact": "The Basel Committee, born partly from Herstatt's collapse, went on to write the Basel rules that set how much capital banks around the world must hold.",
+"quiz": {
+"q": "What exactly went wrong for Herstatt's counterparties?",
+"opts": [
+"They paid one currency but never received the other",
+"Their shares in Herstatt became worthless",
+"The Deutsche Mark was suddenly devalued",
+"Herstatt refused to accept dollars"
+],
+"a": 0,
+"why": "They'd delivered Deutsche Marks but the bank closed before paying out dollars in New York."
+},
+"followups": [
+{
+"q": "Why were the currency payments not simultaneous?",
+"a": "Each currency settles through its own country's payment system during that country's working hours. Marks moved in Germany during the German day; dollars moved in New York, which opens hours later. That gap meant one side had already paid while the other hadn't."
+},
+{
+"q": "How does CLS remove the risk?",
+"a": "Banks send both currencies to CLS, which only releases them when both sides of a trade have arrived. This 'payment versus payment' method means if one party fails, the other gets its own money back rather than losing it."
+},
+{
+"q": "Is settlement risk gone now?",
+"a": "Not entirely. Some currency trades still settle outside CLS, including many involving currencies CLS doesn't cover. The Bank for International Settlements has warned that trillions of dollars a day of FX trades still carry some settlement risk."
+}
+],
+"added": "2026-12-14"
+},
+{
+"id": "x20261214d",
+"topic": "history",
+"title": "Henry VIII's Great Debasement",
+"level": 2,
+"hook": "Henry VIII paid for his wars by quietly swapping the silver in England's coins for copper.",
+"body": "In the 1540s Henry VIII was broke from wars with France and Scotland. His fix was the Great Debasement: the Royal Mint melted down coins and reissued them with less silver and more cheap metal, pocketing the difference. Coins that had been 92.5% silver, the 'sterling' standard, fell to about a quarter silver by 1551.\n\nIt worked as a tax nobody voted for, but prices rose sharply and trust in the coinage collapsed. People hoarded old, purer coins and spent the debased ones.\n\nThat behaviour gave us Gresham's law, named after the Tudor financier Thomas Gresham: 'bad money drives out good'. When two coins have the same face value, people keep the valuable one and pass on the dud. Elizabeth I later restored the coinage in 1560–61.",
+"example": "If your £1 coin and a friend's £1 coin were both legal tender but yours contained 80p of silver, you'd keep yours in a drawer and spend theirs.",
+"fact": "Henry was nicknamed 'Old Coppernose' because the thin silver on his portrait wore off at the highest point, his nose, revealing copper beneath.",
+"quiz": {
+"q": "What does Gresham's law say happens when good and bad coins share a face value?",
+"opts": [
+"People spend the bad coins and hoard the good ones",
+"People spend the good coins first",
+"Both are spent equally",
+"The bad coins are refused by shops"
+],
+"a": 0,
+"why": "Since both buy the same goods, people pass on the debased coin and keep the more valuable one."
+},
+"followups": [
+{
+"q": "Is debasement the same as printing money?",
+"a": "Very close. Both let a government pay for things by creating more money units rather than taxing. Debasing metal coins is the older version; modern central banks create money electronically. In both cases, if output doesn't keep up, prices tend to rise."
+},
+{
+"q": "Did Gresham actually come up with the law?",
+"a": "The idea is older: Nicolaus Copernicus and the medieval thinker Nicole Oresme described it. The name 'Gresham's law' was coined in 1858 by economist Henry Dunning Macleod, who credited Gresham's advice to Elizabeth I."
+},
+{
+"q": "Did other rulers try the same trick?",
+"a": "Many did. Roman emperors steadily cut the silver in the denarius, which by the late third century was almost entirely base metal. Debasement often shows up when a state faces big war costs and can't raise enough in taxes."
+}
+],
+"added": "2026-12-14"
+},
+{
+"id": "x20261214e",
+"topic": "finance",
+"title": "Pound-cost averaging: the maths of drip-feeding",
+"level": 2,
+"hook": "Putting the same amount in every month means you automatically buy more when prices are low.",
+"body": "Pound-cost averaging means investing a fixed sum at regular intervals, say £100 a month, rather than all at once. Because the amount is fixed, you get more units when the price is low and fewer when it's high.\n\nThe neat result: your average cost per unit always ends up at or below the average price over the period. That's a mathematical property (the harmonic mean is never above the arithmetic mean), not a market prediction.\n\nThere's a trade-off. Markets have historically risen more often than they've fallen, so money waiting to be drip-fed often misses gains. Vanguard research found that investing a lump sum straight away beat spreading it out about two-thirds of the time. Drip-feeding's main benefits are smoothing out bad timing and making the regret of a sudden fall easier to live with.",
+"example": "£100 buys 10 units at £10, then 20 units at £5: 30 units for £200, an average cost of £6.67, even though the average price was £7.50.",
+"fact": "Most people saving into a workplace pension already pound-cost average without noticing, because a slice of every pay cheque goes in automatically.",
+"quiz": {
+"q": "Why does a fixed monthly sum lower your average cost per unit?",
+"opts": [
+"You buy more units when prices are low",
+"Fees are cheaper on small amounts",
+"Prices always rise over time",
+"Brokers give discounts for regular buyers"
+],
+"a": 0,
+"why": "A fixed amount buys extra units at low prices, pulling the average cost down."
+},
+"followups": [
+{
+"q": "If lump sums usually win, why does anyone drip-feed?",
+"a": "Most people don't have a lump sum: they invest from monthly pay, so regular investing is simply how saving works. For those who do, spreading it out reduces the risk of a terrible entry point and the regret that comes with it, which can stop people panicking and selling."
+},
+{
+"q": "Does it work if prices only go up?",
+"a": "If prices rise steadily, each month you buy at a higher price, so your average cost is higher than if you'd bought everything at the start. The averaging still keeps your cost below the average price, but you'd have done better investing earlier."
+},
+{
+"q": "What's 'value averaging'?",
+"a": "A variation where you aim for your portfolio to grow by a set amount each month, so you put in more after falls and less, or even sell, after rises. It's more aggressive about buying dips but needs flexible cash and is harder to stick to."
+}
+],
+"added": "2026-12-14"
+},
+{
+"id": "x20261214f",
+"topic": "psychology",
+"title": "The jam study: is too much choice bad?",
+"level": 2,
+"hook": "One famous experiment claimed 24 jams sold fewer jars than 6. The full story is messier.",
+"body": "In 2000, psychologists Sheena Iyengar and Mark Lepper set up a tasting stall in a California supermarket. Some days it showed 24 jams, other days 6. The big display drew more people (60% of passers-by stopped versus 40%), but only 3% of them bought, compared with 30% at the small display. 'Choice overload' became a business-book favourite.\n\nThen came the check. A 2010 meta-analysis combining 50 experiments found the average effect of more choice was close to zero. Overload does happen, but only in certain conditions: when options are hard to compare, when people don't know what they want, or when they're short of time.\n\nThe practical lesson isn't 'offer fewer options'. It's 'make options easy to compare'.",
+"example": "Netflix's rows, categories and 'Top 10' list exist partly so a huge catalogue doesn't feel like 24 jams at once.",
+"fact": "Iyengar's jam stall ran at Draeger's, an upmarket supermarket in Menlo Park, California.",
+"quiz": {
+"q": "What did the 2010 meta-analysis of choice overload find?",
+"opts": [
+"The average effect was close to zero",
+"Overload was even stronger than in the jam study",
+"Six options is always the ideal number",
+"Choice only matters for food"
+],
+"a": 0,
+"why": "Across 50 experiments, more choice had almost no effect on average, though it mattered in specific conditions."
+},
+"followups": [
+{
+"q": "When does choice overload actually happen?",
+"a": "Later research points to four main conditions: the choice is complex, the options are hard to compare, the decider has no clear preference, and they're under time pressure or must justify the decision. Remove those, and big ranges often sell fine or even better."
+},
+{
+"q": "Why did the original finding spread so fast?",
+"a": "It was simple, counter-intuitive and useful for selling consultancy advice. Stories like that travel faster than careful replications, a pattern seen across psychology's replication crisis, where vivid single studies outran the evidence."
+},
+{
+"q": "How can I use this when deciding?",
+"a": "Narrow first, then compare. Set must-have criteria to cut the field to a few, then compare on two or three features. The psychologist Barry Schwartz suggests 'satisficing', picking the first option that's good enough, rather than hunting for the perfect one."
+}
+],
+"added": "2026-12-14"
+},
+{
+"id": "x20261214g",
+"topic": "psychology",
+"title": "Reconsolidation: every recall rewrites a memory",
+"level": 3,
+"hook": "Each time you remember something, your brain may briefly unlock it and save it again, slightly changed.",
+"body": "Scientists long thought memories, once stored, were fixed. In 2000, Karim Nader, Glenn Schafe and Joseph LeDoux challenged that. They trained rats to fear a sound, then later played the sound to reactivate the memory and injected a drug that blocks protein synthesis into the amygdala. The fear memory faded. Without reactivation, the same drug did nothing.\n\nThe conclusion: recalling a memory makes it unstable for a while, and it must be 'reconsolidated' to be kept. That window is a chance for change.\n\nIt helps explain why memories drift with retelling, and why retrieval practice is such powerful revision: each successful recall re-saves the memory. Researchers are also testing whether the window could be used to weaken traumatic memories.",
+"example": "Testing yourself on flashcards doesn't just check what you know. Each correct recall reconsolidates and strengthens the memory.",
+"fact": "Before the 2000 rat study, similar results had been reported in the 1960s but were largely ignored for decades.",
+"quiz": {
+"q": "In Nader's experiment, when did the drug erase the fear memory?",
+"opts": [
+"Only when the memory had just been reactivated",
+"Whenever it was injected",
+"Only before the original training",
+"Never: it had no effect"
+],
+"a": 0,
+"why": "The drug worked only after reactivation, showing recalled memories become temporarily unstable."
+},
+"followups": [
+{
+"q": "Does this mean my memories are unreliable?",
+"a": "Partly. Core gist is often stable, but details can shift each time you retell something, especially if new information gets mixed in. That's why eyewitness memories change after leading questions, and why vivid memories can be confidently wrong."
+},
+{
+"q": "Can it treat phobias or PTSD?",
+"a": "Early human work is promising but mixed. A 2009 Amsterdam study gave the beta-blocker propranolol after reactivating a fear of spider images and the fear response dropped. Later trials have had inconsistent results, so it isn't an established treatment yet."
+},
+{
+"q": "How should I use this when studying?",
+"a": "Recall before you re-read. Close the notes, try to retrieve the answer, then check. Spacing those recalls over days, as in the forgetting-curve lesson, means each retrieval re-saves the memory when it's starting to fade, which strengthens it most."
+}
+],
+"added": "2026-12-14"
+},
+{
+"id": "x20261214h",
+"topic": "skills",
+"title": "Read a weather chart like a surfer",
+"level": 2,
+"hook": "Those squiggly lines on a pressure chart tell you where the wind blows and where swell is born.",
+"body": "On a weather chart, isobars join places with the same air pressure. Two rules unlock most of it. First, the closer the isobars, the stronger the wind. Second, in the Northern Hemisphere wind circles anticlockwise around low pressure and clockwise around high pressure, running roughly along the isobars but angled slightly in towards the low.\n\nFor surfers, swell is born under deep lows far out in the Atlantic. Tight isobars blowing in one direction over a long stretch of sea, called the fetch, for a long time build powerful long-period swell that can travel thousands of miles to Cornwall.\n\nThen check the local chart: a high sitting nearby often means light winds, and the best surf comes when wind blows offshore, from land to sea.",
+"example": "A deep low south of Iceland with tightly packed isobars on its southern side is a classic set-up for big swell reaching Cornwall a couple of days later.",
+"fact": "Buys Ballot's law, from Dutch meteorologist C. H. D. Buys Ballot in 1857: in the Northern Hemisphere, stand with your back to the wind and low pressure is on your left.",
+"quiz": {
+"q": "On a pressure chart, what do closely packed isobars mean?",
+"opts": [
+"Strong winds",
+"Calm weather",
+"Warm temperatures",
+"Heavy rain is certain"
+],
+"a": 0,
+"why": "Tight isobars mean pressure changes quickly over a short distance, which drives strong winds."
+},
+"followups": [
+{
+"q": "Why does wind spin around lows instead of blowing straight in?",
+"a": "Air flows from high to low pressure, but Earth's rotation deflects it, to the right in the Northern Hemisphere. This Coriolis effect turns the flow until it runs roughly along the isobars. Friction near the ground slows it, letting it angle slightly inwards."
+},
+{
+"q": "What makes swell 'long period'?",
+"a": "Strong winds blowing steadily over a long fetch for many hours pump more energy into waves. Longer-period waves travel faster and lose less energy, so they arrive at distant coasts as clean, powerful lines rather than choppy wind waves."
+},
+{
+"q": "Where can I see these charts?",
+"a": "The Met Office publishes surface pressure charts with isobars and fronts for the next few days. Surf forecasting sites then turn similar model data into swell height, period and wind direction for specific beaches."
+}
+],
+"added": "2026-12-14"
+},
+{
+"id": "x20261214i",
+"topic": "economics",
+"title": "The Cantillon effect: who gets new money first",
+"level": 3,
+"hook": "When new money enters an economy, it doesn't reach everyone at once, and the order matters.",
+"body": "Richard Cantillon, an Irish-French banker writing around 1730, noticed something about new money: it enters at particular points. Whoever receives it first can spend it before prices have risen. By the time it has spread to everyone else, prices are higher, so later receivers are effectively poorer.\n\nIn Cantillon's day the example was gold from new mines. Today economists use the idea to discuss how central bank policy flows through the system. Quantitative easing, for instance, works by buying bonds, which first pushes up the prices of financial assets before any effect reaches wages.\n\nEconomists debate how large these effects are and how they balance against the jobs and growth such policies aim to protect. But Cantillon's core point stands: money is never perfectly neutral on its way in.",
+"example": "If a town's only employer received a sudden pile of cash and spent it on local services, those providers could raise prices before the cash reached anyone else's wages.",
+"fact": "Cantillon made a fortune by speculating during John Law's Mississippi scheme, and his essay on economics was only published in 1755, two decades after his death.",
+"quiz": {
+"q": "What is the core claim of the Cantillon effect?",
+"opts": [
+"Those who get new money first benefit before prices rise",
+"New money always lowers prices",
+"Money has no effect on the real economy",
+"Banks should never lend money"
+],
+"a": 0,
+"why": "Early receivers spend at old prices; later receivers face prices already pushed up."
+},
+"followups": [
+{
+"q": "Did QE make the rich richer?",
+"a": "It's debated. Bank of England research found QE raised asset prices, which helped people holding shares and property most in cash terms. It also argued QE supported jobs and wages, which matter more to most households. How to weigh these is still argued over."
+},
+{
+"q": "How did Cantillon die?",
+"a": "He died in 1734 in a fire at his London house, and it's widely believed he was murdered by a former servant who then set the fire. Some writers have even speculated he faked his death to escape lawsuits, though there's no firm evidence."
+},
+{
+"q": "Is this the same as inflation?",
+"a": "Not quite. Inflation is the overall rise in prices. The Cantillon effect is about distribution: the uneven path new money takes, so relative prices and wealth shift along the way, even before overall inflation shows up."
+}
+],
+"added": "2026-12-14"
+},
+{
+"id": "x20261214j",
+"topic": "business",
+"title": "Dynamic pricing: why the same ticket costs more",
+"level": 2,
+"hook": "Airlines, Uber and gig promoters all use the same trick: let the price move with demand, minute by minute.",
+"body": "Dynamic pricing means prices change in real time based on demand, timing and how many seats or cars are left. Airlines pioneered it after US deregulation in 1978, using 'yield management' to charge early planners less and last-minute business travellers more. Uber's surge pricing does the same for rides.\n\nFor firms, it captures more of what each customer is willing to pay and helps fill capacity. Critics say it feels unfair, especially when buyers can't see the price before queuing.\n\nThat tension exploded in 2024 when Oasis reunion tickets jumped from about £150 to over £350 for some fans waiting in Ticketmaster's queue. The Competition and Markets Authority investigated how the tickets had been sold.",
+"example": "Book a train from Exeter to London a month ahead and you may pay a fraction of the walk-up fare for the very same seat.",
+"fact": "Airlines can divide a single cabin of identical economy seats into a dozen or more 'fare buckets', each with a different price.",
+"quiz": {
+"q": "What problem did the Oasis ticket row highlight?",
+"opts": [
+"Prices rose while fans were already queuing to buy",
+"Tickets were sold below cost",
+"Tickets were only sold in person",
+"Prices were fixed by the government"
+],
+"a": 0,
+"why": "Many fans saw much higher prices only after waiting in the queue, prompting complaints about transparency."
+},
+"followups": [
+{
+"q": "Is dynamic pricing legal in the UK?",
+"a": "Yes, changing prices with demand is generally legal. What consumer law targets is misleading people, for example hiding how prices work or pressuring buyers with false urgency. The CMA's concern with Oasis was mainly about whether fans were properly informed."
+},
+{
+"q": "How is this different from price discrimination?",
+"a": "Price discrimination charges different customers different prices for the same thing, such as student discounts. Dynamic pricing changes prices over time for everyone. In practice they overlap: airline pricing partly separates leisure and business travellers by when they book."
+},
+{
+"q": "Why don't bands just set a fixed low price?",
+"a": "Some do, but then demand far exceeds supply and touts resell tickets for much more, so the extra money goes to resellers instead of the artist. Dynamic pricing captures that value for the seller, which is exactly why fans dislike it."
+}
+],
+"added": "2026-12-14"
 }
 ]
 }

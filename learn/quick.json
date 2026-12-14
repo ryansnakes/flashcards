@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-13",
+"updated": "2026-12-14",
 "quick": [
 {
 "id": "qf1",
@@ -3277,6 +3277,251 @@
 "example": "Her proclivity for asking awkward questions made her a brilliant analyst.",
 "origin": "From Latin 'proclivis', meaning sloping downwards.",
 "added": "2026-12-13"
+},
+{
+"id": "q20261214a",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The founding of Harvard University",
+"Newton's work on calculus"
+],
+"a": 0,
+"why": "Harvard was founded in 1636; Newton developed calculus in the 1660s.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214b",
+"topic": "history",
+"type": "myth",
+"text": "Thomas Crapper invented the flush toilet.",
+"answer": false,
+"why": "Sir John Harington designed a flushing toilet for Elizabeth I in the 1590s. Crapper was a Victorian plumber who popularised and improved fittings.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214c",
+"topic": "history",
+"type": "wow",
+"text": "Britain only finished paying off some of the loans it raised to fight the First World War in 2015, when the government redeemed the last of the 3.5% War Loan.",
+"added": "2026-12-14",
+"why": "The loan had no fixed end date, so the government could leave it outstanding until repaying it was worth it."
+},
+{
+"id": "q20261214d",
+"topic": "philosophy",
+"type": "myth",
+"text": "Aristotle was a personal tutor to the young Alexander the Great.",
+"answer": true,
+"why": "Philip II of Macedon hired Aristotle around 343 BC to teach his teenage son.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214e",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote the line 'Hell is other people'?",
+"opts": [
+"Jean-Paul Sartre",
+"Albert Camus",
+"Friedrich Nietzsche"
+],
+"a": 0,
+"why": "It comes from Sartre's 1944 play No Exit (Huis clos).",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214f",
+"topic": "philosophy",
+"type": "wow",
+"text": "Legend says that when Alexander the Great offered the philosopher Diogenes anything he wished, Diogenes replied: 'Stand out of my sunlight.'",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214g",
+"topic": "finance",
+"type": "pick",
+"q": "Where does the '£' sign come from?",
+"opts": [
+"Libra, Latin for a pound weight",
+"Lloyds, Britain's oldest bank",
+"Ledger, an old accounting book"
+],
+"a": 0,
+"why": "The £ is a stylised L for libra; the 'lb' for pounds in weight has the same root.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214h",
+"topic": "finance",
+"type": "myth",
+"text": "A pay rise can push you into a higher income tax band and leave you with less take-home pay.",
+"answer": false,
+"why": "Higher rates apply only to the income above each threshold, so a pay rise always leaves you with more income after income tax.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214i",
+"topic": "psychology",
+"type": "pick",
+"q": "The 'Baader-Meinhof phenomenon' is the nickname for what?",
+"opts": [
+"Noticing a new word everywhere after learning it",
+"Forgetting someone's name instantly",
+"Feeling watched in empty rooms"
+],
+"a": 0,
+"why": "Linguists call it the frequency illusion: attention, not reality, has changed.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214j",
+"topic": "psychology",
+"type": "myth",
+"text": "Sugar makes children hyperactive.",
+"answer": false,
+"why": "Double-blind studies have found no effect. Parents who think their child had sugar tend to rate them as more hyperactive, though.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214k",
+"topic": "psychology",
+"type": "wow",
+"text": "Walking through a doorway can make you forget what you came for. Experiments at the University of Notre Dame found people forgot more after passing through a door than after walking the same distance within one room.",
+"added": "2026-12-14",
+"why": "The brain seems to treat a doorway as an 'event boundary' and files away the previous scene."
+},
+{
+"id": "q20261214l",
+"topic": "skills",
+"type": "pick",
+"q": "How many chest compressions a minute does CPR guidance recommend for adults?",
+"opts": [
+"60 to 80",
+"100 to 120",
+"150 to 170"
+],
+"a": 1,
+"why": "Resuscitation guidelines advise 100 to 120 a minute, roughly the beat of 'Stayin' Alive'.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214m",
+"topic": "economics",
+"type": "wow",
+"text": "Hungary's 1946 hyperinflation is the worst on record: at its peak, prices doubled roughly every 15 hours.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214n",
+"topic": "business",
+"type": "pick",
+"q": "Which is older?",
+"opts": [
+"Twinings tea",
+"The United States"
+],
+"a": 0,
+"why": "Thomas Twining opened his London tea business in 1706, seventy years before US independence.",
+"added": "2026-12-14"
+},
+{
+"id": "q20261214o",
+"topic": "science",
+"type": "myth",
+"text": "In the Northern Hemisphere, winds circle anticlockwise around areas of low pressure.",
+"answer": true,
+"why": "Earth's rotation deflects moving air to the right, setting up an anticlockwise spin around lows.",
+"added": "2026-12-14"
+},
+{
+"id": "w20261214a",
+"topic": "politics",
+"type": "word",
+"word": "Stealth tax",
+"pos": "noun",
+"defn": "A tax rise that isn't obvious to the people paying it, such as freezing tax thresholds while wages rise.",
+"wrong": [
+"A tax collected secretly by intelligence agencies to fund covert operations.",
+"A tax cut announced without a vote in Parliament, then reversed later."
+],
+"example": "Critics called the plan a stealth tax, while ministers said it simply closed a loophole.",
+"added": "2026-12-14"
+},
+{
+"id": "w20261214b",
+"topic": "politics",
+"type": "word",
+"word": "Clientelism",
+"pos": "noun",
+"defn": "A political system in which goods, jobs or favours are exchanged for votes and loyalty.",
+"wrong": [
+"A policy of putting consumers' interests ahead of those of producers.",
+"The practice of governments hiring private consultants to design policy."
+],
+"example": "Researchers argue that clientelism weakens trust because benefits depend on loyalty rather than need.",
+"origin": "From Latin cliens, a dependant who owed loyalty to a powerful Roman patron.",
+"added": "2026-12-14"
+},
+{
+"id": "w20261214c",
+"topic": "politics",
+"type": "word",
+"word": "Royal prerogative",
+"pos": "noun",
+"defn": "Powers that once belonged to the monarch and are now mostly exercised by ministers without needing a vote in Parliament.",
+"wrong": [
+"The monarch's right to veto any law passed by the House of Commons.",
+"The rule that a royal family member must open every new session of Parliament."
+],
+"example": "Signing treaties and deploying the armed forces have traditionally been carried out under the royal prerogative.",
+"added": "2026-12-14"
+},
+{
+"id": "w20261214d",
+"topic": "words",
+"type": "word",
+"word": "Apposite",
+"pos": "adjective",
+"defn": "Especially suitable or relevant to the situation.",
+"wrong": [
+"Directly contradicting what was said before.",
+"Placed side by side for comparison."
+],
+"example": "Her apposite question about cash flow cut straight to the weakness in the pitch.",
+"origin": "From Latin appositus, 'placed near', from apponere, 'to apply'.",
+"added": "2026-12-14"
+},
+{
+"id": "w20261214e",
+"topic": "words",
+"type": "word",
+"word": "Desultory",
+"pos": "adjective",
+"defn": "Lacking a plan or enthusiasm; going from one thing to another half-heartedly.",
+"wrong": [
+"Deliberately harsh and insulting in tone.",
+"Carefully organised down to the smallest detail."
+],
+"example": "After a few desultory attempts at revision, he gave up and went surfing.",
+"origin": "From Latin desultor, a circus rider who leapt from one horse to another.",
+"added": "2026-12-14"
+},
+{
+"id": "w20261214f",
+"topic": "words",
+"type": "word",
+"word": "Panglossian",
+"pos": "adjective",
+"defn": "Naively optimistic, believing everything will turn out for the best whatever happens.",
+"wrong": [
+"Able to speak and understand many different languages.",
+"Excessively gloomy about the future, expecting the worst."
+],
+"example": "Assuming house prices can only ever rise is a rather Panglossian view of the market.",
+"origin": "From Dr Pangloss in Voltaire's Candide (1759), who insists all is for the best in the best of all possible worlds.",
+"added": "2026-12-14"
 }
 ]
 }
