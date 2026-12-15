@@ -3767,6 +3767,260 @@
 "example": "Strip away the sophistry and his case rests on a single bad assumption.",
 "origin": "From the Sophists, paid teachers of argument in ancient Greece whom Plato criticised.",
 "added": "2026-12-15"
+},
+{
+"id": "q20261215p",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"France's last execution by guillotine",
+"The first Star Wars film"
+],
+"a": 1,
+"why": "Star Wars opened in May 1977. France last used the guillotine that September, and abolished the death penalty in 1981.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215q",
+"topic": "history",
+"type": "myth",
+"text": "Julius Caesar was born by Caesarean section.",
+"answer": false,
+"why": "Almost certainly not. In ancient Rome the operation was used when the mother was dead or dying, and Caesar's mother Aurelia lived for decades afterwards.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215r",
+"topic": "history",
+"type": "wow",
+"text": "In 1932 Australia sent soldiers with machine guns to fight emus that were wrecking farmland. The emus won.",
+"why": "The birds scattered and proved very hard to hit, so the army withdrew. It's now jokingly called the Great Emu War.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215s",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which philosopher turned down the Nobel Prize in Literature?",
+"opts": [
+"Albert Camus",
+"Bertrand Russell",
+"Jean-Paul Sartre"
+],
+"a": 2,
+"why": "Sartre refused it in 1964, saying a writer shouldn't let himself be turned into an institution. Camus and Russell both accepted theirs.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215t",
+"topic": "philosophy",
+"type": "myth",
+"text": "Karl Marx worked as a correspondent for a New York newspaper.",
+"answer": true,
+"why": "Fact. For about a decade from the early 1850s he wrote for the New-York Tribune while living in London.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215u",
+"topic": "philosophy",
+"type": "wow",
+"text": "The famously gloomy philosopher Arthur Schopenhauer adored his poodles, and called one after another by the same name: Atma.",
+"why": "'Atma' comes from the Sanskrit for the self or soul, an idea from the Indian philosophy he admired.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215v",
+"topic": "finance",
+"type": "pick",
+"q": "You get 1p on day one, and the amount doubles every day. Roughly how much do you get on day 30?",
+"opts": [
+"£5,000",
+"£500,000",
+"£5 million"
+],
+"a": 2,
+"why": "It's about £5.4 million. Even on day 20 it's only about £5,200, because most of the growth comes right at the end.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215w",
+"topic": "finance",
+"type": "myth",
+"text": "UK shops must accept banknotes because they're legal tender.",
+"answer": false,
+"why": "Legal tender has a narrow meaning to do with settling debts. A shop can choose which payments it takes, including card only.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215x",
+"topic": "psychology",
+"type": "myth",
+"text": "A 1957 cinema experiment proved that hidden 'eat popcorn' messages boost sales.",
+"answer": false,
+"why": "The man behind it, James Vicary, later admitted he didn't have the evidence. It helped start the panic about subliminal advertising anyway.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215y",
+"topic": "psychology",
+"type": "wow",
+"text": "Hide your hand, watch a rubber one being stroked while yours is stroked in time, and within minutes the fake can feel like part of your body.",
+"why": "It's called the rubber hand illusion, published in 1998. Your brain builds its sense of 'me' by matching sight with touch.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215z",
+"topic": "skills",
+"type": "pick",
+"q": "Which extinguisher is designed for a burning pan of cooking oil?",
+"opts": [
+"Wet chemical",
+"Water",
+"Carbon dioxide"
+],
+"a": 0,
+"why": "Wet chemical cools the oil and seals its surface. Never use water: it flashes to steam and throws burning oil everywhere.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215aa",
+"topic": "markets",
+"type": "pick",
+"q": "What do traders call a 'dead cat bounce'?",
+"opts": [
+"A share that never moves",
+"A brief recovery in a falling price",
+"A sudden ban on trading"
+],
+"a": 1,
+"why": "The grim joke is that even a dead cat will bounce if it falls far enough. You can only be sure it was one afterwards.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215ab",
+"topic": "economics",
+"type": "myth",
+"text": "Adam Smith wrote about the 'invisible hand' again and again in The Wealth of Nations.",
+"answer": false,
+"why": "The phrase appears just once in that huge book. Later economists made it famous.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215ac",
+"topic": "business",
+"type": "pick",
+"q": "What did Samsung do when it was founded in 1938?",
+"opts": [
+"Made radios",
+"Built ships",
+"Traded foods like dried fish"
+],
+"a": 2,
+"why": "It began as a small trading company in Korea, dealing in goods such as dried fish and noodles. Electronics came in 1969.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215ad",
+"topic": "science",
+"type": "pick",
+"q": "Averaged over time, which planet is closest to Earth?",
+"opts": [
+"Mercury",
+"Venus",
+"Mars"
+],
+"a": 0,
+"why": "Venus comes nearest at its closest approach, but spends ages on the far side of the Sun. Mercury never strays far from the middle, so its average distance is lower.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215g",
+"topic": "politics",
+"type": "word",
+"word": "Plebiscite",
+"pos": "noun",
+"defn": "A direct vote by a whole population on an important public question.",
+"wrong": [
+"A formal vote by members of a parliament to remove a minister from office.",
+"A temporary government that runs a country until elections are held."
+],
+"example": "The territory's future was settled by a plebiscite rather than by diplomats.",
+"origin": "From Latin 'plebs' (the common people) and 'scitum' (decree).",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215h",
+"topic": "politics",
+"type": "word",
+"word": "Collective responsibility",
+"pos": "noun",
+"defn": "The convention that ministers must publicly support all government decisions or resign.",
+"wrong": [
+"The rule that every MP from a party must repay its election debts together.",
+"The principle that citizens can be taxed to pay for damage caused by the state."
+],
+"example": "She disagreed with the policy, but collective responsibility meant she had to defend it or quit.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215i",
+"topic": "politics",
+"type": "word",
+"word": "Crowding out",
+"pos": "noun",
+"defn": "When heavy government borrowing or spending reduces investment by the private sector.",
+"wrong": [
+"When a large number of small parties splits the vote and lets a rival win.",
+"When cheap imports push domestic producers out of their home market."
+],
+"example": "Critics warned of crowding out, while supporters said there was plenty of spare capacity in the economy.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215j",
+"topic": "words",
+"type": "word",
+"word": "Tendentious",
+"pos": "adjective",
+"defn": "Promoting a particular point of view, often a controversial one, rather than being impartial.",
+"wrong": [
+"Likely to change direction suddenly, often without any clear reason.",
+"Holding firmly to a task or goal, even in the face of repeated failure."
+],
+"example": "The documentary was gripping but tendentious, leaving out any evidence that didn't suit its argument.",
+"origin": "Related to 'tendency', from the Latin 'tendere', to stretch or aim.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215k",
+"topic": "words",
+"type": "word",
+"word": "Inchoate",
+"pos": "adjective",
+"defn": "Just begun and not yet fully formed or developed.",
+"wrong": [
+"So angry or upset that speech becomes impossible.",
+"Calm on the surface but full of hidden tension."
+],
+"example": "He had an inchoate idea for a business, but no customers, name or plan.",
+"origin": "From Latin 'inchoare', to begin.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215l",
+"topic": "words",
+"type": "word",
+"word": "Assiduous",
+"pos": "adjective",
+"defn": "Showing great care, attention and steady effort.",
+"wrong": [
+"Sharp or bitter in tone, especially when criticising.",
+"Eager to please people who have power or money."
+],
+"example": "Her assiduous note-taking paid off when the exam came round.",
+"origin": "From Latin 'assidere', to sit beside, as if never leaving your desk.",
+"added": "2026-12-15"
 }
 ]
 }

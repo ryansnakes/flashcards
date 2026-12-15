@@ -6292,6 +6292,380 @@
 }
 ],
 "added": "2026-12-15"
+},
+{
+"id": "x20261215k",
+"topic": "news",
+"title": "UK pay rises are now swallowed by inflation",
+"level": 1,
+"hook": "Wages rose 3.3% over the past year, yet the average worker can't buy any more with them.",
+"body": "Official figures published on 15 December put UK unemployment at 4.7% in the three months to October, up from 4.6% in the three months to September. Total pay, including bonuses, grew 3.3%, down from 3.6%. With inflation at 3.6% in October, the ONS data showed pay growth of roughly zero in real terms.\n\nIt matters because it lands two days before the Bank of England's rate decision. Slower pay growth eases fears that wages and prices will chase each other upwards, but inflation is still well above the 2% target.\n\nMinisters say there are nearly 400,000 more people in work than a year ago, and that unemployment is below its historical average. The Conservatives blame government policies for costing jobs. Economists mostly describe a market where firms are neither hiring nor firing much.",
+"example": "If you earned £30,000 and got a 3.3% rise, you'd have £990 more. With prices up 3.6%, you'd need about £1,080 just to stand still.",
+"fact": "There were about 704,000 job vacancies across the UK, 27,000 fewer than a year earlier.",
+"quiz": {
+"q": "What does 'real' pay growth mean?",
+"opts": [
+"Pay growth before tax",
+"Pay growth after allowing for inflation",
+"Pay growth without bonuses",
+"Pay growth in the private sector only"
+],
+"a": 1,
+"why": "Real figures strip out rising prices, so they show whether your money buys more than before."
+},
+"followups": [
+{
+"q": "How is unemployment actually measured?",
+"a": "The ONS surveys households and counts people who are out of work, have looked for a job in the past four weeks and could start within two. It isn't a count of benefit claimants. Someone who isn't looking, such as many full-time students, is classed as economically inactive instead."
+},
+{
+"q": "Why would weak pay help the Bank of England?",
+"a": "Wages are a big cost for many firms, especially in services. If pay rises quickly, firms may raise prices, and workers then ask for more. Slower pay growth suggests that loop isn't taking hold, which weakens one argument for raising interest rates. It's still unwelcome for workers."
+},
+{
+"q": "Is unemployment rising or falling?",
+"a": "It depends on the comparison. The rate is a touch higher than in last month's release, which covered July to September. But the ONS says its survey shows unemployment lower than in the previous separate quarter. Small moves like these can also be survey noise, so several months matter more than one."
+}
+],
+"added": "2026-12-15",
+"sources": [
+{
+"name": "The Guardian via AOL: UK wage growth grinds to halt",
+"url": "https://www.aol.co.uk/articles/uk-wage-growth-grinds-halt-073548000.html"
+},
+{
+"name": "The Mirror via AOL: UK's jobless rate increases to 4.7%",
+"url": "https://www.aol.co.uk/articles/uks-jobless-rate-increases-4-075034000.html"
+},
+{
+"name": "London Business News: UK unemployment climbs to 4.7%",
+"url": "https://londonlovesbusiness.com/uk-unemployment-climbs-to-4-7-as-wage-growth-stalls-and-economic-pressure-mounts/"
+}
+]
+},
+{
+"id": "x20261215l",
+"topic": "history",
+"title": "The brothers who tried to buy the world's silver",
+"level": 2,
+"hook": "In 1980 two Texan oil heirs owned so much silver that thieves began raiding family cutlery drawers.",
+"body": "Nelson Bunker Hunt and William Herbert Hunt feared that inflation would destroy paper money, so through the 1970s they bought silver. They took real delivery of the metal and piled on futures contracts, much of it with borrowed money. Silver went from about $6 an ounce in early 1979 to almost $50 in January 1980.\n\nThen the exchange changed the rules, sharply limiting new buying on credit. With no fresh buyers, the price slid, and the brothers' brokers demanded more cash to cover the losses.\n\nOn 27 March 1980, 'Silver Thursday', they couldn't pay. Silver halved to under $11 in a day. Fearing that major brokers could fall with them, banks arranged a $1.1 billion loan to unwind the mess.",
+"example": "Tiffany's was so angry about soaring prices that it ran a newspaper advert calling the hoarding of silver 'unconscionable'.",
+"fact": "Bunker Hunt is widely quoted as having shrugged off the losses with: 'A billion dollars isn't what it used to be.'",
+"quiz": {
+"q": "What triggered the collapse of the silver price?",
+"opts": [
+"A huge new silver mine opened",
+"The US government banned silver",
+"Inflation fell to zero",
+"The exchange restricted buying on credit"
+],
+"a": 3,
+"why": "The scheme relied on borrowed money, so limits on credit-funded buying cut off demand."
+},
+"followups": [
+{
+"q": "What does 'cornering a market' mean?",
+"a": "It means controlling so much of something that others must deal with you at your price. It bites hardest in futures markets, where sellers have promised to deliver goods they may not own. If one buyer holds most of the supply, those sellers become desperate."
+},
+{
+"q": "Were the brothers punished?",
+"a": "In 1988 a New York civil jury found they had conspired to manipulate the silver market, and they faced huge damages. Both ended up in bankruptcy. They always maintained that they were simply investing to protect themselves against inflation, not rigging the price."
+},
+{
+"q": "Why did banks help rescue them?",
+"a": "The fear was contagion. The Hunts owed money to several large brokers, and if those firms failed, their other customers and lenders would be hit too. The loan was secured on Hunt family assets, so it bought time for an orderly sale rather than giving them free money."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215m",
+"topic": "history",
+"title": "Suez 1956: the invasion stopped by the pound",
+"level": 3,
+"hook": "Britain was winning the fighting in Egypt when it ran into an enemy it couldn't shoot: its own currency.",
+"body": "In July 1956 Egypt's President Nasser nationalised the Suez Canal, the shortcut for much of Europe's oil. Britain and France secretly agreed a plan with Israel: Israel would attack Egypt, then the two powers would step in as 'peacekeepers' and seize the canal.\n\nThe landings went well militarily. But US President Eisenhower was furious. The pound was fixed to the dollar, and as traders sold it, Britain burned through its reserves to hold the rate. It needed IMF support, and Washington made clear there would be none without a ceasefire and withdrawal.\n\nBritain stopped fighting within two days of its troops landing. Historians often treat Suez as the moment it became obvious that Britain could no longer act as a great power against American wishes.",
+"example": "Once Britain agreed to pull out, the mood flipped: in December 1956 the IMF approved a package of about $1.3 billion.",
+"fact": "The canal closed again in 1967 because of war, trapping 14 cargo ships inside for eight years. Their crews held their own mini Olympics.",
+"quiz": {
+"q": "What gave the US such power over Britain in 1956?",
+"opts": [
+"It owned the canal",
+"Britain needed financial support to defend the pound",
+"It had troops in Egypt",
+"It controlled the French army"
+],
+"a": 1,
+"why": "Britain was losing reserves defending a fixed exchange rate and needed help that Washington could block."
+},
+"followups": [
+{
+"q": "What happened to the Prime Minister?",
+"a": "Anthony Eden resigned in January 1957, officially because of ill health, with his authority badly damaged. He had told the Commons there was no advance knowledge that Israel would attack Egypt, which was untrue. Harold Macmillan, who had been Chancellor during the crisis, replaced him."
+},
+{
+"q": "Why not just let the pound fall?",
+"a": "Under the Bretton Woods system the pound was pegged at $2.80. Many countries also held their savings in pounds, so devaluing would have cut the value of those reserves and damaged trust in Britain. It finally did devalue eleven years later, in 1967."
+},
+{
+"q": "How did France react?",
+"a": "France drew nearly the opposite lesson. Where Britain decided to stay close to Washington, many French leaders concluded that America couldn't be relied on. That strengthened the case for France's own nuclear weapons and for closer European cooperation, including the Treaty of Rome in 1957."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215n",
+"topic": "philosophy",
+"title": "The heap: when does a little become a lot?",
+"level": 2,
+"hook": "Take one grain from a heap of sand and it's still a heap. So at what point does it stop being one?",
+"body": "This puzzle is over 2,000 years old and is credited to the Greek thinker Eubulides. One grain never seems to make the difference between heap and not-heap. But keep removing grains and you eventually hold a single grain. Logic says it's still a heap. That's plainly absurd, so which step was wrong?\n\nIt isn't really about sand. 'Tall', 'rich', 'adult' and 'bald' all have fuzzy edges.\n\nPhilosophers disagree on the fix. Some say truth comes in degrees, so a pile can be 60% a heap. Others, like Timothy Williamson, argue there is a sharp cut-off, and we simply can't know where. A third group says our words were never precise enough to have an answer.",
+"example": "You're a child at 17 years and 364 days and an adult the next morning. Nothing in you changed overnight: the law just had to draw a line.",
+"fact": "The puzzle is called the 'sorites' paradox, from 'soros', the Greek word for a heap.",
+"quiz": {
+"q": "What is the heap paradox really about?",
+"opts": [
+"How to count sand accurately",
+"Whether sand is a solid",
+"Words with no clear boundary",
+"Why objects change over time"
+],
+"a": 2,
+"why": "Vague words like 'heap' seem to have no exact point where they stop applying."
+},
+"followups": [
+{
+"q": "How is this different from the ship of Theseus?",
+"a": "The ship asks whether something stays the same object as its parts are swapped. The heap asks whether a word still fits as the amount changes. One is a puzzle about identity, the other about vague language, though both work by making changes too tiny to matter."
+},
+{
+"q": "Does this matter outside philosophy?",
+"a": "Constantly. Speed limits, exam grade boundaries and tax thresholds all put sharp lines on smooth scales. A line may be useful while its exact position is arbitrary. Noticing that helps you separate two arguments: whether a line is needed, and where it ought to go."
+},
+{
+"q": "Is this the same as a slippery slope argument?",
+"a": "They're cousins. A slippery slope says that small steps will lead somewhere terrible, so don't take the first. The heap shows the flaw in some versions: the lack of a sharp boundary doesn't mean there's no difference between the two ends. Dusk is real, but day still isn't night."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215o",
+"topic": "philosophy",
+"title": "Beauvoir: your freedom needs everyone else's",
+"level": 3,
+"hook": "If existentialism says you're free to invent yourself, what stops you inventing yourself as a tyrant?",
+"body": "Critics said existentialism was selfish: no given meaning, so anything goes. Simone de Beauvoir answered them in The Ethics of Ambiguity (1947).\n\nHer starting point is that we're two things at once: free minds who choose, and objects in a world that limits us. That tension is the 'ambiguity', and she thinks we should face it rather than pretend we're only one or the other.\n\nThen comes the key step. My projects only mean something in a world of other people who can take them up, respond and carry them on. If I crush their freedom, I shrink the world my own freedom acts in. So valuing my freedom seriously means wanting others to be free too. Oppression isn't just unkind: it's a kind of self-contradiction.",
+"example": "A writer who silences every critic gets obedience, not readers. Praise only means something from people who were free to say the book was bad.",
+"fact": "In 1929, aged 21, Beauvoir came second in France's fiercely competitive philosophy exam. First place went to Sartre, who had failed it the year before.",
+"quiz": {
+"q": "Why does Beauvoir think I should care about other people's freedom?",
+"opts": [
+"My own projects depend on a world of free people",
+"The law requires it",
+"Freedom is an illusion anyway",
+"It always makes me happier"
+],
+"a": 0,
+"why": "She argues our projects gain meaning through other free people, so freedom is something we need to want for all."
+},
+"followups": [
+{
+"q": "What did she mean by 'one is not born, but rather becomes, a woman'?",
+"a": "It's the famous line from The Second Sex (1949). She argued that much of what people called feminine nature is taught by upbringing, expectations and limited options. It applies existentialism to society: people aren't born with a fixed essence, but others can pressure them into a role."
+},
+{
+"q": "How does she differ from Sartre?",
+"a": "In his early work, Sartre stressed that we're always free to choose our attitude, even in awful conditions. Beauvoir paid more attention to how poverty, upbringing or oppression can shrink a person's real options. Many scholars now think she influenced him more than was once admitted."
+},
+{
+"q": "What's the main criticism of her argument?",
+"a": "Some ask whether it proves enough. Perhaps my projects need a few free people around me, not everyone on Earth. A ruler might enjoy a free inner circle while oppressing the rest. Defenders reply that freedom can't honestly be valued as a private privilege."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215p",
+"topic": "finance",
+"title": "Convexity: the bond market's lopsided seesaw",
+"level": 3,
+"hook": "When rates move by the same amount up or down, some bonds gain more than they lose.",
+"body": "You may know that bond prices fall when yields rise, and that duration estimates by how much. But duration draws a straight line, and the true relationship is a curve.\n\nTake a bond that pays a single £100 in 20 years. At a 4% yield it costs about £45.64. If yields drop to 3%, it jumps to £55.37, a gain of 21%. If they rise to 5%, it falls to £37.69, a loss of 17%. Same-sized move, unequal result.\n\nThat bend is convexity. It's largest for bonds whose money arrives far in the future. It isn't a free gift, though: investors know about it, so very convex bonds tend to be priced higher and offer slightly lower yields in return.",
+"example": "On a 1% move, duration alone would predict a change of about 19% in either direction for that 20-year bond. Convexity explains why the real answers are +21% and −17%.",
+"fact": "Austria sold a 100-year bond in 2017. Its price roughly doubled as yields sank, then lost well over half its peak value when rates shot up.",
+"quiz": {
+"q": "Why isn't duration enough for big moves in yields?",
+"opts": [
+"It ignores the bond's issuer",
+"It only works for shares",
+"It assumes a straight line, but prices follow a curve",
+"It is calculated once a year"
+],
+"a": 2,
+"why": "Duration is a straight-line estimate, and convexity measures how far the real curve bends away from it."
+},
+"followups": [
+{
+"q": "Can convexity be negative?",
+"a": "Yes. US mortgage bonds are the classic case. When rates fall, homeowners refinance and repay early, so investors get their money back just when they'd rather keep the high rate. When rates rise, repayments slow and they're stuck. Gains are capped while losses aren't."
+},
+{
+"q": "Why do far-off payments bend more?",
+"a": "The discounting compounds. A payment due in one year is discounted once, but one due in 30 years is discounted 30 times over. A small change in the yield gets multiplied through all those years, so the price responds more sharply, and more unevenly."
+},
+{
+"q": "Does the idea apply outside bonds?",
+"a": "Yes. Anything with a curved payoff can be called convex. Buying an option is the usual example: the loss is limited to the price paid, while the gain can be much larger. As with bonds, that shape usually has a cost built into the price."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215q",
+"topic": "psychology",
+"title": "Defaults: the choice you never made",
+"level": 2,
+"hook": "One of the strongest ways to change behaviour is to change what happens when people do nothing.",
+"body": "A default is whatever you get if you don't choose. In a well-known 2001 study, a US company switched its pension from opt-in to opt-out. Nothing else about the choice changed, yet membership among new staff rose from about 49% to 86%.\n\nThree things seem to be at work. Switching takes effort, and we put it off. The default looks like a recommendation. And leaving it can feel like giving something up, which loss aversion makes painful.\n\nBritain used the same trick in 2012, when it began automatically enrolling workers into workplace pensions. But defaults cut both ways: many of those US workers also stuck at the low savings rate they were given, even when more would have suited them better.",
+"example": "Free trials that roll into paid subscriptions use the same force. The company needs you to do nothing, and doing nothing is what we're best at.",
+"fact": "Evidence in a US court case showed Google paid Apple about $20 billion in 2022 for deals that included being Safari's default search engine.",
+"quiz": {
+"q": "Why did pension membership jump in the 2001 study?",
+"opts": [
+"Staff were enrolled unless they opted out",
+"Pay was increased",
+"Joining became compulsory",
+"Staff took a finance course"
+],
+"a": 0,
+"why": "Staff could still leave, but doing nothing now meant being in the scheme."
+},
+"followups": [
+{
+"q": "Is using defaults manipulative?",
+"a": "It's debated. Supporters say some default has to exist, so it may as well be a helpful one that's easy to leave. Critics worry that it works best when people don't notice, and that whoever sets it may have their own interests. Openness and an easy exit are common tests."
+},
+{
+"q": "Do opt-out rules raise organ donation?",
+"a": "They raise the number of people registered, sometimes hugely. The effect on actual transplants is less certain, because families are usually still consulted and hospitals need trained staff. Spain, a world leader, credits much of its success to its organisation rather than its opt-out law."
+},
+{
+"q": "How can I use this on myself?",
+"a": "Make the good option the one that needs no decision. Set a standing order for payday, keep your phone charging in another room, or put revision sessions in the calendar so that skipping takes effort. You choose once while motivated, and laziness does the rest."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215r",
+"topic": "skills",
+"title": "The Major system: turn numbers into pictures",
+"level": 3,
+"hook": "Memory champions don't remember digits. They remember a turban.",
+"body": "Your brain is poor at storing numbers but superb at pictures. The Major system converts one into the other by giving each digit a consonant sound.\n\n0 is s or z. 1 is t or d. 2 is n. 3 is m. 4 is r. 5 is l. 6 is sh, ch or soft j. 7 is k or hard g. 8 is f or v. 9 is p or b. Vowels, and the sounds w, h and y, count for nothing, so you add them freely to build words.\n\nSo 42 is r-n: 'rain'. 1492 is t-r-b-n: 'turban', so picture Columbus landing in one. Go by sound, not spelling. Then drop the images along a memory palace and you can store long strings of digits in order.",
+"example": "The Battle of Waterloo was in 1815: d-v-t-l, 'dovetail'. Imagine Napoleon chased off the field by a giant dove's tail.",
+"fact": "In 2015 Rajveer Meena recited 70,000 digits of pi from memory while blindfolded. It took him nearly 10 hours.",
+"quiz": {
+"q": "Using the Major system, which word stands for 42?",
+"opts": [
+"Lion",
+"Moon",
+"Tape",
+"Rain"
+],
+"a": 3,
+"why": "4 is r and 2 is n, and the vowels are ignored, so 'rain' fits."
+},
+"followups": [
+{
+"q": "How do I learn the code quickly?",
+"a": "Use the shapes as hooks. A t has one downstroke, n has two and m has three. 'Four' ends in r, and L is the Roman numeral for 50. Then practise on numbers you meet, such as buses and number plates. A few days of short practice is usually enough."
+},
+{
+"q": "What do serious competitors do?",
+"a": "Many prepare a fixed picture for every number from 00 to 99, so they never have to invent one on the spot. Some go to 000 to 999. They then place these ready-made images along memory palaces, which turns recall into a fast walk through a familiar place."
+},
+{
+"q": "Is it worth it when I have a phone?",
+"a": "For phone numbers, probably not. It earns its keep in closed-book exams, where dates, formulas and statistics need to stick, and for PINs you shouldn't write down. The wider lesson is useful too: turn dull information into something vivid and it lasts longer."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215s",
+"topic": "tech",
+"title": "How your phone feels your finger",
+"level": 1,
+"hook": "Your touchscreen can't feel pressure. It's sensing that you're a bag of salty water.",
+"body": "Beneath the glass is an invisible grid of fine, see-through wires, often made of indium tin oxide. The phone puts a tiny electric charge on the grid, creating a faint electric field at the surface.\n\nYour body conducts electricity, because it's full of water and dissolved salts. Bring a fingertip close and it draws away a little of that charge. The phone scans the grid many times a second, spots where the field has dipped and works out the exact position, even between the wires.\n\nThat's why ordinary gloves fail: they insulate you. It's also why water makes a screen go haywire. Drops conduct too, so the phone sees touches that aren't there.",
+"example": "In a cold South Korean winter, people were reported to be using snack sausages as styluses so they could keep their gloves on. Sausages conduct electricity as well.",
+"fact": "Finger-driven touchscreens were described in 1965 by E. A. Johnson, an engineer at a British radar research centre in Malvern.",
+"quiz": {
+"q": "Why don't ordinary gloves work on a phone screen?",
+"opts": [
+"They're too heavy",
+"They block your body's electrical effect",
+"They scratch the glass",
+"They're too cold"
+],
+"a": 1,
+"why": "The screen detects a conductor disturbing its electric field, and thick fabric insulates your finger."
+},
+"followups": [
+{
+"q": "How do touchscreen gloves work?",
+"a": "Their fingertips have conductive thread woven in, often containing silver or copper. That gives a path between your skin and the screen, so the field is disturbed as if your bare finger were there. The rest of the glove can be ordinary wool."
+},
+{
+"q": "Why do some old screens need a hard press?",
+"a": "They use a different method called resistive touch. Two thin conductive layers sit slightly apart, and pressing pushes them together at one point. Anything works, including a glove or a pen lid, which is why they lasted on some ticket machines and factory equipment."
+},
+{
+"q": "How does a phone ignore my palm?",
+"a": "Software looks at the shape of each contact. A fingertip makes a small round patch, while a palm makes a big irregular one. The phone also considers position and timing. It's an educated guess, which is why a resting palm sometimes still leaves a stray mark."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215t",
+"topic": "science",
+"title": "Nazaré: why one beach gets monster waves",
+"level": 2,
+"hook": "Some of the biggest waves ever surfed break beside a small Portuguese fishing town, and the reason is hidden underwater.",
+"body": "Off Nazaré lies a vast underwater canyon, about 5 kilometres deep at its far end, pointing almost straight at the shore. It works like a trap for wave energy.\n\nLong ocean swells 'feel' the seabed and slow down as the water gets shallower. Over the canyon the water stays deep, so that part of the swell keeps its speed while the part beside it slows. The wave bends, and the two sections end up crossing near the beach.\n\nWhere their peaks meet, they add together: physicists call this constructive interference. A current running along the beach meets the wave and pushes it up further. So a big swell can become a wave far taller than anything a few kilometres down the coast.",
+"example": "It's like two people pushing a swing. Push at the same moment and it flies, and at Nazaré the canyon gets the timing right.",
+"fact": "In October 2020 Sebastian Steudtner rode a wave there measured at 86 feet (26.21 metres), taller than five double-decker buses stacked up.",
+"quiz": {
+"q": "What does the underwater canyon do to a swell?",
+"opts": [
+"Makes it warmer",
+"Blocks it completely",
+"Lets part of it travel faster, so sections meet and combine",
+"Turns it into a tide"
+],
+"a": 2,
+"why": "The deep-water section keeps its speed, so the swell bends and its peaks add up near the shore."
+},
+"followups": [
+{
+"q": "Why use jet skis there?",
+"a": "Waves that size move too fast to catch by paddling on most days. A jet ski tows the surfer up to speed, then lets them release the rope. It's also the rescue vehicle: the driver has only seconds to pick the surfer up before the next wave arrives."
+},
+{
+"q": "Is Nazaré always huge?",
+"a": "No. The giant waves mostly come between about October and March, when Atlantic storms send long-period swell towards Portugal. In summer it can be calm. The famous spot is Praia do Norte, while the town's main beach, sheltered by the headland, is usually much gentler."
+},
+{
+"q": "How do you measure a wave you can't reach?",
+"a": "Experts study video and photos, using something of known size, such as the surfer's shin or the board, as a ruler. Then they estimate the trough and the crest. Camera angle makes this tricky, so records can take months to confirm and are sometimes disputed."
+}
+],
+"added": "2026-12-15"
 }
 ]
 }
