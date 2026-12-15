@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -5922,6 +5922,376 @@
 }
 ],
 "added": "2026-12-14"
+},
+{
+"id": "x20261215a",
+"topic": "news",
+"title": "Will the Bank of England raise rates this week?",
+"level": 1,
+"hook": "Thursday's interest rate decision could come down to a single vote.",
+"body": "The Bank of England announces its last rate decision of 2026 on Thursday 17 December. Its rate is now 4%. Markets put the chance of a rise to 4.25% at about 75%, but several economists expect a 5–4 split, and they disagree on which side wins.\n\nThe case for raising: inflation was 3.6% in October, well above the 2% target, after conflict in the Middle East pushed up energy costs. In November the Bank forecast a peak close to 5% in mid-2027. Acting early may stop high inflation becoming a habit.\n\nThe case for waiting: the economy didn't grow in October, and oil has fallen from about $116 a barrel that month to around $83. Higher borrowing costs could squeeze a weak economy for little gain. New inflation figures are due on Wednesday.",
+"example": "Deutsche Bank's chief UK economist put the odds at 51% for a December rise and 49% for waiting until February: almost a coin toss.",
+"fact": "The nine members of the Monetary Policy Committee have one vote each, and the Governor only gets a second, casting vote if there is a tie.",
+"quiz": {
+"q": "Why do some economists think the Bank should wait?",
+"opts": [
+"Inflation is already below target",
+"The economy is weak and oil prices have fallen",
+"The government has banned rate rises",
+"The Bank has no vote until spring"
+],
+"a": 1,
+"why": "Flat growth and cheaper oil are the main arguments for holding, even though inflation is above target."
+},
+"followups": [
+{
+"q": "Who actually votes on interest rates?",
+"a": "The Monetary Policy Committee has nine members: five senior Bank of England officials, including the Governor, and four outside experts appointed by the Chancellor. A Treasury representative can attend and speak but can't vote. How each member voted is published alongside the decision."
+},
+{
+"q": "How would a rise affect me?",
+"a": "Tracker mortgages usually move with the Bank's rate, while fixed deals don't change until they end. Savings rates may rise, though banks choose how much to pass on. English student loan interest is linked to RPI inflation instead, so it doesn't directly follow the Bank's decision."
+},
+{
+"q": "How can higher rates fix an energy shock?",
+"a": "They can't produce more oil or gas. The aim is to stop the shock spreading, with firms raising prices and workers seeking higher pay in response. Supporters say that keeps inflation from sticking. Critics say it adds pain to households already paying more for energy."
+}
+],
+"added": "2026-12-15",
+"sources": [
+{
+"name": "City AM: Bank of England set to hike interest rates in knife-edge vote",
+"url": "https://www.cityam.com/bank-of-england-set-to-hike-interest-rates-in-knife-edge-vote/"
+},
+{
+"name": "Investing.com via Yahoo Finance: BoE preview",
+"url": "https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html"
+}
+]
+},
+{
+"id": "x20261215b",
+"topic": "history",
+"title": "Creditanstalt 1931: the bank that sank Europe",
+"level": 3,
+"hook": "The worst stage of the Great Depression in Europe began with one set of accounts in Vienna.",
+"body": "In 1929 Austria's government pushed its strongest bank, Creditanstalt, to absorb a failing rival. It looked like a neat rescue. In fact, it moved the rot into the one bank the country couldn't afford to lose.\n\nOn 11 May 1931 Creditanstalt revealed huge losses. Depositors ran. Austria tried to prop it up, so investors began to doubt Austria itself and pulled money out of its currency. A bank crisis had become a country crisis.\n\nThen fear jumped borders. Germany had its own shaky banks and lots of short-term foreign debt, and in July a major bank, Danat, collapsed. Investors next looked at London, which had money stuck in Germany. By 21 September, Britain had been forced off the gold standard.",
+"example": "It's the same 'doom loop' seen in the eurozone around 2010: weak banks drag down the state that backs them, and a weak state drags down its banks.",
+"fact": "Creditanstalt was founded in 1855 by the Rothschilds, then one of the most trusted names in European banking.",
+"quiz": {
+"q": "What had weakened Creditanstalt before 1931?",
+"opts": [
+"A huge theft by its staff",
+"Betting on tulip prices",
+"Absorbing a failing rival",
+"Lending only to Britain"
+],
+"a": 2,
+"why": "It took over the failing Bodencreditanstalt in 1929, along with that bank's bad assets."
+},
+"followups": [
+{
+"q": "Why did panic spread to countries with no link to Austria?",
+"a": "Investors asked who looked similar, not just who was connected. If a famous Viennese bank could hide such losses, perhaps German ones could too. Many also needed cash quickly, so they withdrew from places where they still could. Both forces spread fear faster than any direct loss."
+},
+{
+"q": "Did leaving gold hurt Britain?",
+"a": "The pound fell sharply, but the disaster many feared didn't follow. Freed from defending a fixed price, Britain could cut interest rates, and did so in 1932. Economic historians have found that countries leaving gold earlier generally recovered sooner than those that held on."
+},
+{
+"q": "Could it happen again today?",
+"a": "Runs still happen, as Silicon Valley Bank showed in 2023. But deposit insurance, central bank lending and tougher capital rules make panic less likely to spread. After the eurozone crisis, the EU also began supervising its largest banks centrally to weaken the link between banks and governments."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215c",
+"topic": "history",
+"title": "Luther: the first viral media campaign",
+"level": 2,
+"hook": "A little-known professor in a small German town became Europe's best-selling author in a few years.",
+"body": "Printing had existed for over 60 years when Martin Luther challenged the Church's sale of indulgences in 1517. Others had criticised it before. What changed was how he used the press.\n\nHis Ninety-five Theses were in Latin, aimed at scholars. Once they spread, he switched tactics: short pamphlets in plain German, often just eight pages. They were quick to print, cheap to buy and easy to read aloud to people who couldn't read.\n\nNobody ran the distribution. Printers in other towns simply copied whatever sold, so each popular pamphlet multiplied without Luther paying for it. The artist Lucas Cranach gave the Wittenberg editions striking title pages with Luther's name displayed boldly. It was content, format and branding, 500 years early.",
+"example": "His 1518 'Sermon on Indulgences and Grace', written in German for ordinary readers, was reprinted more than a dozen times that year alone.",
+"fact": "Historians still argue over whether Luther ever nailed his theses to the church door: he never mentioned doing so himself.",
+"quiz": {
+"q": "What made Luther's pamphlets spread so well?",
+"opts": [
+"They were short, cheap and in German",
+"The Pope paid to print them",
+"They were long scholarly books in Latin",
+"Copying them was illegal"
+],
+"a": 0,
+"why": "Short German texts were cheap to reprint and could be read aloud to a wide audience."
+},
+"followups": [
+{
+"q": "Why didn't the Church just print its own replies?",
+"a": "It did, but many Catholic opponents wrote in Latin for fellow scholars. Some also worried that debating theology in public, in everyday language, gave ordinary people a say they shouldn't have. Luther's side had fewer doubts, and far more of its work was printed in German."
+},
+{
+"q": "Could the authorities stop it?",
+"a": "They tried. The Pope excommunicated Luther in 1521, and the Edict of Worms banned his writings. But the Holy Roman Empire was a patchwork of territories and cities with their own rulers. If one banned a pamphlet, a printer somewhere friendlier could keep producing it."
+},
+{
+"q": "Did print cause the Reformation?",
+"a": "Not alone. Anger over Church money, princes wanting more independence and Luther's own ideas all mattered. But earlier reformers such as Jan Hus, burned in 1415, had no printing press to carry their message. Many historians see print as what made Luther's movement so hard to contain."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215d",
+"topic": "philosophy",
+"title": "Parfit's teleporter: would it still be you?",
+"level": 3,
+"hook": "A machine scans you, destroys your body and builds a perfect copy on Mars. Did you travel, or die?",
+"body": "This is the ship of Theseus, but now the ship is you. Derek Parfit explored it in his 1984 book Reasons and Persons. Your replica has your memories, your jokes and your half-finished plans. Most people feel torn between 'fast travel' and 'death with a lookalike'.\n\nThen the twist. The machine is upgraded, so it copies you without destroying you. Now you're standing on Earth talking to your replica on Mars. You can't both be the one original person, yet the replica is exactly as good as before.\n\nParfit's conclusion was radical. Being 'the same person' isn't what matters. What matters is psychological connection: memories, intentions and character carrying on. That comes in degrees, even between you now and you at 60.",
+"example": "You share fewer memories and goals with your five-year-old self than your Mars replica would share with you today.",
+"fact": "Parfit wrote that accepting this view was liberating: it made him less concerned about his own death and more concerned about other people.",
+"quiz": {
+"q": "For Parfit, what really matters in survival?",
+"opts": [
+"Keeping the same atoms",
+"Having an immortal soul",
+"Keeping the same name",
+"Psychological connection"
+],
+"a": 3,
+"why": "He argued that the continuity of memories, intentions and character matters, rather than strict identity."
+},
+"followups": [
+{
+"q": "Don't our atoms get replaced anyway?",
+"a": "Much of your body's material is replaced over the years, so having the very same atoms can't be what keeps you alive. The teleporter just does it all at once. If gradual replacement is fine but instant replacement is death, you need to explain why speed matters."
+},
+{
+"q": "What would someone who disagrees say?",
+"a": "'Animalists' argue that you are a living organism, not a bundle of memories. When the scanner destroys your body, that organism dies, and the replica is a new one with false memories of your life. On this view you should definitely refuse to step in."
+},
+{
+"q": "Does this matter outside science fiction?",
+"a": "It may. If your link to your distant future self is weaker, harming that person by smoking or never saving looks a bit like harming someone else. It also raises questions about punishment: how far should an 80-year-old answer for a crime committed at 20?"
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215e",
+"topic": "philosophy",
+"title": "Plato's ship: who should steer the state?",
+"level": 2,
+"hook": "You wouldn't elect a ship's navigator by popularity. Plato asked why we'd choose rulers that way.",
+"body": "After Plato's cave comes his ship. In the Republic, he imagines a vessel whose owner is big and strong but a bit deaf, short-sighted and clueless about sailing. The owner stands for the people.\n\nThe sailors all fight to take the helm. None has studied navigation, and they insist it can't be taught. They flatter the owner, push rivals overboard and praise whoever helps them seize control. The one person who studies the stars and winds gets mocked as a useless stargazer.\n\nPlato's point is that ruling is a skill, and that democracy rewards persuasion over knowledge. The classic reply is that a navigator only chooses the route. Passengers still get to choose the destination, and politics is largely an argument about destinations.",
+"example": "Modern states mix both ideas: voters choose governments, while judges and central bankers are usually appointed for expertise.",
+"fact": "The word 'govern' comes from the Greek kybernan, meaning to steer a ship. 'Cybernetics' has the same root.",
+"quiz": {
+"q": "In Plato's story, who is dismissed as a useless stargazer?",
+"opts": [
+"The ship's owner",
+"The true navigator",
+"The strongest sailor",
+"The ship's cook"
+],
+"a": 1,
+"why": "The one person with real knowledge of navigation is ignored, as Plato thought philosophers were."
+},
+"followups": [
+{
+"q": "Why was Plato so hostile to democracy?",
+"a": "He lived through Athens' defeat by Sparta and years of turmoil. Then, in 399 BC, a democratic jury sentenced his teacher Socrates to death. Athens' short-lived rule by a small elite was brutal too, so he distrusted power without wisdom, whoever held it."
+},
+{
+"q": "What did Plato want instead?",
+"a": "Philosopher-rulers: people trained for decades in maths, argument and practical office, who would govern out of duty. They couldn't own private wealth, to limit corruption. Critics such as Karl Popper argued that this was a blueprint for closed, authoritarian rule with no way to remove bad leaders."
+},
+{
+"q": "What's the best defence of democracy here?",
+"a": "One is that nobody is an expert in how you should live. Another is practical: voters can remove bad rulers peacefully. Aristotle added that a crowd can pool its knowledge, as a feast with many contributors may beat one provided by a single person."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215f",
+"topic": "finance",
+"title": "2022: how 'safe' pensions shook the gilt market",
+"level": 3,
+"hook": "In September 2022, some of Britain's most cautious investors were caught in a spiral of forced selling.",
+"body": "Final-salary pension schemes owe payments decades ahead. When long-term interest rates fall, those promises become more expensive in today's money. To protect themselves, many used 'liability-driven investment', or LDI: borrowing to hold extra gilts, or using contracts that act like them.\n\nIt worked while yields moved slowly. After the mini-budget of 23 September 2022, long-dated yields jumped at record speed, so gilt prices plunged. Lenders demanded more cash as security. To raise it, funds sold gilts, which pushed prices lower and triggered more cash demands.\n\nOn 28 September the Bank of England stepped in to buy long-dated gilts and break the loop. The strange part is that higher yields actually improved many schemes' long-term finances. The problem was finding cash that day, not being broke.",
+"example": "It's like owning a £500,000 house but having to find £20,000 by tonight: you're wealthy, but you may have to sell something fast at a bad price.",
+"fact": "The Bank offered to spend up to £65 billion but ended up buying only about £19 billion of gilts.",
+"quiz": {
+"q": "What was the immediate problem for the pension funds?",
+"opts": [
+"Their members all retired at once",
+"They held only shares",
+"Gilts had been abolished",
+"They needed cash fast to meet demands for security"
+],
+"a": 3,
+"why": "It was a cash squeeze: falling gilt prices triggered demands that forced more selling."
+},
+"followups": [
+{
+"q": "Was my pension at risk?",
+"a": "Most younger workers have 'defined contribution' pensions, which are a personal pot invested in funds, so this spiral wasn't about them directly, though funds holding gilts did fall in value. It centred on final-salary schemes, where the employer promises a set income and must fund it."
+},
+{
+"q": "Why does a bond's price fall when yields rise?",
+"a": "A bond's payments are fixed. If new bonds offer more, nobody will pay full price for the old one, so its price drops until its return matches. The further away the payments, the bigger the drop, which is why long-dated gilts fell so hard."
+},
+{
+"q": "What changed afterwards?",
+"a": "Regulators told LDI funds to hold much bigger cash and gilt buffers, so they can absorb a large jump in yields without panic selling. The Bank of England also finished selling the gilts it had bought by January 2023, to show its purchases were an emergency measure."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215g",
+"topic": "psychology",
+"title": "The rose trick: boosting memories in your sleep",
+"level": 3,
+"hook": "Scientists wafted the smell of roses at sleeping students, and they woke up remembering more.",
+"body": "You know sleep strengthens memories. In 2007, researchers led by Björn Rasch and Jan Born asked whether you could choose which ones.\n\nVolunteers learned where pairs of cards sat on a grid while smelling roses. That night, some got the same scent again during deep sleep. Next day they remembered about 97% of the pairs, compared with about 86% without it. The smell didn't help if it was given during dreaming sleep, or if they hadn't smelled it while learning.\n\nThe idea is that deep sleep replays the day's memories, and a cue can nudge the brain to replay particular ones. It's called targeted memory reactivation. It also works with sounds, but the effects are usually modest. And it strengthens what you've already studied: you can't learn a new subject by playing a podcast overnight.",
+"example": "In a 2009 study, people learned where objects belonged on a screen, each with its own sound, such as a cat with a meow. Objects whose sounds played during a nap were placed more accurately afterwards.",
+"fact": "Smells were a clever choice because, unlike noises, they rarely wake people up.",
+"quiz": {
+"q": "When did the rose scent improve memory?",
+"opts": [
+"During dreaming sleep",
+"During deep sleep, if also smelled while learning",
+"Whenever people were awake",
+"Even if they had never studied"
+],
+"a": 1,
+"why": "The scent only worked as a reminder of earlier learning, delivered in deep, slow-wave sleep."
+},
+"followups": [
+{
+"q": "Can I try this at home?",
+"a": "Not easily. Researchers monitor brain waves so they can give the cue in deep sleep, and badly timed sounds can wake you, which harms memory. Deep sleep is concentrated in the first part of the night. Simply getting a full night after studying is the more reliable win."
+},
+{
+"q": "Why would the brain replay memories?",
+"a": "New memories depend heavily on the hippocampus, a fast but temporary store. Replay during deep sleep is thought to help the cortex build a longer-lasting version. Scientists have recorded rats' brain cells firing at night in the same order as when they ran a maze."
+},
+{
+"q": "Could it be used to weaken bad memories?",
+"a": "Researchers are exploring that. Some studies have tested cues in sleep alongside therapy for nightmares, with promising early results. But replaying an upsetting memory might also strengthen it, so it's still a research tool and not something to experiment with alone."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215h",
+"topic": "skills",
+"title": "Logrolling: trade what you don't care about",
+"level": 3,
+"hook": "Meeting in the middle sounds fair, but it often leaves both sides worse off.",
+"body": "You know your BATNA and you've found the deal zone. The next step is making the deal bigger. Most people haggle one issue at a time and split the difference on each. Skilled negotiators put several issues on the table and swap them.\n\nIt works because people rank things differently. If you care most about a start date and they care most about price, each can give way on the lesser issue and win the one that counts. That's logrolling.\n\nThree moves help. Ask 'which of these matters most to you?'. Never settle issues one by one, so you keep something to trade. And offer two or three packages you'd value equally, then watch which they prefer: their choice reveals their priorities without them having to spell them out.",
+"example": "Renting a student house, you might offer to sign early for 12 months, which the landlord values, in return for a new washing machine and a lower deposit, which you value.",
+"fact": "The term comes from American settlers who helped each other roll heavy logs to clear land: you help with mine, I'll help with yours.",
+"quiz": {
+"q": "Why is logrolling possible?",
+"opts": [
+"One side always lies",
+"Both sides want exactly the same thing",
+"The two sides rank the issues differently",
+"Price is the only thing that matters"
+],
+"a": 2,
+"why": "Different priorities let each side give up something minor to gain something it values more."
+},
+"followups": [
+{
+"q": "What if we only disagree about price?",
+"a": "Add issues. Payment timing, delivery date, length of contract, extras, a reference or a future order can all be traded. A seller who won't cut the price may happily include accessories or a later payment date, because those cost them less than they're worth to you."
+},
+{
+"q": "Isn't it risky to reveal my priorities?",
+"a": "A little. If you say one issue is vital, they may charge you for it. A safer way is to share a ranking without your limits, such as 'timing matters more to us than price', and to ask for the same in return, one step at a time."
+},
+{
+"q": "Is there a famous real example?",
+"a": "At Camp David in 1978, Egypt wanted the Sinai back and Israel wanted security. Splitting the land would have satisfied neither. Instead, Egypt regained the territory and large parts were demilitarised, so each side got what it valued most. A peace treaty followed in 1979."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215i",
+"topic": "tech",
+"title": "How Shazam names a song in seconds",
+"level": 2,
+"hook": "Shazam doesn't listen to the tune, the lyrics or the singer. It looks for a constellation.",
+"body": "When you tap the button, the app turns a few seconds of sound into a kind of map, with time along one side and pitch up the other. It then throws nearly all of it away, keeping only the loudest peaks. What's left looks like dots in a night sky.\n\nNext it links nearby dots into pairs and notes the two pitches and the time gap between them. Each pair becomes a short code, or 'fingerprint'. Those codes are looked up in a giant index of known songs.\n\nOne match means little. But if many codes match the same song and line up in the same order in time, it's almost certainly right. Background chatter barely matters, because the loudest peaks in the music usually survive.",
+"example": "It can tell the studio version from a live recording of the same song, because the peaks fall at slightly different moments.",
+"fact": "Shazam launched in the UK in 2002, years before the iPhone: you dialled 2580, held up your phone and got the song name by text.",
+"quiz": {
+"q": "What does Shazam keep from the sound?",
+"opts": [
+"The loudest peaks and the time between them",
+"The lyrics, typed out",
+"The singer's accent",
+"A full-quality recording"
+],
+"a": 0,
+"why": "Pairs of peaks and their time gaps make compact fingerprints that survive noise."
+},
+"followups": [
+{
+"q": "Why can't it recognise my humming?",
+"a": "Your humming has different pitches, timing and sound from the recording, so the peaks don't line up. Apps that identify humming use another approach: they compare the shape of the melody, such as how far it rises and falls, instead of matching one exact recording."
+},
+{
+"q": "How does it search millions of songs so fast?",
+"a": "It doesn't compare your clip with each song in turn. The fingerprints work like the index at the back of a book: look up a code and you instantly get every song and moment where it appears. Then it only checks the few songs with lots of hits."
+},
+{
+"q": "How does a free app make money?",
+"a": "Early on, users paid per song identified. Later it earned money from adverts and from sending listeners to music stores. Its data also hints at which songs are about to break through, because people only look up music they like but don't know. Apple bought it in 2018."
+}
+],
+"added": "2026-12-15"
+},
+{
+"id": "x20261215j",
+"topic": "markets",
+"title": "The Flash Crash: a trillion dollars gone in minutes",
+"level": 3,
+"hook": "On 6 May 2010, shares in a global consulting firm briefly traded for one cent.",
+"body": "That afternoon the Dow Jones plunged almost 1,000 points, about 9%, then won back most of the fall within minutes. No war had started and no bank had failed. The market had simply run out of buyers.\n\nMost share orders today are matched by computers, many of them firms that constantly quote prices to buy and sell. US regulators found that a large automated sell order, worth about $4.1 billion, hit an already nervous market. Fast traders passed the contracts between themselves like a hot potato, then many switched off. With few real buyers left, orders hit absurd placeholder prices.\n\nThe lesson is that liquidity, the ease of trading, can look deep on a normal day and vanish exactly when everyone needs it.",
+"example": "Accenture shares fell from about $40 to $0.01 and back, while some Sotheby's shares briefly traded at $99,999.99.",
+"fact": "A five-second automatic pause in one key futures market was enough to stop the fall and let prices start to recover.",
+"quiz": {
+"q": "What vanished during the Flash Crash?",
+"opts": [
+"The internet",
+"Company profits",
+"Liquidity: willing buyers",
+"The US dollar"
+],
+"a": 2,
+"why": "Traders pulled back, so sell orders found almost nobody willing to buy at normal prices."
+},
+"followups": [
+{
+"q": "Was anyone to blame?",
+"a": "Regulators pointed to the big sell order and fragile markets. In 2015 the US also charged Navinder Sarao, who traded from his parents' home in Hounslow, with placing fake orders that added to the pressure. He pleaded guilty in 2016. Experts still debate how much he contributed."
+},
+{
+"q": "Did people who sold for a cent lose everything?",
+"a": "Many didn't. Exchanges cancelled more than 20,000 trades made at prices 60% or more away from where they had been just before the plunge. But trades just inside that line stood, so some investors were left with painful losses."
+},
+{
+"q": "What stops it happening again?",
+"a": "US shares now have 'limit up, limit down' rules, which pause trading when a price moves too far too fast. There are also market-wide halts at 7%, 13% and 20% falls in the S&P 500. These slow a panic down, but sudden crashes in single markets still occur."
+}
+],
+"added": "2026-12-15"
 }
 ]
 }

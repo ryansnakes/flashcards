@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "quick": [
 {
 "id": "qf1",
@@ -3522,6 +3522,251 @@
 "example": "Assuming house prices can only ever rise is a rather Panglossian view of the market.",
 "origin": "From Dr Pangloss in Voltaire's Candide (1759), who insists all is for the best in the best of all possible worlds.",
 "added": "2026-12-14"
+},
+{
+"id": "q20261215a",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: how long was Lady Jane Grey queen of England in 1553?",
+"opts": [
+"About nine days",
+"About nine weeks",
+"About nine months"
+],
+"a": 0,
+"why": "She was proclaimed queen on 10 July 1553 and replaced by Mary I on 19 July, hence 'the Nine Days' Queen'.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215b",
+"topic": "history",
+"type": "myth",
+"text": "The people convicted in the Salem witch trials were burned at the stake.",
+"answer": false,
+"why": "Nineteen were hanged, and one man, Giles Corey, was pressed to death with heavy stones for refusing to enter a plea. None were burned.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215c",
+"topic": "history",
+"type": "wow",
+"text": "In Britain, 2 September 1752 was followed by 14 September. Eleven dates simply never happened.",
+"why": "Britain was switching from the Julian to the more accurate Gregorian calendar, which much of Europe already used.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215d",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who coined the word 'utopia' in a book published in 1516?",
+"opts": [
+"Plato",
+"Thomas More",
+"Karl Marx"
+],
+"a": 1,
+"why": "More built it from Greek words for 'no place', with a pun on 'good place'.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215e",
+"topic": "philosophy",
+"type": "myth",
+"text": "The ancient Stoics wanted people to feel no emotions at all.",
+"answer": false,
+"why": "They aimed to be free of destructive passions such as rage and envy, but valued 'good feelings' such as joy and goodwill.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215f",
+"topic": "philosophy",
+"type": "wow",
+"text": "Baruch Spinoza, one of history's most influential philosophers, earned money by grinding lenses for microscopes and telescopes.",
+"why": "He also turned down a professorship at Heidelberg, to protect his freedom to think.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215g",
+"topic": "finance",
+"type": "pick",
+"q": "What picks the winning Premium Bonds each month?",
+"opts": [
+"The Chancellor",
+"A machine called ERNIE",
+"A National Lottery draw"
+],
+"a": 1,
+"why": "ERNIE stands for Electronic Random Number Indicator Equipment. The first version ran in 1957, and later ones have used quantum technology.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215h",
+"topic": "finance",
+"type": "myth",
+"text": "The banknotes the Bank of England issues today are made of plastic, not paper.",
+"answer": true,
+"why": "They're printed on polymer. The last paper £20 and £50 notes stopped being legal tender after 30 September 2022.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215i",
+"topic": "psychology",
+"type": "myth",
+"text": "Just reading about yawning can make you yawn.",
+"answer": true,
+"why": "Yawns can be set off by seeing, hearing, reading or even thinking about them. Sorry if it just happened.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215j",
+"topic": "psychology",
+"type": "wow",
+"text": "The famous 'forgetting curve' came from one man testing himself: Hermann Ebbinghaus memorised lists drawn from about 2,300 nonsense syllables.",
+"why": "He used meaningless syllables so that existing knowledge wouldn't help. A 2015 replication found a similar curve.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215k",
+"topic": "skills",
+"type": "pick",
+"q": "In surfing, what does it mean to ride 'goofy'?",
+"opts": [
+"Right foot forward",
+"Left foot forward",
+"Lying down"
+],
+"a": 0,
+"why": "'Regular' surfers stand left foot forward and 'goofy' ones right foot forward. Neither is better.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215l",
+"topic": "skills",
+"type": "myth",
+"text": "Searing a steak seals in its juices.",
+"answer": false,
+"why": "A seared steak still loses moisture. The real point of searing is flavour, from the browning known as the Maillard reaction.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215m",
+"topic": "economics",
+"type": "wow",
+"text": "Economics got its nickname 'the dismal science' from Thomas Carlyle in 1849, in an essay arguing for forced labour in the West Indies.",
+"why": "He was attacking economists who believed that free people, not masters, should decide their own work.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215n",
+"topic": "tech",
+"type": "pick",
+"q": "Which of these .com addresses was registered first?",
+"opts": [
+"apple.com",
+"google.com",
+"symbolics.com"
+],
+"a": 2,
+"why": "Computer maker Symbolics registered it on 15 March 1985, making it the first .com. Apple followed in 1987 and Google in 1997.",
+"added": "2026-12-15"
+},
+{
+"id": "q20261215o",
+"topic": "business",
+"type": "wow",
+"text": "Nike's swoosh was designed by a student, Carolyn Davidson, who billed just $35 for it in 1971.",
+"why": "Nike later thanked her with shares in the company.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215a",
+"topic": "politics",
+"type": "word",
+"word": "Prorogation",
+"pos": "noun",
+"defn": "The formal ending of a session of Parliament without dissolving it.",
+"wrong": [
+"The formal removal of a minister by a vote of the Lords.",
+"The early printing of a bill before it reaches MPs."
+],
+"example": "In 2019 the Supreme Court ruled that the prorogation of Parliament had been unlawful.",
+"origin": "From Latin 'prorogare', meaning to prolong or extend.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215b",
+"topic": "politics",
+"type": "word",
+"word": "Statutory instrument",
+"pos": "noun",
+"defn": "A type of law made by ministers using powers given to them by an Act of Parliament.",
+"wrong": [
+"A type of vote used by MPs to remove the Speaker from the chair.",
+"A type of court order that stops a council from raising its taxes."
+],
+"example": "The detailed rules were brought in by statutory instrument instead of a new bill.",
+"origin": "The modern UK system was set up by the Statutory Instruments Act 1946.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215c",
+"topic": "politics",
+"type": "word",
+"word": "Supply-side",
+"pos": "adjective",
+"defn": "Focused on boosting the economy's capacity to produce goods and services.",
+"wrong": [
+"Focused on raising household spending through larger benefit payments.",
+"Focused on limiting the goods that a country buys from abroad."
+],
+"example": "The minister called planning reform a supply-side policy because it would make building easier.",
+"origin": "The label became popular in the United States in the 1970s.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215d",
+"topic": "words",
+"type": "word",
+"word": "Intransigent",
+"pos": "adjective",
+"defn": "Refusing to compromise or change your position.",
+"wrong": [
+"Unable to stay in one place for very long.",
+"Willing to agree with whoever spoke last."
+],
+"example": "Talks stalled because both sides were equally intransigent.",
+"origin": "From Spanish 'los intransigentes', a name for uncompromising republicans in 1870s Spain.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215e",
+"topic": "words",
+"type": "word",
+"word": "Parsimonious",
+"pos": "adjective",
+"defn": "Extremely unwilling to spend money or use more than necessary.",
+"wrong": [
+"Deeply religious in a way that is meant to impress others.",
+"Easily persuaded to take part in risky plans."
+],
+"example": "The most parsimonious model explained the data with just two variables.",
+"origin": "From Latin 'parsimonia', meaning thrift, linked to 'parcere', to spare.",
+"added": "2026-12-15"
+},
+{
+"id": "w20261215f",
+"topic": "words",
+"type": "word",
+"word": "Sophistry",
+"pos": "noun",
+"defn": "Clever-sounding argument that is actually misleading or false.",
+"wrong": [
+"Refined taste in food, art and fashion.",
+"Deep wisdom gained from long experience."
+],
+"example": "Strip away the sophistry and his case rests on a single bad assumption.",
+"origin": "From the Sophists, paid teachers of argument in ancient Greece whom Plato criticised.",
+"added": "2026-12-15"
 }
 ]
 }
