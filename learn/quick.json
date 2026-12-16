@@ -4277,6 +4277,255 @@
 "example": "The weather was so capricious that we packed both sun cream and raincoats.",
 "origin": "From Italian 'capriccio', meaning a sudden whim, through French.",
 "added": "2026-12-16"
+},
+{
+"id": "q20261216p",
+"topic": "history",
+"type": "pick",
+"q": "Which was patented first?",
+"opts": [
+"The telephone",
+"The fax machine"
+],
+"a": 1,
+"why": "Alexander Bain patented an early fax-style machine in 1843. Alexander Graham Bell's telephone patent came 33 years later, in 1876.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216q",
+"topic": "history",
+"type": "myth",
+"text": "Christopher Columbus never set foot on the mainland of what is now the United States.",
+"answer": true,
+"why": "His voyages took him to Caribbean islands and the coasts of Central and South America, but never to the US mainland.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216r",
+"topic": "history",
+"type": "wow",
+"text": "Russia's Peter the Great taxed beards. Men who paid to keep theirs were given a special token as proof.",
+"why": "He wanted Russians to look more like clean-shaven western Europeans. Some of the tokens survive in museums today.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216s",
+"topic": "philosophy",
+"type": "myth",
+"text": "Voltaire wrote: 'I disapprove of what you say, but I will defend to the death your right to say it.'",
+"answer": false,
+"why": "His biographer Evelyn Beatrice Hall wrote it in 1906 to sum up his attitude. It was never his own line.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216t",
+"topic": "philosophy",
+"type": "pick",
+"q": "In Zeno's famous paradox, which animal can speedy Achilles seemingly never overtake?",
+"opts": [
+"A hare",
+"A tortoise",
+"A snail"
+],
+"a": 1,
+"why": "Each time Achilles reaches where the tortoise was, it has moved on a little. Zeno used the puzzle to question whether motion makes sense.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216u",
+"topic": "philosophy",
+"type": "wow",
+"text": "One ancient story says the Stoic philosopher Chrysippus died laughing at his own joke, after seeing a donkey eat his figs.",
+"why": "He supposedly called for the donkey to be given wine to wash them down. The tale comes from Diogenes Laërtius, writing centuries later.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216v",
+"topic": "finance",
+"type": "pick",
+"q": "'Buy one, get one half price' on two identical items. What's your real discount overall?",
+"opts": [
+"25%",
+"33%",
+"50%"
+],
+"a": 0,
+"why": "You pay 1.5 times the price for 2 items, which is 75% of the full cost. So it's a quarter off, not half.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216w",
+"topic": "finance",
+"type": "myth",
+"text": "If you die with a UK student loan, your family has to repay it.",
+"answer": false,
+"why": "The loan is cancelled when the borrower dies. It doesn't pass to parents or come out of the estate like most debts do.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216x",
+"topic": "psychology",
+"type": "pick",
+"q": "The word BLUE is printed in red ink. Which is slower for most people?",
+"opts": [
+"Reading the word",
+"Naming the ink colour"
+],
+"a": 1,
+"why": "This is the Stroop effect. Reading is so automatic that the word gets in the way when you try to name the colour.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216y",
+"topic": "psychology",
+"type": "myth",
+"text": "Top memory competitors are mostly born with unusual brains.",
+"answer": false,
+"why": "A 2003 brain-scan study found no exceptional intelligence or brain structure. Most used the memory palace technique, which can be learned.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216z",
+"topic": "skills",
+"type": "pick",
+"q": "An adult is choking and can't cough it up. What does UK first aid advice say to do first?",
+"opts": [
+"Give a glass of water",
+"Up to 5 back blows",
+"Lie them flat"
+],
+"a": 1,
+"why": "Give up to 5 firm blows between the shoulder blades, then up to 5 abdominal thrusts if that fails. Call 999 if it's still stuck.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216z0",
+"topic": "skills",
+"type": "myth",
+"text": "Tilt your head back to stop a nosebleed.",
+"answer": false,
+"why": "That can send blood down your throat. The NHS says to lean forward and pinch the soft part of your nose for 10 to 15 minutes.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216z1",
+"topic": "economics",
+"type": "wow",
+"text": "In Second World War prison camps, cigarettes became money: prisoners priced food and clothes in them.",
+"why": "Economist R. A. Radford, a former prisoner himself, described it in a 1945 paper. Prices rose when new cigarettes arrived and fell as they were smoked.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216z2",
+"topic": "markets",
+"type": "pick",
+"q": "Which index is nicknamed Wall Street's 'fear gauge'?",
+"opts": [
+"The Nasdaq",
+"The Dow",
+"The VIX"
+],
+"a": 2,
+"why": "The VIX uses option prices to show how much movement traders expect in the S&P 500 over the next 30 days. It tends to jump when markets panic.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216z3",
+"topic": "tech",
+"type": "wow",
+"text": "Bluetooth is named after a 10th-century Danish king, Harald Bluetooth, and its logo combines the runes for his initials.",
+"why": "He was known for uniting Danish tribes, just as the technology was meant to unite different devices.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216g",
+"topic": "politics",
+"type": "word",
+"word": "Rent-seeking",
+"pos": "noun",
+"defn": "Trying to gain wealth by influencing rules or policy, without creating anything of value.",
+"wrong": [
+"Charging tenants as much as the law allows for housing.",
+"Encouraging investors to move money into government property."
+],
+"example": "Economists described the firm's campaign for a special import ban as rent-seeking.",
+"origin": "Economist Anne Krueger coined the term in 1974. 'Rent' here means income above what's needed, not money for a flat.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216h",
+"topic": "politics",
+"type": "word",
+"word": "Judicial review",
+"pos": "noun",
+"defn": "A court process that examines whether a public body acted lawfully in making a decision.",
+"wrong": [
+"A yearly inspection that checks how well each judge has performed.",
+"A vote by MPs on whether to overturn a ruling made by a court."
+],
+"example": "Campaigners sought a judicial review of the decision to approve the new runway.",
+"origin": "In the UK it looks at how a decision was made, and not usually at whether it was the best choice.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216i",
+"topic": "politics",
+"type": "word",
+"word": "Automatic stabilisers",
+"pos": "noun",
+"defn": "Taxes and benefits that naturally soften booms and slumps without any new government decision.",
+"wrong": [
+"Rules that freeze public spending whenever the national debt rises.",
+"Bank of England tools that keep the pound steady against other currencies."
+],
+"example": "As unemployment rose, automatic stabilisers kicked in and welfare spending increased.",
+"origin": "The phrase borrows from engineering, where a stabiliser keeps a ship or aircraft steady.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216j",
+"topic": "words",
+"type": "word",
+"word": "Quixotic",
+"pos": "adjective",
+"defn": "Hopeful and idealistic in a way that isn't realistic or practical.",
+"wrong": [
+"Changing quickly from one strong opinion to another.",
+"Strange and old-fashioned in a way that seems charming."
+],
+"example": "He launched a quixotic campaign to ban phones from every café in the city.",
+"origin": "From Don Quixote, the hero of Cervantes' novel, who attacks windmills believing they are giants.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216k",
+"topic": "words",
+"type": "word",
+"word": "Propitious",
+"pos": "adjective",
+"defn": "Showing signs that success is likely; favourable.",
+"wrong": [
+"Suitable and polite for a formal occasion; correct.",
+"Owned or controlled by one person; exclusive."
+],
+"example": "With exams over and the surf picking up, it seemed a propitious moment for a trip to Cornwall.",
+"origin": "From Latin 'propitius', meaning favourable or gracious.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216l",
+"topic": "words",
+"type": "word",
+"word": "Sanctimonious",
+"pos": "adjective",
+"defn": "Acting as if you're morally better than other people.",
+"wrong": [
+"Deeply respectful towards religious places and customs.",
+"Refusing to forgive someone even after an apology."
+],
+"example": "His sanctimonious speech about saving energy was hard to take from a man with three cars.",
+"origin": "From Latin 'sanctimonia', meaning holiness. The word once simply meant holy.",
+"added": "2026-12-16"
 }
 ]
 }

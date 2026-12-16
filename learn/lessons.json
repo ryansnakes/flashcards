@@ -7040,6 +7040,380 @@
 }
 ],
 "added": "2026-12-16"
+},
+{
+"id": "x20261216k",
+"topic": "news",
+"title": "Why the £9.1bn car finance payout was scrapped",
+"level": 1,
+"hook": "A compensation plan covering about 12 million car loans has been dropped before it properly began.",
+"body": "On 15 December the Financial Conduct Authority (FCA) abandoned its £9.1bn compensation scheme for car finance customers. It said defending the plan in court was 'no longer in the public interest' after it found more errors in the data behind the payouts.\n\nThe scheme covered loans where dealers earned commission that buyers weren't properly told about. Qualifying customers were due about £830 per agreement on average. Now the FCA wants individual lenders to compensate people instead, and customers can still complain.\n\nLenders that challenged the scheme, including Volkswagen's finance arm, argued it was unlawful, while a consumer group challenged it from the other side. The FCA says the errors would barely change average payouts. Critics say dropping the plan lets drivers down and leaves them facing more uncertainty.",
+"example": "Someone who bought a car on finance in 2015 can complain to the lender for free, then go to the Financial Ombudsman Service if they disagree with the answer.",
+"fact": "The scheme was meant to cover agreements stretching back more than 17 years, from April 2007 to November 2024.",
+"quiz": {
+"q": "What does the FCA now want to happen?",
+"opts": [
+"All compensation to be cancelled",
+"Individual lenders to compensate customers",
+"The government to pay everyone",
+"Car dealers to buy the cars back"
+],
+"a": 1,
+"why": "It dropped the single industry-wide scheme but still wants redress, arranged lender by lender."
+},
+"followups": [
+{
+"q": "What was wrong with the commission?",
+"a": "Under some deals, the dealer could adjust your interest rate within limits set by the lender, and a higher rate meant more commission. Many buyers didn't know. The FCA banned these 'discretionary commission arrangements' in January 2021, but the argument over older loans carried on."
+},
+{
+"q": "What did the Supreme Court say?",
+"a": "In August 2025 it rejected the idea that undisclosed commission was automatically unlawful. But it ruled that one customer had been treated unfairly under the Consumer Credit Act, given the facts of his loan. That narrowed the claims while leaving room for compensation in cases judged unfair."
+},
+{
+"q": "Do people need a claims firm to complain?",
+"a": "No. You can complain to the lender yourself, and the Financial Ombudsman Service is free for consumers. Some claims firms charge as much as 36% of any payout. Reports say people who have already complained don't need to do so again."
+}
+],
+"added": "2026-12-16",
+"sources": [
+{
+"name": "AOL (Business Live / City AM): FCA scraps £9.1bn motor finance compensation scheme",
+"url": "https://www.aol.co.uk/articles/fca-scraps-9-1bn-motor-080713000.html"
+},
+{
+"name": "FleetPoint: FCA abandons £9.1bn motor finance compensation scheme",
+"url": "https://www.fleetpoint.org/leasing-2/automotive-finance/fca-abandons-9-1bn-motor-finance-compensation-scheme/"
+},
+{
+"name": "Solicitor News: FCA abandons defence of motor finance compensation scheme",
+"url": "https://solicitornews.co.uk/fca-abandons-defence-motor-finance-compensation-scheme/"
+}
+]
+},
+{
+"id": "x20261216l",
+"topic": "history",
+"title": "Darien: the jungle colony that cost Scotland its independence",
+"level": 2,
+"hook": "In the 1690s, Scots poured a huge share of their country's cash into a swampy strip of Panama.",
+"body": "Scotland wanted its own trading empire. The plan was a colony at Darien, on the narrow neck of land between the Atlantic and Pacific. Goods could cross by land, saving ships the long trip around South America. Nobles, towns and ordinary savers pledged £400,000.\n\nAbout 1,200 settlers sailed in 1698. They met disease, hunger and heavy rain. Spain claimed the land, and England's king told his colonies not to help. The first group fled within a year. A second arrived, and surrendered to Spanish forces in 1700. Most of the settlers died.\n\nThe losses weren't the only reason Scotland agreed to union with England in 1707, but they mattered. The deal included a payment of nearly £400,000, part of which compensated Darien's shareholders.",
+"example": "Imagine a large slice of the nation's savings going into one start-up, which then fails completely within about two years.",
+"fact": "The scheme's great promoter, William Paterson, had also been a founder of the Bank of England in 1694.",
+"quiz": {
+"q": "Why was Darien chosen?",
+"opts": [
+"It had famous gold mines",
+"It was already a Scottish port",
+"It offered a short land link between two oceans",
+"It had a mild, dry climate"
+],
+"a": 2,
+"why": "The Isthmus of Panama is the narrow strip between the Atlantic and Pacific, so it looked like a perfect trading shortcut."
+},
+"followups": [
+{
+"q": "Was the idea actually stupid?",
+"a": "The location wasn't. The Panama Canal, opened in 1914, proved how valuable a crossing there could be. The execution was the problem: too little knowledge of the climate, poor supplies, no powerful ally, and land that Spain already claimed and was ready to fight for."
+},
+{
+"q": "Did the money buy Scotland's vote?",
+"a": "Historians still argue. The payment, called 'the Equivalent', clearly helped people who had lost money, and some politicians received other payments. But access to English markets, security and the royal succession mattered too. Many ordinary Scots opposed the union, and there were riots."
+},
+{
+"q": "What happened to the compensation money?",
+"a": "Some was paid in cash and some as debt that earned interest. Holders of that debt organised themselves into a company, which moved into banking. In 1727 it became the Royal Bank of Scotland, so one of Britain's biggest banks traces its roots to the Darien disaster."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216m",
+"topic": "history",
+"title": "1797: the week Britain stopped paying in gold",
+"level": 3,
+"hook": "A tiny, bungled French invasion of Wales helped break the Bank of England's most famous promise.",
+"body": "In the 1790s, a Bank of England note was a promise: hand it in and get gold. War with France strained that promise. The government borrowed heavily, gold flowed abroad and nervous people swapped paper for coins.\n\nThen, on 22 February 1797, about 1,400 French troops landed near Fishguard. They surrendered within days, but the panic was real. With its reserves draining fast, the Bank was ordered on 26 February to stop paying out gold.\n\nThe surprise is what came next. Paper money didn't collapse. London merchants publicly pledged to accept it, taxes could be paid with it, and Parliament backed it. Prices did rise over the following years, starting a fierce debate about whether too many notes caused inflation. Gold payments didn't fully return until 1821.",
+"example": "A £5 note in 1796 was a claim on gold. In 1798 the same note worked mainly because everyone expected everyone else to take it, much like money today.",
+"fact": "The crisis gave the Bank its nickname: in 1797 cartoonist James Gillray drew it as 'the Old Lady of Threadneedle Street', sitting on a chest of gold.",
+"quiz": {
+"q": "What kept banknotes working without gold?",
+"opts": [
+"The French returned the gold",
+"People were banned from owning coins",
+"Notes were swapped for land",
+"Merchants, taxes and Parliament all supported them"
+],
+"a": 3,
+"why": "Shared acceptance, backed by the state, kept the notes in use even though they couldn't be swapped for gold."
+},
+"followups": [
+{
+"q": "Why did forgery suddenly explode?",
+"a": "The Bank issued new £1 and £2 notes to replace coins. They were simple to copy and were used by people who had rarely handled banknotes before. Forgery could be punished by death, and more than 300 people were hanged for it during these years, which caused growing public anger."
+},
+{
+"q": "Who argued the notes caused inflation?",
+"a": "The economist David Ricardo was one of the best known. He and other 'bullionists' said too much paper had pushed up prices. Opponents blamed bad harvests and wartime spending abroad. A parliamentary committee largely sided with the bullionists in 1810, but gold payments stayed suspended during the war."
+},
+{
+"q": "Why bother going back to gold?",
+"a": "Supporters believed gold stopped governments and banks from creating too much money, and that breaking the promise for good would damage trust. The return was painful, though: prices fell, which made debts harder to repay. Britain faced a very similar argument when it went back to gold in 1925."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216n",
+"topic": "philosophy",
+"title": "Gettier: when being right isn't knowing",
+"level": 2,
+"hook": "You can have a true belief, with a good reason for it, and still not really know it.",
+"body": "What is knowledge? A classic answer, with roots in Plato, is 'justified true belief'. You know something if you believe it, it's true, and you have good reason to believe it.\n\nNow picture a clock that stopped exactly twelve hours ago. You glance at it, see 3 o'clock, and it really is 3 o'clock. Your belief is true. You have a good reason, because clocks are usually reliable. Yet you were just lucky. Did you know the time?\n\nMost people say no. In 1963 Edmund Gettier published a three-page paper with cases like this, and it shook the whole field. Philosophers have been trying to patch the definition ever since, often by adding a rule that your reasons must connect to the truth without luck.",
+"example": "An investor buys a share after reading a fake report, and the company then does well for unrelated reasons. She was right and had a reason, but she didn't know.",
+"fact": "The stopped clock comes from Bertrand Russell, who described it in 1948, years before Gettier made the problem famous.",
+"quiz": {
+"q": "What's missing in the stopped clock case?",
+"opts": [
+"The belief isn't true",
+"The right connection between your reason and the truth",
+"You don't really believe it",
+"You have no reason at all"
+],
+"a": 1,
+"why": "You have a true belief and a reason, but it's only luck that the broken clock matches the real time."
+},
+"followups": [
+{
+"q": "Can't we just say the reason must be perfect?",
+"a": "That would fix it, but at a high price. Almost nothing we believe comes with perfect proof: not the news, not your memory of breakfast. If knowledge needs certainty, we know hardly anything. That leads straight to Descartes' demon, and most philosophers want a less extreme answer."
+},
+{
+"q": "What's the best attempt at a fix?",
+"a": "One popular idea is reliabilism: you know something if your belief came from a process that usually gets things right, such as good eyesight in daylight. Another says you must not have been able to go wrong easily. Critics have found awkward cases for both, so there's no agreed winner."
+},
+{
+"q": "Was Gettier really the first?",
+"a": "No. Indian and Tibetan philosophers discussed similar puzzles many centuries earlier. The 8th-century Buddhist thinker Dharmottara described someone who sees what looks like smoke, concludes there's a fire, and happens to be right, although the 'smoke' is really a cloud of insects."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216o",
+"topic": "philosophy",
+"title": "Frankfurt's trick: guilty with no other option?",
+"level": 3,
+"hook": "What if you couldn't have done anything else, but you did it entirely because you wanted to?",
+"body": "It sounds obvious that you're only responsible if you could have done otherwise. In 1969 the American philosopher Harry Frankfurt built a story to break that rule.\n\nJones is deciding whether to commit a crime. Secretly, Black has put a device in his brain. If Jones starts to back out, Black will press a button and force him to go ahead. But Jones never wavers. He commits the crime for his own reasons, and the button is never touched.\n\nJones had no way out, yet he still seems guilty. So perhaps responsibility isn't about having other options. Perhaps it's about whether the action truly came from you. If that's right, people could be responsible even in a universe where every event is fixed in advance.",
+"example": "You stay in a room chatting because you're enjoying it, not knowing the door is locked. You couldn't have left, but staying was still your choice.",
+"fact": "Frankfurt is also famous for his essay On Bullshit, which became a surprise bestseller as a tiny book in 2005.",
+"quiz": {
+"q": "Why does Jones still seem guilty?",
+"opts": [
+"He acted for his own reasons",
+"Black forced him to act",
+"He knew about the device",
+"He had an easy way to escape"
+],
+"a": 0,
+"why": "The device never did anything, so the action came entirely from Jones's own wishes."
+},
+"followups": [
+{
+"q": "How do critics reply?",
+"a": "One answer is the 'flicker of freedom'. Jones could at least have begun to hesitate, which would have set off the device. So he did have a tiny alternative. Frankfurt's defenders respond that such a small flicker seems too weak to be what makes him responsible."
+},
+{
+"q": "What did Frankfurt think freedom is?",
+"a": "He focused on wanting your own wants. Two people crave a drug. One hates the craving and the other is happy with it. Frankfurt said the first lacks something important, because the desire that wins isn't the one they want to win. Freedom of will means being moved by desires you stand behind."
+},
+{
+"q": "How does this compare with Sartre?",
+"a": "Sartre said you always have a choice, so you're always responsible for what you make of yourself. Frankfurt takes a different route: even without alternatives, you can be responsible for actions that express what you care about. One rests on open options, the other on ownership of the act."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216p",
+"topic": "finance",
+"title": "Interest rate swaps: trading payments, not loans",
+"level": 3,
+"hook": "Two companies can swap interest bills without ever swapping the money they borrowed.",
+"body": "Suppose a firm has a £10m loan with a floating rate that moves with the market. It's worried rates will climb. Instead of finding a new loan, it can agree a swap with a bank.\n\nThe firm pays the bank a fixed rate, say 4%, on £10m. The bank pays the firm the floating rate on the same £10m. The floating payments cancel out those on its loan, so it's left paying a steady 4%, plus its lender's usual margin. The £10m itself never changes hands. It's only used to calculate the payments.\n\nSwaps reach ordinary life too. Lenders use them when offering fixed-rate mortgages, so when expected interest rates rise, swap rates rise and new fixed deals often get dearer, even before the Bank of England acts.",
+"example": "If the floating rate averages 5% for a year, the bank owes 5% and the firm owes 4%. Only the difference is paid: £100,000 on £10m.",
+"fact": "In the 1980s Hammersmith and Fulham council made enormous swap deals, and in 1991 the House of Lords ruled that councils had no power to do so, which made the contracts void.",
+"quiz": {
+"q": "In the firm's swap, what is the £10m used for?",
+"opts": [
+"It's paid to the bank upfront",
+"It's held by the Bank of England",
+"It's only used to work out payments",
+"It's the firm's profit"
+],
+"a": 2,
+"why": "This 'notional' amount sets the size of the interest payments but is never exchanged."
+},
+"followups": [
+{
+"q": "What if rates fall instead?",
+"a": "The firm is still locked into 4%. If the floating rate drops to 2%, it ends up paying the bank the difference, and would have been better off without the swap. It has bought certainty, not a guaranteed saving. Leaving the swap early could also mean a large exit bill."
+},
+{
+"q": "Why are swap markets described in trillions?",
+"a": "The headlines usually add up notional amounts, which run to hundreds of trillions of dollars worldwide. But the notional isn't what's owed. The real money at stake is the value of the remaining payments, a small fraction of that total. It's still large enough for regulators to watch closely."
+},
+{
+"q": "What happens if the other side goes bust?",
+"a": "You lose the protection and may have to replace it at a worse price. After 2008, rules pushed many standard swaps through clearing houses, which stand between both sides and collect a safety deposit called margin. That reduces the risk of one failure spreading, though it concentrates risk in the clearing house."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216q",
+"topic": "psychology",
+"title": "The scuba divers who forgot on land",
+"level": 2,
+"hook": "In 1975, researchers sent divers underwater to learn lists of words, all to test one idea about memory.",
+"body": "Duncan Godden and Alan Baddeley asked divers to learn words either on dry land or underwater. Later they were tested in the same place or the other one. Those tested where they had learned remembered roughly 40% more than those who switched.\n\nThe idea is called context-dependent memory. Your brain doesn't store a fact on its own. Sights, sounds and surroundings can get linked to it, and later act as hints that help you find it.\n\nThere's a twist. When researchers repeated the diving study, with results published in 2021, they didn't find the same effect. Other studies suggest that context does matter, but usually by a modest amount. So the idea survives, while the famous result looks less certain than textbooks suggest.",
+"example": "You walk back into your old school and suddenly remember a classmate's name you hadn't thought about for years.",
+"fact": "When the researchers tested recognition instead, asking divers to pick learned words out of a list, the location made no real difference.",
+"quiz": {
+"q": "What is the fairest summary today?",
+"opts": [
+"Memory only works underwater",
+"Surroundings never affect memory",
+"You must revise in the exam hall",
+"Context can help, but the effect is probably modest"
+],
+"a": 3,
+"why": "Later research supports some effect of context, but a repeat of the famous diving study didn't find its large result."
+},
+"followups": [
+{
+"q": "Should I revise in the exam room?",
+"a": "It's unlikely to be worth the effort. A more useful approach is to study in several places, so your memory isn't tied to one set of cues. Testing yourself and spacing out your sessions have far stronger evidence behind them than matching your surroundings."
+},
+{
+"q": "Can I just imagine the place instead?",
+"a": "Possibly. In one 1979 study by Steven Smith, students who were tested in a different room did better if they first pictured the room where they had learned. If you blank in an exam, spending a few seconds picturing your desk and notes costs little."
+},
+{
+"q": "Does mood work the same way?",
+"a": "There's some evidence for it. 'State-dependent' memory is the idea that recall is easier when your internal state matches how you felt while learning. Results have been mixed. A related finding is that sad moods tend to bring sad memories to mind more easily, which can make a low mood last longer."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216r",
+"topic": "skills",
+"title": "Fermi estimates: smart guesses from almost nothing",
+"level": 2,
+"hook": "How many piano tuners work in Chicago? You can get surprisingly close without looking anything up.",
+"body": "Physicist Enrico Fermi was famous for rough answers to seemingly impossible questions. The trick is to split one huge guess into several small ones you can reason about.\n\nTake the piano tuners. Chicago has nearly 3 million people, so perhaps 1 million households. If 1 in 20 has a piano, that's 50,000 pianos, each tuned about once a year. One tuner might manage 4 a day for 250 days, or 1,000 a year. So you'd expect around 50 tuners.\n\nYour guesses will be wrong, but some will be too high and others too low, so the errors often partly cancel. The aim is to land within about ten times the truth. That's enough to spot a silly claim or a hopeless business idea, and interviewers love it.",
+"example": "A café serves 1 customer a minute for 8 hours, at £5 each. That's 480 customers and about £2,400 a day, before any costs.",
+"fact": "At the first atomic bomb test in 1945, Fermi dropped scraps of paper as the blast wave passed and used how far they moved to estimate its power at about 10,000 tonnes of TNT. The official figure was about 21,000.",
+"quiz": {
+"q": "Why can a chain of rough guesses work well?",
+"opts": [
+"Each guess is always exact",
+"Overestimates and underestimates partly cancel",
+"Large numbers are never wrong",
+"You look up every figure first"
+],
+"a": 1,
+"why": "Independent errors in different directions tend to offset each other, keeping the final answer in the right range."
+},
+"followups": [
+{
+"q": "How do I make a guess when I have no idea?",
+"a": "Set limits first. Pick a number that's definitely too low and one that's definitely too high. Then choose one in between by multiplying, not adding. Between 10 and 1,000, try 100, not 505. This keeps you roughly the same number of times away from both ends."
+},
+{
+"q": "When does this method fail?",
+"a": "When your errors all lean the same way, or when you leave out a step. If you forget that schools and concert halls also own pianos, every later number is too low. It also struggles with fast-changing things. Try a second route to the answer and see if the two roughly agree."
+},
+{
+"q": "How should I do this in an interview?",
+"a": "Talk out loud. State the question, list the steps, give each guess a short reason, and use round numbers. Finish by checking if the answer makes sense and saying which guess you trust least. Interviewers usually care more about clear thinking than about the final number."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216s",
+"topic": "tech",
+"title": "JPEG: throwing away what you can't see",
+"level": 2,
+"hook": "Most photos you send online have had much of their original data deleted, and you probably never noticed.",
+"body": "A raw 12-megapixel photo needs about 36 megabytes. A JPEG of the same picture might need 3 or 4. The trick is to exploit the weaknesses of human eyes.\n\nFirst, we notice brightness far better than colour. So JPEG keeps the brightness in full and usually stores the colour at lower resolution.\n\nNext, it cuts the image into blocks of 8 by 8 pixels. Each block is described as a mix of simple patterns, from smooth fades to fine stripes. Fine patterns are the hardest to see, so they're stored roughly or dropped. The remaining numbers are then packed tightly.\n\nThe lost detail never comes back. Squeeze too hard and the blocks start to show, which is why heavily compressed memes look crunchy.",
+"example": "Save a screenshot of text as a low-quality JPEG and you'll see fuzzy specks around the letters. Sharp edges are exactly what it handles worst.",
+"fact": "Nasir Ahmed, who came up with the maths behind JPEG's patterns in the early 1970s, had a funding request for the idea turned down.",
+"quiz": {
+"q": "What does JPEG tend to discard first?",
+"opts": [
+"Fine detail that eyes barely notice",
+"The brightness of the whole image",
+"Every second photo",
+"The centre of the picture"
+],
+"a": 0,
+"why": "Fine patterns are hard for us to see, so JPEG stores them roughly or removes them."
+},
+"followups": [
+{
+"q": "Why do memes get worse each time they're shared?",
+"a": "Apps often compress an image again when you upload it. Each round makes fresh approximations on top of the last, especially if the picture was resized or cropped. Screenshots of screenshots add more damage. Opening or copying a file does nothing: the harm comes from saving it again."
+},
+{
+"q": "When should I use PNG instead?",
+"a": "Use PNG for screenshots, logos, charts and anything with text or flat colour. It's lossless, so every pixel survives. For photographs, PNG files are usually far bigger with little visible benefit, because photos contain lots of random fine detail that lossless compression can't shrink much."
+},
+{
+"q": "Do video and music use the same idea?",
+"a": "Yes, broadly. MP3 removes sounds you're unlikely to hear, such as quiet notes hidden by louder ones. Video codecs use pattern tricks like JPEG's and also store mostly what changes between frames. That's why confetti or ocean spray can make a stream go blocky: nearly everything changes at once."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216t",
+"topic": "economics",
+"title": "The market for lemons: why bad cars drive out good",
+"level": 2,
+"hook": "One economist explained why a nearly new used car can be so hard to sell for what it's worth.",
+"body": "In 1970 George Akerlof asked what happens when sellers know more than buyers. Say half of used cars are good, worth £8,000, and half are duds, or 'lemons', worth £4,000. Buyers can't tell which is which, so they'll only pay about £6,000.\n\nThat's a great price for a lemon and an insult for a good car. So owners of good cars stop selling. Now more of the cars left are lemons, buyers lower their offers again, and the market can shrink until only bad cars remain. Nobody needs to lie for this to happen.\n\nThe cure is trustworthy information. Warranties, inspections, reviews and reputations all help good sellers prove they're good. The same problem appears in insurance, lending and hiring.",
+"example": "A dealer who offers a two-year warranty is making a costly promise. Someone knowingly selling a dud would lose money by making it.",
+"fact": "Several journals turned Akerlof's paper down, one calling the idea trivial. He shared the Nobel prize in economics in 2001.",
+"quiz": {
+"q": "Why do owners of good cars leave the market?",
+"opts": [
+"They don't need the money",
+"It's illegal to sell them",
+"Buyers only offer an average price",
+"Good cars break down more often"
+],
+"a": 2,
+"why": "Buyers can't spot quality, so they offer a price in the middle, which is too low for good cars."
+},
+"followups": [
+{
+"q": "How does this apply to insurance?",
+"a": "There it's the buyer who knows more. People who expect big claims are keenest to buy. If an insurer charges everyone the average price, low-risk people may leave, costs per customer rise and prices climb again. This is called adverse selection, and it's one reason some insurance is compulsory."
+},
+{
+"q": "Is a degree just a signal, then?",
+"a": "Michael Spence, who shared the same Nobel prize, argued that it partly could be. If able students find a degree easier to finish, having one tells employers something even if the course taught nothing useful. Most economists think degrees combine real learning with signalling, and they argue about the balance."
+},
+{
+"q": "Has the internet fixed the problem?",
+"a": "It has reduced it. Reviews, vehicle history checks and buyer protection make quality easier to judge. But new gaps appear, such as fake reviews or sellers hiding defects from photos. Platforms like eBay depend on ratings because, without trust, strangers would have little reason to trade."
+}
+],
+"added": "2026-12-16"
 }
 ]
 }
