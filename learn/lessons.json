@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -6666,6 +6666,380 @@
 }
 ],
 "added": "2026-12-15"
+},
+{
+"id": "x20261216a",
+"topic": "news",
+"title": "UK orders Meta to keep WhatsApp open to AI rivals",
+"level": 1,
+"hook": "Who decides which AI you can chat to inside WhatsApp: you, Meta or a regulator?",
+"body": "On 14 December the UK's competition regulator, the CMA, ordered Meta to let rival AI assistants and agents keep messaging UK users on WhatsApp. They must get terms no worse than other businesses had on 8 December.\n\nThe CMA opened an investigation on 9 December, shortly after Meta launched its own AI agent, Muse, in the UK. It worries that Meta may be using WhatsApp's dominance to shut out competitors while an important new market is forming.\n\nMeta says there's no reason to step in. It argues WhatsApp isn't a key route for chatbots, because people can reach them through app stores, devices and websites. The order is temporary, and the CMA hasn't decided that Meta broke the law.",
+"example": "Imagine one firm owned most of the high street and opened its own café. The question is whether it can then refuse to rent to other cafés.",
+"fact": "Breaching an order like this without a reasonable excuse can bring a fine of up to 5% of a company's worldwide turnover.",
+"quiz": {
+"q": "What does the CMA's order mean at this stage?",
+"opts": [
+"Meta has been found guilty",
+"Muse is banned in the UK",
+"Rivals keep access while the CMA investigates",
+"WhatsApp must be sold"
+],
+"a": 2,
+"why": "These are interim measures: they hold things steady and don't prejudge the investigation's outcome."
+},
+"followups": [
+{
+"q": "Why act before the investigation is finished?",
+"a": "Competition cases can take a long time, and young markets move quickly. If rivals lost access now, they might be gone by the time a decision arrived. Interim measures are meant to prevent that damage. The counter-argument is that they restrict a company before any wrongdoing has been shown."
+},
+{
+"q": "Is having a dominant position illegal?",
+"a": "No. UK law allows a company to be dominant, even hugely so. What's banned is abusing that position, for example by unfairly shutting out competitors. So the CMA would need to show both that Meta is dominant in a relevant market and that its conduct was abusive."
+},
+{
+"q": "Is the UK the only place looking at this?",
+"a": "No. The CMA says the European Commission is also investigating Meta over similar concerns, and has imposed its own interim measures to preserve rival AI agents' access to WhatsApp. Each authority applies its own law, so they could still reach different final conclusions."
+}
+],
+"added": "2026-12-16",
+"sources": [
+{
+"name": "GOV.UK: CMA case page on Meta, WhatsApp and AI agents",
+"url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+},
+{
+"name": "GOV.UK: CMA launches investigation into Meta",
+"url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+},
+{
+"name": "Reuters via Euronext: watchdog orders Meta to allow rival AI agents",
+"url": "https://live.euronext.com/en/financial-news/british-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp"
+}
+]
+},
+{
+"id": "x20261216b",
+"topic": "history",
+"title": "Tally sticks: the accounts that burned down Parliament",
+"level": 2,
+"hook": "In 1834, Britain tried to throw out its old accounting system and destroyed the Houses of Parliament instead.",
+"body": "For centuries, England's Exchequer recorded payments on sticks. Notches showed the amount: the wider the cut, the bigger the sum. The stick was then split lengthways, and each side kept half.\n\nIt was a brilliant anti-fraud device. The two halves had matching notches and matching wood grain, so nobody could secretly add a notch or fake a partner. You didn't need to read, either.\n\nThe system was finally scrapped in 1826, leaving piles of old sticks at Westminster. On 16 October 1834, workmen burned two cartloads in the furnaces beneath the House of Lords. The flues overheated, and by that night most of the medieval palace was ablaze. The building with Big Ben is the replacement.",
+"example": "Say you paid the Crown £20. The notches went across the whole stick before it was split, so your half could be checked against the Exchequer's years later.",
+"fact": "J. M. W. Turner was among the crowds watching the fire, and turned what he saw into two famous oil paintings.",
+"quiz": {
+"q": "Why was a split tally stick so hard to forge?",
+"opts": [
+"It was stamped in gold",
+"Only the King could hold one",
+"It was written in code",
+"Both halves had to match in notches and grain"
+],
+"a": 3,
+"why": "A changed or fake half wouldn't line up with its partner's cuts and natural wood grain."
+},
+"followups": [
+{
+"q": "Why keep using sticks for so long?",
+"a": "They worked. Tallies were cheap, tough and hard to tamper with, and officials were used to them. Parliament voted to abolish them in the 1780s, but the change waited until certain office-holders had left their posts. That's why they limped on until 1826."
+},
+{
+"q": "Did anything survive the fire?",
+"a": "Yes. Westminster Hall, begun in the 1090s, was saved by firefighters, helped by a change in the wind. The Jewel Tower and some cloisters survived too. But most of the Commons' historic records were destroyed, while many Lords records lived on because they were stored in the Jewel Tower."
+},
+{
+"q": "Is this where the word 'stock' comes from?",
+"a": "Very possibly. The creditor's half of the tally was called the stock, and the other half the foil. Many historians link this to 'stock' in the financial sense, meaning a claim on money owed. The word had several meanings, though, so the exact path is debated."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216c",
+"topic": "history",
+"title": "Potosí: the silver mountain that couldn't save Spain",
+"level": 3,
+"hook": "Spain controlled the richest silver mine on Earth, and its king still defaulted four times.",
+"body": "In 1545, silver was found at Potosí, high in the Andes in today's Bolivia. The mountain became the world's greatest source of silver, dug in deadly conditions, much of it by Indigenous people forced to work under a system called the mita.\n\nThe silver poured into Spain and straight out again. Philip II spent it on wars, and borrowed against fleets that hadn't arrived yet. He defaulted in 1557, 1560, 1575 and 1596.\n\nMeanwhile, prices in Spain rose several times over during the century. More silver was chasing a limited supply of goods, though population growth pushed up food prices too. Costly Spanish products struggled against imports. Silver was money, but it wasn't the same thing as a productive economy.",
+"example": "It's like a lottery winner who borrows against next year's instalments. The income is real, but the spending grows faster.",
+"fact": "Spanish silver dollars, or 'pieces of eight', were so widely trusted that they stayed legal tender in the United States until 1857.",
+"quiz": {
+"q": "Why did Philip II default despite all that silver?",
+"opts": [
+"His spending and borrowing outran it",
+"The mine ran dry in 1550",
+"Pirates took nearly all of it",
+"Spain refused to use silver coins"
+],
+"a": 0,
+"why": "War costs and loans secured on future shipments grew faster than the silver came in."
+},
+"followups": [
+{
+"q": "Where did all the silver end up?",
+"a": "Much of it went to Spain's creditors and suppliers across Europe, including bankers in Genoa. A large share eventually reached China, where silver was in huge demand for taxes and trade. Some crossed the Pacific directly from Mexico to Manila, making it one of the first truly global flows of money."
+},
+{
+"q": "Is this the same as the 'resource curse'?",
+"a": "It's often compared to it. The idea is that easy money from one resource can weaken other industries and encourage overspending. Spain shows some of those signs, but historians argue about how much to blame silver compared with constant warfare, taxes and weak institutions."
+},
+{
+"q": "What happened to Potosí itself?",
+"a": "It became one of the largest cities in the Americas, at around 4,000 metres above sea level, then declined as the best ore ran out. Mining there still goes on today. The city is a UNESCO World Heritage Site, listed as in danger partly because the mountain is becoming unstable."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216d",
+"topic": "philosophy",
+"title": "Mary's room: can facts tell you what red is like?",
+"level": 2,
+"hook": "Mary knows every scientific fact about colour, but she has never seen any. What happens when she does?",
+"body": "Mary is a brilliant scientist who has lived her whole life in a black-and-white room. From books and a black-and-white screen, she has learned every physical fact about colour: wavelengths, eyes, brain cells, all of it.\n\nOne day she steps outside and sees a ripe tomato. Does she learn something new?\n\nFrank Jackson, who published the puzzle in 1982, said yes: she learns what red is like. But she already knew all the physical facts. So there must be facts about experience that physical science leaves out.\n\nCritics reply that Mary gains an ability, such as imagining or recognising red, and not a new fact. Others say she meets an old fact in a new way.",
+"example": "Knut Nordby, a Norwegian vision scientist, was a real-life near-Mary. He was an expert on colour vision who, because of a rare condition, saw no colour at all.",
+"fact": "Jackson later changed his mind and rejected the conclusion of his own famous argument.",
+"quiz": {
+"q": "What was the story originally meant to show?",
+"opts": [
+"Colours don't exist",
+"Physical facts may not be all the facts",
+"Science can't study the eye",
+"Black-and-white vision is better"
+],
+"a": 1,
+"why": "If Mary knows all the physical facts but still learns something, then those facts weren't everything."
+},
+"followups": [
+{
+"q": "What are 'qualia'?",
+"a": "Qualia are the felt qualities of experience: the redness of red, the sting of cold water, the taste of coffee. They're what an experience is like from the inside. Philosophers disagree on whether they're something extra that science must explain, or a confused way of describing what brains do."
+},
+{
+"q": "Does this apply to AI?",
+"a": "It raises the same question. A chatbot can produce endless accurate sentences about the colour red without any sign of having seen it. Whether knowing all the descriptions could ever amount to experience is exactly what Mary's story asks. It doesn't settle the matter, but it makes the gap vivid."
+},
+{
+"q": "Why did Jackson change his mind?",
+"a": "He had argued that experiences were side effects that don't cause anything. But then Mary's 'wow' at the tomato couldn't be caused by her experience of red, which seemed absurd. He came to think the story's pull on our intuition was powerful but misleading about how the mind works."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216e",
+"topic": "philosophy",
+"title": "Sartre's Look: when someone catches you staring",
+"level": 3,
+"hook": "You're peeping through a keyhole. Then you hear footsteps behind you, and everything changes.",
+"body": "Jean-Paul Sartre asks you to imagine spying through a keyhole. You're so absorbed that you barely notice yourself. There's only the scene beyond the door.\n\nThen a floorboard creaks. Suddenly you feel shame, and you see yourself as another person would: a snoop, caught in the act. Sartre calls this the Look. Until then you were a free subject watching the world. Now you're also an object in somebody else's.\n\nHis deeper claim is that you can't control this version of yourself. Others can judge you, label you and fix you in place, though you're always free to become something else. That tension, he thought, runs through every relationship, including love.",
+"example": "You're singing at full volume in the car, then notice the driver beside you. Nothing about your singing changed, but you did.",
+"fact": "Sartre served as an army meteorologist in the Second World War and was captured by the Germans in 1940.",
+"quiz": {
+"q": "What does the Look reveal, according to Sartre?",
+"opts": [
+"Privacy is a legal right",
+"Eyesight is unreliable",
+"We also exist as objects for other people",
+"Shame is always irrational"
+],
+"a": 2,
+"why": "Being seen makes you aware of yourself as something another person can observe and judge."
+},
+"followups": [
+{
+"q": "Does someone actually need to be there?",
+"a": "No. Sartre says a rustle in the bushes is enough, even if it turns out to be nothing. What matters is realising you could be seen. A CCTV camera works in a similar way: you may start watching yourself without knowing whether anyone's on the other end."
+},
+{
+"q": "How does this link to 'Hell is other people'?",
+"a": "That line comes from his play No Exit, where three dead characters are stuck together, each needing the others' approval. Sartre later said it was misunderstood. He didn't mean all relationships are hellish, but that they become so if we depend entirely on other people's judgement of us."
+},
+{
+"q": "Did other existentialists agree?",
+"a": "Not fully. Simone de Beauvoir put more weight on people recognising each other's freedom. Maurice Merleau-Ponty argued that we share a world with others from the start, so being seen isn't mainly a threat. Both thought Sartre's keyhole captured something real but made human connection look too much like a contest."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216f",
+"topic": "finance",
+"title": "Repo: the pawnshop behind the financial system",
+"level": 3,
+"hook": "Every day, huge institutions pawn their bonds overnight. When that stopped working in 2008, giants fell.",
+"body": "A repo, short for repurchase agreement, is a loan dressed up as a sale. A bank sells bonds for cash today and agrees to buy them back, often tomorrow, for slightly more. The difference is the interest.\n\nThe lender holds the bonds as security, usually worth a bit more than the cash. That gap is the haircut. With a 2% haircut, £100 of bonds raises £98.\n\nIt's cheap and normally very safe, but there's a trap. Firms fund long-term assets with loans that must be renewed constantly. If lenders get nervous, they raise haircuts or walk away, and the cash vanishes overnight. It's a bank run without any queues. That's a big part of what sank Bear Stearns in March 2008.",
+"example": "A fund sells gilts for £100m and buys them back the next day for £100.01m. That £10,000 is one day's interest, or about 3.65% a year.",
+"fact": "Lehman Brothers used a trick known as 'Repo 105' to make about $50 billion of assets temporarily vanish from its balance sheet before reporting dates.",
+"quiz": {
+"q": "What happens if a repo haircut rises from 2% to 10%?",
+"opts": [
+"The same bonds raise less cash",
+"The bonds pay more interest",
+"The loan becomes free",
+"The borrower gets extra cash"
+],
+"a": 0,
+"why": "£100 of bonds would now raise £90 and not £98, so the borrower must find the missing money quickly."
+},
+"followups": [
+{
+"q": "Why not just sell the bonds outright?",
+"a": "Because the firm wants to keep them. With a repo it raises cash now but still gains or loses from the bond's price, and gets the bond back at the end. Hedge funds use this to buy more bonds than their own cash would allow, which adds leverage and risk."
+},
+{
+"q": "What is 'reverse repo'?",
+"a": "It's the same deal seen from the other side. The party handing over cash and receiving bonds is doing a reverse repo. Central banks use both directions: lending cash against bonds adds money to the system, and taking in cash against bonds drains it, which helps steer short-term interest rates."
+},
+{
+"q": "Has repo wobbled since 2008?",
+"a": "Yes. In September 2019, US overnight repo rates suddenly jumped from around 2% to as high as 10% for some trades. Tax payments and a big government bond settlement had drained cash at the same moment. The Federal Reserve stepped in with loans, and rates settled within days."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216g",
+"topic": "psychology",
+"title": "Mental accounting: why your money has labels",
+"level": 2,
+"hook": "Losing a £10 note and losing a £10 ticket cost exactly the same. Your brain strongly disagrees.",
+"body": "Daniel Kahneman and Amos Tversky asked people to imagine arriving at a theatre to buy a $10 ticket. Some were told they'd just lost a $10 note. 88% would still buy the ticket. Others were told they'd already bought the ticket, then lost it. Only 46% would buy another.\n\nBoth groups were $10 down. But the lost note came out of 'general cash', while a second ticket made the 'theatre' account feel overspent.\n\nRichard Thaler named this mental accounting. We sort money into jars marked rent, treats or winnings, and treat each differently. Strictly speaking, that's irrational, since a pound is a pound. It can also be useful, because a jar marked 'rent' is harder to raid.",
+"example": "Someone keeps £1,000 in savings at 4% while owing £1,000 on a credit card at 24%. The 'savings' jar feels untouchable, but it's costing about £200 a year.",
+"fact": "When Thaler won the economics Nobel in 2017, he joked that he'd try to spend the prize money as irrationally as possible.",
+"quiz": {
+"q": "Why were fewer people willing to replace the lost ticket?",
+"opts": [
+"It cost more the second time",
+"They had less money than the other group",
+"They no longer liked the play",
+"It felt like paying twice from one mental jar"
+],
+"a": 3,
+"why": "Both groups lost $10, but only the ticket loss was charged to the 'theatre' account."
+},
+"followups": [
+{
+"q": "Is mental accounting always bad?",
+"a": "No. Separate pots can work as self-control, which is why many banking apps offer them. Trouble comes when the labels stop you seeing the whole picture, such as keeping cash in a holiday fund while expensive debt grows elsewhere. The labels are tools, so it's worth checking they still help."
+},
+{
+"q": "Why does a bonus or refund get spent so easily?",
+"a": "It tends to land in a 'windfall' jar, where spending feels less painful than spending wages. A tax refund is a good example: it's really your own earnings coming back, but it can feel like a gift. Thaler saw the same pattern in gamblers who take bigger risks with winnings."
+},
+{
+"q": "How do shops use this?",
+"a": "Gift cards are a neat example. The money has already left your main account, so it feels made for treats, and people often spend beyond the card's value. Bundling works too: one combined price means a single painful moment and not five, so each extra feels almost free."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216h",
+"topic": "skills",
+"title": "The contingent deal: settle a disagreement with a bet",
+"level": 3,
+"hook": "When two sides can't agree about the future, the smartest move may be to stop arguing and bet on it.",
+"body": "You say your event will draw 300 people. The venue says 100. You could argue all day, because neither of you can prove it.\n\nA contingent agreement uses the disagreement. You write the deal so that the outcome decides the price: a low fee if fewer than 150 come, and a higher one if more do. If you're both honest about your forecasts, each of you thinks you've got the better deal.\n\nIt also works as a lie detector. Someone who's bluffing about quality will usually resist being paid by results. Use three checks first: the outcome must be easy to measure, neither side should be able to rig it, and both must be able to afford losing.",
+"example": "In 2007 the maker of the cancer drug Velcade agreed a deal with the NHS: if a patient didn't respond well enough, the cost would be refunded.",
+"fact": "In 1980, economist Julian Simon bet biologist Paul Ehrlich that five metals would get cheaper over ten years. Simon won, and Ehrlich posted him a cheque for $576.07.",
+"quiz": {
+"q": "When does a contingent deal work best?",
+"opts": [
+"When both sides agree on everything",
+"When the sides have different, measurable forecasts",
+"When the result can't be checked",
+"When one side controls the outcome"
+],
+"a": 1,
+"why": "Different forecasts create the value, and a clear measure stops a second argument about who was right."
+},
+"followups": [
+{
+"q": "What's a good phrase for proposing one?",
+"a": "Try: 'It sounds like we see this differently, and neither of us can know yet. What if we let the result decide?' Then suggest a specific number and date. It keeps the mood friendly, because you're not calling their forecast wrong. You're offering them a chance to profit from it."
+},
+{
+"q": "Where is this used in business?",
+"a": "Company takeovers often include an earn-out, where the seller gets extra money if the business hits agreed targets. Book royalties, sales commission and performance bonuses work on similar lines. Earn-outs also cause plenty of disputes, usually because the target was vague or the buyer could influence it."
+},
+{
+"q": "How could a student use it?",
+"a": "Say a landlord thinks repairs will be done by September and you doubt it. Ask for a lower rent for each week they run late. Or offer a client a small fee plus a bonus if a project hits a clear target. Put the terms in writing either way."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216i",
+"topic": "tech",
+"title": "Why computers think 0.1 + 0.2 isn't 0.3",
+"level": 2,
+"hook": "Ask many programming languages for 0.1 + 0.2 and they'll say 0.30000000000000004.",
+"body": "Computers store numbers in binary, using only 0s and 1s. Some simple decimals don't fit. Just as one third becomes 0.333… in our system and never ends, one tenth becomes an endless repeating pattern in binary.\n\nMemory is limited, so the computer chops and rounds. What it stores for 0.1 is a whisker off. Add two rounded numbers and the tiny errors can show.\n\nUsually nobody notices. But errors repeated thousands of times add up. In 1982 the Vancouver Stock Exchange launched an index at 1,000 and cut off its extra decimals after every trade. By late 1983 it read about 525. Calculated properly, it should have been around 1,099.",
+"example": "In Python, ask whether 0.1 * 3 == 0.3 and it answers False. Ask whether 0.5 + 0.25 == 0.75 and it answers True.",
+"fact": "The quirk is so well known that there's a website whose address is simply 0.30000000000000004.com.",
+"quiz": {
+"q": "Why can't a computer store 0.1 exactly in ordinary binary?",
+"opts": [
+"It's too small a number",
+"Processors are too slow",
+"It repeats forever in binary",
+"Decimals are banned in code"
+],
+"a": 2,
+"why": "One tenth has no finite binary form, so it has to be rounded to fit in memory."
+},
+"followups": [
+{
+"q": "How do banks avoid losing pennies?",
+"a": "They generally don't store money in this format. A common approach is to count in whole pence, so £10.10 becomes 1010, which is exact. Others use special decimal number types that work in tens as we do. Both avoid the binary rounding problem for everyday sums."
+},
+{
+"q": "How should programmers compare such numbers?",
+"a": "They don't ask whether two results are exactly equal. They ask whether the gap between them is tiny enough to ignore, such as less than a billionth. Most languages have a helper for it: Python's is called math.isclose. It's a small habit that prevents some very confusing bugs."
+},
+{
+"q": "Are any decimals stored perfectly?",
+"a": "Yes. Anything built from halves, quarters, eighths and so on fits binary neatly. So 0.5, 0.25 and 0.75 are exact, and 0.5 + 0.25 gives precisely 0.75. Whole numbers are exact too, up to a very large limit. It's fractions like tenths that cause trouble."
+}
+],
+"added": "2026-12-16"
+},
+{
+"id": "x20261216j",
+"topic": "markets",
+"title": "The day oil cost less than nothing",
+"level": 3,
+"hook": "On 20 April 2020, sellers were paying buyers about $37 a barrel to take oil off their hands.",
+"body": "A futures contract is a deal to buy or sell something on a set date. Many traders never want the thing itself, so they close their position before it expires.\n\nThe main US oil contract, WTI, has a catch. If you still hold it at expiry, you must take real barrels: 1,000 per contract, delivered at Cushing, Oklahoma. In spring 2020, lockdowns had crushed demand and Cushing's storage was filling up or already booked.\n\nWith the May contract about to expire, holders with nowhere to put oil were desperate to get out, and buyers were scarce. The price fell through zero and settled at −$37.63. Oil hadn't become worthless. Having it in that place, that week, had become a burden.",
+"example": "At −$37.63, getting rid of a single 1,000-barrel contract meant paying someone $37,630.",
+"fact": "On the same day, the June contract for the same type of oil still settled above $20 a barrel.",
+"quiz": {
+"q": "Why did the May contract go negative while June stayed positive?",
+"opts": [
+"May holders faced delivery almost at once",
+"June oil was better quality",
+"The US government set the prices",
+"May oil had been stolen"
+],
+"a": 0,
+"why": "May was about to expire into real barrels with little storage available, while June holders still had weeks to spare."
+},
+"followups": [
+{
+"q": "Why didn't Brent crude go negative too?",
+"a": "Brent, the main international benchmark, works differently. Its futures can be settled in cash, and the oil is loaded at sea, so it can go onto tankers. WTI's delivery point is landlocked and depends on local tanks and pipelines. Brent still fell sharply that month, but stayed above zero."
+},
+{
+"q": "Did petrol become free?",
+"a": "No. The crude price is only one part of what you pay at the pump. Refining, transport, retail costs and especially tax make up the rest, and UK fuel duty is a fixed amount per litre. Pump prices did fall that spring, but nowhere near zero."
+},
+{
+"q": "What is 'contango'?",
+"a": "It's when later delivery costs more than earlier delivery. In April 2020 the gap was extreme. Anyone with spare storage could, in principle, take cheap oil now and lock in a higher price for later. That's why traders rushed to hire tankers as floating storage, pushing up the cost of renting ships."
+}
+],
+"added": "2026-12-16"
 }
 ]
 }

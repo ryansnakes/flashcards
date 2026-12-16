@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "quick": [
 {
 "id": "qf1",
@@ -4021,6 +4021,262 @@
 "example": "Her assiduous note-taking paid off when the exam came round.",
 "origin": "From Latin 'assidere', to sit beside, as if never leaving your desk.",
 "added": "2026-12-15"
+},
+{
+"id": "q20261216a",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: how long did the Eastern Roman Empire outlast the Western one?",
+"opts": [
+"About 100 years",
+"About 400 years",
+"About 1,000 years"
+],
+"a": 2,
+"why": "The West is usually said to have fallen in 476. Constantinople held out until 1453.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216b",
+"topic": "history",
+"type": "myth",
+"text": "Guy Fawkes was the leader of the Gunpowder Plot.",
+"answer": false,
+"why": "Robert Catesby led it. Fawkes was the explosives man who got caught guarding the barrels in 1605.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216c",
+"topic": "history",
+"type": "wow",
+"text": "When the Mona Lisa was stolen from the Louvre in 1911, police questioned Pablo Picasso about it.",
+"why": "He was innocent. The thief was Vincenzo Peruggia, who had worked at the museum.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216d",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who argued it's better to be 'Socrates dissatisfied than a fool satisfied'?",
+"opts": [
+"John Stuart Mill",
+"Jeremy Bentham",
+"David Hume"
+],
+"a": 0,
+"why": "Mill thought some pleasures are higher in quality than others, so happiness isn't only about quantity.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216e",
+"topic": "philosophy",
+"type": "myth",
+"text": "Nietzsche never finished The Will to Power: it was put together from his notes after his collapse.",
+"answer": true,
+"why": "His sister Elisabeth helped have it compiled and published, with a selection and order that weren't his own.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216f",
+"topic": "philosophy",
+"type": "wow",
+"text": "Philosopher Bertrand Russell won the Nobel Prize in Literature, and was jailed for an anti-nuclear protest at the age of 89.",
+"why": "He won the prize in 1950 and spent a week in Brixton Prison in 1961.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216g",
+"topic": "finance",
+"type": "pick",
+"q": "Your investment falls 50%. What gain gets you back to where you started?",
+"opts": [
+"50%",
+"75%",
+"100%"
+],
+"a": 2,
+"why": "£100 falls to £50, and £50 has to double to reach £100. Big losses need even bigger gains.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216h",
+"topic": "finance",
+"type": "myth",
+"text": "The UK has a credit blacklist of people who can't borrow.",
+"answer": false,
+"why": "No such list exists. Each lender looks at your credit history and applies its own rules.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216i",
+"topic": "psychology",
+"type": "pick",
+"q": "Seeing a face in a plug socket is an example of…",
+"opts": [
+"Synaesthesia",
+"Pareidolia",
+"Déjà vu"
+],
+"a": 1,
+"why": "Pareidolia is spotting meaningful patterns, especially faces, where there aren't any.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216j",
+"topic": "psychology",
+"type": "myth",
+"text": "Most people can't tickle themselves because the brain predicts their own touch.",
+"answer": true,
+"why": "Your brain turns down sensations it has caused itself, so the surprise disappears.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216k",
+"topic": "skills",
+"type": "pick",
+"q": "Quick, no calculator: what's 16% of 25?",
+"opts": [
+"4",
+"5",
+"6.5"
+],
+"a": 0,
+"why": "Flip it. 16% of 25 equals 25% of 16, which is 4. The trick always works.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216l",
+"topic": "skills",
+"type": "myth",
+"text": "Quicksand will suck you all the way under.",
+"answer": false,
+"why": "Your body is less dense than quicksand, so you'd float at about waist level. The danger is being stuck, especially with a tide coming in.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216m",
+"topic": "business",
+"type": "pick",
+"q": "Which company's search engine started out with the name BackRub?",
+"opts": [
+"Yahoo",
+"Google",
+"Bing"
+],
+"a": 1,
+"why": "Larry Page and Sergey Brin's early version ranked pages by analysing the 'back links' pointing to them.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216n",
+"topic": "economics",
+"type": "wow",
+"text": "In 1949 economist Bill Phillips built a working model of the UK economy that ran on coloured water flowing through tanks and pipes.",
+"why": "It was called the MONIAC. He later gave his name to the Phillips curve, which links unemployment and inflation.",
+"added": "2026-12-16"
+},
+{
+"id": "q20261216o",
+"topic": "politics",
+"type": "pick",
+"q": "Which country was first to give women the vote in national elections?",
+"opts": [
+"United Kingdom",
+"United States",
+"New Zealand"
+],
+"a": 2,
+"why": "New Zealand did so in 1893. British women got equal voting rights with men only in 1928.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216a",
+"topic": "politics",
+"type": "word",
+"word": "Regressive tax",
+"pos": "noun",
+"defn": "A tax that takes a larger share of income from poorer people than from richer people.",
+"wrong": [
+"A tax that is gradually reduced each year until it disappears.",
+"A tax that applies to income earned in previous years."
+],
+"example": "Critics called the flat charge a regressive tax, because £100 matters far more to a low earner.",
+"origin": "From Latin 'regressus', meaning 'a going back'. Its opposite is a progressive tax.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216b",
+"topic": "politics",
+"type": "word",
+"word": "Triangulation",
+"pos": "noun",
+"defn": "The tactic of taking a position between, or drawing on, both sides of the usual political divide.",
+"wrong": [
+"The practice of sharing power equally between three parties in a coalition.",
+"The process of checking a policy with three separate committees before a vote."
+],
+"example": "Some saw the policy as clever triangulation, while others said it pleased nobody.",
+"origin": "Borrowed from surveying. The political sense is linked to Bill Clinton's adviser Dick Morris in the 1990s.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216c",
+"topic": "politics",
+"type": "word",
+"word": "Primary deficit",
+"pos": "noun",
+"defn": "The gap between government spending and revenue, leaving out interest payments on existing debt.",
+"wrong": [
+"The gap between what a country imports and what it exports in its largest industry.",
+"The amount a government borrows in the first three months of the financial year."
+],
+"example": "The country had closed its primary deficit, but interest costs meant it was still borrowing.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216d",
+"topic": "words",
+"type": "word",
+"word": "Verisimilitude",
+"pos": "noun",
+"defn": "The appearance of being true or real.",
+"wrong": [
+"The habit of repeating the same point in different words.",
+"The state of being identical in every detail."
+],
+"example": "Small details, like the chipped mugs, give the film its verisimilitude.",
+"origin": "From Latin 'verus' (true) and 'similis' (like).",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216e",
+"topic": "words",
+"type": "word",
+"word": "Heuristic",
+"pos": "noun",
+"defn": "A simple rule of thumb that helps you decide quickly, though not always perfectly.",
+"wrong": [
+"A formal proof that shows a conclusion must be correct.",
+"A strong belief that is held without any evidence."
+],
+"example": "'Never invest in what you can't explain' is a useful heuristic, but it isn't a guarantee.",
+"origin": "From Greek 'heuriskein', meaning 'to find', which also gives us 'eureka'.",
+"added": "2026-12-16"
+},
+{
+"id": "w20261216f",
+"topic": "words",
+"type": "word",
+"word": "Capricious",
+"pos": "adjective",
+"defn": "Likely to change suddenly and without a good reason.",
+"wrong": [
+"Generous with money to the point of carelessness.",
+"Careful to weigh every option before acting."
+],
+"example": "The weather was so capricious that we packed both sun cream and raincoats.",
+"origin": "From Italian 'capriccio', meaning a sudden whim, through French.",
+"added": "2026-12-16"
 }
 ]
 }
