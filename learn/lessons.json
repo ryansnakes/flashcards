@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-16",
+"updated": "2026-12-17",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -7414,6 +7414,376 @@
 }
 ],
 "added": "2026-12-16"
+},
+{
+"id": "x20261217a",
+"topic": "news",
+"title": "Every home to pay £150 for the BBC?",
+"level": 1,
+"hook": "The government wants to replace the TV licence with a cheaper charge that nobody can opt out of.",
+"body": "On 16 December, Culture Secretary Lisa Nandy set out plans for a £150-a-year 'national media licence' from 2028. It would replace today's £180 TV licence, but every household would pay, even those that never watch live TV or iPlayer. Existing exemptions would stay, and a £100 rate is proposed for some homes. New legislation is needed first.\n\nSupporters say nearly everyone benefits from the BBC, yet about 80% of households now fund it, down from over 90% in 2016/17. Spreading the cost makes that funding steadier.\n\nCritics say people shouldn't be forced to pay for something they don't use. The Conservatives call it a new household levy and would reverse it, Reform UK would scrap the fee, and the Lib Dems want a rethink. The Greens prefer progressive taxation.",
+"example": "A flat that pays £180 today would save £30 a year. A flat that legally pays nothing, because it only watches Netflix, could owe £150.",
+"fact": "Britain's first combined radio and TV licence arrived in 1946 and cost £2.",
+"quiz": {
+"q": "What is the biggest change in the plan?",
+"opts": [
+"The BBC would start showing adverts",
+"Only iPlayer users would pay",
+"Every household would pay, whether or not it watches",
+"The fee would rise to £250"
+],
+"a": 2,
+"why": "The charge would be lower than today's fee, but not watching would no longer be a way out."
+},
+"followups": [
+{
+"q": "What happens if someone doesn't pay?",
+"a": "Under the plan, enforcement would move from criminal to civil law. You could still be fined, but you wouldn't get a criminal record. The government has promised 'significant sanctions', although the details haven't been published. Until any new law takes effect, the current TV licence rules still apply."
+},
+{
+"q": "Why not just let the BBC run adverts?",
+"a": "Nandy rejected that, saying it would damage ITV, Channel 4, Channel 5 and Sky, which rely on the same pool of advertising money. Those who favour adverts or subscriptions argue that viewers should choose what they fund. Others reply that a BBC chasing advertisers or subscribers would make different programmes."
+},
+{
+"q": "Will the BBC actually end up richer?",
+"a": "Not necessarily. BBC Verify worked out that if 90% of households paid, the BBC would receive about £3.9bn, roughly the same as now. At 95% it would be about £4.1bn. So a lot depends on how many homes pay, and how many qualify for the lower rate."
+}
+],
+"added": "2026-12-17",
+"sources": [
+{
+"name": "BBC News via Yahoo: New BBC licence fee plan for every household",
+"url": "https://www.yahoo.com/news/politics/articles/bbc-licence-fee-plan-every-180136534.html"
+},
+{
+"name": "UK Tax Calculators: The BBC's £150 household licence",
+"url": "https://www.uktaxcalculators.co.uk/tax-news/2026/12/16/the-bbc-150-pound-household-licence-is-it-a-tax/"
+}
+]
+},
+{
+"id": "x20261217b",
+"topic": "history",
+"title": "Isaac Newton, forger-hunter",
+"level": 2,
+"hook": "The man who explained gravity also spent years chasing criminals through London's underworld.",
+"body": "In the 1690s England's silver coins were in a dreadful state. People clipped slivers off the edges, melted them down and passed on the shrunken coin. Forgers added fakes. In 1696 the government began calling in the old money and reminting it, and Newton became Warden of the Royal Mint.\n\nThe job could have been a comfortable reward for a famous scientist. Newton took it seriously. He helped speed up the reminting, ran informers and questioned suspects and witnesses himself. Counterfeiting was high treason, so the stakes were deadly.\n\nHis great enemy was William Chaloner, a forger bold enough to accuse the Mint of incompetence and offer to fix it. Newton patiently built a case from witness statements. Chaloner was hanged in 1699.",
+"example": "Feel the ridges on a 10p coin. Marked edges were introduced to make clipping obvious: shave the rim and the pattern disappears.",
+"fact": "Some coins of the period had 'Decus et tutamen' on the edge, Latin for 'an ornament and a safeguard'. The same words later appeared on many £1 coins.",
+"quiz": {
+"q": "Why did people clip coins?",
+"opts": [
+"To make them easier to carry",
+"To steal a little precious metal and still spend the coin",
+"To mark them as genuine",
+"To avoid paying a toll"
+],
+"a": 1,
+"why": "Coins were made of valuable silver, so each shaving was worth money while the coin still passed at face value."
+},
+"followups": [
+{
+"q": "Did Newton have anything to do with the gold standard?",
+"a": "Yes, more or less by accident. In 1717, as Master of the Mint, he reported on the values of gold and silver coins, and the guinea was fixed at 21 shillings. That valued gold generously compared with silver, so silver tended to leave the country. Britain drifted on to gold long before making it official."
+},
+{
+"q": "Why did bad coins push out good ones?",
+"a": "If a clipped shilling and a full-weight shilling both buy the same loaf, you spend the clipped one and keep or melt the heavy one. Soon only bad coins circulate. This is known as Gresham's law, after the Tudor financier Sir Thomas Gresham, although others had described it before him."
+},
+{
+"q": "Did the great reminting work?",
+"a": "Partly. It replaced the battered coins with sound ones, but it was expensive and caused a painful shortage of cash while old money was withdrawn. Because the new silver coins were worth more as metal abroad, many were melted or exported. England ended up relying more on gold."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217c",
+"topic": "history",
+"title": "Assignats: the revolution that printed itself broke",
+"level": 3,
+"hook": "Revolutionary France had a clever plan: turn confiscated church land into money. Then it couldn't stop.",
+"body": "In 1789 France was nearly bankrupt. The revolutionaries seized the Church's land, but selling it would take years. So they issued assignats, paper notes backed by that land. You could use them to buy it, and the returned notes were meant to be burned.\n\nAt first it was a reasonable idea. Then war came in 1792, tax income was weak, and printing was easier than taxing. The number of notes soared far beyond the first 400 million livres, and prices soared too. In 1793 the government set legal maximum prices. Many sellers hid their goods or traded illegally.\n\nBy early 1796 the notes were almost worthless, and the printing equipment was publicly destroyed in Paris. The land was real, but backing only works if you limit how many claims you print against it.",
+"example": "Imagine 100 cloakroom tickets for 100 coats. Print 10,000 tickets and there are still only 100 coats, however official the tickets look.",
+"fact": "Britain, at war with France, helped make things worse by having forged assignats produced to undermine the currency.",
+"quiz": {
+"q": "Why did assignats collapse even though real land backed them?",
+"opts": [
+"The land turned out not to exist",
+"People refused to use any paper",
+"Napoleon banned them in 1789",
+"Far too many notes were issued against it"
+],
+"a": 3,
+"why": "The backing was real but limited, while the supply of notes kept growing to pay the government's bills."
+},
+"followups": [
+{
+"q": "How did France fix its money afterwards?",
+"a": "It first tried another land-backed paper currency in 1796, the mandat, which failed within a year. Coins came back into everyday use. Under Napoleon, the Bank of France was founded in 1800 and a new stable franc, defined in silver and gold, followed in 1803. It kept its value for over a century."
+},
+{
+"q": "Why did the price limits backfire?",
+"a": "The limits often sat below what goods cost to produce or what they would fetch elsewhere. Farmers and shopkeepers had little reason to sell, so goods vanished from view. The state enforced the rules harshly, which fed some people in the short run but deepened the shortages. The limits were abolished in late 1794."
+},
+{
+"q": "Who won and who lost from the inflation?",
+"a": "Borrowers did well, because they repaid debts in notes worth far less. So did many buyers of church land, who paid in instalments that shrank in real value. Savers, people on fixed incomes and workers whose wages lagged behind prices lost out. Inflation quietly moved wealth between groups."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217d",
+"topic": "philosophy",
+"title": "Double effect: is foreseeing harm the same as intending it?",
+"level": 3,
+"hook": "Two bomber pilots cause the same deaths. Many philosophers say one is far guiltier than the other.",
+"body": "Pilot A bombs a weapons factory, knowing that some civilians nearby will die. Pilot B bombs the civilians on purpose, to break the enemy's morale. Suppose the death toll is identical. Is there a moral difference?\n\nThe doctrine of double effect, traced back to Thomas Aquinas, says yes. An act with a bad side effect can be permissible if the act itself is acceptable, you don't intend the harm, the harm isn't your means of getting the good result, and the good is big enough to justify it. A test: if the civilians miraculously survived, A would be relieved. B's plan would have failed.\n\nCritics say this lets people off too easily. If you know your choice will kill someone, does it matter to them what you were aiming at?",
+"example": "A doctor may give a dying patient strong pain relief to ease suffering while accepting a risk of harm. Giving a drug in order to kill is treated very differently.",
+"fact": "The trolley problem grew out of this debate: Philippa Foot introduced it in a 1967 paper on abortion and double effect.",
+"quiz": {
+"q": "Which case does the doctrine rule out?",
+"opts": [
+"Causing harm as the means to your goal",
+"Accepting a risk for a good reason",
+"Causing any harm at all",
+"Acting without knowing the future"
+],
+"a": 0,
+"why": "Harm may be a foreseen side effect, but it can't be the tool you use to get the good outcome."
+},
+"followups": [
+{
+"q": "How does this apply to the trolley problem?",
+"a": "When you divert the trolley, the person on the side track dies as a side effect. If the track were empty, your plan would still work. When you push a man off a bridge to stop it, you need his body in the way. His harm is your means, so the doctrine treats it as worse."
+},
+{
+"q": "Can't people just claim they didn't intend it?",
+"a": "That's a serious worry. Intentions are private and easy to dress up. Defenders reply that the doctrine has other conditions: the good must outweigh the harm, and many add that you must try to reduce it. Someone who shrugs at avoidable deaths fails, whatever they claim to have intended."
+},
+{
+"q": "Do ordinary people judge intention fairly?",
+"a": "Not always. In a 2003 study by Joshua Knobe, a boss didn't care about a project's side effects. When the side effect harmed the environment, most people said he did it intentionally. When it helped, most said he didn't. Whether the result is good or bad seems to shape how we judge intention."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217e",
+"topic": "philosophy",
+"title": "Schopenhauer's porcupines: how close is too close?",
+"level": 2,
+"hook": "A gloomy philosopher explained the whole problem of human relationships using some chilly porcupines.",
+"body": "On a cold day, a group of porcupines huddle together for warmth. Then they feel each other's quills and spring apart. Cold again, they shuffle back, get pricked and retreat. Eventually they find a distance where they can just about put up with both problems.\n\nArthur Schopenhauer told this story in 1851. Loneliness and boredom push us together, he thought, and our annoying qualities drive us apart. The comfortable middle distance is what we call politeness and good manners. Nobody gets fully warm, but nobody gets stabbed.\n\nHis own advice was typically bleak: someone with plenty of inner warmth will stay away, to avoid giving or receiving trouble. You can take a kinder lesson. Friction isn't proof that a relationship has failed. It can simply mean that you're close.",
+"example": "Best friends who move in together at university may suddenly argue about washing-up. They haven't become worse people, they've come within range of the quills.",
+"fact": "Sigmund Freud quoted the story in 1921, and he kept a little porcupine figure on his desk.",
+"quiz": {
+"q": "In the story, what does the comfortable middle distance stand for?",
+"opts": [
+"Romantic love",
+"Complete solitude",
+"Politeness and good manners",
+"Political power"
+],
+"a": 2,
+"why": "Schopenhauer saw manners as the spacing that lets us enjoy company without hurting each other too much."
+},
+"followups": [
+{
+"q": "Why was Schopenhauer so pessimistic?",
+"a": "He believed that we are driven by a restless, blind striving he called the will. When we lack something, we suffer. When we get it, we're soon bored and want something else. So life swings between pain and boredom. He found some relief in art, especially music, and in compassion."
+},
+{
+"q": "Do people really get closer by risking the quills?",
+"a": "Research on self-disclosure suggests that they often do. People tend to like those who open up to them, and gradual, mutual sharing can build closeness. The important words are gradual and mutual. Telling a stranger everything at once can feel uncomfortable, much like a porcupine arriving at a sprint."
+},
+{
+"q": "How did Nietzsche respond to Schopenhauer?",
+"a": "As a young man he was captivated by him and wrote an essay praising him as an educator. Later he rejected his pessimism. Both agreed that striving and suffering are central to life, but Schopenhauer wanted to quieten the will, while Nietzsche wanted us to say yes to life, struggles included."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217f",
+"topic": "finance",
+"title": "Credit default swaps: insuring someone else's house",
+"level": 3,
+"hook": "Imagine being able to insure your neighbour's house against fire. Now imagine thousands of people doing it.",
+"body": "A credit default swap (CDS) works a lot like insurance on a loan. The buyer pays a regular fee. If the borrower defaults, the seller covers the loss. A bank can keep lending to a company while passing on the risk that it won't pay.\n\nUnlike with home insurance, though, you don't have to own the thing you're insuring. Someone who lent nothing can buy a CDS as a bet that a borrower will fail. So the bets tied to a debt can be bigger than the debt itself.\n\nThe seller can be the weak link. Before 2008, insurer AIG sold huge amounts of protection on mortgage-related investments. When these slumped, it had to hand over cash it didn't have, and the US government stepped in.",
+"example": "Protecting £10m of debt at a price of 200 basis points costs 2% a year, or £200,000. If the price jumps to 600, the market has become far more worried.",
+"fact": "The total face value of CDS contracts peaked at around $60 trillion in 2007, roughly the size of the world's yearly economic output at the time.",
+"quiz": {
+"q": "How does a CDS differ from ordinary home insurance?",
+"opts": [
+"There is no regular fee",
+"You can buy it without owning the debt",
+"It pays out only if the borrower succeeds",
+"It can only be sold by governments"
+],
+"a": 1,
+"why": "You normally need a stake in a house to insure it, but a CDS can be bought purely as a bet."
+},
+"followups": [
+{
+"q": "Can a CDS price tell you the chance of default?",
+"a": "Roughly. Divide the yearly price by the share you'd lose in a default. If a CDS costs 2% a year and lenders would typically lose 60%, the implied chance is about 3.3% a year. It's only an estimate, because the price also includes compensation for risk and for how easily the contract trades."
+},
+{
+"q": "Is betting on a default without owning the debt allowed?",
+"a": "Often, yes. But in 2012 the EU restricted such 'naked' CDS on government debt, after worries that they worsened the eurozone crisis. Supporters of the ban feared speculators were driving up borrowing costs. Opponents argued that these trades help reveal real risks and make it easier for others to protect themselves."
+},
+{
+"q": "What changed after AIG?",
+"a": "Many standard contracts now go through a clearing house, which sits between buyer and seller. It collects cash up front and more as prices move, so a seller can't quietly build up promises it can't meet. Trades are also reported to regulators. The risk hasn't vanished, but more of it sits in the clearing houses."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217g",
+"topic": "psychology",
+"title": "Why the same person buys insurance and lottery tickets",
+"level": 3,
+"hook": "One purchase avoids risk and the other chases it. Your brain sees no contradiction.",
+"body": "Loss aversion is only half the story. Daniel Kahneman and Amos Tversky also found that we don't treat probabilities in a straight line. Tiny chances feel bigger than they are, and near-certainties feel less certain than they are.\n\nThat produces four patterns. A small chance of a big win makes us gamble, as with lotteries. A small chance of a big loss makes us cautious, as with insurance. When a gain is likely, we grab a smaller sure thing. When a loss is likely, we take wild risks to escape it.\n\nThat last corner is the dangerous one. It helps explain why someone losing badly may double down when they should stop. The chance of getting back to zero feels worth almost any price.",
+"example": "In one of their studies, a 5% chance of winning $100 felt worth about $14 to a typical person. On average it pays only $5.",
+"fact": "Kahneman, a psychologist, won the 2002 Nobel economics prize for this kind of work. Tversky had died in 1996, and the prize isn't awarded after death.",
+"quiz": {
+"q": "When do people tend to take the biggest gambles?",
+"opts": [
+"When a gain is almost certain",
+"When nothing is at stake",
+"When a small loss is unlikely",
+"When a large loss looks almost certain"
+],
+"a": 3,
+"why": "Facing a near-certain loss, we'll often risk making it worse for a slim chance of avoiding it."
+},
+"followups": [
+{
+"q": "So is buying insurance irrational?",
+"a": "Not at all. Insurance usually costs more than it pays out on average, but it can protect you from a loss you couldn't recover from. That's worth paying for. The pattern is more misleading with small risks, such as pricey cover for a cheap gadget, where you could simply replace it yourself."
+},
+{
+"q": "How can I spot the danger zone in myself?",
+"a": "Listen for phrases like 'I just need to get back to even'. That means your starting point, not the decision in front of you, is in charge. Ask what you'd do if you arrived fresh with today's position and no history. Setting a stopping point before you start also helps."
+},
+{
+"q": "Why does going from 0% to 5% feel so big?",
+"a": "Because it turns the impossible into the possible. Going from 50% to 55% barely registers, although it's the same increase. Kahneman called this the possibility effect. At the other end is the certainty effect: going from 95% to 100% feels huge, so people pay a lot to remove the last bit of doubt."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217h",
+"topic": "skills",
+"title": "Steelmanning: argue better by helping your opponent",
+"level": 2,
+"hook": "The fastest way to change someone's mind may be to make their argument stronger first.",
+"body": "Most arguments attack a straw man, a weak version of what the other person thinks. They notice, stop listening and defend themselves. Steelmanning does the opposite: you take on the best version of their view.\n\nPhilosopher Daniel Dennett set out a recipe, which he credited to the game theorist Anatol Rapoport. First, restate their position so well that they say, 'I wish I'd put it that way.' Next, list anything you agree on. Then say what you've learned from them. Only after that may you criticise.\n\nThis isn't about being nice. If you can only beat the weak version, you don't know whether you're right. And once someone feels understood, they have less reason to keep repeating themselves and more reason to hear you out.",
+"example": "Instead of 'So you just want everyone to pay more tax?', try 'You think shared services work better when everyone chips in. Have I got that right?'",
+"fact": "Rapoport also entered the simplest strategy in Robert Axelrod's famous prisoner's dilemma tournament. It was called Tit for Tat, and it won.",
+"quiz": {
+"q": "What should you do first, according to the recipe?",
+"opts": [
+"Restate their view so well that they agree with it",
+"Point out their biggest mistake",
+"List your own evidence",
+"Ask a neutral person to judge"
+],
+"a": 0,
+"why": "If they don't recognise their own view in your summary, your criticism will probably miss."
+},
+"followups": [
+{
+"q": "What if their view is simply wrong?",
+"a": "You can still steelman it. Find what makes it attractive: a real worry, a personal experience, or a fact that needs a better explanation. Stating that fairly doesn't mean you agree. It shows that you're rejecting the idea for good reasons, and it helps you answer the part that actually persuades people."
+},
+{
+"q": "Does this help in essays too?",
+"a": "Very much. Markers tend to reward essays that tackle the strongest objection, not an easy one. Try writing the opposing case in one paragraph that its supporters would happily sign, then explain exactly where you part ways. If you can't answer it, you've learned that your own conclusion needs softening."
+},
+{
+"q": "Which philosopher made the case for this?",
+"a": "John Stuart Mill, among others. In On Liberty (1859), he wrote: 'He who knows only his own side of the case, knows little of that.' He thought you should hear opposing arguments from people who truly believe them, because a half-hearted summary from your own side won't show their real force."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217i",
+"topic": "tech",
+"title": "Why a scratched CD still plays",
+"level": 2,
+"hook": "The music on a scratched disc really is damaged. The player just works out what's missing.",
+"body": "Digital messages get damaged all the time by scratches, weak signals and even cosmic rays. The fix is to add a few carefully chosen extra numbers that let a machine repair the mistakes itself.\n\nThe simplest version is repetition. Send every bit three times, and if 111 arrives as 101, the majority says it was 1. That works, but it makes messages three times longer. In 1960 Irving Reed and Gustave Solomon found a much thriftier way. Think of two points that define a straight line. Send four points from that line, and you can lose any two and still redraw it.\n\nCDs add a second trick. They spread neighbouring bits of music around the disc, so one scratch causes many tiny gaps, not one big hole.",
+"example": "Tear a strip out of one page and you lose whole sentences. If the words had been scattered across the book first, you'd lose one word here and there, and could guess them all.",
+"fact": "Voyager 2 used this family of codes to send pictures of Uranus and Neptune back across billions of kilometres.",
+"quiz": {
+"q": "Why do CDs scatter neighbouring bits of music around the disc?",
+"opts": [
+"To fit more songs on",
+"To stop people copying them",
+"So one scratch makes many small, fixable gaps",
+"To make the disc spin faster"
+],
+"a": 2,
+"why": "Error correction copes well with small scattered gaps, but a long unbroken one could overwhelm it."
+},
+"followups": [
+{
+"q": "Where else is this used?",
+"a": "Almost everywhere: QR codes, Wi-Fi, mobile networks, digital TV, hard drives and data centres. Cloud storage companies use similar maths to split a file across many drives, so that several can fail without any data being lost. That takes far less space than keeping several full copies."
+},
+{
+"q": "How does a computer know there's an error at all?",
+"a": "The extra numbers must fit the data according to a fixed rule. If they don't, something changed. Bank card numbers use a simple version: the last digit is calculated from the others, so most typing mistakes are caught straight away. That only detects the error, though. Repairing it takes more extra information."
+},
+{
+"q": "Is there a limit to what can be fixed?",
+"a": "Yes. In 1948 Claude Shannon proved that every noisy channel has a maximum rate. Below it, you can send messages with as few errors as you like, if your code is clever enough. Above it, you can't. He didn't say how to build such codes, and engineers spent decades closing in on his limit."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217j",
+"topic": "markets",
+"title": "Market makers: paid to trade with people who know more",
+"level": 3,
+"hook": "Some firms will buy or sell at almost any moment. Their worst fear is a customer who's too keen.",
+"body": "A market maker quotes two prices: say it'll buy at 99p and sell at 101p. If buyers and sellers arrive at random, it pockets the 2p gap over and over without caring where the price goes.\n\nThe trouble is that some customers know something. If an informed trader buys at 101p just before the price jumps to 110p, the market maker loses 9p. It can't tell who is who, so it charges everyone a slightly wider gap to cover those losses. Economists call this adverse selection.\n\nSo the gap works like a fear gauge. It tends to widen before big announcements and in shares few people follow. Each order is also a clue: a rush of buyers suggests the price is too low, so the quotes move up.",
+"example": "Ask a friend to make you a price on a jar of sweets that you've secretly counted. If you instantly shout 'I'll buy!', they'll wish they'd asked for more.",
+"fact": "Trading firm Virtu revealed in 2014 that it had made money on all but one of 1,238 trading days.",
+"quiz": {
+"q": "Why might the gap between prices widen just before company results?",
+"opts": [
+"Trading is banned at that time",
+"Market makers fear trading with someone better informed",
+"The company sets the gap",
+"Shares are always worth less then"
+],
+"a": 1,
+"why": "When hidden information is more likely to matter, market makers protect themselves by charging more."
+},
+"followups": [
+{
+"q": "What stops a market maker getting stuck with too many shares?",
+"a": "It nudges its prices. If it has bought too much, it lowers both quotes slightly, which attracts buyers and puts off sellers. It may also offset the risk with a related investment, such as an index future. The goal is usually to finish the day holding very little, so price swings don't matter much."
+},
+{
+"q": "Why do market makers like small investors' orders?",
+"a": "They're usually less likely to be based on hidden information, so they're safer to trade against. In the US, some market makers pay brokers to send them these orders, known as payment for order flow. Critics see a conflict of interest, while supporters say it helps pay for free trading. UK rules effectively prevent it."
+},
+{
+"q": "How is this like the market for lemons?",
+"a": "In both cases, one side knows more and the other protects itself. A used-car buyer offers less in case the car is bad. A market maker widens its gap in case the trader is informed. If the fear gets strong enough, honest trades become too expensive and the market can dry up."
+}
+],
+"added": "2026-12-17"
 }
 ]
 }

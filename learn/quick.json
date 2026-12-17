@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-16",
+"updated": "2026-12-17",
 "quick": [
 {
 "id": "qf1",
@@ -4526,6 +4526,257 @@
 "example": "His sanctimonious speech about saving energy was hard to take from a man with three cars.",
 "origin": "From Latin 'sanctimonia', meaning holiness. The word once simply meant holy.",
 "added": "2026-12-16"
+},
+{
+"id": "q20261217a",
+"topic": "history",
+"type": "pick",
+"q": "How many of Henry VIII's six wives outlived him?",
+"opts": [
+"None",
+"One",
+"Two"
+],
+"a": 2,
+"why": "Catherine Parr was married to him when he died in 1547. Anne of Cleves, whose marriage had been annulled, lived until 1557.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217b",
+"topic": "history",
+"type": "myth",
+"text": "When the Bastille was stormed in 1789, it was packed with political prisoners.",
+"answer": false,
+"why": "It held just seven prisoners. The crowd was mainly after the gunpowder stored inside.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217c",
+"topic": "history",
+"type": "wow",
+"text": "Revolutionary France tried decimal time: 10 hours in a day, 100 minutes in an hour and 100 seconds in a minute.",
+"why": "It became official in the 1790s but was so unpopular that compulsory use was dropped after less than a year.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217d",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote a sarcastic guide to winning arguments even when you're wrong?",
+"opts": [
+"Immanuel Kant",
+"Arthur Schopenhauer",
+"John Locke"
+],
+"a": 1,
+"why": "It lists 38 sneaky tricks, such as making your opponent angry. It was published after his death and is often called The Art of Being Right.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217e",
+"topic": "philosophy",
+"type": "myth",
+"text": "David Hume, one of Britain's greatest philosophers, was a professor at Edinburgh University.",
+"answer": false,
+"why": "He applied but was turned down, partly because of his reputation for atheism. He never held a university chair.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217f",
+"topic": "philosophy",
+"type": "wow",
+"text": "In 1946 Ludwig Wittgenstein waved a fireplace poker during a row with Karl Popper in Cambridge. The room was full of philosophers, and they never agreed on what happened.",
+"why": "Popper claimed he joked that a moral rule was 'not to threaten visiting lecturers with pokers'. Others disputed his version.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217g",
+"topic": "finance",
+"type": "pick",
+"q": "If prices rise 3.6% every year, roughly how long until they double?",
+"opts": [
+"10 years",
+"20 years",
+"36 years"
+],
+"a": 1,
+"why": "Use the rule of 72: 72 ÷ 3.6 = 20. At the Bank of England's 2% target, it would take about 35 years.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217h",
+"topic": "finance",
+"type": "myth",
+"text": "Opening a joint bank account with a housemate can link your credit file to theirs.",
+"answer": true,
+"why": "It creates a 'financial association', so lenders may look at their history when you apply. You can ask for the link to be removed once the account is closed.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217i",
+"topic": "psychology",
+"type": "pick",
+"q": "You're in a noisy room and suddenly notice someone say your name. What's this linked to?",
+"opts": [
+"The cocktail party effect",
+"The halo effect",
+"The mere-exposure effect"
+],
+"a": 0,
+"why": "Your brain filters out most background chatter but still checks some of it for things that matter to you.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217j",
+"topic": "psychology",
+"type": "wow",
+"text": "In 1948 psychologist Bertram Forer gave his students 'personal' personality profiles. They rated them about 4.3 out of 5 for accuracy. Everyone had been given the same one.",
+"why": "Vague statements feel personal. It's one reason horoscopes can seem so convincing.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217k",
+"topic": "skills",
+"type": "pick",
+"q": "On a UK beach, which flag marks the lifeguarded area for swimming?",
+"opts": [
+"Red and yellow",
+"Black and white",
+"Plain red"
+],
+"a": 0,
+"why": "Swim between the red and yellow flags. Black and white chequered flags mark a zone for surfboards and similar craft, and red means don't go in.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217l",
+"topic": "skills",
+"type": "myth",
+"text": "A pinch of salt makes pasta water boil noticeably faster.",
+"answer": false,
+"why": "Salt slightly raises the boiling point, and a pinch makes almost no difference. Add it for the taste.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217m",
+"topic": "politics",
+"type": "pick",
+"q": "Two candidates tie for first place in a UK general election seat. How is the winner chosen?",
+"opts": [
+"A new election",
+"The Speaker decides",
+"By drawing lots"
+],
+"a": 2,
+"why": "The law tells the returning officer to decide by lot. It has happened in council elections, where methods have included drawing straws.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217n",
+"topic": "economics",
+"type": "wow",
+"text": "On the Pacific island of Yap, giant stone discs served as money. One reportedly sank at sea, yet still counted as its owner's wealth.",
+"why": "Everyone agreed on who owned it, so it didn't have to move. Economists love it as an example of money being a shared record.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217o",
+"topic": "tech",
+"type": "myth",
+"text": "A camera with more megapixels always takes better photos.",
+"answer": false,
+"why": "Sensor size, lens quality and software often matter more, especially in low light. Extra pixels mostly help when you crop or print large.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217a",
+"topic": "politics",
+"type": "word",
+"word": "Détente",
+"pos": "noun",
+"defn": "A period when tension between rival countries eases.",
+"wrong": [
+"A formal agreement to merge two countries' armies.",
+"A sudden halt in trade between two countries."
+],
+"example": "The leaders' summit raised hopes of détente after years of threats.",
+"origin": "From the French for 'loosening' or 'relaxation'. It's closely linked to the US and the Soviet Union in the 1970s.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217b",
+"topic": "politics",
+"type": "word",
+"word": "Quorum",
+"pos": "noun",
+"defn": "The minimum number of members who must be present for a meeting's decisions to count.",
+"wrong": [
+"The share of votes a party needs to win its first seat.",
+"The official record of everything said in a meeting."
+],
+"example": "Half the committee was ill, so without a quorum the vote had to wait.",
+"origin": "From the Latin for 'of whom', used in the wording of old documents appointing officials.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217c",
+"topic": "politics",
+"type": "word",
+"word": "Disinflation",
+"pos": "noun",
+"defn": "A slowdown in how fast prices are rising, although they are still going up.",
+"wrong": [
+"A general fall in prices across the whole economy.",
+"A rise in wages that exactly matches the rise in prices."
+],
+"example": "Going from 5% inflation to 3% is disinflation: your shopping still gets dearer, just more slowly.",
+"origin": "Not to be confused with deflation, when prices actually fall.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217d",
+"topic": "words",
+"type": "word",
+"word": "Trenchant",
+"pos": "adjective",
+"defn": "Sharp, forceful and clearly expressed, especially of criticism.",
+"wrong": [
+"Stubbornly unwilling to change an old habit.",
+"Hidden beneath the surface and hard to detect."
+],
+"example": "Her trenchant review exposed every flaw in the argument within two pages.",
+"origin": "From the Old French for 'cutting'.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217e",
+"topic": "words",
+"type": "word",
+"word": "Deleterious",
+"pos": "adjective",
+"defn": "Harmful or damaging, often in a gradual or unexpected way.",
+"wrong": [
+"Delightful to the senses, especially taste or smell.",
+"Easily removed or erased without leaving a trace."
+],
+"example": "Poor sleep has a deleterious effect on memory and mood.",
+"origin": "From a Greek word meaning 'harmful' or 'noxious'. It has nothing to do with 'delete'.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217f",
+"topic": "words",
+"type": "word",
+"word": "Nebulous",
+"pos": "adjective",
+"defn": "Vague, unclear and lacking a definite form.",
+"wrong": [
+"Bright and full of energy or enthusiasm.",
+"Closely guarded and shared with only a few people."
+],
+"example": "The company had a nebulous plan to 'embrace innovation' but no budget or deadline.",
+"origin": "From the Latin 'nebula', meaning mist or cloud.",
+"added": "2026-12-17"
 }
 ]
 }
