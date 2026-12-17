@@ -7784,6 +7784,380 @@
 }
 ],
 "added": "2026-12-17"
+},
+{
+"id": "x20261217k",
+"topic": "news",
+"title": "Why the Bank of England surprised everyone",
+"level": 1,
+"hook": "Markets saw a rate rise as roughly a three-in-four bet. One vote decided otherwise.",
+"body": "On Thursday 17 December the Bank of England kept its interest rate at 4%. The committee split 5–4: Governor Andrew Bailey and four others voted to hold, while four wanted 4.25%.\n\nThe case for holding: energy prices have fallen since November, and there is limited evidence that the energy shock has spread to other prices. The Bank now expects inflation to peak at about 4% in mid-2027, down from the 5% it forecast last month.\n\nThe case for raising: inflation was still 3.6% in November, well above the 2% target. The four worried that a long spell of high inflation could seep into wages and prices. The Bank says a rise in February is possible.",
+"example": "If just one of the five holders had switched sides, the rate would have gone up to 4.25%.",
+"fact": "Before November's rise from 3.75% to 4%, the Bank hadn't raised its rate since August 2023.",
+"quiz": {
+"q": "What changed most in the Bank's thinking since November?",
+"opts": [
+"Inflation is now below target",
+"It expects a lower peak in inflation",
+"The government set a new target",
+"It expects no more rate rises"
+],
+"a": 1,
+"why": "Cheaper energy cut its forecast peak from about 5% to about 4%, although inflation is still above target."
+},
+"followups": [
+{
+"q": "Why do markets react to a decision that changes nothing?",
+"a": "Because prices already include what people expect. If traders think a rise is about 75% likely, much of it is built in before the announcement. A hold is then real news. This is why a surprise matters more to markets than whether the rate itself went up, down or stayed put."
+},
+{
+"q": "What does this mean for mortgages and savings?",
+"a": "Tracker mortgages usually follow the Bank's rate, so their payments shouldn't change because of this decision. Fixed deals stay as they are until they end, and new ones depend on where lenders expect rates to go. Savers miss out on a possible boost, though banks set their own rates."
+},
+{
+"q": "When is the next decision?",
+"a": "It's due on 4 February 2027, alongside a full set of new forecasts. The Bank said a rise then is possible. Before that, the committee can look at fresh figures on inflation, pay and growth, plus what energy prices do. A 5–4 split means one changed mind could be enough."
+}
+],
+"added": "2026-12-17",
+"sources": [
+{
+"name": "Euronews: The Bank of England holds 4% interest rate in surprise move",
+"url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+},
+{
+"name": "MoneyWeek: Bank of England holds interest rates at 4%",
+"url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates"
+},
+{
+"name": "StockAnalysis: Bank of England holds rates at 4% as four members vote for an increase",
+"url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+}
+]
+},
+{
+"id": "x20261217l",
+"topic": "history",
+"title": "Poyais: the con man who sold a country",
+"level": 2,
+"hook": "In 1822 Londoners could buy land, bonds and even banknotes from a country that didn't exist.",
+"body": "Gregor MacGregor was a Scottish soldier who had fought in South America's wars of independence. Back in Britain, he announced he was 'Cazique', or prince, of Poyais, a rich land in Central America with fertile soil and a handsome capital city.\n\nHe sold plots of land and raised a £200,000 loan in London. The timing was perfect. Newly independent South American states were selling bonds, returns on British government debt were falling, and few investors could check distant claims.\n\nIn 1822 and 1823 about 250 settlers sailed out. They found jungle and a few ruins. Well over 100 died, many from disease. MacGregor moved to France and tried the scheme again.",
+"example": "Some settlers swapped their savings for Poyais dollars, printed in Scotland, before leaving. On arrival there was nothing to spend them on.",
+"fact": "Some survivors defended MacGregor, blaming his associates rather than believing he had invented the whole thing.",
+"quiz": {
+"q": "Why was 1822 such a good time for this fraud?",
+"opts": [
+"Britain had just abolished its taxes",
+"Investors were hungry for exotic new bonds",
+"Gold had been found in Central America",
+"Parliament had guaranteed foreign loans"
+],
+"a": 1,
+"why": "Real new states were borrowing at tempting rates, so one more unfamiliar name didn't look odd."
+},
+"followups": [
+{
+"q": "Was he ever punished?",
+"a": "Hardly. In France he was arrested and tried over the scheme, but he was acquitted in 1826 while an associate was convicted. He carried on selling Poyais schemes for years. He later moved to Venezuela, which gave him a pension for his part in its war of independence, and died there in 1845."
+},
+{
+"q": "How did he make it believable?",
+"a": "With detail. There was a guidebook of more than 300 pages, supposedly by a Captain Thomas Strangeways, plus maps, official-looking land certificates, banknotes and jobs for settlers. He also had a real military past. A lie wrapped in paperwork and mixed with checkable truths is much harder to question."
+},
+{
+"q": "What happened to the real South American bonds?",
+"a": "Many went bad too. The lending boom ended in the Panic of 1825, when dozens of British banks failed. Over the next few years, most of the new Latin American states stopped paying their debts. Poyais was the only invented country, but buyers of genuine bonds often did badly as well."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217m",
+"topic": "history",
+"title": "Jakob Fugger: the banker who bought an emperor",
+"level": 3,
+"hook": "In 1519 the most powerful job in Europe went to the candidate with the better lender.",
+"body": "The Holy Roman Emperor was chosen by just seven electors, and their votes were openly for sale. In 1519 Charles of Spain faced Francis I of France. Charles won after spending around 850,000 florins, and more than half of it came from one man: Jakob Fugger, a banker from Augsburg.\n\nFugger rarely lent on trust. Rulers repaid him with rights to silver and copper mines, so a royal debt became control of real metal. When the Habsburgs borrowed, his mining empire grew.\n\nIn 1523, with repayment slow, he wrote Charles a startling letter. It was well known, he said, that the emperor could not have won the crown without his help. Then he asked for his money, with interest.",
+"example": "Fugger used security like a modern secured lender: if a prince couldn't pay, the silver still came out of the ground.",
+"fact": "The Fuggerei, housing he founded for Augsburg's poor in 1521, is still lived in. The basic rent is 0.88 euros a year.",
+"quiz": {
+"q": "What made Fugger's loans to rulers safer?",
+"opts": [
+"They were insured by the Pope",
+"They were always repaid within a month",
+"They were backed by income from mines",
+"They were shared between seven banks"
+],
+"a": 2,
+"why": "Mining rights gave him something valuable even when a ruler was short of cash."
+},
+"followups": [
+{
+"q": "What did Fugger have to do with Martin Luther?",
+"a": "More than you'd expect. Albrecht of Brandenburg borrowed from Fugger to pay for becoming Archbishop of Mainz. Part of the money raised by selling indulgences in Germany went towards repaying that debt. Those sales angered Luther, who wrote his Ninety-five Theses in 1517. A bank loan helped light the fuse."
+},
+{
+"q": "Wasn't charging interest banned?",
+"a": "The Church condemned usury, but the rules were argued over. Augsburg merchants, Fugger included, backed the case for allowing about 5% on certain business contracts, and scholars debated it publicly. Bankers also disguised interest as gifts, fees or exchange rates. In practice, powerful borrowers needed the money too much to be strict."
+},
+{
+"q": "What happened to the family's fortune?",
+"a": "It kept growing for a time under his nephew Anton. But the family stayed heavily tied to the Habsburgs, and the Spanish crown repeatedly failed to pay its debts from 1557 onwards. Lending to kings brought influence, yet there was no court that could force a king to repay."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217n",
+"topic": "philosophy",
+"title": "The Chinese room: does AI understand anything?",
+"level": 2,
+"hook": "You could pass a Chinese exam without knowing a word of Chinese, if your rulebook were good enough.",
+"body": "Imagine you're locked in a room. Notes in Chinese come through a slot. You don't speak Chinese, but you have a huge rulebook: when you see these symbols, send back those. Your replies are so good that people outside are sure a fluent speaker is inside.\n\nDo you understand Chinese? Philosopher John Searle, who published this in 1980, said obviously not. And a computer running a program is doing the same thing: shuffling symbols by rules. So perfect conversation doesn't prove understanding.\n\nThe best-known reply is that you're looking in the wrong place. You're only one part. Maybe the whole system, with you, the rulebook and the notes together, understands, just as you understand English even though no single brain cell does.",
+"example": "Ask a chatbot about the taste of a mango and it can answer beautifully. Searle would say it has the words without the meaning.",
+"fact": "Searle was responding to 1970s programs that answered questions about simple stories, decades before modern chatbots.",
+"quiz": {
+"q": "What is the 'systems reply' to Searle?",
+"opts": [
+"The rulebook could never be written",
+"The person would slowly learn Chinese",
+"The whole room understands, not the person",
+"Understanding is only good memory"
+],
+"a": 2,
+"why": "It says understanding could belong to the complete system even if no single part has it."
+},
+"followups": [
+{
+"q": "How did Searle answer the systems reply?",
+"a": "He said: let the person memorise the rulebook and work outdoors. Now the whole system is inside one head, yet he still doesn't understand Chinese. Critics respond that a second, separate understanding might exist in that person without him knowing it. Whether that sounds clever or absurd often decides which side people take."
+},
+{
+"q": "Is this the same as the Turing test?",
+"a": "It's aimed at it. In 1950 Alan Turing suggested replacing 'can machines think?' with a game: can a machine's conversation pass for a person's? Searle's room would pass, yet he says nothing inside understands. So the argument targets the idea that behaving intelligently is enough to have a mind."
+},
+{
+"q": "Would giving a computer a body help?",
+"a": "Some think so. In the 'robot reply', a machine with cameras and limbs could link the word 'mango' to real mangoes. Searle answered that camera signals would just be more symbols arriving in the room. Others argue that connections with the world are exactly where our own words get meaning."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217o",
+"topic": "philosophy",
+"title": "Newcomb's problem: one box or two?",
+"level": 3,
+"hook": "Almost everyone finds the answer obvious. They just split into two camps.",
+"body": "There are two boxes. The clear one holds £1,000. The sealed one holds either £1 million or nothing. You can take both, or only the sealed one.\n\nThe catch: a predictor who is almost always right has already guessed your choice. If it predicted you'd take only the sealed box, it put the million in. If it predicted you'd take both, it left it empty.\n\nOne-boxers say: look at the results. People who take one box nearly always leave rich. Two-boxers say: the money is already there or it isn't. Nothing you do now can change that, so taking both always gets you £1,000 more. Each argument uses a sensible rule of rational choice, and here the rules clash.",
+"example": "With a 99% accurate predictor, one-boxers average £990,000 and two-boxers about £11,000. Two-boxers reply that the game simply rewards irrational people.",
+"fact": "The puzzle was devised by physicist William Newcomb, but became famous through a 1969 paper by Robert Nozick, who also created the experience machine.",
+"quiz": {
+"q": "What is the two-boxer's main argument?",
+"opts": [
+"The predictor is usually wrong",
+"The contents are already fixed",
+"The sealed box is always empty",
+"A million pounds isn't worth having"
+],
+"a": 1,
+"why": "If your choice can't change what's in the box, taking both gives you £1,000 extra either way."
+},
+"followups": [
+{
+"q": "What do professional philosophers choose?",
+"a": "They're divided. In a large 2020 survey of philosophers, about 39% favoured taking both boxes and 31% favoured taking one, with the rest undecided or choosing other answers. So there is no expert consensus, even though plenty of people on each side feel the other answer is plainly mistaken."
+},
+{
+"q": "Is there a real-life version?",
+"a": "Promises come close. Suppose someone good at reading people will help you today only if they believe you'll repay them tomorrow. Once helped, breaking your word would pay. But if you're the kind of person who would do that, they'd probably spot it and never help. Being trustworthy can beat calculating at the last minute."
+},
+{
+"q": "Does it prove we have no free will?",
+"a": "Not by itself. The predictor needs only to be very accurate, and we predict each other all the time without removing anyone's freedom. Still, the puzzle presses on a sore spot: if your choice could be known yesterday, in what sense is it still open today? Compatibilists say choosing for your own reasons is enough."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217p",
+"topic": "finance",
+"title": "CoCo bonds: the debt designed to vanish",
+"level": 3,
+"hook": "In March 2023, about 16 billion Swiss francs of bonds became worth zero over a weekend.",
+"body": "After 2008, regulators wanted bank investors, rather than taxpayers, to absorb losses. One answer was the contingent convertible bond, or CoCo. It pays higher interest than normal bank debt. But if the bank gets into serious trouble, it can be turned into shares or wiped out completely.\n\nThat instantly cuts what the bank owes, just when it needs help. Investors are paid extra for accepting this risk.\n\nThe big test came when Credit Suisse was rescued by its rival UBS. Regulators wrote its riskiest bonds, called AT1s, down to zero. Yet shareholders still received about 3 billion francs. Normally shareholders lose everything before bondholders lose a penny, so the decision shocked investors and led to years of court battles.",
+"example": "Think of a loan to a friend that says: 'If I'm about to go broke, you agree I owe you nothing.' You'd want a much higher interest rate.",
+"fact": "Within days, EU and UK authorities publicly said that in their systems shareholders should take losses before AT1 holders.",
+"quiz": {
+"q": "Why did the Credit Suisse decision shock investors?",
+"opts": [
+"Bondholders were wiped out but shareholders got something",
+"All of the bank's customers lost their savings",
+"The bonds were repaid too early",
+"UBS refused to take over the bank"
+],
+"a": 0,
+"why": "It turned the usual order of losses upside down, although the bonds' small print allowed for write-downs."
+},
+"followups": [
+{
+"q": "What's the usual order of losses when a bank fails?",
+"a": "Shareholders come first, because they also get the upside in good times. Next come AT1 bonds, then other lower-ranking debt, then ordinary senior bonds. Protected deposits sit near the safest end. Each step down the queue takes less risk and normally earns less, which is why the order matters so much to prices."
+},
+{
+"q": "Did the bondholders win in court?",
+"a": "In October 2025 a Swiss administrative court ruled that the write-down had been unlawful. The Swiss regulator appealed to the country's highest court, so that ruling wasn't the final word. The case turns on whether the contracts and emergency rules really allowed the bonds to be cancelled in those circumstances."
+},
+{
+"q": "Couldn't these bonds make a panic worse?",
+"a": "Critics think so. If investors fear a wipe-out, they may rush to sell, which makes the bank look weaker and scares others. Supporters say that's the price of having a cushion that works without taxpayers. CoCos move losses to people who chose the risk, but they can't make the losses disappear."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217q",
+"topic": "psychology",
+"title": "Choice blindness: defending a choice you never made",
+"level": 2,
+"hook": "People were handed the photo they had rejected, and explained why they'd picked it.",
+"body": "In a 2005 Swedish study, volunteers saw pairs of faces and pointed to the one they found more attractive. The researcher then passed them the photo and asked why they'd chosen it. Sometimes, using a card trick, he gave them the other face.\n\nMost swaps went unnoticed: only about a quarter were spotted. Stranger still, people gave confident reasons for a choice they hadn't made. Some praised features found only on the face they'd turned down.\n\nThe researchers, led by Petter Johansson and Lars Hall, called this choice blindness. It suggests that when we explain ourselves, we aren't always reading out our real reasons. Often we may be building a believable story after the event.",
+"example": "They repeated it in a supermarket with jam. Shoppers tasted two, chose one, then were secretly given the other to 'taste again'. Most didn't notice.",
+"fact": "The swap relied on a conjuring trick: a second photo was hidden behind each card, so the wrong one could be slid across.",
+"quiz": {
+"q": "What did people do when the swap went unnoticed?",
+"opts": [
+"They refused to explain their choice",
+"They changed the subject",
+"They asked to see both again",
+"They gave reasons for a choice they hadn't made"
+],
+"a": 3,
+"why": "They explained the swapped photo as if it had been their own choice, which is why the finding is so striking."
+},
+"followups": [
+{
+"q": "Does it work on serious opinions too?",
+"a": "To some extent. In a 2012 study, people filled in a survey about moral issues, and a trick clipboard reversed some of their answers. Many didn't notice, and a good number then argued for the opposite of what they'd first said. It doesn't mean beliefs are worthless, but stated views can be more flexible than they feel."
+},
+{
+"q": "Does this mean our reasons are always made up?",
+"a": "No. Some swaps were noticed, and big or familiar choices are likely to be harder to fake. The fair conclusion is narrower: giving a fluent explanation isn't proof that it's the true cause. You feel the same confidence when you know your reasons as when you're filling a gap."
+},
+{
+"q": "How can I use this in real life?",
+"a": "Write down your reasons before you know how a decision turns out. A two-line note on why you chose a course, a job or an investment gives you something real to check later. Without it, your mind may quietly supply a neater story that fits whatever happened."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217r",
+"topic": "skills",
+"title": "Name the weekday of any date",
+"level": 2,
+"hook": "Someone says their birthday. Five seconds later you tell them which day it falls on.",
+"body": "Mathematician John Conway noticed that some easy dates always share a weekday within any year. He called it the year's Doomsday. They include 4/4, 6/6, 8/8, 10/10 and 12/12. Four more come in pairs: 9/5 and 5/9, 7/11 and 11/7. The last day of February is one too.\n\nFor 2026, Doomsday is Saturday. For 2027, it's Sunday.\n\nTo find a date, jump to the nearest Doomsday and count on or back, skipping whole weeks. Take 1 August 2027: 8 August is a Sunday, so a week earlier is also a Sunday. For March, use the 7th. For January, use the 3rd, or the 4th in a leap year.",
+"example": "Christmas Day 2027: 12 December is a Sunday, so 26 December is too. The 25th is one day earlier: Saturday.",
+"fact": "Conway kept in practice by having his computer quiz him with random dates before it would let him log in.",
+"quiz": {
+"q": "Doomsday 2027 is Sunday. What day is 9 June 2027?",
+"opts": [
+"Monday",
+"Wednesday",
+"Friday",
+"Sunday"
+],
+"a": 1,
+"why": "6/6 is a Sunday, and three days later is Wednesday."
+},
+"followups": [
+{
+"q": "How do I remember the paired dates?",
+"a": "Use the line 'I work nine to five at the 7-11'. That gives 9/5 and 5/9, plus 7/11 and 11/7. They work whether you write the day or the month first, so British and American dates both fit. The even months, from April to December, simply match their own number."
+},
+{
+"q": "How does Doomsday change each year?",
+"a": "A normal year has 52 weeks plus one day, so Doomsday moves forward by one weekday. A leap year has an extra day, so it moves by two. From Sunday in 2027, it jumps to Tuesday in 2028, because 2028 is a leap year. Then it's Wednesday in 2029."
+},
+{
+"q": "Can I do any year, like 1969?",
+"a": "Yes, with a bit more work. Learn that Doomsday was Wednesday in 1900 and Tuesday in 2000. Take the last two digits, add how many leap years have passed, and count forward. For 1969: 69 + 17 = 86, and 86 is two more than 84, a multiple of 7. Wednesday plus two is Friday."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217s",
+"topic": "politics",
+"title": "Condorcet's paradox: when voters go round in circles",
+"level": 2,
+"hook": "Every voter can be perfectly logical while the group as a whole makes no sense.",
+"body": "Three friends rank tonight's plans. Ana: surf, cinema, pub. Ben: cinema, pub, surf. Cal: pub, surf, cinema.\n\nNow vote on pairs. Surf beats cinema 2–1. Cinema beats pub 2–1. So surf should beat pub, right? No: pub beats surf 2–1. The group goes round in a circle, with no true winner.\n\nThe Marquis de Condorcet described this in 1785. It has a sharp practical edge: whoever sets the order of votes can decide the result. Put surf against cinema first, then the winner against pub, and pub wins. Start with a different pair and something else wins. Nobody cheated or changed their mind. That's why fights over procedure in parliaments can matter as much as the arguments.",
+"example": "In March 2019, MPs voted on eight different Brexit options in one evening. None won a majority: there was a majority against each, but not for anything.",
+"fact": "Condorcet supported the French Revolution and votes for women, then fell foul of the radicals and died in prison in 1794.",
+"quiz": {
+"q": "In a voting circle like this, what can decide the winner?",
+"opts": [
+"The order in which options are voted on",
+"The total number of voters",
+"The age of the voters",
+"How long the debate lasts"
+],
+"a": 0,
+"why": "Each option loses to something, so the result depends on which pairs meet and when."
+},
+"followups": [
+{
+"q": "Can a better voting system fix it?",
+"a": "Not completely. In 1951 economist Kenneth Arrow proved that with three or more options, no ranked voting system can meet a short list of reasonable fairness conditions all at once. Every method gives something up. The useful question is which flaws you'd rather live with, and people sensibly disagree about that."
+},
+{
+"q": "How often does it happen in real elections?",
+"a": "Clear cases seem fairly rare in large elections where full rankings are available. One reason is that many voters line up along a rough scale, such as left to right. When that happens, the option closest to the middle voter usually beats each rival head to head, so no circle forms."
+},
+{
+"q": "What is a 'Condorcet winner'?",
+"a": "It's an option that would beat every other one in a head-to-head vote. Many people feel it ought to win. But first past the post can miss it, because a compromise candidate may be everyone's second choice and few people's first. Ranked systems that eliminate the last-placed candidate can knock it out too."
+}
+],
+"added": "2026-12-17"
+},
+{
+"id": "x20261217t",
+"topic": "tech",
+"title": "How a website spots a typo in your card number",
+"level": 2,
+"hook": "Mistype one digit and the site complains instantly, without asking your bank.",
+"body": "The last digit of a bank card number isn't random. It's a check digit, worked out from all the others using the Luhn algorithm. A website can test the number in an instant, before contacting anyone.\n\nStart from the right and double every second digit. If doubling gives a number above 9, subtract 9. Add everything up. If the total ends in 0, the number passes.\n\nIt catches every single-digit mistake, and nearly every case of swapping two neighbouring digits. Those are among the most common slips people make. What it doesn't do is provide security. Anyone can make up a number that passes. The test only tells you whether a number was probably typed correctly, not whether the card exists.",
+"example": "Try 1230. From the right: 0, 3 doubled is 6, then 2, then 1 doubled is 2. Total 10, so it passes. Swap two digits to get 1320 and the total is 9: caught.",
+"fact": "The method is named after IBM's Hans Peter Luhn, who filed a patent for a hand-held device to do the sum in the 1950s.",
+"quiz": {
+"q": "What does passing the Luhn test tell you?",
+"opts": [
+"The card has money on it",
+"The card belongs to you",
+"The number was probably typed correctly",
+"The bank has approved the payment"
+],
+"a": 2,
+"why": "It's a quick check for typing errors. Only the bank can confirm that a card is real and the payment is fine."
+},
+"followups": [
+{
+"q": "Which swap does it miss?",
+"a": "Swapping 09 and 90. Doubling 9 gives 18, and 18 minus 9 is 9 again, while 0 doubled is still 0. So both orders add the same amount to the total and the mistake slips through. Every other swap of two different neighbouring digits changes the total and gets caught."
+},
+{
+"q": "Where else are check digits used?",
+"a": "All over. Book ISBNs, supermarket barcodes and the IMEI number identifying your phone all have one. When a barcode scans badly, the check helps the till reject a wrong reading rather than charge you for something else. UK bank sort codes and account numbers can often be checked for errors in a similar way."
+},
+{
+"q": "Why not use a stronger check?",
+"a": "For typing mistakes, one digit is enough, and it was designed to be simple enough to do by hand or with a basic machine. Where the stakes are higher, stronger methods exist: IBANs use two check digits. Stopping deliberate fraud needs something different, such as chips, security codes and the bank's own approval."
+}
+],
+"added": "2026-12-17"
 }
 ]
 }

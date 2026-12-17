@@ -4777,6 +4777,257 @@
 "example": "The company had a nebulous plan to 'embrace innovation' but no budget or deadline.",
 "origin": "From the Latin 'nebula', meaning mist or cloud.",
 "added": "2026-12-17"
+},
+{
+"id": "q20261217p",
+"topic": "history",
+"type": "pick",
+"q": "Which stolen object gave its name to a 1325 war between Bologna and Modena?",
+"opts": [
+"A crown",
+"A bucket",
+"A bell"
+],
+"a": 1,
+"why": "It's called the War of the Bucket. The theft probably came after the fighting, as a trophy, but the name stuck.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217q",
+"topic": "history",
+"type": "myth",
+"text": "Homer's Iliad tells the story of the Trojan Horse.",
+"answer": false,
+"why": "The Iliad ends with Hector's funeral, before Troy falls. The horse is mentioned in the Odyssey and told at length in Virgil's Aeneid.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217r",
+"topic": "history",
+"type": "wow",
+"text": "In 1866 Liechtenstein reportedly sent 80 soldiers to war and 81 came back. They'd picked up a friend.",
+"why": "They saw no fighting. The tiny state abolished its army in 1868 and has been without one ever since.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217s",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which philosopher wrote an essay called 'In Praise of Idleness'?",
+"opts": [
+"Immanuel Kant",
+"John Locke",
+"Bertrand Russell"
+],
+"a": 2,
+"why": "In 1932 he argued that a four-hour working day could be enough, leaving time for curiosity and fun.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217t",
+"topic": "philosophy",
+"type": "myth",
+"text": "The word 'cynic' comes from a Greek word meaning 'dog-like'.",
+"answer": true,
+"why": "The ancient Cynics, such as Diogenes, lived simply and ignored social manners. The name was probably an insult that they happily kept.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217u",
+"topic": "philosophy",
+"type": "wow",
+"text": "John Stuart Mill began learning Greek at the age of three. At 20 he fell into a deep gloom, and credited poetry with helping him out of it.",
+"why": "His father had designed an intense education for him. Mill later wrote that Wordsworth's poems taught him to value feelings as well as analysis.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217v",
+"topic": "finance",
+"type": "pick",
+"q": "Interest rates go from 3.75% to 4%. How many 'basis points' is that?",
+"opts": [
+"0.25",
+"2.5",
+"25"
+],
+"a": 2,
+"why": "One basis point is a hundredth of a percentage point. It avoids confusion over whether a '1% rise' means 4% to 5% or 4% to 4.04%.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217w",
+"topic": "finance",
+"type": "myth",
+"text": "If your dog chews up a £20 note, the Bank of England may give you your money back.",
+"answer": true,
+"why": "You can apply to have damaged notes refunded. As a rule, you need to have at least half of the note left.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217x",
+"topic": "finance",
+"type": "wow",
+"text": "The word 'mortgage' comes from Old French and literally means 'dead pledge'.",
+"why": "One old explanation: the deal 'dies' either when the loan is repaid or when the borrower fails to pay and loses the property.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217y",
+"topic": "psychology",
+"type": "pick",
+"q": "In a notorious 1920 experiment, a baby known as 'Little Albert' was taught to fear what?",
+"opts": [
+"A white rat",
+"A clown",
+"The dark"
+],
+"a": 0,
+"why": "John Watson and Rosalie Rayner made a loud noise whenever he touched it. It would never pass an ethics review today.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217z",
+"topic": "psychology",
+"type": "myth",
+"text": "We only dream during REM sleep.",
+"answer": false,
+"why": "People woken from other sleep stages report dreams too. REM dreams just tend to be more vivid and story-like.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217za",
+"topic": "skills",
+"type": "pick",
+"q": "You see lightning and hear the thunder 15 seconds later. Roughly how far away was it?",
+"opts": [
+"1.5 km",
+"5 km",
+"15 km"
+],
+"a": 1,
+"why": "Sound travels about 1 km every three seconds, so divide the seconds by three. If you can hear thunder, you're close enough to be struck: get indoors.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217zb",
+"topic": "economics",
+"type": "wow",
+"text": "Luxembourg's GDP per person is among the highest in the world, partly thanks to people who don't live there.",
+"why": "Close to half its workers commute from France, Belgium and Germany. Their output counts in its GDP, but they don't count in its population.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217zc",
+"topic": "business",
+"type": "pick",
+"q": "What did Nintendo make when it was founded in 1889?",
+"opts": [
+"Wooden toys",
+"Playing cards",
+"Radios"
+],
+"a": 1,
+"why": "It made Japanese flower cards called hanafuda. Video games came almost a century later.",
+"added": "2026-12-17"
+},
+{
+"id": "q20261217zd",
+"topic": "tech",
+"type": "myth",
+"text": "Email is older than the World Wide Web.",
+"answer": true,
+"why": "Ray Tomlinson sent the first email between computers on a network in 1971. Tim Berners-Lee proposed the Web in 1989.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217g",
+"topic": "politics",
+"type": "word",
+"word": "Irredentism",
+"pos": "noun",
+"defn": "A policy of claiming another country's territory because of shared history or people.",
+"wrong": [
+"A policy of refusing to sign any treaty that limits a country's armed forces.",
+"A belief that every region of a country should run its own affairs."
+],
+"example": "The speech was criticised as irredentism because it called the neighbouring province 'our lost land'.",
+"origin": "From the Italian 'irredenta', meaning 'unredeemed', used for Italian-speaking areas outside Italy in the 19th century.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217h",
+"topic": "politics",
+"type": "word",
+"word": "Plurality",
+"pos": "noun",
+"defn": "More votes than any other candidate, but not necessarily more than half.",
+"wrong": [
+"More than half of all the votes cast in an election.",
+"The gap in votes between the first and last candidates."
+],
+"example": "She won with a plurality of 38%, although most people had voted for someone else.",
+"origin": "From the Latin 'plus', meaning 'more'. In Britain this is often called a 'relative majority'.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217i",
+"topic": "politics",
+"type": "word",
+"word": "Output gap",
+"pos": "noun",
+"defn": "The difference between what an economy produces and what it could sustainably produce.",
+"wrong": [
+"The difference between what a country exports and what it imports.",
+"The difference between the pay of the highest and lowest earners."
+],
+"example": "If the output gap is small, extra spending is more likely to push up prices than growth.",
+"origin": "It can't be measured directly, so economists often disagree about its size.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217j",
+"topic": "words",
+"type": "word",
+"word": "Solipsistic",
+"pos": "adjective",
+"defn": "So wrapped up in yourself that you ignore other people's views or feelings.",
+"wrong": [
+"So attached to old traditions that you reject anything modern.",
+"So afraid of mistakes that you struggle to make decisions."
+],
+"example": "His solipsistic travel blog described ten countries without mentioning a single person he met.",
+"origin": "From the Latin 'solus' (alone) and 'ipse' (self). In philosophy, solipsism is the idea that only your own mind is certain to exist.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217k",
+"topic": "words",
+"type": "word",
+"word": "Soporific",
+"pos": "adjective",
+"defn": "Making you feel sleepy.",
+"wrong": [
+"Making you feel hungry.",
+"Soaking up liquid quickly."
+],
+"example": "The warm lecture hall and his soporific voice finished off half the front row.",
+"origin": "From the Latin 'sopor', meaning deep sleep.",
+"added": "2026-12-17"
+},
+{
+"id": "w20261217l",
+"topic": "words",
+"type": "word",
+"word": "Querulous",
+"pos": "adjective",
+"defn": "Complaining often, in a whining or irritable way.",
+"wrong": [
+"Asking many questions, in a curious or eager way.",
+"Looking for a fight, in a loud or threatening way."
+],
+"example": "A querulous customer sent back his coffee for the third time.",
+"origin": "From the Latin 'queri', meaning to complain. It isn't related to 'query'.",
+"added": "2026-12-17"
 }
 ]
 }
