@@ -5265,6 +5265,249 @@
 "example": "The ministers were caught up in an imbroglio over who had approved the contract.",
 "origin": "Borrowed from Italian, from 'imbrogliare', to tangle.",
 "added": "2026-12-18"
+},
+{
+"id": "q20261218p",
+"topic": "history",
+"type": "myth",
+"text": "Most Roman gladiator fights ended with one fighter killed.",
+"answer": false,
+"why": "Trained gladiators were valuable, and many bouts ended with the loser surrendering and being spared.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218q",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Teaching at Oxford University",
+"The founding of the Aztec city Tenochtitlan"
+],
+"a": 0,
+"why": "Teaching was going on at Oxford by 1096; Tenochtitlan was founded around 1325.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218r",
+"topic": "history",
+"type": "wow",
+"text": "Alexander the Great named more than a dozen cities after himself, and one, Bucephala, after his favourite horse.",
+"why": "Bucephala was founded in what is now Pakistan, near where Bucephalus died.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218s",
+"topic": "history",
+"type": "myth",
+"text": "Medieval knights wore armour so heavy they had to be winched onto their horses.",
+"answer": false,
+"why": "Field armour was well balanced; knights could mount, run and get up after falling. The crane scene comes from later fiction and films.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218t",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: how old was Alexander the Great when he died?",
+"opts": [
+"32",
+"45",
+"58"
+],
+"a": 0,
+"why": "He died in Babylon in 323 BC, a few weeks short of his 33rd birthday.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218u",
+"topic": "history",
+"type": "wow",
+"text": "Nobody knows where Genghis Khan is buried. Legend says his funeral escort killed anyone they met on the way to keep the site secret.",
+"why": "Searches in Mongolia, including with satellite imagery, have never confirmed the tomb.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218v",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who said you can't step into the same river twice?",
+"opts": [
+"Heraclitus",
+"Parmenides",
+"Zeno"
+],
+"a": 0,
+"why": "Heraclitus argued everything is in constant flux; the river saying is his most famous idea.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218w",
+"topic": "philosophy",
+"type": "myth",
+"text": "Epicurus taught that the best life is one of lavish feasting and indulgence.",
+"answer": false,
+"why": "He valued simple pleasures, friendship and freedom from pain and fear. He said bread and water could bring great pleasure.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218x",
+"topic": "philosophy",
+"type": "wow",
+"text": "Diogenes the Cynic is said to have walked around Athens in broad daylight with a lamp, saying he was looking for a human being.",
+"why": "The story, told by Diogenes Laertius, mocked how few people lived honestly by reason.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218y",
+"topic": "psychology",
+"type": "myth",
+"text": "Hypnosis can reliably recover accurate lost memories.",
+"answer": false,
+"why": "Hypnosis tends to boost confidence and can create false memories, so courts in many places treat hypnotically 'refreshed' testimony with great caution.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218z",
+"topic": "psychology",
+"type": "pick",
+"q": "In the 1973 'Good Samaritan' study, what best predicted whether trainee priests stopped to help a slumped man?",
+"opts": [
+"Whether they were in a hurry",
+"How religious they were",
+"Whether they'd just prepared a talk on the Good Samaritan"
+],
+"a": 0,
+"why": "Darley and Batson found hurried students helped far less; the topic of their talk made little difference.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218za",
+"topic": "psychology",
+"type": "wow",
+"text": "In 1848 railway worker Phineas Gage had an iron rod over a metre long blasted through his skull, and lived for about 12 more years.",
+"why": "Reports of his changed personality made him one of the most famous cases in brain science.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zb",
+"topic": "politics",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Magna Carta",
+"Simon de Montfort's parliament with town representatives"
+],
+"a": 0,
+"why": "Magna Carta was sealed in 1215; de Montfort's parliament met in 1265.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zc",
+"topic": "politics",
+"type": "myth",
+"text": "In ancient Athenian democracy, every adult living in the city could vote.",
+"answer": false,
+"why": "Only adult male citizens could vote; women, enslaved people and resident foreigners were excluded.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zd",
+"topic": "politics",
+"type": "wow",
+"text": "Athenians could exile a politician for ten years by scratching his name on pieces of broken pottery. That's where the word 'ostracism' comes from.",
+"why": "The shards were called ostraka; a vote needed a large minimum turnout to take effect.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218g",
+"topic": "politics",
+"type": "word",
+"word": "Sortition",
+"pos": "noun",
+"defn": "The selection of public officials or decision-makers at random, by lot.",
+"wrong": [
+"The process of sorting voters into constituencies of equal size.",
+"A formal vote to remove a leader before their term ends."
+],
+"example": "Supporters of citizens' assemblies want sortition to give ordinary people a say in policy.",
+"origin": "From Latin 'sortitio', a drawing of lots, from 'sors', lot.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218h",
+"topic": "politics",
+"type": "word",
+"word": "Casus belli",
+"pos": "noun",
+"defn": "An act or event used to justify starting a war.",
+"wrong": [
+"A treaty that formally ends a war between two states.",
+"A temporary ceasefire agreed for humanitarian reasons."
+],
+"example": "The border incident was seized on as a casus belli by both sides.",
+"origin": "Latin for 'occasion of war'.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218i",
+"topic": "politics",
+"type": "word",
+"word": "Hustings",
+"pos": "noun",
+"defn": "Meetings or events where election candidates address voters and answer their questions.",
+"wrong": [
+"The official count of votes after polls close.",
+"Rules limiting what candidates can say before an election."
+],
+"example": "All five candidates turned up at the student union hustings.",
+"origin": "From Old Norse 'hústhing', a household assembly; it later meant the platform where parliamentary candidates were nominated.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218j",
+"topic": "words",
+"type": "word",
+"word": "Perfidious",
+"pos": "adjective",
+"defn": "Deceitful and untrustworthy, especially in betraying someone's trust.",
+"wrong": [
+"Extremely careful and precise about small details.",
+"Openly hostile and quick to start arguments."
+],
+"example": "The novel's villain is a perfidious adviser who betrays the king he swore to serve.",
+"origin": "From Latin 'perfidia', from 'per' (away) and 'fides' (faith).",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218k",
+"topic": "words",
+"type": "word",
+"word": "Peremptory",
+"pos": "adjective",
+"defn": "Insisting on immediate attention or obedience, in a brusque way that allows no discussion.",
+"wrong": [
+"Happening before the expected or proper time.",
+"Lasting only for a short period before fading."
+],
+"example": "Her peremptory email simply said: 'My office. Now.'",
+"origin": "From Latin 'peremptorius', deadly or decisive, from 'perimere', to destroy.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218l",
+"topic": "words",
+"type": "word",
+"word": "Sardonic",
+"pos": "adjective",
+"defn": "Grimly mocking or cynical, especially in a dry, scornful way.",
+"wrong": [
+"Calm and untroubled even in a crisis.",
+"Overly emotional and sentimental about the past."
+],
+"example": "He gave a sardonic smile when told the meeting would be 'quick'.",
+"origin": "From Greek 'sardonios', linked to a Sardinian plant said to twist the faces of those who ate it into a grim grin.",
+"added": "2026-12-18"
 }
 ]
 }

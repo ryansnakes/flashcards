@@ -8528,6 +8528,380 @@
 }
 ],
 "added": "2026-12-18"
+},
+{
+"id": "x20261218k",
+"topic": "news",
+"title": "The Philippines removes its vice-president",
+"level": 1,
+"hook": "For the first time, Philippine senators have convicted an elected official in an impeachment trial, and she was planning to run for president.",
+"body": "On 17 December 2026 the Philippine Senate, sitting as an impeachment court, found Vice-President Sara Duterte guilty of betraying public trust. She is the daughter of former president Rodrigo Duterte. Fifteen senators voted guilty, four not guilty and one abstained; 14 votes were needed.\n\nThe charge centred on incomplete declarations of her assets and failing to cut ties with business interests, as the constitution requires of officials. Conviction removes her from office and bans her from any public post for life, ending her planned 2028 run for president.\n\nSupporters of the verdict say she testified but produced no documents to rebut the evidence, and that nobody is above the rules. Her camp argued the constitution needs two-thirds of all senators, not just of those able to vote, and many of her backers see the case as politically motivated.",
+"example": "Imagine a UK deputy leader being removed and barred from ever standing again, with senators acting as the judges.",
+"fact": "She is only the second official ever convicted by a Philippine Senate impeachment court, after Chief Justice Renato Corona in 2012.",
+"quiz": {
+"q": "What penalty does the conviction bring?",
+"opts": [
+"Removal and a lifelong ban from public office",
+"A formal warning only",
+"Suspension until the next election",
+"Loss of her vote in the Senate"
+],
+"a": 0,
+"why": "The Philippine constitution limits impeachment penalties to removal and disqualification from office."
+},
+"followups": [
+{
+"q": "Why did the vote threshold matter so much?",
+"a": "Four senators couldn't take part, so the Senate counted two-thirds of the 20 who could: 14 votes. Duterte's lawyers argued the constitution means two-thirds of all 24 senators, which would have needed 16. The Supreme Court rejected their challenge on 9 December, and the final tally was 15."
+},
+{
+"q": "Can she still face criminal charges?",
+"a": "Yes. The constitution says an official convicted by impeachment can still be prosecuted in the ordinary courts. Impeachment only decides whether someone keeps their office and can hold one again. Any criminal case would be separate, with its own trial, evidence and standard of proof."
+},
+{
+"q": "Why do her supporters call it political?",
+"a": "The Duterte family allied with President Ferdinand Marcos Jr in 2022, then fell out with him dramatically. Her supporters see the impeachment as a way to knock out a leading rival before 2028. Critics of that view point out that senators from several camps voted guilty, after evidence from tax and regulatory agencies."
+}
+],
+"sources": [
+{
+"name": "GMA News",
+"url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+},
+{
+"name": "Philippine News Agency",
+"url": "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+},
+{
+"name": "IBTimes UK",
+"url": "https://www.ibtimes.co.uk/sara-duterte-impeachment-conviction-2028-presidential-run-1839332"
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218l",
+"topic": "history",
+"title": "Hannibal takes elephants over the Alps",
+"level": 1,
+"hook": "Rome expected an attack by sea. Instead, an army with war elephants came down out of the snow.",
+"body": "In 218 BC the Carthaginian general Hannibal did something Rome thought impossible. Rather than sail to Italy, he marched from Spain, crossed the Pyrenees and the Rhône, then led his army over the Alps as winter closed in.\n\nThe crossing was brutal. Mountain tribes ambushed his columns, men and animals slid off icy paths, and by the time he reached Italy he had lost a huge part of his force. Ancient writers say he started with dozens of elephants; very few survived the next months.\n\nBut the shock worked. Hannibal won battle after battle on Roman soil and roamed Italy for about 15 years. Rome only beat him by taking the war to Africa.",
+"example": "It's the ancient equivalent of an invasion force turning up through a route every map said was a wall.",
+"fact": "Livy claims Hannibal's men cleared a rock blocking the path by heating it with fire and pouring sour wine on it to crack it.",
+"quiz": {
+"q": "Which mountain range made Hannibal's march famous?",
+"opts": [
+"The Alps",
+"The Apennines",
+"The Atlas Mountains",
+"The Carpathians"
+],
+"a": 0,
+"why": "He crossed the Alps in 218 BC to invade Italy from the north."
+},
+"followups": [
+{
+"q": "Which route did he actually take?",
+"a": "Nobody knows for sure. Historians have argued over passes such as the Col de la Traversette, Mont Cenis and Little St Bernard for centuries. Ancient accounts by Polybius and Livy give clues, like a view over Italy from the summit, but they don't name the pass."
+},
+{
+"q": "Why didn't he just capture Rome?",
+"a": "Hannibal lacked siege equipment and enough troops to storm a heavily walled city, and Rome refused to surrender even after crushing defeats. He hoped Rome's Italian allies would desert it. Some did, but most stayed loyal, so Rome kept raising new armies."
+},
+{
+"q": "How did the war end?",
+"a": "Rome sent Scipio to attack Carthage's homeland in North Africa. Hannibal was recalled to defend it and lost the Battle of Zama in 202 BC. Carthage had to accept harsh peace terms, and Hannibal later fled into exile, where he died around 183 BC."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218m",
+"topic": "history",
+"title": "Cannae: the perfect trap",
+"level": 2,
+"hook": "In one afternoon in 216 BC, a smaller army surrounded and destroyed a bigger one, and generals still study how.",
+"body": "After Hannibal's early victories, Rome raised its biggest army yet and met him at Cannae in southern Italy. The Romans planned to smash through his centre with sheer weight of numbers.\n\nHannibal let them. His centre bowed backwards, drawing the Romans deeper in, while his best African infantry waited on both flanks. His cavalry chased off the Roman horsemen, then swung round to hit the Romans from behind. The Roman army was surrounded and packed so tightly that many couldn't even raise their weapons.\n\nAncient sources claim tens of thousands of Romans died in one day, among them a consul and many senators. 'Cannae' became shorthand for total encirclement, a double envelopment that commanders have tried to copy for over two thousand years.",
+"example": "Picture a crowd pushing into a funnel, only for the funnel to close behind them.",
+"fact": "Even after Cannae, Rome refused to negotiate, and it went on to win the war.",
+"quiz": {
+"q": "What tactic made Cannae famous?",
+"opts": [
+"Double envelopment",
+"A naval blockade",
+"A night-time river crossing",
+"Scorched earth"
+],
+"a": 0,
+"why": "Hannibal's flanks and cavalry closed around the Romans from both sides and behind."
+},
+"followups": [
+{
+"q": "Why did the Romans walk into it?",
+"a": "They trusted numbers. Roman armies usually won by pressing forward in deep formations, and the bowing Carthaginian centre looked like it was breaking. By the time they realised the flanks were closing, they were too packed in to turn and fight on all sides."
+},
+{
+"q": "Who copied Cannae later?",
+"a": "Many commanders tried. German strategist Alfred von Schlieffen was obsessed with it, and the 1914 German war plan aimed at a vast encirclement. In 1914, the Battle of Tannenberg was hailed as a modern Cannae when German forces surrounded a Russian army."
+},
+{
+"q": "How did Rome recover?",
+"a": "Rome switched to the 'Fabian' strategy, named after Fabius Maximus: avoid big battles with Hannibal, harass his supplies and wear him down. Meanwhile Roman armies won elsewhere, especially in Spain, before Scipio finally carried the war to Africa."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218n",
+"topic": "history",
+"title": "Thermopylae: more than 300",
+"level": 1,
+"hook": "The famous last stand of the 300 Spartans wasn't really 300, and it was lost by a shepherd's path.",
+"body": "In 480 BC the Persian king Xerxes invaded Greece with an enormous army. A Greek force led by the Spartan king Leonidas blocked the narrow pass of Thermopylae, between mountains and the sea, where Persian numbers counted for little.\n\nFor two days the Greeks held. Then a local man, Ephialtes, showed the Persians a mountain track round the pass. Leonidas sent most of the Greeks away and stayed behind with his 300 Spartans, plus hundreds of Thespians and Thebans. They fought until they were wiped out.\n\nIt was a defeat, but it became a legend of courage. Weeks later the Greek navy smashed the Persian fleet at Salamis, and the invasion collapsed the following year.",
+"example": "The '300' story is like remembering only the last few defenders of a castle and forgetting the thousands who held the walls first.",
+"fact": "Herodotus says Persian scouts were baffled to find the Spartans calmly exercising and combing their long hair before the fight.",
+"quiz": {
+"q": "How did the Persians finally get past Thermopylae?",
+"opts": [
+"A mountain path revealed by a local",
+"A fleet landing behind the Greeks",
+"Bribing Leonidas",
+"Tunnelling through the cliffs"
+],
+"a": 0,
+"why": "Ephialtes guided them round the pass by a mountain track."
+},
+"followups": [
+{
+"q": "How many Greeks were actually there?",
+"a": "Herodotus suggests several thousand Greeks held the pass at first, from many city states. On the last day around 300 Spartans stayed, alongside roughly 700 Thespians and some Thebans, while others withdrew. The Thespians' sacrifice is often forgotten."
+},
+{
+"q": "Did a Spartan really say 'Come and take them'?",
+"a": "According to Plutarch, writing centuries later, when Xerxes demanded the Greeks hand over their weapons, Leonidas replied 'Molon labe': 'come and take them'. It's a great line, but it comes from a much later source, so historians treat it with caution."
+},
+{
+"q": "What happened to Ephialtes?",
+"a": "His name became a byword for traitor in Greek; in modern Greek, 'ephialtis' even means nightmare. Herodotus says a bounty was put on him and he fled, later being killed for an unrelated reason."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218o",
+"topic": "history",
+"title": "Napoleon's Hundred Days",
+"level": 2,
+"hook": "An exiled emperor walked up to soldiers sent to stop him, opened his coat and dared them to shoot.",
+"body": "In 1814 Napoleon was beaten and exiled to the small island of Elba. Less than a year later, in February 1815, he slipped away with about a thousand men and landed in southern France.\n\nNear Grenoble a royal regiment blocked his road. Napoleon walked towards them and, by tradition, said: 'If there is one among you who wants to kill his emperor, here I am.' The soldiers cheered and joined him. Marshal Ney, who promised the king he'd bring Napoleon back in an iron cage, switched sides too.\n\nNapoleon reached Paris without a battle as King Louis XVIII fled. His comeback ended at Waterloo on 18 June 1815, and this time he was sent to remote St Helena, where he died in 1821.",
+"example": "Imagine a deposed leader returning from exile and his opponents' own army escorting him back to power.",
+"fact": "Marshal Ney was later executed for treason; he reportedly gave the order to fire to his own firing squad.",
+"quiz": {
+"q": "Where was Napoleon exiled first, in 1814?",
+"opts": [
+"Elba",
+"St Helena",
+"Corsica",
+"Malta"
+],
+"a": 0,
+"why": "He escaped from Elba in 1815; St Helena was his second, final exile."
+},
+"followups": [
+{
+"q": "Why did the soldiers switch sides?",
+"a": "Many soldiers and officers had served under Napoleon and resented the restored Bourbon monarchy, which had cut the army and seemed to favour returning aristocrats. Faced with their old commander in person, few were willing to fire on him."
+},
+{
+"q": "Why did he lose at Waterloo?",
+"a": "Several things went wrong: heavy rain delayed his attack, repeated French assaults failed to break Wellington's line, and Prussian troops under Blücher arrived on his flank in the afternoon. Wellington called it 'the nearest-run thing you ever saw in your life'."
+},
+{
+"q": "Why St Helena?",
+"a": "The Allies chose a tiny British island in the South Atlantic, roughly 2,000 kilometres from Africa, so escape would be almost impossible. Napoleon spent his last six years there writing and dictating memoirs that helped build his legend."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218p",
+"topic": "philosophy",
+"title": "Socrates: the gadfly Athens killed",
+"level": 1,
+"hook": "Athens put its most famous thinker to death, and he refused to escape.",
+"body": "Socrates wrote nothing. He spent his days in the streets of Athens asking people what courage, justice or wisdom really were, then showing their answers didn't hold up. He said he only knew that he knew nothing.\n\nIn 399 BC he was charged with impiety and corrupting the young. In Plato's account of his defence, Socrates compared himself to a gadfly, stinging a lazy horse, Athens, awake. He was found guilty and sentenced to death by drinking hemlock.\n\nHis friends arranged an escape, but Socrates refused. He argued that he had lived under Athens' laws all his life and wouldn't break them now. His calm death made him a hero for philosophers ever since.",
+"example": "Socratic questioning is still used today: keep asking 'what do you mean by that?' until the weak spots show.",
+"fact": "When asked to suggest his own penalty, Socrates proposed being given free meals for life, like an Olympic champion.",
+"quiz": {
+"q": "Why did Socrates refuse to escape from prison?",
+"opts": [
+"He wouldn't break the laws he'd lived under",
+"He was too ill to travel",
+"He thought the guards would catch him",
+"He expected a royal pardon"
+],
+"a": 0,
+"why": "In Plato's Crito, he argues escaping would wrong the laws of Athens."
+},
+"followups": [
+{
+"q": "How do we know what Socrates said?",
+"a": "Mostly through his followers, especially Plato, whose dialogues star Socrates, and the soldier-writer Xenophon. The comic playwright Aristophanes also mocked him in The Clouds. Because Plato often put his own ideas in Socrates' mouth, separating the two is a famous puzzle."
+},
+{
+"q": "Why was Athens so hostile to him?",
+"a": "Athens had just lost a long war with Sparta and endured a brutal pro-Spartan regime. Some of Socrates' associates, like Critias and Alcibiades, were linked to those disasters, and his habit of humiliating powerful people in public made enemies."
+},
+{
+"q": "What is the Socratic method?",
+"a": "It's teaching by questioning. You ask someone for a definition, test it with examples, expose contradictions and refine the answer. The aim isn't to win but to find out what you actually believe, and whether it survives scrutiny."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218q",
+"topic": "philosophy",
+"title": "Epictetus: the slave who taught emperors",
+"level": 2,
+"hook": "The Stoic idea that you control only your own mind came from a man who controlled almost nothing else.",
+"body": "Epictetus was born into slavery around AD 50 and grew up in Rome, owned by Epaphroditus, a powerful official at Nero's court. He was allowed to study with the Stoic teacher Musonius Rufus, and was later freed.\n\nWhen Emperor Domitian banished philosophers from Rome, Epictetus moved to Nicopolis in Greece and opened a school. His core teaching: some things are up to us, our judgements, desires and choices, and everything else is not. Suffering comes from confusing the two.\n\nHe wrote nothing himself. His student Arrian took notes, which became the Discourses and the short handbook, the Enchiridion. A generation later, Emperor Marcus Aurelius treasured those notes, so a former slave shaped the private thoughts of the most powerful man in the world.",
+"example": "You can't control whether you get the job, but you can control how well you prepare and how you take the answer.",
+"fact": "Epictetus walked with a limp; ancient stories disagree on whether it came from illness or cruelty by his master.",
+"quiz": {
+"q": "Who wrote down Epictetus' teachings?",
+"opts": [
+"His student Arrian",
+"Marcus Aurelius",
+"Seneca",
+"Epictetus himself"
+],
+"a": 0,
+"why": "Arrian's notes became the Discourses and the Enchiridion."
+},
+"followups": [
+{
+"q": "What's a famous Epictetus line?",
+"a": "'It's not things that upset us, but our judgements about things.' It appears near the start of the Enchiridion. The idea is that events are neutral; our interpretation turns them into disasters or opportunities, and that interpretation is within our control."
+},
+{
+"q": "Did he influence modern psychology?",
+"a": "Yes. Albert Ellis and Aaron Beck, pioneers of cognitive therapy in the 20th century, acknowledged Stoic ideas, and Ellis often cited Epictetus. Cognitive behavioural therapy rests on a similar insight: changing how you interpret events can change how you feel."
+},
+{
+"q": "How did Marcus Aurelius get his notes?",
+"a": "In the Meditations, Marcus thanks his tutor Junius Rusticus for introducing him to Epictetus' discourses, lending him his own copy. Marcus quotes Epictetus several times, and much of the Meditations reads like an emperor practising a former slave's exercises."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218r",
+"topic": "psychology",
+"title": "When the flying saucer didn't come",
+"level": 2,
+"hook": "A group waited all night for aliens to rescue them from a flood. When nothing happened, their faith got stronger.",
+"body": "In 1954 a Chicago woman, Dorothy Martin, said beings from a planet called Clarion had warned her of a great flood on 21 December. Followers quit jobs and gave away possessions, expecting a flying saucer to collect them at midnight.\n\nPsychologist Leon Festinger and colleagues joined the group undercover. Midnight passed. Nothing came. After hours of distress, Martin announced a new message: their faith had saved the world. Instead of giving up, the group began phoning newspapers to spread the word.\n\nFestinger called the tension cognitive dissonance: holding beliefs that clash with reality feels unbearable. When people have invested heavily, it's often easier to change the story than to admit they were wrong.",
+"example": "Someone who queued all night for a disappointing gig may insist it was brilliant, partly to justify the effort.",
+"fact": "Festinger's book about the group, When Prophecy Fails (1956), used pseudonyms; Martin was called 'Marian Keech'.",
+"quiz": {
+"q": "How did the group react when the prophecy failed?",
+"opts": [
+"They spread their beliefs more actively",
+"They all abandoned the group",
+"They sued Dorothy Martin",
+"They stayed silent"
+],
+"a": 0,
+"why": "Festinger observed them seeking new converts, reducing dissonance by gaining support."
+},
+"followups": [
+{
+"q": "Why did spreading the word help them?",
+"a": "Festinger argued that if you can persuade more people your belief is true, it feels more true to you. Social support reduces the discomfort of disconfirmation. Before the failed prophecy, the group had avoided publicity; afterwards, they suddenly courted it."
+},
+{
+"q": "Was the study ethical?",
+"a": "It's controversial. The researchers deceived the group, and their presence may have changed it: new members turning up seemed to confirm the prophecy to believers. Some later scholars also argue the account simplified what happened."
+},
+{
+"q": "Where else does dissonance show up?",
+"a": "Everywhere: smokers downplaying health risks, people praising a purchase they regret, or students deciding a gruelling initiation made a club worth joining, as Elliot Aronson and Judson Mills found in a famous 1959 experiment."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218s",
+"topic": "psychology",
+"title": "The Ben Franklin effect",
+"level": 1,
+"hook": "Want a rival to like you? Ask them for a favour.",
+"body": "In his autobiography, Benjamin Franklin describes a fellow legislator in Pennsylvania who opposed him. Rather than flatter the man, Franklin heard he owned a rare book and asked to borrow it.\n\nThe rival lent it, Franklin returned it with a warm thank-you note, and the next time they met the man spoke to him politely for the first time. They became lifelong friends. Franklin summed it up with an old saying: he that has once done you a kindness will be more ready to do you another than he whom you yourself have obliged.\n\nPsychologists link this to cognitive dissonance. If I helped you, my mind wants a reason. 'I must like you' fits better than 'I helped someone I dislike'.",
+"example": "Asking a new flatmate to recommend a good café can warm things up faster than doing them a favour.",
+"fact": "Franklin's rival had opposed his reappointment as clerk of the Pennsylvania Assembly in the 1730s, decades before Franklin helped draft the Declaration of Independence.",
+"quiz": {
+"q": "According to the Ben Franklin effect, who will like you more?",
+"opts": [
+"Someone who did you a favour",
+"Someone you did a favour for",
+"Someone who ignores you",
+"Someone you flattered"
+],
+"a": 0,
+"why": "Doing a kindness makes people justify it by liking the person they helped."
+},
+"followups": [
+{
+"q": "Does it always work?",
+"a": "No. A small, reasonable request works best; a big or pushy one can create resentment. It also depends on the favour being freely given. If someone feels forced, they can explain their help by the pressure rather than by liking you."
+},
+{
+"q": "How does this link to dissonance?",
+"a": "Cognitive dissonance theory says we dislike holding clashing thoughts. 'I dislike this person' and 'I chose to help them' clash. Since the help already happened, the easiest fix is to adjust the attitude: maybe they're not so bad after all."
+},
+{
+"q": "Is there a reverse effect?",
+"a": "Yes. Harming someone can make people justify it by thinking less of the victim. Studies in the 1960s found participants who were made to criticise or hurt someone often rated that person more negatively afterwards, convincing themselves it was deserved."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218t",
+"topic": "politics",
+"title": "Democracy by lottery",
+"level": 1,
+"hook": "In ancient Athens, many of the people running the city weren't elected at all. They were picked at random.",
+"body": "Athenians thought elections favoured the rich, famous and well-connected. So for most public offices, and for the 500-member Council, they used sortition: choosing citizens by lot. Juries in Athens were also picked at random, sometimes hundreds strong.\n\nThey even built a randomising machine, the kleroterion: a stone slab with slots for citizens' tokens and a tube of black and white balls deciding which rows were selected. Only a few roles needing expertise, like generals, were elected.\n\nAristotle noted that choosing by lot was considered democratic, while election was oligarchic. Today, citizens' assemblies revive the idea. Ireland's randomly chosen assembly in 2016 to 2018 recommended changes later put to referendum. Supporters praise fairness; critics worry about expertise and accountability.",
+"example": "A modern jury is sortition in action: ordinary people picked at random to make a serious decision.",
+"fact": "Athenian rules meant most citizens could serve on the Council only twice in their lives, spreading power widely.",
+"quiz": {
+"q": "What is sortition?",
+"opts": [
+"Choosing officials by random lot",
+"Voting in multiple rounds",
+"Ranking candidates in order",
+"Letting the oldest citizens decide"
+],
+"a": 0,
+"why": "Sortition means selecting people randomly, as Athens did for many offices."
+},
+"followups": [
+{
+"q": "Why were generals elected instead?",
+"a": "Military command needed proven skill, and a random choice could be disastrous in war. So Athenians elected ten generals each year and could re-elect them. Pericles held the post again and again, which gave him great influence."
+},
+{
+"q": "What did Ireland's assembly do?",
+"a": "Ireland's Citizens' Assembly brought together 99 randomly selected citizens plus a chair. After hearing experts and testimony, it recommended reforming the constitutional ban on abortion. Parliament then put the question to a referendum in 2018, which passed."
+},
+{
+"q": "What are the main criticisms?",
+"a": "Critics argue randomly selected citizens lack expertise, can be steered by organisers or experts, and can't be voted out, so aren't accountable in the usual way. Supporters reply that they deliberate carefully, aren't chasing re-election and represent ordinary people better than professional politicians."
+}
+],
+"added": "2026-12-18"
 }
 ]
 }
