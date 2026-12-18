@@ -5757,6 +5757,250 @@
 "example": "A pertinacious journalist, she kept asking until the minister finally answered.",
 "origin": "From Latin 'pertinax', very tenacious, from 'per' (thoroughly) and 'tenax' (holding fast).",
 "added": "2026-12-18"
+},
+{
+"id": "q20261218zt",
+"topic": "history",
+"type": "myth",
+"added": "2026-12-18",
+"text": "Ancient Greek statues were originally plain white marble.",
+"answer": false,
+"why": "Many were brightly painted. Traces of pigment survive, and the paint has mostly worn away over the centuries."
+},
+{
+"id": "q20261218zu",
+"topic": "history",
+"type": "pick",
+"added": "2026-12-18",
+"q": "Which came first?",
+"opts": [
+"The fall of Constantinople",
+"Columbus reaching the Americas"
+],
+"a": 0,
+"why": "Constantinople fell to the Ottomans in 1453; Columbus crossed the Atlantic in 1492."
+},
+{
+"id": "q20261218zv",
+"topic": "history",
+"type": "wow",
+"added": "2026-12-18",
+"text": "The Great Pyramid of Giza was the tallest human-made structure on Earth for about 3,800 years, until Lincoln Cathedral's spire overtook it in the early 1300s.",
+"why": "The spire later collapsed in 1548."
+},
+{
+"id": "q20261218zw",
+"topic": "history",
+"type": "pick",
+"added": "2026-12-18",
+"q": "Which empire covered the most land at its peak?",
+"opts": [
+"The Mongol Empire",
+"The Roman Empire",
+"The British Empire"
+],
+"a": 2,
+"why": "The British Empire covered roughly a quarter of the world's land in the early 20th century, more than the Mongols at their height."
+},
+{
+"id": "q20261218zx",
+"topic": "history",
+"type": "myth",
+"added": "2026-12-18",
+"text": "Winston Churchill failed the entrance exam for the Royal Military College, Sandhurst, more than once.",
+"answer": true,
+"why": "He got in on his third attempt in 1893."
+},
+{
+"id": "q20261218zy",
+"topic": "philosophy",
+"type": "pick",
+"added": "2026-12-18",
+"q": "Who founded the Lyceum school in Athens?",
+"opts": [
+"Plato",
+"Aristotle",
+"Epicurus"
+],
+"a": 1,
+"why": "Aristotle set up the Lyceum after leaving Plato's Academy; Epicurus later founded the Garden."
+},
+{
+"id": "q20261218zz",
+"topic": "philosophy",
+"type": "myth",
+"added": "2026-12-18",
+"text": "Thomas Hobbes said his mother gave birth to 'twins, myself and fear', because she went into labour on hearing the Spanish Armada was coming.",
+"answer": true,
+"why": "He wrote it about his birth in 1588, and fear of disorder runs right through his political philosophy."
+},
+{
+"id": "q20261218zza",
+"topic": "philosophy",
+"type": "wow",
+"added": "2026-12-18",
+"text": "Aristotle thought the heart was the seat of thought, and that the brain's main job was to cool the blood."
+},
+{
+"id": "q20261218zzb",
+"topic": "psychology",
+"type": "myth",
+"added": "2026-12-18",
+"text": "Your personality is fixed by the time you're 18.",
+"answer": false,
+"why": "Traits keep shifting through adulthood; on average people become more conscientious and agreeable as they age."
+},
+{
+"id": "q20261218zzc",
+"topic": "psychology",
+"type": "pick",
+"added": "2026-12-18",
+"q": "Who wrote The Interpretation of Dreams (1899)?",
+"opts": [
+"Sigmund Freud",
+"Carl Jung",
+"William James"
+],
+"a": 0,
+"why": "Freud's book argued dreams are disguised wish-fulfilments; it was dated 1900 on its title page."
+},
+{
+"id": "q20261218zzd",
+"topic": "psychology",
+"type": "wow",
+"added": "2026-12-18",
+"text": "Some amputees with pain in a missing limb get relief from a simple box with a mirror, which tricks the brain into 'seeing' the lost limb move.",
+"why": "Neuroscientist V. S. Ramachandran developed the mirror box in the 1990s."
+},
+{
+"id": "q20261218zze",
+"topic": "politics",
+"type": "myth",
+"added": "2026-12-18",
+"text": "The office of UK Prime Minister was created by an Act of Parliament.",
+"answer": false,
+"why": "It grew up by convention in the 18th century; it was first mentioned in law in the Chequers Estate Act 1917."
+},
+{
+"id": "q20261218zzf",
+"topic": "politics",
+"type": "pick",
+"added": "2026-12-18",
+"q": "Guess the number: how many justices sat on the US Supreme Court when it was created in 1789?",
+"opts": [
+"6",
+"9",
+"12"
+],
+"a": 0,
+"why": "The Judiciary Act of 1789 set six; the number has been nine since 1869."
+},
+{
+"id": "q20261218zzg",
+"topic": "politics",
+"type": "wow",
+"added": "2026-12-18",
+"text": "The Roman Republic could legally appoint a 'dictator' in emergencies, but only for up to six months.",
+"why": "Julius Caesar broke the tradition by becoming dictator for life in 44 BC, shortly before he was murdered."
+},
+{
+"id": "q20261218zzh",
+"topic": "science",
+"type": "myth",
+"added": "2026-12-18",
+"text": "Humans have only five senses.",
+"answer": false,
+"why": "We also sense balance, temperature, pain and the position of our own body, among others."
+},
+{
+"id": "w20261218s",
+"topic": "politics",
+"type": "word",
+"added": "2026-12-18",
+"word": "Habeas corpus",
+"pos": "noun",
+"defn": "A legal right requiring that a detained person be brought before a court so the lawfulness of their detention can be examined.",
+"wrong": [
+"A legal rule allowing police to search a property without a warrant in an emergency.",
+"A formal vote by Parliament to suspend a minister from office during an inquiry."
+],
+"example": "Lawyers filed a writ of habeas corpus, demanding the government justify holding him without charge.",
+"origin": "Latin for 'you may have the body', the opening words of the medieval writ."
+},
+{
+"id": "w20261218t",
+"topic": "politics",
+"type": "word",
+"added": "2026-12-18",
+"word": "Rapprochement",
+"pos": "noun",
+"defn": "The re-establishment of friendlier relations between two countries or groups after a period of hostility.",
+"wrong": [
+"A formal agreement between two countries to share military bases and intelligence.",
+"The withdrawal of an ambassador to signal strong disapproval of another country."
+],
+"example": "Nixon's 1972 visit to Beijing marked a rapprochement between the US and China.",
+"origin": "From French rapprocher, 'to bring together again'."
+},
+{
+"id": "w20261218u",
+"topic": "politics",
+"type": "word",
+"added": "2026-12-18",
+"word": "Balkanisation",
+"pos": "noun",
+"defn": "The break-up of a region or state into smaller, often mutually hostile parts.",
+"wrong": [
+"The merging of several small states into a single federal country.",
+"The use of local referendums to settle disputes over national borders."
+],
+"example": "Critics warned that unchecked nationalism could lead to the balkanisation of the region.",
+"origin": "From the Balkans, which split into rival states as Ottoman rule collapsed in the 19th and early 20th centuries."
+},
+{
+"id": "w20261218v",
+"topic": "words",
+"type": "word",
+"added": "2026-12-18",
+"word": "Inimical",
+"pos": "adjective",
+"defn": "Tending to obstruct or harm; hostile or unfriendly.",
+"wrong": [
+"Impossible to copy or imitate because it is so distinctive.",
+"Quietly confident without showing off or seeking attention."
+],
+"example": "Constant noise is inimical to deep concentration.",
+"origin": "From Latin inimicus, 'enemy'."
+},
+{
+"id": "w20261218w",
+"topic": "words",
+"type": "word",
+"added": "2026-12-18",
+"word": "Abstruse",
+"pos": "adjective",
+"defn": "Difficult to understand because it is obscure or highly complex.",
+"wrong": [
+"Deliberately rude in a way meant to provoke a reaction.",
+"Brief and to the point, using very few words."
+],
+"example": "The lecture drifted into abstruse debates about Kant's theory of time.",
+"origin": "From Latin abstrusus, 'concealed'."
+},
+{
+"id": "w20261218x",
+"topic": "words",
+"type": "word",
+"added": "2026-12-18",
+"word": "Supercilious",
+"pos": "adjective",
+"defn": "Behaving as though you think you are superior to others.",
+"wrong": [
+"Excessively eager to please people in positions of power.",
+"Showing more attention to detail than the task really needs."
+],
+"example": "He gave a supercilious smile when she admitted she hadn't read the book.",
+"origin": "From Latin supercilium, 'eyebrow', suggesting a raised, disdainful brow."
 }
 ]
 }
