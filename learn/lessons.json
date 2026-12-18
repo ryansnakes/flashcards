@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -8158,6 +8158,376 @@
 }
 ],
 "added": "2026-12-17"
+},
+{
+"id": "x20261218a",
+"topic": "news",
+"title": "Burnham's plan to replace the Lords",
+"level": 1,
+"hook": "The Prime Minister wants to abolish an 800-strong chamber nobody votes for, and even the Palace has spoken up.",
+"body": "On 17 December Andy Burnham announced plans to replace the House of Lords with an indirectly elected 'Senate of the Nations and Regions', chosen through a proportional list system. It would be significantly smaller than today's roughly 800-member Lords. The Commons would stay the main law-making chamber, and the government says it will legislate before the next election, due by 2029.\n\nSupporters say it is wrong for lawmakers to be appointed for life, and Burnham argues every vote should help elect the whole of Parliament. Critics, including the Conservatives and the Lords Speaker, warn that two elected chambers could clash and cause gridlock, and that the Lords' expert scrutiny could be lost.\n\nIn an unusual step, Buckingham Palace said it was discussing the practicalities with the government.",
+"example": "Under the plan, a vote cast in Cornwall would help choose senators for the South West, instead of the Prime Minister appointing peers.",
+"fact": "Labour's 2024 manifesto already promised to replace the Lords with an alternative second chamber, but no proposals were brought forward under Keir Starmer.",
+"quiz": {
+"q": "Which chamber would remain the main law-making body under the plan?",
+"opts": [
+"The new Senate",
+"The House of Commons",
+"The Privy Council",
+"A joint chamber of both"
+],
+"a": 1,
+"why": "The plan keeps the Commons in charge, with the Senate scrutinising laws."
+},
+"followups": [
+{
+"q": "Can the government just abolish the Lords?",
+"a": "Not on its own. Changing the second chamber needs an Act of Parliament, which normally has to pass both the Commons and the Lords. The Parliament Acts let the Commons overrule the Lords after a delay, but using them for something this big would be highly controversial."
+},
+{
+"q": "What's the gridlock worry?",
+"a": "An appointed Lords usually backs down to the elected Commons because it lacks democratic legitimacy. An elected Senate could claim its own mandate and refuse to give way, as rival chambers sometimes do in the US or Australia, slowing or blocking laws."
+},
+{
+"q": "Why does 'indirectly elected' matter?",
+"a": "Voters would not necessarily pick individual senators by name. Under a list system, parties rank candidates and seats are shared out in proportion to votes. Critics say that hands power to party machines; supporters say it guarantees fair representation for every region."
+}
+],
+"added": "2026-12-18",
+"sources": [
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate"
+},
+{
+"name": "ABC News",
+"url": "https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810"
+}
+]
+},
+{
+"id": "x20261218b",
+"topic": "philosophy",
+"title": "Hume's guillotine: is doesn't give ought",
+"level": 2,
+"hook": "No pile of facts, however large, can tell you what you should do. At least, not on its own.",
+"body": "David Hume noticed something sneaky in moral arguments. Writers would describe how the world is, then suddenly start saying how it ought to be, without explaining the jump. This is the is–ought gap, often called Hume's guillotine.\n\n'Smoking causes cancer' is a fact. 'So you shouldn't smoke' needs an extra value: that your health matters. The fact alone doesn't settle it.\n\nThe idea is a brilliant debate weapon. Whenever someone says 'it's natural, so it's good' or 'that's how markets work, so it's fair', look for the hidden value premise. Often the real disagreement is about values, not facts, and arguing over data will never resolve it.",
+"example": "'Humans evolved to eat meat, so eating meat is right' quietly assumes that whatever evolved is morally good.",
+"fact": "Hume made the point in a single paragraph of A Treatise of Human Nature (1739–40), a book he later said fell 'dead-born from the press'.",
+"quiz": {
+"q": "What does the is–ought gap say?",
+"opts": [
+"Facts are impossible to know",
+"Moral conclusions need at least one value premise",
+"Values are just disguised facts",
+"Only scientists can make moral claims"
+],
+"a": 1,
+"why": "Descriptive facts alone can't produce a 'should' without some value added."
+},
+"followups": [
+{
+"q": "Is this the same as the naturalistic fallacy?",
+"a": "They're close cousins. G.E. Moore's naturalistic fallacy (1903) says you can't define 'good' as a natural property like 'pleasant'. Hume's point is about inference: you can't logically derive an ought from purely is-statements. People often use the terms loosely as if they were one."
+},
+{
+"q": "Has anyone answered Hume?",
+"a": "Yes. John Searle argued that some facts already carry obligations: 'I promised' seems to imply 'I ought to pay'. Others, like virtue ethicists, say facts about what helps humans flourish do ground oughts. The debate is still very much alive."
+},
+{
+"q": "How can I use this in an essay?",
+"a": "When an argument jumps from evidence to a recommendation, name the missing value premise and ask whether everyone accepts it. It's a quick way to show you've spotted the real crux, and examiners in economics and politics love it."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218c",
+"topic": "philosophy",
+"title": "Wittgenstein's beetle in a box",
+"level": 3,
+"hook": "Everyone has a box with a 'beetle' inside, and nobody can look in anyone else's. So what does 'beetle' mean?",
+"body": "In Philosophical Investigations, Ludwig Wittgenstein imagined a group where each person has a box containing something they call a 'beetle'. No one can see inside another's box. Maybe they all hold different things. Maybe some boxes are empty.\n\nHis point: the word 'beetle' still works in their conversations, but the thing in the box plays no part in its meaning. The meaning comes from how the word is used publicly.\n\nThe target is the idea that words like 'pain' get meaning by naming a private inner feeling. Wittgenstein argued language is a public, shared practice. This attacks a picture going back to Descartes, where the mind is a private theatre only you can watch.",
+"example": "You and a friend both say a curry is 'hot'. You can never compare the sensations directly, yet the word works perfectly well between you.",
+"fact": "Philosophical Investigations was published in 1953, two years after Wittgenstein's death, and it largely rejects the ideas of his own first book.",
+"quiz": {
+"q": "According to the beetle analogy, where does a word's meaning come from?",
+"opts": [
+"The private object it names",
+"Its dictionary definition",
+"Its shared public use",
+"The speaker's intentions alone"
+],
+"a": 2,
+"why": "The beetle drops out; what matters is how the word is used between people."
+},
+"followups": [
+{
+"q": "Is Wittgenstein saying pain isn't real?",
+"a": "No. He isn't denying that people feel things. He's denying that the word 'pain' gets its meaning by labelling a private inner object. We learn it through shared behaviour, like crying, wincing and comforting, which anchors it in public life."
+},
+{
+"q": "What is the 'private language argument'?",
+"a": "It's the wider argument the beetle belongs to. Wittgenstein claimed a language that only one person could ever understand, referring to their private sensations, is impossible, because there would be no way to check whether a word was being used correctly."
+},
+{
+"q": "Why did he reject his first book?",
+"a": "The Tractatus (1921) treated language as a picture of facts with a fixed logical structure. Later he decided meaning is messier: words are tools used in many different 'language games', like ordering, joking or praying, and their meaning lies in that use."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218d",
+"topic": "history",
+"title": "Lydia: where coins were born",
+"level": 2,
+"hook": "The phrase 'rich as Croesus' comes from the kingdom that, as far as we know, invented coins.",
+"body": "Around the 7th century BC, the kingdom of Lydia, in what is now western Turkey, began stamping lumps of electrum, a natural mix of gold and silver. The stamp was a promise: this piece has a known weight, so you don't need to weigh it every time.\n\nThat sounds small, but it turned trade from haggling over scales into counting. Under King Croesus, Lydia is credited with the next big step: separate pure gold and pure silver coins.\n\nThere was a catch. Natural electrum varied in gold content, yet the coins circulated at a fixed value. Whoever minted them could profit from that gap, an early sign that controlling money means power.",
+"example": "A merchant in Sardis could take a stamped coin at face value instead of testing and weighing a lump of metal.",
+"fact": "Croesus was so wealthy that his name is still a byword for riches, around 2,500 years after his kingdom fell to Persia.",
+"quiz": {
+"q": "What were the earliest Lydian coins made from?",
+"opts": [
+"Bronze",
+"Electrum",
+"Pure silver",
+"Iron"
+],
+"a": 1,
+"why": "Electrum is a natural gold-silver alloy found in Lydia's rivers."
+},
+"followups": [
+{
+"q": "Did money exist before coins?",
+"a": "Yes. People had used weighed silver, grain and other goods for payments for thousands of years, and Mesopotamian temples kept detailed accounts of debts. Coins didn't invent money; they made it standardised and easy to count."
+},
+{
+"q": "Why was Lydia so rich?",
+"a": "Its river, the Pactolus, carried electrum washed down from the mountains, and Lydia sat on trade routes between the Greek cities of the coast and the empires to the east. Legend linked the gold to King Midas washing in the river."
+},
+{
+"q": "What happened to Croesus?",
+"a": "He was defeated by Cyrus the Great of Persia, around the mid-6th century BC. Greek writers like Herodotus turned his fall into a moral tale about how wealth can't guarantee happiness."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218e",
+"topic": "history",
+"title": "Kipper und Wipper: the coin-clipping crisis",
+"level": 3,
+"hook": "In the 1620s, German states tried to fund a war by quietly shrinking their coins, and the whole money system unravelled.",
+"body": "At the start of the Thirty Years' War, rulers across the Holy Roman Empire needed cash fast. Their trick was debasement: minting small coins with less and less silver but the same face value. Hundreds of new mints sprang up.\n\nThe name Kipper und Wipperzeit roughly means 'the time of clipping and seesawing', after money-changers tipping their scales. Good coins were melted down or hoarded, while bad ones flooded markets.\n\nAround 1619–1623, prices of bread and other basics soared and people refused coins they didn't trust. Eventually rulers had to restore sound coinage. Historians often treat it as one of Europe's first financial crises, with a lesson central banks still repeat: once trust in money breaks, it is very expensive to rebuild.",
+"example": "A worker paid in new small coins might find a loaf costing several times what it had a year or two before.",
+"fact": "Good coins disappearing while bad ones circulate is known as Gresham's law: 'bad money drives out good'.",
+"quiz": {
+"q": "Why did the rulers debase their coins?",
+"opts": [
+"To fight inflation",
+"To pay for the war",
+"To copy the Lydians",
+"To please money-changers"
+],
+"a": 1,
+"why": "Debasement let them make more coins from the same silver to fund military costs."
+},
+"followups": [
+{
+"q": "How is debasement like printing money?",
+"a": "Both create more money without more real value behind it. A ruler who shrinks silver content spends coins as if they were full-weight, effectively taxing everyone holding money. Modern governments can create money digitally, but the risk of eroding trust is similar."
+},
+{
+"q": "What's Gresham's law exactly?",
+"a": "When two kinds of money must be accepted at the same face value, people spend the worse one and keep the better one. So good coins vanish from circulation, melted or hoarded, while debased coins are passed on as fast as possible."
+},
+{
+"q": "How did it end?",
+"a": "Prices became so chaotic that rulers faced unrest and saw their own tax revenues collapse in worthless coin. From around 1622–1623 many states closed back-street mints and returned to coins with proper silver content, accepting the losses."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218f",
+"topic": "finance",
+"title": "Fuel hedging: how airlines lock in prices",
+"level": 2,
+"hook": "Some airlines know roughly what their jet fuel will cost a year ahead, whatever the oil price does.",
+"body": "Fuel is often one of an airline's biggest costs. To reduce the uncertainty, many use hedging: contracts like futures, swaps or options that fix or cap a future price.\n\nSay an airline agrees today to buy fuel at a set price next year. If oil spikes, the contract pays off and offsets its higher fuel bill. If oil falls, it loses on the contract but pays less at the pump. Either way, costs become more predictable.\n\nThe famous example is Southwest Airlines, whose hedges in the 2000s protected it while oil soared and rivals suffered. But hedging cuts both ways: when oil collapsed in 2008, several airlines were stuck with contracts at high prices and reported big losses on them.",
+"example": "An airline that locked in fuel near a high price can watch rivals enjoy cheap fuel while it keeps paying the old rate.",
+"fact": "A hedge is meant to reduce risk, not make money; a perfect hedge leaves you indifferent to which way prices move.",
+"quiz": {
+"q": "An airline hedged fuel, then oil prices fell sharply. What happens?",
+"opts": [
+"It gains twice",
+"It loses on the hedge but pays less for fuel",
+"Its hedge pays out a bonus",
+"Nothing changes"
+],
+"a": 1,
+"why": "The hedge and the fuel bill move in opposite directions, roughly cancelling out."
+},
+"followups": [
+{
+"q": "What's the difference between a future and an option here?",
+"a": "A future or swap locks in a price both ways: you're protected from rises but miss out on falls. An option gives the right, not the obligation, to buy at a set price. It caps your cost while keeping the benefit if prices fall, but you pay a premium upfront."
+},
+{
+"q": "Why doesn't every airline hedge?",
+"a": "Hedging costs money and management time, and if it goes wrong it can look terrible in the accounts. Some airlines argue that over many years prices even out, and that passing fuel costs on through fares is simpler than paying for protection."
+},
+{
+"q": "Is hedging the same as speculating?",
+"a": "No, though they use the same contracts. A hedger already has exposure, like needing fuel, and uses the contract to reduce it. A speculator has no underlying need and takes on risk hoping to profit from price moves."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218g",
+"topic": "psychology",
+"title": "Learned helplessness, turned upside down",
+"level": 3,
+"hook": "One of psychology's most famous findings was later reinterpreted by the man who discovered it.",
+"body": "In the 1960s, Martin Seligman and Steven Maier found that dogs given shocks they couldn't escape later failed to escape even when they easily could. The animals seemed to have 'learned' that nothing they did mattered. Learned helplessness became a key model of depression.\n\nDecades later, neuroscience pushed Maier and Seligman to flip the story. In a 2016 paper they argued that passivity is the brain's default response to prolonged bad events. What animals actually learn, when they can act, is control, which helps switch that default off.\n\nThe practical message is hopeful: the skill to build is spotting what you can influence, rather than unlearning helplessness.",
+"example": "A student who breaks a scary revision load into tasks they can tick off is training a sense of control, not just discipline.",
+"fact": "Seligman went on to help found positive psychology and served as president of the American Psychological Association in 1998.",
+"quiz": {
+"q": "What did the 2016 reinterpretation argue is learned?",
+"opts": [
+"Helplessness",
+"Control",
+"Fear",
+"Optimism alone"
+],
+"a": 1,
+"why": "Passivity is the default; detecting control is what gets learned."
+},
+"followups": [
+{
+"q": "How does this link to Stoicism?",
+"a": "Closely. Epictetus's dichotomy of control asks you to focus on what is up to you. The updated research suggests noticing real control, however small, actively calms the brain's stress response, which gives an ancient idea a modern biological twist."
+},
+{
+"q": "Were the original experiments ethical?",
+"a": "They would face much tougher review today. Delivering shocks to dogs is widely criticised, and modern research rules require strong justification for animal suffering. The findings are still taught, but often alongside debate about how they were obtained."
+},
+{
+"q": "Which brain area is involved?",
+"a": "Maier's work pointed to the medial prefrontal cortex. When an animal detects that its actions work, this region can dampen activity in brainstem areas driving the passive stress response. Without that sense of control, the default reaction runs unchecked."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218h",
+"topic": "skills",
+"title": "Mirroring: the negotiator's echo",
+"level": 2,
+"hook": "Repeating someone's last few words back to them can make them tell you far more than you asked.",
+"body": "Former FBI hostage negotiator Chris Voss popularised a simple technique called mirroring. When someone says something, you repeat the last one to three key words with a curious tone, then stay quiet.\n\nIf a landlord says 'We can't lower the rent this year', you reply 'This year?' Most people instinctively expand: maybe next year is possible, maybe there's a reason. You've gained information without arguing.\n\nIt works because it signals you're listening and invites the other person to keep talking. It pairs well with knowing your BATNA: the more you learn about their constraints, the better you can judge where a deal might sit. Overuse it, or use a sarcastic tone, and it sounds robotic.",
+"example": "Manager: 'The budget's really tight for interns.' You: 'Really tight?' Manager: 'Well, there's some flexibility if you start in June.'",
+"fact": "Voss was the FBI's lead international kidnapping negotiator and set out the technique in his 2016 book Never Split the Difference.",
+"quiz": {
+"q": "What's the key step after mirroring someone's words?",
+"opts": [
+"Make a counter-offer",
+"Explain your view",
+"Stay silent and let them talk",
+"Repeat it louder"
+],
+"a": 2,
+"why": "The silence invites them to fill the gap with more information."
+},
+"followups": [
+{
+"q": "Is there evidence it works?",
+"a": "Research on verbal mimicry suggests people who are mirrored tend to feel more liked and can be more generous; a Dutch study found waiters who repeated orders back got bigger tips. Evidence in high-stakes negotiations is mostly from practitioners rather than controlled trials."
+},
+{
+"q": "What's 'labelling', its partner technique?",
+"a": "Labelling names the emotion you think the other person feels, like 'It sounds like you're worried about reliability'. It shows empathy and often gets them to confirm or correct you, revealing what really drives their position."
+},
+{
+"q": "When should I avoid mirroring?",
+"a": "Avoid it when you need to state your position clearly, when the other person is upset and needs reassurance rather than questions, or if you've already used it several times in a row. Then it starts to feel like a trick."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218i",
+"topic": "science",
+"title": "Brain freeze: why ice cream hurts",
+"level": 1,
+"hook": "Your brain can't feel pain itself, so why does a slushie feel like a spike through your forehead?",
+"body": "Brain freeze, or 'sphenopalatine ganglioneuralgia', happens when something very cold touches the roof of your mouth. The cold rapidly cools blood vessels there, which then quickly widen as they warm back up.\n\nNerves around these vessels, linked to the trigeminal nerve, send pain signals. Because that nerve also serves your face and forehead, your brain misreads where the problem is, and you feel pain behind your eyes. This mistake is called referred pain.\n\nThe fix is simple: press your tongue against the roof of your mouth, or sip something lukewarm, to warm the area. Eating slowly also helps.",
+"example": "Gulping a frozen drink through a straw sends a cold jet right onto your palate, a common trigger.",
+"fact": "Referred pain also explains why a heart attack can be felt in the left arm or jaw.",
+"quiz": {
+"q": "Why do you feel brain freeze in your forehead?",
+"opts": [
+"Your brain freezes",
+"Referred pain from nerves in the mouth",
+"Your sinuses fill with ice",
+"Your eyes get cold"
+],
+"a": 1,
+"why": "Shared nerve pathways make the brain misplace pain from the palate."
+},
+"followups": [
+{
+"q": "Is brain freeze dangerous?",
+"a": "No. It's harmless and usually fades within a minute or so. It's a short-lived headache caused by blood vessels and nerves in your mouth reacting to sudden cold, not any damage to your brain. Warming the roof of your mouth speeds up recovery."
+},
+{
+"q": "Does it relate to migraines?",
+"a": "There's evidence that people who get migraines are more prone to brain freeze, which researchers think reflects shared blood-vessel and nerve mechanisms. Studying brain freeze safely has been used as a way to explore how some headaches start."
+},
+{
+"q": "Why can't the brain feel pain?",
+"a": "Brain tissue itself has no pain receptors, which is why some brain surgery is done with patients awake. Headaches come from pain-sensitive structures around it, like blood vessels, membranes and nerves."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218j",
+"topic": "economics",
+"title": "Baumol's cost disease: why haircuts get pricier",
+"level": 2,
+"hook": "A string quartet needs four players and about the same time as in Mozart's day, so why does a ticket cost so much more?",
+"body": "In the 1960s, economists William Baumol and William Bowen noticed a puzzle. Factories keep getting more productive: one worker now makes far more cars or phones than decades ago. But some services barely change. A haircut, a nursing shift or a live concert takes roughly the same labour as ever.\n\nYet barbers and nurses still need wages that rise with the rest of the economy, or they'd leave for better-paid jobs. So the relative cost of these services climbs, even with no drop in quality.\n\nThis helps explain why TVs get cheaper while healthcare, education and childcare get more expensive. It also shows why such services can take a growing share of budgets.",
+"example": "A flat-screen TV costs a fraction of what it did twenty years ago, while a university education costs far more.",
+"fact": "Baumol argued richer economies can afford these rising costs, precisely because productivity gains elsewhere make society wealthier overall.",
+"quiz": {
+"q": "Why do services like haircuts get relatively pricier?",
+"opts": [
+"Barbers became lazier",
+"Wages rise everywhere but haircut productivity barely grows",
+"Scissors cost more",
+"Governments tax them more"
+],
+"a": 1,
+"why": "Wages track the wider economy even where productivity stays flat."
+},
+"followups": [
+{
+"q": "Is it really a 'disease'?",
+"a": "Baumol later said the name was misleading. Rising costs reflect success elsewhere, not failure. It only becomes a problem if people assume services should get cheaper and cut them, rather than accepting they'll cost a bigger share of a growing economy."
+},
+{
+"q": "Can technology cure it?",
+"a": "Partly. Recorded music let one orchestra reach millions, and online learning or AI might raise productivity in teaching or medicine. But many services value human time and presence, so some cost disease is likely to remain."
+},
+{
+"q": "How does this affect the NHS?",
+"a": "Healthcare is labour-intensive, so wages make up a big share of NHS costs. As pay across the economy rises, keeping staff costs more even without expanding services, which is one reason health spending tends to grow faster than GDP."
+}
+],
+"added": "2026-12-18"
 }
 ]
 }

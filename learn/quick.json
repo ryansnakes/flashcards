@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "quick": [
 {
 "id": "qf1",
@@ -5028,6 +5028,243 @@
 "example": "A querulous customer sent back his coffee for the third time.",
 "origin": "From the Latin 'queri', meaning to complain. It isn't related to 'query'.",
 "added": "2026-12-17"
+},
+{
+"id": "q20261218a",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who called humans 'political animals'?",
+"opts": [
+"Plato",
+"Aristotle",
+"Socrates"
+],
+"a": 1,
+"why": "Aristotle wrote in his Politics that humans are by nature political animals, built to live in a city-state."
+},
+{
+"id": "q20261218b",
+"topic": "philosophy",
+"type": "wow",
+"text": "David Hume's A Treatise of Human Nature, now a classic, sold so badly that he said it 'fell dead-born from the press'.",
+"why": "He wrote it in his twenties and later reworked its ideas into shorter, more popular books."
+},
+{
+"id": "q20261218c",
+"topic": "philosophy",
+"type": "myth",
+"text": "Kant said it's fine to lie to a murderer asking where your friend is hiding.",
+"answer": false,
+"why": "In a famous 1797 essay Kant argued you must not lie even then, a view many readers find shocking."
+},
+{
+"id": "q20261218d",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Teaching at Oxford University",
+"The founding of Tenochtitlan, the Aztec capital"
+],
+"a": 0,
+"why": "Teaching at Oxford existed by 1096; Tenochtitlan was founded around 1325."
+},
+{
+"id": "q20261218e",
+"topic": "history",
+"type": "pick",
+"q": "Which is older?",
+"opts": [
+"Magna Carta",
+"The University of Cambridge"
+],
+"a": 1,
+"why": "Cambridge dates from 1209, six years before Magna Carta was sealed in 1215."
+},
+{
+"id": "q20261218f",
+"topic": "history",
+"type": "wow",
+"text": "Roman emperors debased the silver denarius so heavily that by the late 3rd century AD it contained only a few per cent silver.",
+"why": "The collapse in coin quality fed severe inflation during the empire's 3rd-century crisis."
+},
+{
+"id": "q20261218g",
+"topic": "finance",
+"type": "wow",
+"text": "Lloyd's of London, the famous insurance market, began in Edward Lloyd's coffee house in the 1680s, where shipowners met people willing to insure their voyages."
+},
+{
+"id": "q20261218h",
+"topic": "finance",
+"type": "myth",
+"text": "You're charged interest on credit card purchases even if you pay the full balance by the due date.",
+"answer": false,
+"why": "Paying the full statement balance on time normally means no interest on purchases. Cash withdrawals are often different."
+},
+{
+"id": "q20261218i",
+"topic": "psychology",
+"type": "pick",
+"q": "In the famous 'marshmallow test', what were children offered?",
+"opts": [
+"A second treat if they waited",
+"A prize for sharing",
+"A reward for eating fastest"
+],
+"a": 0,
+"why": "Walter Mischel's studies offered children a bigger reward if they could resist eating the first treat for a while."
+},
+{
+"id": "q20261218j",
+"topic": "psychology",
+"type": "wow",
+"text": "In one 2012 study, 89% of US undergraduates said they had felt their phone vibrate when it hadn't.",
+"why": "'Phantom vibrations' seem to come from the brain being primed to expect alerts."
+},
+{
+"id": "q20261218k",
+"topic": "skills",
+"type": "pick",
+"q": "To a surfer, what is a 'set'?",
+"opts": [
+"A group of bigger waves arriving together",
+"A surfboard's fin layout",
+"A wetsuit thickness"
+],
+"a": 0,
+"why": "Swell often arrives in groups, so surfers wait for the set waves, which are usually the biggest."
+},
+{
+"id": "q20261218l",
+"topic": "skills",
+"type": "myth",
+"text": "Putting butter on a burn helps it heal.",
+"answer": false,
+"why": "Butter can trap heat. NHS advice is to cool a burn under cool running water for 20 minutes."
+},
+{
+"id": "q20261218m",
+"topic": "science",
+"type": "pick",
+"q": "Which is bigger?",
+"opts": [
+"The number of stars in the Milky Way",
+"The number of trees on Earth"
+],
+"a": 1,
+"why": "Earth has roughly 3 trillion trees; the Milky Way has an estimated 100 to 400 billion stars."
+},
+{
+"id": "q20261218n",
+"topic": "politics",
+"type": "pick",
+"q": "Roughly how many members does the House of Lords have?",
+"opts": [
+"About 400",
+"About 650",
+"About 800"
+],
+"a": 2,
+"why": "With around 800 members, the Lords is larger than the 650-seat Commons."
+},
+{
+"id": "q20261218o",
+"topic": "markets",
+"type": "myth",
+"text": "Futures contracts were invented in the 20th century.",
+"answer": false,
+"why": "The Dojima Rice Exchange in Osaka, Japan, ran an organised rice futures market in the 1700s."
+},
+{
+"id": "w20261218a",
+"topic": "politics",
+"type": "word",
+"word": "Bicameral",
+"pos": "adjective",
+"defn": "Having a parliament or legislature made up of two separate chambers.",
+"wrong": [
+"Having a government formed by two parties sharing power equally.",
+"Having two official languages used in all public business."
+],
+"example": "The UK has a bicameral Parliament, with the Commons and the Lords.",
+"origin": "From the Latin 'bi-' (two) and 'camera' (chamber).",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218b",
+"topic": "politics",
+"type": "word",
+"word": "Seigniorage",
+"pos": "noun",
+"defn": "The profit a government or central bank makes from issuing money, worth more than it costs to produce.",
+"wrong": [
+"The fee a bank charges for exchanging one currency for another.",
+"The tax paid by landowners on the rent they receive from tenants."
+],
+"example": "A £20 note costs only pennies to print, so the difference counts as seigniorage.",
+"origin": "From Old French 'seignior', meaning lord, since the right to mint coins belonged to the ruler.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218c",
+"topic": "politics",
+"type": "word",
+"word": "Kleptocracy",
+"pos": "noun",
+"defn": "A government whose leaders use their power to steal the country's wealth for themselves.",
+"wrong": [
+"A government run by people chosen at random from the public.",
+"A government that controls all private property on behalf of workers."
+],
+"example": "Investigators traced money from the kleptocracy through shell companies to luxury flats abroad.",
+"origin": "From the Greek 'kleptes' (thief) and '-kratia' (rule).",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218d",
+"topic": "words",
+"type": "word",
+"word": "Recondite",
+"pos": "adjective",
+"defn": "Little known and difficult to understand, often because it is highly specialised.",
+"wrong": [
+"Recently discovered and widely discussed by experts.",
+"Repeated so often that it has lost its meaning."
+],
+"example": "Her dissertation explored a recondite corner of medieval tax law.",
+"origin": "From the Latin 'reconditus', meaning hidden away.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218e",
+"topic": "words",
+"type": "word",
+"word": "Lugubrious",
+"pos": "adjective",
+"defn": "Looking or sounding sad and gloomy, often in an exaggerated way.",
+"wrong": [
+"Moving slowly and heavily because of great size.",
+"Speaking smoothly and persuasively to win people over."
+],
+"example": "The lugubrious music made the advert feel more like a funeral.",
+"origin": "From the Latin 'lugere', to mourn.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218f",
+"topic": "words",
+"type": "word",
+"word": "Imbroglio",
+"pos": "noun",
+"defn": "An extremely confused, complicated and often embarrassing situation.",
+"wrong": [
+"A secret agreement between rivals to share profits.",
+"A sudden, dramatic change in someone's fortunes."
+],
+"example": "The ministers were caught up in an imbroglio over who had approved the contract.",
+"origin": "Borrowed from Italian, from 'imbrogliare', to tangle.",
+"added": "2026-12-18"
 }
 ]
 }
