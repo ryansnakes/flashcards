@@ -319,8 +319,11 @@ const tname=t=>(DATA.topics||{})[t]||t;
 
 // Picks by what you've liked: topics you tick get more weight, topics you cross get less.
 // Difficulty adjusts itself: deeper lessons only appear in topics you've shown real interest in.
+// Ryan's standing preference: mostly philosophy, politics, psychology and history; very little money/business.
+const TOPIC_BIAS={philosophy:1.8,politics:1.8,psychology:1.8,history:2,words:1,news:1,science:.8,tech:.6,skills:.7,finance:.08,markets:.08,economics:.08,business:.08,data:.08};
 function weightOf(l){const s=Math.max(-8,Math.min(30,ST.score[l.topic]||0));let w=Math.max(.12,1+s*.3);
- const lv=l.level||2;const want=s>=10?3:s>=4?2:1;w*=[1,.6,.3][Math.abs(lv-want)]||.3;return w}
+ const lv=l.level||2;const want=s>=10?3:s>=4?2:1;w*=[1,.6,.3][Math.abs(lv-want)]||.3;
+ const b=TOPIC_BIAS[l.topic]??1;return b<.5?Math.min(w,1)*b:w*b}
 function pickNext(){
  const recent=new Set(HIST.slice(-6));
  let pool=DATA.lessons.filter(l=>(!ST.seen[l.id]||ST.seen[l.id].remix)&&!recent.has(l.id));
@@ -328,7 +331,7 @@ function pickNext(){
  if(!pool.length)return null;
  if(Math.random()<.2){ // keep surprising: a topic you've seen least
   const seenBy={};Object.keys(ST.seen).forEach(id=>{const l=BYID[id];if(l)seenBy[l.topic]=(seenBy[l.topic]||0)+1});
-  const t=[...new Set(pool.map(l=>l.topic))].sort((a,b)=>(seenBy[a]||0)-(seenBy[b]||0))[0];const c=pool.filter(l=>l.topic===t);return c[Math.floor(Math.random()*c.length)]}
+  const t=[...new Set(pool.map(l=>l.topic))].filter(t=>(TOPIC_BIAS[t]??1)>=.5).sort((a,b)=>(seenBy[a]||0)-(seenBy[b]||0))[0];const c=pool.filter(l=>l.topic===t);if(c.length)return c[Math.floor(Math.random()*c.length)]}
  const tot=pool.reduce((a,l)=>a+weightOf(l),0);let r=Math.random()*tot;for(const l of pool){r-=weightOf(l);if(r<=0)return l}return pool[0]}
 function pickQuick(){const recent=new Set(QHIST.slice(-8));let pool=QUICK.filter(q=>!ST.qseen[q.id]&&!recent.has(q.id));
  if(!pool.length)return null;const tot=pool.reduce((a,q)=>a+weightOf({topic:q.topic,level:2}),0);let r=Math.random()*tot;for(const q of pool){r-=weightOf({topic:q.topic,level:2});if(r<=0)return q}return pool[0]}

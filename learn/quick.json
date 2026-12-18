@@ -1372,7 +1372,7 @@
 },
 {
 "id": "q20261209u",
-"topic": "history",
+"topic": "economics",
 "type": "wow",
 "text": "The Bank of England was founded in 1694 to lend money to the government to fund a war against France.",
 "why": "Investors lent William III £1.2 million and in return the Bank got its charter.",
@@ -2055,7 +2055,7 @@
 },
 {
 "id": "q20261211a",
-"topic": "history",
+"topic": "economics",
 "type": "pick",
 "q": "Which came first?",
 "opts": [
@@ -2077,7 +2077,7 @@
 },
 {
 "id": "q20261211c",
-"topic": "history",
+"topic": "economics",
 "type": "wow",
 "text": "The pound sterling is often described as the world's oldest currency still in use, dating back more than 1,200 years to Anglo-Saxon England.",
 "added": "2026-12-11"
@@ -2322,7 +2322,7 @@
 },
 {
 "id": "q20261211r",
-"topic": "history",
+"topic": "economics",
 "type": "wow",
 "text": "Isaac Newton reportedly lost around £20,000, a fortune at the time, in the South Sea Bubble of 1720.",
 "why": "He's said to have remarked he could calculate the motion of heavenly bodies, but not the madness of people.",
@@ -2836,7 +2836,7 @@
 },
 {
 "id": "q20261212t",
-"topic": "history",
+"topic": "economics",
 "type": "wow",
 "text": "Barings, the bank that collapsed in 1995, had helped finance the Louisiana Purchase in 1803, when the US bought a vast territory from France.",
 "added": "2026-12-12",
@@ -4302,7 +4302,7 @@
 },
 {
 "id": "q20261216r",
-"topic": "history",
+"topic": "economics",
 "type": "wow",
 "text": "Russia's Peter the Great taxed beards. Men who paid to keep theirs were given a special token as proof.",
 "why": "He wanted Russians to look more like clean-shaven western Europeans. Some of the tokens survive in museums today.",
@@ -5083,7 +5083,7 @@
 },
 {
 "id": "q20261218f",
-"topic": "history",
+"topic": "economics",
 "type": "wow",
 "text": "Roman emperors debased the silver denarius so heavily that by the late 3rd century AD it contained only a few per cent silver.",
 "why": "The collapse in coin quality fed severe inflation during the empire's 3rd-century crisis."

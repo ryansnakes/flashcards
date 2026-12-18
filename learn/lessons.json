@@ -1291,7 +1291,7 @@
 },
 {
 "id": "h1",
-"topic": "history",
+"topic": "economics",
 "title": "The South Sea Bubble",
 "level": 1,
 "hook": "Even Isaac Newton lost a fortune in a stock market mania.",
@@ -1327,7 +1327,7 @@
 },
 {
 "id": "h2",
-"topic": "history",
+"topic": "economics",
 "title": "Tulip mania: was it real?",
 "level": 2,
 "hook": "The world's most famous bubble may be partly a myth.",
@@ -1363,7 +1363,7 @@
 },
 {
 "id": "h3",
-"topic": "history",
+"topic": "economics",
 "title": "The end of the gold standard",
 "level": 2,
 "hook": "Since 1971, money has been backed by trust, not metal.",
@@ -1399,7 +1399,7 @@
 },
 {
 "id": "h4",
-"topic": "history",
+"topic": "economics",
 "title": "The 2008 financial crisis in two minutes",
 "level": 2,
 "hook": "How bad US mortgages nearly broke the world's banks.",
@@ -2431,7 +2431,7 @@
 },
 {
 "id": "x20261209g",
-"topic": "history",
+"topic": "economics",
 "title": "The Medici: bankers who dodged a ban on interest",
 "level": 2,
 "hook": "Florence's most famous family got rich lending money at a time when charging interest was a sin.",
@@ -2697,7 +2697,7 @@
 },
 {
 "id": "x20261209n",
-"topic": "history",
+"topic": "economics",
 "title": "John Law and the Mississippi Bubble",
 "level": 2,
 "hook": "An escaped convict ran France's finances, and built a bubble even bigger than the South Sea one.",
@@ -2733,7 +2733,7 @@
 },
 {
 "id": "x20261209o",
-"topic": "history",
+"topic": "economics",
 "title": "Weimar 1923: money worth less than paper",
 "level": 3,
 "hook": "By November 1923, a single US dollar cost about 4.2 trillion German marks.",
@@ -2999,7 +2999,7 @@
 },
 {
 "id": "x20261210b",
-"topic": "history",
+"topic": "economics",
 "title": "Black Wednesday: the day Soros beat the Bank",
 "level": 2,
 "hook": "In one day in 1992, a hedge fund manager made around a billion dollars betting against the pound.",
@@ -3035,7 +3035,7 @@
 },
 {
 "id": "x20261210c",
-"topic": "history",
+"topic": "economics",
 "title": "The first stock market: Dutch East India Company",
 "level": 3,
 "hook": "The world's first big public share sale in 1602 had a twist: you weren't allowed your money back.",
@@ -3373,7 +3373,7 @@
 },
 {
 "id": "x20261210l",
-"topic": "history",
+"topic": "economics",
 "title": "Railway Mania: the bubble that built Britain",
 "level": 2,
 "hook": "Most bubbles leave behind nothing but debts. Britain's 1840s railway craze left behind thousands of miles of track.",
@@ -3409,7 +3409,7 @@
 },
 {
 "id": "x20261210m",
-"topic": "history",
+"topic": "economics",
 "title": "Bretton Woods: the deal that rebuilt money",
 "level": 2,
 "hook": "In 1944, with the war still raging, 44 countries met in a New Hampshire hotel to design the world's money system.",
@@ -3747,7 +3747,7 @@
 },
 {
 "id": "x20261211b",
-"topic": "history",
+"topic": "economics",
 "title": "The Panic of 1907: one banker saves Wall Street",
 "level": 2,
 "hook": "Before America had a central bank, its financial system was rescued by a 70-year-old man in his private library.",
@@ -3783,7 +3783,7 @@
 },
 {
 "id": "x20261211c",
-"topic": "history",
+"topic": "economics",
 "title": "Overend Gurney and the birth of the rescue rulebook",
 "level": 3,
 "hook": "A London bank's collapse in 1866 produced the rules central banks still follow when panic strikes.",
@@ -4117,7 +4117,7 @@
 },
 {
 "id": "x20261211l",
-"topic": "history",
+"topic": "economics",
 "title": "The Wall Street Crash of 1929",
 "level": 2,
 "hook": "Americans bought shares with 10% of their own money and 90% borrowed, and it worked brilliantly until it didn't.",
@@ -4153,7 +4153,7 @@
 },
 {
 "id": "x20261211m",
-"topic": "history",
+"topic": "economics",
 "title": "The Great Inflation and the Volcker shock",
 "level": 3,
 "hook": "To kill 1970s inflation, one central banker pushed interest rates to about 20% and took the blame for a recession.",
@@ -4559,7 +4559,7 @@
 },
 {
 "id": "x20261212d",
-"topic": "history",
+"topic": "economics",
 "title": "Charles Ponzi: the man who became a scam",
 "level": 2,
 "hook": "In 1920 a Boston clerk promised 50% returns in 45 days, and his name has meant fraud ever since.",
@@ -4595,7 +4595,7 @@
 },
 {
 "id": "x20261212e",
-"topic": "history",
+"topic": "economics",
 "title": "Mansa Musa: so rich he crashed gold's price",
 "level": 3,
 "hook": "A 14th-century king spent so much gold on one journey that he caused inflation in Cairo for years.",
@@ -4933,7 +4933,7 @@
 },
 {
 "id": "x20261212n",
-"topic": "history",
+"topic": "economics",
 "title": "Nick Leeson: one trader sinks a 233-year-old bank",
 "level": 2,
 "hook": "In 1995 one of Britain's oldest banks was sold for £1 because of a single trader's hidden account.",
@@ -4969,7 +4969,7 @@
 },
 {
 "id": "x20261212o",
-"topic": "history",
+"topic": "economics",
 "title": "LTCM: when the geniuses needed rescuing",
 "level": 3,
 "hook": "A hedge fund run by two Nobel prize winners lost about $4.6 billion in months and nearly froze Wall Street.",
@@ -5303,7 +5303,7 @@
 },
 {
 "id": "x20261213d",
-"topic": "history",
+"topic": "economics",
 "title": "Enron: profits that existed on paper",
 "level": 3,
 "hook": "Fortune named Enron America's most innovative company six years running. Then it collapsed in weeks.",
@@ -5339,7 +5339,7 @@
 },
 {
 "id": "x20261213e",
-"topic": "history",
+"topic": "economics",
 "title": "The dot-com bubble",
 "level": 2,
 "hook": "In 2000 a company selling pet food online floated on the stock market, and was gone within the year.",
@@ -5637,7 +5637,7 @@
 },
 {
 "id": "x20261214c",
-"topic": "history",
+"topic": "economics",
 "title": "Herstatt: the bank collapse that named a risk",
 "level": 3,
 "hook": "In 1974 a small German bank shut mid-afternoon, and traders in New York learnt the hard way that time zones can lose you money.",
@@ -5673,7 +5673,7 @@
 },
 {
 "id": "x20261214d",
-"topic": "history",
+"topic": "economics",
 "title": "Henry VIII's Great Debasement",
 "level": 2,
 "hook": "Henry VIII paid for his wars by quietly swapping the silver in England's coins for copper.",
@@ -5971,7 +5971,7 @@
 },
 {
 "id": "x20261215b",
-"topic": "history",
+"topic": "economics",
 "title": "Creditanstalt 1931: the bank that sank Europe",
 "level": 3,
 "hook": "The worst stage of the Great Depression in Europe began with one set of accounts in Vienna.",
@@ -6345,7 +6345,7 @@
 },
 {
 "id": "x20261215l",
-"topic": "history",
+"topic": "economics",
 "title": "The brothers who tried to buy the world's silver",
 "level": 2,
 "hook": "In 1980 two Texan oil heirs owned so much silver that thieves began raiding family cutlery drawers.",
@@ -6381,7 +6381,7 @@
 },
 {
 "id": "x20261215m",
-"topic": "history",
+"topic": "economics",
 "title": "Suez 1956: the invasion stopped by the pound",
 "level": 3,
 "hook": "Britain was winning the fighting in Egypt when it ran into an enemy it couldn't shoot: its own currency.",
@@ -6719,7 +6719,7 @@
 },
 {
 "id": "x20261216b",
-"topic": "history",
+"topic": "economics",
 "title": "Tally sticks: the accounts that burned down Parliament",
 "level": 2,
 "hook": "In 1834, Britain tried to throw out its old accounting system and destroyed the Houses of Parliament instead.",
@@ -6755,7 +6755,7 @@
 },
 {
 "id": "x20261216c",
-"topic": "history",
+"topic": "economics",
 "title": "Potosí: the silver mountain that couldn't save Spain",
 "level": 3,
 "hook": "Spain controlled the richest silver mine on Earth, and its king still defaulted four times.",
@@ -7093,7 +7093,7 @@
 },
 {
 "id": "x20261216l",
-"topic": "history",
+"topic": "economics",
 "title": "Darien: the jungle colony that cost Scotland its independence",
 "level": 2,
 "hook": "In the 1690s, Scots poured a huge share of their country's cash into a swampy strip of Panama.",
@@ -7129,7 +7129,7 @@
 },
 {
 "id": "x20261216m",
-"topic": "history",
+"topic": "economics",
 "title": "1797: the week Britain stopped paying in gold",
 "level": 3,
 "hook": "A tiny, bungled French invasion of Wales helped break the Bank of England's most famous promise.",
@@ -7463,7 +7463,7 @@
 },
 {
 "id": "x20261217b",
-"topic": "history",
+"topic": "economics",
 "title": "Isaac Newton, forger-hunter",
 "level": 2,
 "hook": "The man who explained gravity also spent years chasing criminals through London's underworld.",
@@ -7499,7 +7499,7 @@
 },
 {
 "id": "x20261217c",
-"topic": "history",
+"topic": "economics",
 "title": "Assignats: the revolution that printed itself broke",
 "level": 3,
 "hook": "Revolutionary France had a clever plan: turn confiscated church land into money. Then it couldn't stop.",
@@ -7837,7 +7837,7 @@
 },
 {
 "id": "x20261217l",
-"topic": "history",
+"topic": "economics",
 "title": "Poyais: the con man who sold a country",
 "level": 2,
 "hook": "In 1822 Londoners could buy land, bonds and even banknotes from a country that didn't exist.",
@@ -7873,7 +7873,7 @@
 },
 {
 "id": "x20261217m",
-"topic": "history",
+"topic": "economics",
 "title": "Jakob Fugger: the banker who bought an emperor",
 "level": 3,
 "hook": "In 1519 the most powerful job in Europe went to the candidate with the better lender.",
@@ -8279,7 +8279,7 @@
 },
 {
 "id": "x20261218d",
-"topic": "history",
+"topic": "economics",
 "title": "Lydia: where coins were born",
 "level": 2,
 "hook": "The phrase 'rich as Croesus' comes from the kingdom that, as far as we know, invented coins.",
@@ -8315,7 +8315,7 @@
 },
 {
 "id": "x20261218e",
-"topic": "history",
+"topic": "economics",
 "title": "Kipper und Wipper: the coin-clipping crisis",
 "level": 3,
 "hook": "In the 1620s, German states tried to fund a war by quietly shrinking their coins, and the whole money system unravelled.",
