@@ -8902,6 +8902,376 @@
 }
 ],
 "added": "2026-12-18"
+},
+{
+"id": "x20261218u",
+"topic": "news",
+"title": "Ukraine moves a step closer to the EU",
+"level": 1,
+"hook": "EU leaders have agreed to open the final chapters of Ukraine's membership talks, but joining is still years away.",
+"body": "At a summit in Brussels on 16 December 2026, EU leaders agreed to open the last two of six 'clusters' in Ukraine's membership talks, covering agriculture and the environment, by the end of the year. Moldova, whose bid is tied to Ukraine's, gets the same step. Ambassadors still have to formally sign it off.\n\nClusters group together areas of EU law a candidate must adopt. Opening one starts detailed negotiations; it isn't membership. Hungary had blocked progress, but lifted its veto after a deal with Kyiv on rights for ethnic Hungarians in Ukraine. Several countries worried about farming were won over with extra safeguards.\n\nSupporters say bringing Ukraine closer strengthens Europe's security and rewards reforms made in wartime. Sceptics point to the strain on EU farming, and the Commission has told Kyiv it is behind on agreed reforms.",
+"example": "It's like unlocking the final modules of a degree: the hardest exams are still to come.",
+"fact": "Ukraine applied to join the EU in February 2022, days after Russia's full-scale invasion, and became an official candidate that June.",
+"quiz": {
+"q": "What does opening a negotiating cluster mean?",
+"opts": [
+"Detailed talks begin on that area of EU law",
+"The country becomes a full member",
+"The country gets seats in the European Parliament",
+"Border checks are removed"
+],
+"a": 0,
+"why": "Opening a cluster starts negotiations; membership needs every cluster closed and a treaty ratified."
+},
+"followups": [
+{
+"q": "Why can one country block it?",
+"a": "Big enlargement decisions need unanimity among all 27 member states. That gives each government a veto, which can be used to press for concessions on other issues. Hungary used its veto to push for guarantees on the rights of the ethnic Hungarian minority in western Ukraine."
+},
+{
+"q": "How long could membership take?",
+"a": "Usually many years. Every area must be negotiated and closed, then all member states and Ukraine must ratify an accession treaty, sometimes by referendum. Ukraine hopes to finish negotiations by the end of 2028, but joining during an active war is widely seen as very difficult."
+},
+{
+"q": "Why is farming such a sticking point?",
+"a": "Ukraine has vast, fertile farmland and very large farms. Farmers in countries like Poland fear they couldn't compete, and EU farm support would have to stretch much further. That's why extra safeguards and transition periods were written into the EU's negotiating position."
+}
+],
+"sources": [
+{
+"name": "Euronews",
+"url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+},
+{
+"name": "Newzino",
+"url": "https://newzino.com/story/eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid-492db0"
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218v",
+"topic": "history",
+"title": "Caesar crosses the Rubicon",
+"level": 1,
+"hook": "A small river in northern Italy was a legal line, and crossing it with an army meant civil war.",
+"body": "By 49 BC Julius Caesar had conquered Gaul and was the most famous general in Rome. His enemies in the Senate ordered him to give up his army and come home as a private citizen, where they could prosecute him.\n\nRoman law banned a general from bringing his troops into Italy proper. The border was the Rubicon, a modest stream. In January 49 BC Caesar led a legion across it. According to Suetonius, he said 'alea iacta est': the die is cast.\n\nThere was no going back. Pompey and much of the Senate fled Rome, and Caesar won the civil war that followed. 'Crossing the Rubicon' still means passing a point of no return.",
+"example": "Resigning in a dramatic all-staff email is crossing the Rubicon: you can't quietly undo it.",
+"fact": "Nobody was sure which river was the Rubicon for centuries; in 1933 Italy officially renamed the Fiumicino river the Rubicone.",
+"quiz": {
+"q": "What does 'crossing the Rubicon' mean today?",
+"opts": [
+"Passing a point of no return",
+"Making a peace deal",
+"Changing your mind",
+"Winning a close vote"
+],
+"a": 0,
+"why": "Caesar's crossing committed him to civil war, with no way back."
+},
+"followups": [
+{
+"q": "Why couldn't Caesar just disarm?",
+"a": "As a serving magistrate and general he was immune from prosecution. Once he became a private citizen, his enemies planned to put him on trial over things he'd done as consul. Disarming could have meant exile or worse, so keeping his army felt like his only protection."
+},
+{
+"q": "Did he really say 'the die is cast'?",
+"a": "Suetonius reports the Latin 'alea iacta est'. Plutarch says Caesar spoke in Greek, quoting the playwright Menander: 'let the die be cast'. Either way, both sources picture him treating the moment as a gamble he couldn't take back."
+},
+{
+"q": "What happened to Pompey?",
+"a": "Caesar defeated Pompey at the Battle of Pharsalus in Greece in 48 BC. Pompey fled to Egypt hoping for help, but advisers of the young king Ptolemy XIII had him killed as he came ashore. Caesar was reportedly appalled when presented with his rival's head."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218w",
+"topic": "history",
+"title": "The Ides of March",
+"level": 2,
+"hook": "The men who stabbed Caesar thought they were saving the Roman Republic. They finished it off.",
+"body": "After winning the civil war, Caesar was made dictator for life in early 44 BC. Many senators feared he wanted to be king, a word Romans hated. A group of perhaps 60 conspirators, led by Brutus and Cassius, decided to kill him.\n\nOn 15 March 44 BC, the Ides, Caesar went to a Senate meeting in the hall attached to Pompey's theatre. The conspirators surrounded him and stabbed him 23 times, according to Suetonius. He fell at the foot of a statue of Pompey, his old rival.\n\nThe plotters expected Rome to cheer. Instead, crowds turned on them after Caesar's funeral, and years of civil war followed. The winner, Caesar's adopted heir Octavian, became Augustus, Rome's first emperor.",
+"example": "It's the classic case of a plan achieving the exact opposite of its goal.",
+"fact": "Suetonius says a doctor who examined the body concluded that only one of the 23 wounds was fatal: the second, in the chest.",
+"quiz": {
+"q": "Who became Rome's first emperor after Caesar's death?",
+"opts": [
+"Octavian (Augustus)",
+"Brutus",
+"Mark Antony",
+"Pompey"
+],
+"a": 0,
+"why": "Caesar's heir Octavian won the civil wars and took the name Augustus in 27 BC."
+},
+"followups": [
+{
+"q": "Did Caesar say 'Et tu, Brute?'",
+"a": "Probably not. That line comes from Shakespeare. Suetonius says Caesar died without a word, though he adds that some reported him saying in Greek, 'You too, child?' to Brutus. Ancient writers themselves weren't sure."
+},
+{
+"q": "Was he really warned?",
+"a": "According to Suetonius, a soothsayer named Spurinna warned Caesar of danger lasting until the Ides of March. On the day, Caesar joked that the Ides had come; Spurinna replied that they hadn't yet gone. Plutarch also tells of his wife Calpurnia's bad dreams."
+},
+{
+"q": "What happened to Brutus and Cassius?",
+"a": "They left Rome and raised armies in the east. In 42 BC they were defeated by Mark Antony and Octavian at Philippi in Greece. Both took their own lives after the battles, and the Republic's last serious defenders were gone."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218x",
+"topic": "history",
+"title": "Genghis Khan: from outcast to conqueror",
+"level": 1,
+"hook": "The boy who would rule from China to Persia grew up abandoned on the steppe, hunting marmots to survive.",
+"body": "Genghis Khan was born Temüjin, around 1162. When he was a boy his father was poisoned by enemies, and their clan abandoned the family on the Mongolian steppe. They survived by foraging. As a young man Temüjin was captured and held in a wooden collar, then escaped.\n\nHe built power through loyalty rather than birth. He promoted followers on merit, organised warriors into units of ten, a hundred and a thousand, and mixed clans so old rivalries faded. In 1206 the Mongol tribes proclaimed him Genghis Khan.\n\nHis disciplined horse archers then struck northern China and Central Asia. After his death in 1227, his heirs expanded the empire into the largest connected land empire in history.",
+"example": "His habit of promoting talented outsiders over relatives is something modern organisations still try to copy.",
+"fact": "The Mongols ran a relay network of horse stations, the Yam, that let messages cross the empire remarkably fast.",
+"quiz": {
+"q": "What was Genghis Khan's birth name?",
+"opts": [
+"Temüjin",
+"Kublai",
+"Ögedei",
+"Batu"
+],
+"a": 0,
+"why": "He was born Temüjin and given the title Genghis Khan in 1206."
+},
+"followups": [
+{
+"q": "How did such a small people win so much?",
+"a": "Mongol armies were superb horse archers, each rider bringing several horses so they could move fast. They used feigned retreats to lure enemies into traps, gathered intelligence carefully, and adopted Chinese and Persian siege engineers to break walled cities."
+},
+{
+"q": "Was he as brutal as his reputation?",
+"a": "Many conquests were extremely bloody: cities that resisted, such as Nishapur and Urgench, were destroyed and their people massacred. But he also allowed freedom of religion and protected travellers. Historians still argue over how to weigh his violence against his achievements."
+},
+{
+"q": "Who carried on after him?",
+"a": "His son Ögedei became Great Khan and pushed into Russia and Europe. His grandson Kublai conquered all of China and founded the Yuan dynasty. Eventually the empire split into separate khanates, including the Golden Horde in Russia."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218y",
+"topic": "history",
+"title": "Cleopatra: the last pharaoh",
+"level": 1,
+"hook": "Egypt's most famous queen wasn't ethnically Egyptian, yet she was the first of her dynasty to speak its language.",
+"body": "Cleopatra VII belonged to the Ptolemies, a Macedonian Greek dynasty that took Egypt after Alexander the Great's death. Plutarch says she spoke many languages and was the first of her line to learn Egyptian.\n\nForced out of power by her brother in 48 BC, she had herself smuggled into the palace in Alexandria, hidden in a bedding sack, to meet Julius Caesar. They became allies and lovers. After Caesar's murder she allied with Mark Antony, who was challenging Octavian for control of Rome.\n\nIn 31 BC Octavian crushed their fleet at Actium. As his army closed in on Alexandria in 30 BC, Antony and then Cleopatra took their own lives, and Egypt became a Roman province.",
+"example": "Her alliances with Caesar and Antony were as much about keeping Egypt independent as about romance.",
+"fact": "Plutarch wrote that her beauty wasn't incomparable; it was her conversation and voice that people found irresistible.",
+"quiz": {
+"q": "Which dynasty did Cleopatra belong to?",
+"opts": [
+"The Ptolemies",
+"The Pharaohs of the Old Kingdom",
+"The Julio-Claudians",
+"The Seleucids"
+],
+"a": 0,
+"why": "The Ptolemies, of Macedonian Greek origin, ruled Egypt for nearly three centuries."
+},
+"followups": [
+{
+"q": "Was it really an asp?",
+"a": "The story of a venomous snake comes from ancient writers, but even Plutarch admitted nobody knew for certain how she died. Some suggested a poisoned pin or ointment. Historians still debate it; the asp is the version that stuck."
+},
+{
+"q": "Did she have children with Caesar?",
+"a": "Yes. She had a son, Ptolemy XV Caesar, known as Caesarion, whom she said was Caesar's. After Cleopatra's death, Octavian had him killed, reportedly because 'too many Caesars' were a threat to his own position as Caesar's heir."
+},
+{
+"q": "What was the Battle of Actium?",
+"a": "A sea battle off western Greece in 31 BC. Octavian's fleet, commanded by Agrippa, faced Antony and Cleopatra's. During the battle Cleopatra's ships broke away and Antony followed, leaving much of his force to surrender. It decided who would rule the Roman world."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218z",
+"topic": "philosophy",
+"title": "Machiavelli: feared or loved?",
+"level": 2,
+"hook": "He wrote the most notorious book on power while recovering from torture and in exile.",
+"body": "Niccolò Machiavelli served Florence's republic as a diplomat. When the Medici family returned to power in 1512 he lost his job, and in 1513 he was arrested on suspicion of plotting, tortured and then released. In exile on his farm he wrote The Prince.\n\nIts most famous question: is it better for a ruler to be loved or feared? Ideally both, he says, but if you must choose, it's safer to be feared, because people's love is fickle while fear of punishment holds. But a ruler must never be hated.\n\nMachiavelli described how power actually works, not how moralists wished it did. That's why 'Machiavellian' became an insult, and why political thinkers still argue whether he was a cynic, a realist or a satirist.",
+"example": "A manager who is liked but never enforces deadlines may find, in Machiavelli's terms, that love alone doesn't get things done.",
+"fact": "Machiavelli also wrote the Discourses on Livy, a long defence of republics, which makes his true views a puzzle.",
+"quiz": {
+"q": "According to The Prince, what must a ruler avoid above all?",
+"opts": [
+"Being hated",
+"Being feared",
+"Being loved",
+"Going to war"
+],
+"a": 0,
+"why": "He said fear is safer than love, but hatred threatens a ruler's survival."
+},
+"followups": [
+{
+"q": "Did he say the ends justify the means?",
+"a": "Not in those words. In The Prince he writes that people judge rulers by results, so if a prince keeps his state, his methods will be praised. That's close in spirit, but the famous slogan is a later summary rather than a direct quote."
+},
+{
+"q": "Why do some think The Prince is satire?",
+"a": "Rousseau and others suggested that by laying out tyranny so frankly, Machiavelli was exposing it to the public. His other work praises republics and liberty, which seems to clash with a guide for princes. Most scholars today read it as sincere but debate his aims."
+},
+{
+"q": "Who was The Prince dedicated to?",
+"a": "Lorenzo de' Medici, ruler of Florence and grandson of Lorenzo the Magnificent. Machiavelli likely hoped the book would win him back a government job. It didn't work, and The Prince was only published in 1532, after his death."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218aa",
+"topic": "philosophy",
+"title": "Zhuangzi's butterfly dream",
+"level": 1,
+"hook": "A Chinese philosopher woke from a dream and couldn't be sure he wasn't a butterfly dreaming it was a man.",
+"body": "Zhuangzi was a Daoist thinker who lived in China in the 4th century BC. In one of philosophy's most famous passages, he dreams he is a butterfly, fluttering happily, with no idea he is Zhuangzi.\n\nThen he wakes, solid and unmistakably himself. But he asks: was I Zhuangzi dreaming I was a butterfly, or am I a butterfly now dreaming I am Zhuangzi? He calls this 'the transformation of things'.\n\nUnlike Descartes, who later used dreams to doubt everything and rebuild certainty, Zhuangzi seems relaxed about not knowing. His point may be that fixed identities and sharp boundaries are less solid than we think, and that we can flow with change instead of fearing it.",
+"example": "Ever woken from a vivid dream and needed a second to be sure which world was real? That's Zhuangzi's puzzle.",
+"fact": "The book called the Zhuangzi is full of jokes, talking animals and absurd characters, which makes it unusually funny for ancient philosophy.",
+"quiz": {
+"q": "Which tradition does Zhuangzi belong to?",
+"opts": [
+"Daoism",
+"Confucianism",
+"Stoicism",
+"Buddhism"
+],
+"a": 0,
+"why": "Zhuangzi is, with Laozi, one of the founding figures of Daoist thought."
+},
+"followups": [
+{
+"q": "How is this different from Descartes?",
+"a": "Descartes wanted certainty: he doubted everything, including whether he was dreaming, until he found 'I think, therefore I am'. Zhuangzi doesn't seek a solid foundation. He seems to enjoy the uncertainty and treats change between states as natural."
+},
+{
+"q": "What else did Zhuangzi say?",
+"a": "One famous story has him tell his friend Huizi he knows the fish in a river are happy. Huizi asks how he can know, since he isn't a fish. Zhuangzi replies: you're not me, so how do you know I don't know? It's a playful debate about knowing other minds."
+},
+{
+"q": "How did he react to death?",
+"a": "When his wife died, a friend found him singing and drumming on a pot. Zhuangzi said he had grieved at first, but then saw her death as part of nature's cycle, like the seasons, and that weeping would show he didn't understand fate."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218ab",
+"topic": "psychology",
+"title": "The halo effect",
+"level": 1,
+"hook": "One good trait can make people see everything else about you in a better light.",
+"body": "In 1920 psychologist Edward Thorndike studied how army officers rated their soldiers. He noticed something odd: soldiers rated highly on physique also tended to be rated highly on intelligence, loyalty and leadership. The officers seemed unable to judge each quality separately.\n\nThorndike called it the halo effect. One striking positive trait, like looks or charm, casts a glow over our judgement of everything else. It works in reverse too: one bad trait can drag down the rest, sometimes called the horns effect.\n\nIn a 1977 study, students watched a lecturer acting either warm or cold. When he was warm, they rated his appearance, manner and accent as appealing; when cold, as irritating. And they insisted his warmth hadn't influenced them.",
+"example": "A confident first answer in an interview can make the panel see your later, shakier answers as better than they were.",
+"fact": "In the 1977 Nisbett and Wilson study, students believed the influence ran the other way: that disliking his accent made them dislike the lecturer.",
+"quiz": {
+"q": "Who first named the halo effect?",
+"opts": [
+"Edward Thorndike",
+"Sigmund Freud",
+"B. F. Skinner",
+"Daniel Kahneman"
+],
+"a": 0,
+"why": "Thorndike described it in 1920 after studying officers' ratings of soldiers."
+},
+"followups": [
+{
+"q": "Where does the halo effect matter most?",
+"a": "Anywhere people make judgements quickly: job interviews, exam marking, juries, elections and dating. Attractive or confident people can be assumed to be more competent or honest. That's why some orchestras hold auditions behind screens and some exams are marked anonymously."
+},
+{
+"q": "How can you reduce it?",
+"a": "Judge qualities one at a time, using clear criteria written in advance. Mark all answers to question one before moving to question two, rather than marking one whole script at a time. Anonymising work and getting several independent judges also helps."
+},
+{
+"q": "Is it linked to other biases?",
+"a": "Yes. It works alongside confirmation bias: once we've formed a glowing first impression, we notice evidence that fits it and overlook evidence that doesn't. First impressions can therefore become self-reinforcing, for better or worse."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218ac",
+"topic": "psychology",
+"title": "Split brains: two minds in one head?",
+"level": 3,
+"hook": "When surgeons cut the bridge between the two halves of the brain, each half started acting on its own.",
+"body": "In the 1960s some patients with severe epilepsy had their corpus callosum cut, the thick bundle linking the brain's two hemispheres. Roger Sperry and Michael Gazzaniga then tested them by showing images to only one half of the brain.\n\nIn most people, language sits mainly in the left hemisphere. So when a picture was flashed only to the right hemisphere, patients said they'd seen nothing, yet their left hand, controlled by the right hemisphere, could pick out the matching object.\n\nMost striking was the 'interpreter'. One patient's left hemisphere saw a chicken claw and his right saw a snowy scene. He picked a chicken and a shovel, then his speaking left brain invented a reason: you need a shovel to clean out the chicken shed.",
+"example": "We may all be doing a milder version: our brains invent tidy explanations for actions whose real causes we never saw.",
+"fact": "Roger Sperry shared the 1981 Nobel Prize in Physiology or Medicine for his split-brain research.",
+"quiz": {
+"q": "What does the corpus callosum do?",
+"opts": [
+"Connects the two hemispheres",
+"Controls breathing",
+"Stores long-term memories",
+"Processes vision only"
+],
+"a": 0,
+"why": "It's the main bridge of nerve fibres carrying signals between the left and right hemispheres."
+},
+"followups": [
+{
+"q": "Did patients notice anything in daily life?",
+"a": "Surprisingly little. Most seemed normal in everyday life, because both hemispheres usually get the same information through moving eyes and hearing. The strange effects mostly showed up in careful lab tests that sent information to only one hemisphere."
+},
+{
+"q": "Are there really two people inside?",
+"a": "That's the philosophical puzzle. Some researchers argue split-brain patients have two separate streams of consciousness. Others, citing newer studies, think consciousness stays unified while information is split. There's still no agreed answer."
+},
+{
+"q": "Is this the same as 'left-brained' people?",
+"a": "No. Hemispheres do specialise somewhat, with language mostly on the left in most people. But the pop idea of logical 'left-brained' and creative 'right-brained' personalities isn't supported; healthy brains use both halves together constantly."
+}
+],
+"added": "2026-12-18"
+},
+{
+"id": "x20261218ad",
+"topic": "politics",
+"title": "Rome's republic: power split in two",
+"level": 1,
+"hook": "Rome was so afraid of kings that it put two leaders in charge at once, and let each block the other.",
+"body": "After expelling its last king around 509 BC, Rome built a system to stop anyone grabbing total power. The top officials, the consuls, came in pairs, were elected for one year only, and each could veto the other.\n\nTribunes of the plebs, elected by ordinary citizens, could veto actions of officials too. The Senate gave advice that carried huge weight. In a crisis Rome could appoint a dictator, but only for up to six months.\n\nThe system worked for centuries, until ambitious generals with loyal armies, like Sulla and Caesar, broke its rules. Its ideas lived on: the American founders studied Rome closely when designing checks and balances, and the word 'Senate' is still used in many countries.",
+"example": "The US president's veto and Congress's power to override it echo Rome's idea of officials checking each other.",
+"fact": "Romans dated years by the names of that year's two consuls, so 'in the consulship of X and Y' meant a particular year.",
+"quiz": {
+"q": "How long did a Roman consul normally serve?",
+"opts": [
+"One year",
+"Four years",
+"Ten years",
+"For life"
+],
+"a": 0,
+"why": "Short, paired terms were designed to stop anyone building lasting personal power."
+},
+"followups": [
+{
+"q": "Who was Cincinnatus?",
+"a": "A Roman legend says Cincinnatus was ploughing his farm when called to be dictator to rescue a trapped army in 458 BC. He won and gave up power after about two weeks, returning to his plough. He became a symbol of leaders who don't cling to power."
+},
+{
+"q": "What was the 'veto' originally?",
+"a": "Veto is Latin for 'I forbid'. A tribune could say it to block an action by a magistrate, even a consul, protecting ordinary citizens. Tribunes were also sacrosanct: harming one was a serious religious crime, which made their veto hard to ignore."
+},
+{
+"q": "Why did the system break down?",
+"a": "As Rome grew into a vast empire, generals commanded armies loyal to them personally. Rivalries turned violent, with Sulla marching on Rome in 88 BC and Caesar crossing the Rubicon in 49 BC. The rules depended on restraint, and once that went, the checks failed."
+}
+],
+"added": "2026-12-18"
 }
 ]
 }

@@ -5508,6 +5508,255 @@
 "example": "He gave a sardonic smile when told the meeting would be 'quick'.",
 "origin": "From Greek 'sardonios', linked to a Sardinian plant said to twist the faces of those who ate it into a grim grin.",
 "added": "2026-12-18"
+},
+{
+"id": "q20261218ze",
+"topic": "history",
+"type": "myth",
+"text": "Julius Caesar was a Roman emperor.",
+"answer": false,
+"why": "Caesar was a general and dictator. His adopted heir Augustus became Rome's first emperor in 27 BC.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zf",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Battle of Hastings",
+"Genghis Khan's birth"
+],
+"a": 0,
+"why": "Hastings was in 1066; Genghis Khan was born around 1162.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zg",
+"topic": "history",
+"type": "wow",
+"text": "Winston Churchill won the Nobel Prize, but not for peace: he won the 1953 Nobel Prize in Literature.",
+"why": "It recognised his historical writing and his speeches.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zh",
+"topic": "history",
+"type": "myth",
+"text": "Spartan boys were encouraged to steal food, and punished if they got caught.",
+"answer": true,
+"why": "Ancient writers such as Xenophon and Plutarch say this trained cunning and toughness; the punishment was for being caught.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zi",
+"topic": "history",
+"type": "pick",
+"q": "Which battle came first?",
+"opts": [
+"Marathon",
+"Thermopylae"
+],
+"a": 0,
+"why": "Marathon was fought in 490 BC; Thermopylae ten years later, in 480 BC.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zj",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: roughly how old was Napoleon when he seized power as First Consul in 1799?",
+"opts": [
+"30",
+"42",
+"51"
+],
+"a": 0,
+"why": "Born in August 1769, he took power in November 1799, aged 30.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zk",
+"topic": "history",
+"type": "wow",
+"text": "Cleopatra's family, the Ptolemies, were Macedonian Greeks who ruled Egypt for nearly 300 years.",
+"why": "The dynasty was founded by Ptolemy, one of Alexander the Great's generals.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zl",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who said 'Man is the measure of all things'?",
+"opts": [
+"Protagoras",
+"Socrates",
+"Aristotle"
+],
+"a": 0,
+"why": "The Sophist Protagoras suggested truth depends on the person perceiving it.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zm",
+"topic": "philosophy",
+"type": "myth",
+"text": "Aristotle believed heavier objects fall faster than lighter ones.",
+"answer": true,
+"why": "He did. Galileo and others challenged the idea much later.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zn",
+"topic": "philosophy",
+"type": "wow",
+"text": "Hypatia of Alexandria, a leading mathematician and philosopher, was murdered by a Christian mob in AD 415.",
+"why": "She taught Neoplatonist philosophy and was caught up in a violent political feud in the city.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zo",
+"topic": "psychology",
+"type": "myth",
+"text": "A full moon makes people behave more strangely.",
+"answer": false,
+"why": "Large studies of hospital and police records have found no reliable link between the Moon's phase and behaviour.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zp",
+"topic": "psychology",
+"type": "pick",
+"q": "The Zeigarnik effect says we tend to remember which better?",
+"opts": [
+"Unfinished tasks",
+"Finished tasks",
+"Tasks done in the morning"
+],
+"a": 0,
+"why": "Bluma Zeigarnik found interrupted tasks stuck in memory more than completed ones.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zq",
+"topic": "psychology",
+"type": "wow",
+"text": "Ivan Pavlov's Nobel Prize in 1904 wasn't for his famous conditioning of dogs. It was for his research on digestion.",
+"why": "His conditioning discoveries grew out of studying how dogs salivate.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zr",
+"topic": "politics",
+"type": "pick",
+"q": "How long is a US senator's term?",
+"opts": [
+"6 years",
+"4 years",
+"2 years"
+],
+"a": 0,
+"why": "Senators serve six years, with about a third of the Senate up for election every two years.",
+"added": "2026-12-18"
+},
+{
+"id": "q20261218zs",
+"topic": "politics",
+"type": "myth",
+"text": "The ancient Greek word that gave us 'idiot' originally meant a private person, not involved in public life.",
+"answer": true,
+"why": "'Idiōtēs' described an ordinary private citizen or layperson, as opposed to someone active in politics or an expert.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218m",
+"topic": "politics",
+"type": "word",
+"word": "Junta",
+"pos": "noun",
+"defn": "A military group that rules a country after taking power by force.",
+"wrong": [
+"A coalition of parties formed after an inconclusive election.",
+"A committee of judges that reviews new laws."
+],
+"example": "The junta suspended the constitution and promised elections 'in due course'.",
+"origin": "From Spanish 'junta', a meeting or council, from Latin 'iuncta', joined.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218n",
+"topic": "politics",
+"type": "word",
+"word": "Secession",
+"pos": "noun",
+"defn": "The formal withdrawal of a region or group from a larger state or organisation.",
+"wrong": [
+"The transfer of power from one elected leader to the next.",
+"A temporary suspension of a parliament's sittings."
+],
+"example": "The referendum asked voters whether they supported secession from the federation.",
+"origin": "From Latin 'secessio', from 'secedere', to go apart; Roman plebeians staged 'secessions' by leaving the city in protest.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218o",
+"topic": "politics",
+"type": "word",
+"word": "Ombudsman",
+"pos": "noun",
+"defn": "An official who investigates complaints from the public against government bodies or other organisations.",
+"wrong": [
+"A senior official who manages a party's election campaign.",
+"A diplomat who represents a country at international summits."
+],
+"example": "After months of delays, she took her complaint about the council to the ombudsman.",
+"origin": "From Swedish, meaning 'representative'; Sweden created a parliamentary ombudsman in 1809.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218p",
+"topic": "words",
+"type": "word",
+"word": "Obstreperous",
+"pos": "adjective",
+"defn": "Noisy and difficult to control, especially in a stubborn way.",
+"wrong": [
+"Quietly thoughtful and slow to give an opinion.",
+"Overly formal and fussy about manners."
+],
+"example": "The meeting was delayed by a handful of obstreperous protesters at the back.",
+"origin": "From Latin 'obstreperus', clamorous, from 'obstrepere', to make a noise against.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218q",
+"topic": "words",
+"type": "word",
+"word": "Ersatz",
+"pos": "adjective",
+"defn": "Made or used as an inferior substitute for something else.",
+"wrong": [
+"Genuine and of exceptionally high quality.",
+"Old-fashioned and no longer in common use."
+],
+"example": "The café served an ersatz version of carbonara made with cream and ham.",
+"origin": "From German 'Ersatz', replacement; it spread in English during the World Wars.",
+"added": "2026-12-18"
+},
+{
+"id": "w20261218r",
+"topic": "words",
+"type": "word",
+"word": "Pertinacious",
+"pos": "adjective",
+"defn": "Holding firmly to a purpose or opinion, determined and persistent.",
+"wrong": [
+"Easily distracted and quick to change direction.",
+"Cautious and reluctant to take any risks."
+],
+"example": "A pertinacious journalist, she kept asking until the minister finally answered.",
+"origin": "From Latin 'pertinax', very tenacious, from 'per' (thoroughly) and 'tenax' (holding fast).",
+"added": "2026-12-18"
 }
 ]
 }
