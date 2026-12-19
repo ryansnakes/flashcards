@@ -10012,6 +10012,376 @@
 }
 ],
 "added": "2026-12-19"
+},
+{
+"id": "x20261219k",
+"topic": "news",
+"title": "Congress overrides Trump on the Epstein files",
+"level": 1,
+"hook": "A president said no to a law, and fewer than 12 hours later Congress said no to him.",
+"body": "On Wednesday 16 December, President Trump vetoed the second Epstein Files Transparency Act, a bill about releasing Justice Department files on Jeffrey Epstein. Under the US Constitution, Congress can override a veto with a two-thirds vote in both chambers. On Thursday the House voted 415–5 and the Senate 98–1, so the bill became law.\n\nThe new law lets Epstein's victims and state attorneys general sue in federal court to force the release of files they say are being wrongly withheld or redacted. It sets no date for releasing more documents.\n\nSupporters, from both parties, say the public expects full transparency and Congress was asserting its power as an equal branch. Trump called the bill unconstitutional and said it could expose victims' and witnesses' private information. Attorney General Todd Blanche says parts will be fought in court.",
+"example": "Republican Thomas Massie and Democrat Ro Khanna co-sponsored the bill, while Republican Speaker Mike Johnson criticised it yet still voted to override.",
+"fact": "An override needs two-thirds of both houses, a bar so high that most presidential vetoes in US history have never been overturned.",
+"quiz": {
+"q": "What does a US veto override require?",
+"opts": [
+"A simple majority in the Senate",
+"Two-thirds of both the House and Senate",
+"A ruling by the Supreme Court",
+"Three-quarters of the states"
+],
+"a": 1,
+"why": "The Constitution lets Congress override a veto with a two-thirds vote in each chamber."
+},
+"followups": [
+{
+"q": "What did the first Epstein Files act do?",
+"a": "Trump signed the first Epstein Files Transparency Act in November 2025 after the House passed it 427–1. It required the Justice Department to release its Epstein records. The second act adds a way to enforce that: victims and state attorneys general can now sue in federal court if they believe files are being improperly held back."
+},
+{
+"q": "Why does the administration say it's unconstitutional?",
+"a": "In a letter, the attorney general and the White House counsel argued it breaches the separation of powers by trying to waive privileges they say come from the Constitution itself. They also warned it lets state officials pursue federal officials for doing their jobs and could tie the department up in litigation for years."
+},
+{
+"q": "What happens next?",
+"a": "The law is in force now, but the Justice Department has said it will comply with the parts it considers constitutional and challenge the rest in court. That means judges may end up deciding how much of the law actually works. Expect lawsuits from both sides: from victims using the new powers, and from the government resisting parts of them."
+}
+],
+"sources": [
+{
+"name": "ABC News (via ABC7)",
+"url": "https://abc7.com/story/president-donald-trump-vetoes-2nd-epstein-files-transparency-act-shortly-before-was-set-become-law/20170860/"
+},
+{
+"name": "Forbes",
+"url": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219l",
+"topic": "history",
+"title": "Spartacus: the gladiator who shook Rome",
+"level": 1,
+"hook": "Seventy-odd men armed with kitchen knives started a war that took Rome's richest man to finish.",
+"body": "In 73 BC, a Thracian gladiator called Spartacus broke out of a training school in Capua with around 70 others, reportedly grabbing kitchen knives and spits on the way. They camped on Mount Vesuvius. When Roman troops blocked the only path down, the rebels twisted wild vines into ladders, climbed down the cliffs and attacked from behind.\n\nRunaway slaves flocked to him. His army swelled into tens of thousands and beat Roman force after Roman force, roaming the length of Italy.\n\nIn 71 BC Rome handed the war to Marcus Crassus, who crushed the rebels in southern Italy. Spartacus died in battle, though his body was never identified. Crassus crucified about 6,000 captives along the Appian Way, the road from Capua to Rome.",
+"example": "Imagine travelling the 200-odd kilometres from Capua to Rome with a cross by the roadside the whole way: that was Crassus's message.",
+"fact": "Pompey arrived late, mopped up some fleeing rebels and claimed credit for ending the war, which infuriated Crassus.",
+"quiz": {
+"q": "How did the rebels escape the Roman trap on Vesuvius?",
+"opts": [
+"They tunnelled through the rock",
+"They climbed down on ladders made of vines",
+"They bribed the guards",
+"They waited for a volcanic eruption"
+],
+"a": 1,
+"why": "Ancient accounts say they made ropes and ladders from wild vines and climbed down the cliffs."
+},
+"followups": [
+{
+"q": "Was Spartacus trying to abolish slavery?",
+"a": "There's no good evidence of that. Ancient writers suggest he may have wanted to lead his followers over the Alps to freedom in their homelands, but many refused to leave Italy. The idea of Spartacus as a fighter against slavery itself came much later, especially from 18th to 20th-century revolutionaries."
+},
+{
+"q": "How do we know about him?",
+"a": "Mainly from Roman and Greek historians such as Plutarch, Appian and Sallust, all writing from the Roman side, some long after the events. So details like the vine ladders come from sources that weren't eyewitnesses. That's why historians treat the colourful parts with care."
+},
+{
+"q": "Why is the film so famous?",
+"a": "Stanley Kubrick's 1960 film starring Kirk Douglas made Spartacus a symbol of resistance. Its famous 'I'm Spartacus!' scene, where every captive claims the name to protect him, is invented: no ancient source describes it. Spartacus didn't survive to be captured anyway."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219m",
+"topic": "history",
+"title": "The army that told Alexander no",
+"level": 3,
+"hook": "He beat the Persian Empire, but in the end Alexander was stopped by his own homesick soldiers.",
+"body": "By 326 BC, Alexander's army had marched from Macedonia to what is now Pakistan: years of battles, deserts and monsoon rain. At the Hyphasis river (the modern Beas), he wanted to push on further east into India. His men refused.\n\nAn officer named Coenus spoke for them. The soldiers had been away for years, many comrades were dead, and they wanted to see their families. Alexander sulked in his tent for three days, hoping shame would change their minds. It didn't.\n\nSo the conqueror of the known world turned back. He ordered twelve giant altars built on the riverbank to mark the furthest point of his campaign. The march home, including a brutal crossing of the Gedrosian desert, killed many more.",
+"example": "It's one of history's great ironies: no enemy army ever defeated Alexander in a major battle, but his own men ended his conquests.",
+"fact": "According to the historian Arrian, Alexander made sacrifices before crossing, and the omens conveniently came out bad, letting him turn back without losing face.",
+"quiz": {
+"q": "Where did Alexander's army refuse to go any further?",
+"opts": [
+"The Nile",
+"The Danube",
+"The Hyphasis (Beas) in India",
+"The Euphrates"
+],
+"a": 2,
+"why": "At the Hyphasis in 326 BC, his exhausted troops refused to march further east."
+},
+"followups": [
+{
+"q": "What was the Gedrosian desert disaster?",
+"a": "On the way back Alexander led part of his army through the Gedrosian desert in what is now southern Pakistan and Iran. Heat, thirst and a flash flood killed many soldiers and camp followers. Ancient writers suggest he chose the route partly to outdo legendary figures said to have crossed it."
+},
+{
+"q": "How long did Alexander live after turning back?",
+"a": "Only about three years. He reached Babylon and was planning new campaigns, possibly into Arabia, when he fell ill and died in June 323 BC, aged 32. The cause is still debated: fever, infection, heavy drinking and poison have all been suggested."
+},
+{
+"q": "Had his army complained before?",
+"a": "Yes. Tension had grown as Alexander adopted Persian dress and court customs, which many Macedonians resented. A later mutiny at Opis in 324 BC saw soldiers jeer him, and he responded by executing ringleaders and then holding a huge feast of reconciliation."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219n",
+"topic": "history",
+"title": "Austerlitz: Napoleon fakes weakness",
+"level": 2,
+"hook": "Napoleon won his greatest battle by deliberately handing the enemy the high ground.",
+"body": "On 2 December 1805, near the village of Austerlitz in today's Czech Republic, Napoleon faced the combined armies of Russia and Austria, with both emperors present. He was outnumbered.\n\nSo he set a trap. He gave up the key hill, the Pratzen Heights, and made his right flank look weak, inviting the allies to attack it. They took the bait, pulling troops off the heights to smash that flank.\n\nThen, as morning mist cleared and sun lit the hill, Marshal Soult's troops charged up the Pratzen and split the allied army in two. By the end of the day the allies were shattered, and Austria soon made peace. Napoleon called the day the finest of his career.",
+"example": "Napoleon even pretended to want negotiations before the battle, to convince the allies his army was nervous and fragile.",
+"fact": "The battle was fought exactly one year after Napoleon crowned himself Emperor of the French, on 2 December 1804.",
+"quiz": {
+"q": "What was the key to Napoleon's trap at Austerlitz?",
+"opts": [
+"A night attack",
+"Deliberately looking weak on one flank",
+"Flooding the battlefield",
+"Waiting for Prussian help"
+],
+"a": 1,
+"why": "He baited the allies into attacking his 'weak' right, then struck the centre they'd emptied."
+},
+"followups": [
+{
+"q": "Why is it called the Battle of the Three Emperors?",
+"a": "Three emperors were on the field: Napoleon of France, Tsar Alexander I of Russia and Francis II of the Holy Roman Empire, who was also Emperor of Austria. It's rare for that many monarchs to be present at one battle, and two of them watched their armies collapse."
+},
+{
+"q": "What happened to the Holy Roman Empire after?",
+"a": "Austerlitz led to the Treaty of Pressburg, and within a year Napoleon reorganised much of Germany into the Confederation of the Rhine. In August 1806 Francis II dissolved the Holy Roman Empire, which had existed in some form for about a thousand years."
+},
+{
+"q": "What is the 'sun of Austerlitz'?",
+"a": "The bright sun that broke through the mist as Soult's men climbed the Pratzen became a legend. Napoleon later invoked 'the sun of Austerlitz' before other battles to inspire his troops, including at Borodino in 1812, as a reminder of his most brilliant victory."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219o",
+"topic": "history",
+"title": "Rasputin: the man who wouldn't die?",
+"level": 1,
+"hook": "Poisoned, shot and thrown into an icy river: that's the legend, but the truth is stranger.",
+"body": "Grigori Rasputin was a Siberian peasant and self-styled holy man who won the trust of Russia's last Tsar and Tsarina. Their son Alexei had haemophilia, and Rasputin seemed able to calm his bleeding. To many nobles, his influence at court was a national scandal.\n\nIn December 1916, Prince Felix Yusupov and fellow conspirators lured him to the Yusupov palace in Petrograd. Yusupov later claimed they fed him cyanide cakes and wine, which did nothing, then shot him, only for Rasputin to rise and stagger into the courtyard. His body was dumped in a frozen river.\n\nBut much of that drama comes from Yusupov's own memoirs. The autopsy reportedly found gunshot wounds, including one to the head, and no clear sign of poison.",
+"example": "The legend of the unkillable monk made Yusupov's story sound heroic, which is one reason historians are suspicious of it.",
+"fact": "Despite his nickname 'the Mad Monk', Rasputin was never actually a monk: he was a married peasant with children.",
+"quiz": {
+"q": "Why did Rasputin have such influence over the royal family?",
+"opts": [
+"He commanded the army",
+"He seemed to ease their son's haemophilia",
+"He was the Tsar's cousin",
+"He controlled the secret police"
+],
+"a": 1,
+"why": "The Tsarina believed he could help Alexei, whose haemophilia was kept secret from the public."
+},
+"followups": [
+{
+"q": "Did the murder save the monarchy?",
+"a": "No. Within about three months, the February Revolution of 1917 forced Tsar Nicholas II to abdicate. In July 1918 the Bolsheviks shot Nicholas, his wife and their five children in Yekaterinburg. Rasputin's death didn't stop the collapse; it was overtaken by it."
+},
+{
+"q": "Was Britain involved?",
+"a": "Some historians have argued a British intelligence officer, Oswald Rayner, a friend of Yusupov, was present or even fired the final shot, since Britain feared Rasputin wanted Russia out of the war. It's a popular theory, but the evidence is thin and disputed."
+},
+{
+"q": "Why was Alexei's illness kept secret?",
+"a": "Haemophilia meant the heir to the throne could bleed dangerously from a minor injury. The family feared that revealing it would make the dynasty look weak. The secrecy meant ordinary Russians couldn't understand why a peasant mystic was so close to the royal family, fuelling wild rumours."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219p",
+"topic": "philosophy",
+"title": "Plato's myth of the soulmate",
+"level": 1,
+"hook": "The idea that you're searching for your 'other half' started as a joke at an ancient drinking party.",
+"body": "In Plato's Symposium, a group of Athenians at a drinking party take turns giving speeches in praise of love. The comic playwright Aristophanes tells the strangest one.\n\nOnce, he says, humans were round, with four arms, four legs and two faces. They were so powerful they threatened the gods, so Zeus sliced each one in half. Ever since, every person has wandered the world longing for their missing half, and love is the name for that desire to be whole again.\n\nIt's funny and touching at once. But Plato doesn't let it win: Socrates later argues that love should lead us beyond one person, upward towards beauty and wisdom themselves.",
+"example": "Next time someone calls their partner their 'other half', they're quoting a 2,400-year-old comic speech.",
+"fact": "In the myth, some original humans were male-male, some female-female and some male-female, so the story explains different kinds of attraction.",
+"quiz": {
+"q": "In Aristophanes' myth, why are humans split in half?",
+"opts": [
+"As punishment for threatening the gods",
+"To double the population",
+"By accident during a storm",
+"So they could walk faster"
+],
+"a": 0,
+"why": "Zeus cut the powerful round humans in half to weaken them."
+},
+"followups": [
+{
+"q": "What is a symposium, really?",
+"a": "In ancient Greece a symposium was a drinking party for men after dinner, with wine mixed with water, music and conversation. Plato's version is about a night when the guests agree to drink moderately and give speeches about Eros, the god of love, instead."
+},
+{
+"q": "What does Socrates say love is?",
+"a": "Socrates reports the teaching of a wise woman, Diotima. Love starts with attraction to one beautiful body, then grows to appreciate all beauty, then beautiful minds, laws and knowledge, and finally Beauty itself. This 'ladder of love' is where the phrase 'Platonic love' eventually comes from."
+},
+{
+"q": "How does the Symposium end?",
+"a": "Alcibiades, a famous and handsome politician, bursts in drunk and gives a speech praising Socrates, describing how Socrates resisted his attempts at seduction. By dawn most guests are asleep, and Socrates goes off to spend the day as normal."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219q",
+"topic": "philosophy",
+"title": "Camus vs Sartre: the friendship that broke",
+"level": 3,
+"hook": "Two stars of existentialism were friends, until a book review turned them into public enemies.",
+"body": "After the Second World War, Albert Camus and Jean-Paul Sartre were the most famous thinkers in Paris: drinking together, both linked to the Resistance, both writing about freedom and meaning.\n\nThen in 1951 Camus published The Rebel. It argued that revolutions that justify murder for a future utopia end in terror, and it criticised the Soviet system. Sartre, then sympathetic to communism, let his magazine Les Temps modernes run a harsh review in 1952.\n\nCamus replied with a cold letter addressed to 'Monsieur le directeur'. Sartre answered publicly with a cutting essay that ended the friendship for good. The question underneath was serious: can violence ever be justified for a better future?",
+"example": "Their split is still a test question: is it more honest to refuse political violence on principle, or to accept that change sometimes requires it?",
+"fact": "When Camus died in a car crash in 1960, Sartre wrote a moving tribute praising his 'stubborn humanism'.",
+"quiz": {
+"q": "What did Camus argue in The Rebel?",
+"opts": [
+"That life has a fixed meaning",
+"That revolutions justifying murder lead to terror",
+"That God exists",
+"That Paris should leave France"
+],
+"a": 1,
+"why": "Camus warned that killing in the name of a future utopia ends in tyranny."
+},
+"followups": [
+{
+"q": "Did Camus call himself an existentialist?",
+"a": "No, he repeatedly rejected the label. He's better linked with 'absurdism': the clash between our longing for meaning and a universe that offers none. His answer was revolt, freedom and passion within that absurdity, rather than Sartre's system of radical choice and commitment."
+},
+{
+"q": "Who wrote the hostile review?",
+"a": "It was written by Francis Jeanson, a younger member of the Les Temps modernes team, not by Sartre himself. Camus was furious that Sartre had let it run, and directed his reply at Sartre as the magazine's editor, which drew Sartre into the fight."
+},
+{
+"q": "Did Sartre change his mind about the Soviet Union?",
+"a": "Partly. Sartre broke with the French Communist Party after the Soviet invasion of Hungary in 1956 and condemned it, though he kept supporting revolutionary causes for the rest of his life. Many readers now see Camus as having been right earlier."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219r",
+"topic": "psychology",
+"title": "Change blindness: the swapped stranger",
+"level": 1,
+"hook": "A stranger asking for directions turned into a completely different person, and half of people didn't notice.",
+"body": "In a famous 1998 study, psychologists Daniel Simons and Daniel Levin had a researcher stop people on a university campus to ask for directions. Mid-conversation, two men carrying a large door walked rudely between them.\n\nBehind the door, the researcher swapped places with one of the carriers: a different man, with different clothes and voice. The new person carried on the conversation as if nothing had happened. Roughly half the people didn't notice they were now talking to someone else.\n\nThis is change blindness. Our brains don't record a full picture of the world. They store a rough summary, 'a guy asking directions', and assume the details stay the same.",
+"example": "Film-makers rely on this: continuity errors, like a drink that changes level between shots, slip past most viewers.",
+"fact": "People were more likely to miss the swap when the stranger seemed to belong to a different social group from them, as if they'd filed him under a category rather than a face.",
+"quiz": {
+"q": "What does change blindness show about perception?",
+"opts": [
+"We record everything like a camera",
+"We store a rough summary and assume details stay the same",
+"We only see in black and white",
+"We notice every change instantly"
+],
+"a": 1,
+"why": "The brain keeps the gist and fills in the rest, so big changes can slip by."
+},
+"followups": [
+{
+"q": "How is this different from the invisible gorilla?",
+"a": "The invisible gorilla shows inattentional blindness: missing something unexpected because your attention is elsewhere. Change blindness is about failing to notice that something has changed between one moment and the next, especially when the change happens during an interruption like a blink or a passing door."
+},
+{
+"q": "Does this matter for eyewitnesses?",
+"a": "Yes. If people can miss that a person they were talking to was swapped, their confident memory of a suspect's face may be weaker than they think. It's one reason psychologists urge caution about relying on eyewitness identifications alone in court."
+},
+{
+"q": "Can you train yourself out of it?",
+"a": "Not fully, because it's a side effect of an efficient brain. But you can reduce it in specific tasks by knowing what to check, like a pilot's checklist, or by comparing things side by side instead of relying on memory. Experts are often better at spotting changes in their own field."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219s",
+"topic": "psychology",
+"title": "Rosenhan: sane in insane places?",
+"level": 3,
+"hook": "Eight healthy people faked one symptom to get into psychiatric hospitals; then they couldn't prove they were well.",
+"body": "In 1973 the journal Science published 'On Being Sane in Insane Places' by psychologist David Rosenhan. He said eight healthy volunteers, himself included, went to US hospitals claiming to hear voices saying words like 'empty', 'hollow' and 'thud'. All were admitted, most diagnosed with schizophrenia.\n\nOnce inside, they acted normally. Yet stays lasted from 7 to 52 days, and staff read normal behaviour, like taking notes, as symptoms. Some real patients suspected the volunteers were faking.\n\nThe study shook psychiatry and fed changes in diagnosis. But in 2019 journalist Susannah Cahalan's book The Great Pretender found troubling gaps: she could trace only a couple of the volunteers, and Rosenhan's records didn't always match his paper.",
+"example": "In a follow-up, a hospital warned to expect fakes flagged dozens of new patients as likely impostors, though Rosenhan said he'd sent none.",
+"fact": "Rosenhan's study was a classic of psychology textbooks for decades before serious doubts about its honesty went mainstream.",
+"quiz": {
+"q": "What did the pseudopatients claim when they arrived?",
+"opts": [
+"They had lost their memory",
+"They heard voices saying words like 'empty' and 'thud'",
+"They had broken bones",
+"They couldn't sleep"
+],
+"a": 1,
+"why": "Each reported hearing voices, then behaved normally once admitted."
+},
+"followups": [
+{
+"q": "What did Cahalan actually find?",
+"a": "Cahalan found Rosenhan's own medical records suggested he'd described more symptoms than the paper said. She could identify only one or two other pseudopatients, and one who took part said his positive experience had been left out. She concluded parts may have been exaggerated or even invented."
+},
+{
+"q": "Did the study change anything?",
+"a": "It's widely credited with adding pressure for more reliable psychiatric diagnosis. The 1980 edition of the American diagnostic manual, DSM-III, introduced much more specific checklists of criteria. Rosenhan was one influence among many, including an existing debate about how inconsistent diagnoses were."
+},
+{
+"q": "How does this fit the replication crisis?",
+"a": "It's part of a wider reckoning with famous psychology studies, like the Stanford Prison Experiment, whose dramatic findings looked weaker on closer inspection. The lesson isn't that psychology is worthless, but that striking single studies need checking, raw data and independent replication before becoming textbook facts."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219t",
+"topic": "politics",
+"title": "Hobbes vs Locke: why have a state at all?",
+"level": 1,
+"hook": "Two Englishmen asked what life would be like with no government, and came up with opposite answers.",
+"body": "Thomas Hobbes wrote Leviathan in 1651, shaped by the chaos of the English Civil War. Without government, he argued, life would be a 'war of every man against every man', and 'nasty, brutish, and short'. People should hand power to a strong sovereign who keeps the peace, and rebelling is almost never justified.\n\nJohn Locke, writing later in the century, was more hopeful. People in a state of nature already have natural rights to life, liberty and property. Government exists to protect those rights, with the consent of the governed. If it abuses them, people may resist and replace it.\n\nThese ideas still frame debates about security, liberty and when, if ever, revolt is legitimate.",
+"example": "The American Declaration of Independence's talk of rights and 'consent of the governed' echoes Locke's ideas.",
+"fact": "Hobbes, a famously anxious man, lived to 91, an unusually long life in the 17th century.",
+"quiz": {
+"q": "According to Locke, what can people do if a government abuses their rights?",
+"opts": [
+"Nothing: rebellion is always wrong",
+"Resist and replace it",
+"Ask the Church to decide",
+"Leave the country only"
+],
+"a": 1,
+"why": "Locke argued government rests on consent and can be resisted if it violates natural rights."
+},
+"followups": [
+{
+"q": "What is the 'social contract'?",
+"a": "It's the idea that political authority comes from an agreement, real or imagined, among people to give up some freedom in exchange for order and protection. Hobbes, Locke and later Rousseau all used it, but disagreed about what the contract demands and when it can be broken."
+},
+{
+"q": "Where did Hobbes write Leviathan?",
+"a": "Largely in Paris, where he lived in exile during the Civil War and for a time tutored the future Charles II in mathematics. When Leviathan was published, its views upset royalists and churchmen alike, and Hobbes soon returned to England."
+},
+{
+"q": "Why did Locke publish anonymously?",
+"a": "Locke's Two Treatises of Government appeared in 1689, after the Glorious Revolution. Arguments for resisting a king were dangerous, and Locke had earlier fled to the Netherlands amid political suspicion. He only acknowledged authorship in his will."
+}
+],
+"added": "2026-12-19"
 }
 ]
 }

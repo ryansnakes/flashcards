@@ -6251,6 +6251,235 @@
 "example": "When asked directly about the missing files, the minister began to prevaricate.",
 "origin": "From Latin praevaricari, 'to walk crookedly', used of a ploughman who couldn't keep a straight furrow.",
 "added": "2026-12-19"
+},
+{
+"id": "q20261219p",
+"topic": "history",
+"type": "myth",
+"text": "Iron maidens were a common torture device in medieval Europe.",
+"answer": false,
+"why": "There's no reliable evidence they were used in the Middle Ages. The famous examples in museums appear to have been assembled in the 18th and 19th centuries."
+},
+{
+"id": "q20261219q",
+"topic": "history",
+"type": "myth",
+"text": "Paul Revere rode through Massachusetts shouting 'The British are coming!'",
+"answer": false,
+"why": "The mission relied on secrecy, and most colonists still thought of themselves as British. Accounts suggest the warning was that 'the Regulars' were coming out."
+},
+{
+"id": "q20261219r",
+"topic": "politics",
+"type": "myth",
+"text": "Albert Einstein was offered the presidency of Israel.",
+"answer": true,
+"why": "In 1952 Israel's government invited him to become president after Chaim Weizmann died. He politely declined, saying he lacked the aptitude for dealing with people."
+},
+{
+"id": "q20261219s",
+"topic": "history",
+"type": "myth",
+"text": "Eating carrots lets you see in the dark.",
+"answer": false,
+"why": "Wartime Britain encouraged the story, partly to explain its pilots' success at night, which really owed a lot to radar. Vitamin A helps eyes, but extra carrots won't give you night vision."
+},
+{
+"id": "q20261219t",
+"topic": "philosophy",
+"type": "myth",
+"text": "Plato's Academy carried on for centuries after Plato died.",
+"answer": true,
+"why": "Founded around 387 BC, it lasted until Rome's siege of Athens in 86 BC. A later Platonist school in Athens was closed under Emperor Justinian in AD 529."
+},
+{
+"id": "q20261219u",
+"topic": "history",
+"type": "pick",
+"q": "Who said 'Give me liberty, or give me death!'?",
+"opts": [
+"George Washington",
+"Patrick Henry",
+"Thomas Paine"
+],
+"a": 1,
+"why": "Patrick Henry, in a 1775 speech in Virginia urging armed resistance to Britain."
+},
+{
+"id": "q20261219v",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: roughly how long did the revolutionary Paris Commune of 1871 last?",
+"opts": [
+"About 10 days",
+"About 2 months",
+"About 2 years"
+],
+"a": 1,
+"why": "It took control of Paris on 18 March 1871 and was crushed in the 'Bloody Week' that ended on 28 May."
+},
+{
+"id": "q20261219w",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which philosopher fought as a soldier at the battles of Potidaea and Delium?",
+"opts": [
+"Socrates",
+"Aristotle",
+"Epicurus"
+],
+"a": 0,
+"why": "Plato's dialogues describe Socrates serving as a hoplite and showing remarkable endurance and courage."
+},
+{
+"id": "q20261219x",
+"topic": "psychology",
+"type": "pick",
+"q": "Seeing something repeatedly, even without noticing, tends to make you…",
+"opts": [
+"like it more",
+"like it less",
+"forget it faster"
+],
+"a": 0,
+"why": "This is the 'mere exposure effect', studied by psychologist Robert Zajonc from the 1960s."
+},
+{
+"id": "q20261219y",
+"topic": "politics",
+"type": "pick",
+"q": "When did a British monarch last refuse to sign a bill into law?",
+"opts": [
+"1708",
+"1832",
+"1914"
+],
+"a": 0,
+"why": "Queen Anne withheld royal assent from the Scottish Militia Bill in 1708. No monarch has refused since."
+},
+{
+"id": "q20261219z",
+"topic": "history",
+"type": "wow",
+"text": "Byzantine emperor Justinian II had his nose cut off when he was overthrown in 695, a mutilation meant to bar him from ruling. Ten years later he fought his way back to the throne.",
+"why": "He earned the nickname Rhinotmetos, 'the slit-nosed'."
+},
+{
+"id": "q20261219za",
+"topic": "history",
+"type": "wow",
+"text": "The Roman writer Suetonius claimed Emperor Caligula pampered his horse Incitatus with a marble stall and planned to make it a consul.",
+"why": "Historians debate whether this was real or a mocking story, perhaps a joke by Caligula himself about the Senate."
+},
+{
+"id": "q20261219zb",
+"topic": "philosophy",
+"type": "wow",
+"text": "After finishing his first great book, Ludwig Wittgenstein decided he'd solved philosophy and became a primary school teacher in rural Austrian villages.",
+"why": "He taught in the early 1920s, then later returned to Cambridge and overturned many of his own earlier ideas."
+},
+{
+"id": "q20261219zc",
+"topic": "psychology",
+"type": "wow",
+"text": "In the early 1900s, a German horse called Clever Hans seemed to tap out answers to sums. In 1907 psychologist Oskar Pfungst showed he was really reading tiny, unconscious cues in his questioners' body language.",
+"why": "The 'Clever Hans effect' is why careful experiments keep the tester from knowing the right answer."
+},
+{
+"id": "q20261219zd",
+"topic": "politics",
+"type": "wow",
+"text": "San Marino, one of the world's oldest republics, has two heads of state at the same time: the Captains Regent, who serve just six months.",
+"why": "The joint, short terms were designed to stop any one person gathering too much power."
+},
+{
+"id": "w20261219g",
+"topic": "politics",
+"type": "word",
+"word": "Interregnum",
+"pos": "noun",
+"defn": "A period between the end of one ruler or government and the start of the next.",
+"wrong": [
+"A formal agreement between two rival kingdoms.",
+"A law passed while parliament is not sitting."
+],
+"example": "During the interregnum after the leader resigned, nobody was sure who was really in charge.",
+"origin": "From Latin inter, 'between', and regnum, 'reign'; in England it names 1649–1660, between Charles I and Charles II.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219h",
+"topic": "politics",
+"type": "word",
+"word": "Revanchism",
+"pos": "noun",
+"defn": "A policy of seeking to win back territory or status that a country has lost.",
+"wrong": [
+"A policy of returning power from central government to regions.",
+"The practice of rewarding loyal supporters with public jobs."
+],
+"example": "Historians often describe French politics after losing Alsace-Lorraine in 1871 as shaped by revanchism.",
+"origin": "From French revanche, 'revenge'.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219i",
+"topic": "politics",
+"type": "word",
+"word": "Gerontocracy",
+"pos": "noun",
+"defn": "A system in which a country or group is ruled by its oldest members.",
+"wrong": [
+"A system in which power passes to the eldest child of the ruler.",
+"A government formed by several parties sharing power."
+],
+"example": "Critics described the late Soviet leadership as a gerontocracy, as one elderly leader followed another.",
+"origin": "From Greek geron, 'old man', and kratos, 'power'.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219j",
+"topic": "words",
+"type": "word",
+"word": "Inexorable",
+"pos": "adjective",
+"defn": "Impossible to stop or prevent, continuing relentlessly.",
+"wrong": [
+"Impossible to explain or put into words.",
+"Unable to be forgiven or excused."
+],
+"example": "The inexorable rise of the tide forced the surfers back up the beach.",
+"origin": "From Latin inexorabilis, 'unable to be moved by pleading'.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219k",
+"topic": "words",
+"type": "word",
+"word": "Vituperative",
+"pos": "adjective",
+"defn": "Bitterly abusive and harshly critical in speech or writing.",
+"wrong": [
+"Full of energy and enthusiasm in speech.",
+"Deliberately vague to avoid giving offence."
+],
+"example": "Sartre's vituperative reply to Camus ended their friendship for good.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219l",
+"topic": "words",
+"type": "word",
+"word": "Recrudescence",
+"pos": "noun",
+"defn": "The return of something unwelcome after a period of calm or apparent recovery.",
+"wrong": [
+"A gradual improvement after a long decline.",
+"The sudden discovery of something long forgotten."
+],
+"example": "Doctors warned of a recrudescence of the disease once winter arrived.",
+"origin": "From Latin recrudescere, 'to become raw again', used of a wound reopening.",
+"added": "2026-12-19"
 }
 ]
 }
