@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -9642,6 +9642,376 @@
 }
 ],
 "added": "2026-12-18"
+},
+{
+"id": "x20261219a",
+"topic": "news",
+"title": "Why the EU fined TikTok €1.91bn",
+"level": 1,
+"hook": "For the first time, a tech giant has been fined not for what it showed people, but for being too hard to put down.",
+"body": "On 17 December the European Commission fined TikTok €1.91 billion under the Digital Services Act, the EU's rulebook for big online platforms. It says TikTok failed to properly assess and reduce the risks of its addictive design (infinite scroll, autoplay, short videos and highly personalised feeds), especially for children and vulnerable adults. Euronews reports TikTok has to send a plan for fixing this by the end of May 2027, or face daily penalties.\n\nSupporters say it is overdue: the Commission's tech chief, Henna Virkkunen, said the app 'functions like a slot machine' that minors can reach around the clock. TikTok says it 'strongly disagrees', calls treating time spent on the app as proof of harm 'clearly flawed', points to its existing screen-time limits for under-18s, and will challenge the decision in the EU courts.",
+"example": "If you've ever opened TikTok for two minutes and looked up an hour later, that feeling is exactly what the regulators are targeting.",
+"fact": "Euronews reports it is the largest fine yet under the Digital Services Act, more than three times any earlier penalty.",
+"quiz": {
+"q": "What was TikTok fined for?",
+"opts": [
+"Failing to tackle the risks of its addictive design",
+"Selling users' data to advertisers",
+"Hosting illegal political adverts",
+"Refusing to pay EU taxes"
+],
+"a": 0,
+"why": "The Commission said TikTok didn't properly assess or reduce the risks from features like infinite scroll and autoplay."
+},
+"followups": [
+{
+"q": "What is the Digital Services Act?",
+"a": "It's an EU law that sets extra duties for very large online platforms, those with tens of millions of EU users. They must assess the risks their services create, such as harm to children or mental health, and take reasonable steps to reduce them, with the Commission able to fine them if they don't."
+},
+{
+"q": "Does this affect TikTok in the UK?",
+"a": "Not directly. The UK left the EU, so the Digital Services Act doesn't apply here; Britain has its own Online Safety Act, enforced by Ofcom. But apps often change features worldwide rather than run separate versions, so changes made for Europe could end up reaching UK users too."
+},
+{
+"q": "Why is addictive design so hard to regulate?",
+"a": "Because the features people enjoy are the same ones critics call addictive. A personalised feed is useful and compulsive at once. Regulators must show real harm, not just that people spend a lot of time, which is exactly the line TikTok argues the Commission has crossed."
+}
+],
+"sources": [
+{
+"name": "European Commission",
+"url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+},
+{
+"name": "Euronews",
+"url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219b",
+"topic": "history",
+"title": "Marathon: the run that wasn't",
+"level": 1,
+"hook": "The most famous run in history probably never happened, but the real one was even harder.",
+"body": "In 490 BC a Persian army landed at Marathon, about 40 km from Athens. The Athenians, helped only by the small city of Plataea, were badly outnumbered. Their general Miltiades thinned his centre, packed his wings, and, Herodotus says, the Greeks charged the Persians at a run. The wings crushed the invaders and wrapped round them. Herodotus counts 6,400 Persian dead to 192 Athenians.\n\nThe legend of a messenger running from Marathon to Athens, crying 'We've won!' and dropping dead, appears only centuries later. Herodotus tells a different story: before the battle, a runner called Pheidippides ran to Sparta to beg for help, around 240 km, in about two days. The Spartans said they had to wait for a religious festival, and arrived after it was all over.",
+"example": "When you run a marathon today, you're honouring a legend; the ultra-runners who race Athens to Sparta in the Spartathlon are honouring the real run.",
+"fact": "The odd distance of 42.195 km comes from the 1908 London Olympics, whose route ran from Windsor Castle to the stadium.",
+"quiz": {
+"q": "According to Herodotus, where did Pheidippides run?",
+"opts": [
+"From Athens to Sparta to ask for help",
+"From Marathon to Athens to announce victory",
+"From Sparta to Persia as a spy",
+"Around the walls of Athens"
+],
+"a": 0,
+"why": "Herodotus says he ran to Sparta before the battle; the Marathon-to-Athens story comes much later."
+},
+"followups": [
+{
+"q": "Why did the Persians invade Greece?",
+"a": "Athens had sent ships to help Greek cities in Ionia (modern western Turkey) when they rebelled against Persia in the 490s BC, and the rebels burned the Persian city of Sardis. King Darius I wanted revenge and to bring the Greek mainland under his control. Marathon was his punishment expedition, and it failed."
+},
+{
+"q": "What happened after Marathon?",
+"a": "Persia came back ten years later, in 480 BC, under Darius's son Xerxes, with a far bigger army. That invasion brought Thermopylae, the burning of Athens, and then the Greek naval victory at Salamis, which ended Persia's attempt to conquer Greece."
+},
+{
+"q": "Why did the Greeks charge at a run?",
+"a": "Persian archers were deadly at range. By crossing the open ground at a run, the heavily armoured Greek hoplites spent less time under arrow fire and hit the lightly armoured Persian infantry hard. Herodotus says they were the first Greeks known to charge like that."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219c",
+"topic": "history",
+"title": "Gaugamela: Alexander goes for the king",
+"level": 2,
+"hook": "Facing an army far bigger than his own, Alexander bet everything on one charge at one man.",
+"body": "On 1 October 331 BC, near modern Mosul in Iraq, Alexander the Great met the Persian king Darius III. Darius had picked a wide, flat plain and even had the ground levelled so his scythed chariots could charge. When they came, the Macedonians simply opened lanes in their ranks, let the chariots through, and cut down the drivers.\n\nThen Alexander did something strange: he led his right wing sideways, further and further right. Persian cavalry rode out to keep pace, and a gap opened in Darius's line. Alexander swung his Companion cavalry into a wedge and drove straight through it towards the king. Darius fled, for the second time against Alexander, and his empire collapsed with him. Within a year he was murdered by one of his own governors.",
+"example": "It's the military version of a feint in football: drag the defence one way, then go through the hole you made.",
+"fact": "The night before, his general Parmenion urged a surprise night attack; Alexander reportedly refused, saying he would not steal a victory.",
+"quiz": {
+"q": "How did the Macedonians deal with the Persian scythed chariots?",
+"opts": [
+"They opened gaps in their ranks and let them pass",
+"They dug trenches across the plain",
+"They used elephants to block them",
+"They retreated behind a river"
+],
+"a": 0,
+"why": "Soldiers stepped aside to let the chariots through, then attacked the drivers and horses."
+},
+"followups": [
+{
+"q": "Where had Alexander beaten Darius before?",
+"a": "At Issus in 333 BC, in what is now southern Turkey. Darius fled that battle too, leaving behind his mother, wife and daughters, who were captured. Alexander treated them with notable respect, a story ancient writers loved to retell."
+},
+{
+"q": "What happened to the Persian Empire after Gaugamela?",
+"a": "Alexander marched in and took its great cities, Babylon, Susa and Persepolis, where the royal palace was burned. Darius was killed in 330 BC by Bessus, one of his own governors, who claimed the throne. Alexander hunted Bessus down and had him executed."
+},
+{
+"q": "What were the Companion cavalry?",
+"a": "They were Alexander's elite horsemen, mostly Macedonian nobles, who fought closely around him. They often charged in a wedge shape that could punch through gaps in an enemy line, and Alexander usually led them in person, which made him brave but often wounded."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219d",
+"topic": "history",
+"title": "Augustus: an emperor in disguise",
+"level": 2,
+"hook": "Rome's first emperor became all-powerful by announcing that he was giving power back.",
+"body": "After Actium, Octavian was the last warlord standing. But he had watched his adoptive father, Julius Caesar, get stabbed for acting like a king. So in 27 BC he stood up in the Senate and declared the Republic restored, handing his powers back. The senators, who knew where the legions stood, begged him to keep control of key provinces, and the armies in them. They also gave him a new name: Augustus.\n\nHe never called himself king or emperor. He was princeps, 'first citizen'. Consuls were still elected and the Senate still met, while Augustus quietly controlled the army and every big decision. He ruled for about 40 years, so long that by his death in AD 14 few Romans could remember the real Republic.",
+"example": "It's like a band leader who insists everyone is equal, while owning the van, the instruments and the bookings.",
+"fact": "On his deathbed, Augustus reportedly asked friends whether he had played his part well in the comedy of life, and if so, to applaud.",
+"quiz": {
+"q": "What title did Augustus prefer for himself?",
+"opts": [
+"Princeps, 'first citizen'",
+"Rex, 'king'",
+"Dictator for life",
+"Pharaoh"
+],
+"a": 0,
+"why": "He avoided royal titles and presented himself as the leading citizen of a restored Republic."
+},
+"followups": [
+{
+"q": "How did he keep control without a royal title?",
+"a": "He held key powers rather than titles: command of most of the legions, the powers of a tribune, and a huge network of loyal clients. He also kept a personal bodyguard, the Praetorian Guard, stationed in Italy. The old institutions kept running, but nobody could challenge him."
+},
+{
+"q": "Who came after Augustus?",
+"a": "His stepson Tiberius, after a string of chosen heirs died before him. Augustus had no surviving son, and the problem of succession haunted the empire for centuries. Tiberius's rule turned gloomy and paranoid, and the dynasty later produced Caligula and Nero."
+},
+{
+"q": "Did Augustus write anything himself?",
+"a": "Yes, the Res Gestae, a list of his achievements carved on bronze outside his tomb, with copies around the empire. The best surviving copy is on a temple wall in Ankara. In it he claims he had no more power than his colleagues, only more authority."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219e",
+"topic": "history",
+"title": "The Bastille: storming a nearly empty prison",
+"level": 1,
+"hook": "The event that symbolised the French Revolution freed just seven prisoners.",
+"body": "On 14 July 1789, Paris was in uproar and rumours spread that the king's troops were about to crush the city. That morning crowds had seized muskets from the Invalides, but they had no gunpowder. The gunpowder was in the Bastille, a grim medieval fortress-prison. A crowd surrounded it, fighting broke out, and around a hundred attackers were killed before the governor, the Marquis de Launay, surrendered.\n\nInside were just seven prisoners: four forgers, two men judged insane and a count locked up at his own family's request. It didn't matter. The Bastille stood for royal power that could jail anyone without trial, and its fall showed the king had lost control of Paris. De Launay was killed and his head paraded on a pike.",
+"example": "It's a reminder that in revolutions, symbols can matter more than practical results.",
+"fact": "That day, Louis XVI wrote one word in his diary: 'Rien' ('nothing'). It was his hunting journal, and he hadn't caught anything.",
+"quiz": {
+"q": "What were the crowd mainly after when they went to the Bastille?",
+"opts": [
+"Gunpowder",
+"Freeing hundreds of political prisoners",
+"The king himself",
+"The royal treasury"
+],
+"a": 0,
+"why": "They had muskets from the Invalides but needed the gunpowder stored in the fortress."
+},
+"followups": [
+{
+"q": "What happened to the Bastille afterwards?",
+"a": "It was torn down within months. A builder named Pierre-François Palloy ran the demolition and turned its stones into souvenirs, including little models of the fortress sent around France. Today the site is the Place de la Bastille, with no trace of the prison except outlines marked in the ground nearby."
+},
+{
+"q": "Is 'It's not a revolt, sire, it's a revolution' a real quote?",
+"a": "It's a famous story: when Louis XVI heard the news and asked if it was a revolt, the Duke of La Rochefoucauld-Liancourt is said to have replied that it was a revolution. It appears in later accounts, so treat the exact wording with some caution."
+},
+{
+"q": "Why is 14 July France's national day?",
+"a": "It was made the national holiday in 1880. Officially it also remembers the Fête de la Fédération, a celebration of national unity held on 14 July 1790, which was less bloody. That double meaning let both radicals and moderates celebrate the same date."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219f",
+"topic": "philosophy",
+"title": "Heraclitus: you never surf the same wave twice",
+"level": 1,
+"hook": "A grumpy Greek decided 2,500 years ago that nothing ever stays the same, including you.",
+"body": "Heraclitus lived in Ephesus around 500 BC and wrote in riddles so dark that later Greeks nicknamed him 'the Obscure'. His most famous idea is that you cannot step into the same river twice: new water is always flowing past. For him, the whole world is like that. Things that seem solid are really processes, kept stable only by constant change.\n\nHe also thought opposites need each other. Health makes sense only against sickness, rest only against tiredness, and conflict, he said, is what keeps the world going. A river stays the 'same' river precisely because its water never stays put. That's a clever answer to puzzles like the ship of Theseus: maybe identity was never about having the same parts.",
+"example": "A surf break is the same spot every session, yet no wave you ride there will ever come back.",
+"fact": "His follower Cratylus went further, saying you can't step into the same river even once, and reportedly ended up refusing to speak, just wagging his finger.",
+"quiz": {
+"q": "What did Heraclitus think was the basic nature of the world?",
+"opts": [
+"Constant change",
+"Perfect stillness",
+"Pure numbers",
+"Atoms in empty space"
+],
+"a": 0,
+"why": "He held that everything is in flux, kept in balance by the tension of opposites."
+},
+"followups": [
+{
+"q": "Who disagreed with Heraclitus?",
+"a": "Parmenides, his near contemporary, argued the opposite: that change is impossible and reality is one unchanging whole, so the motion we see is an illusion. Much of later Greek philosophy, including Plato, can be read as trying to make peace between the two."
+},
+{
+"q": "Did Heraclitus really say 'everything flows'?",
+"a": "The slogan 'panta rhei' ('everything flows') is how later writers summed him up, but it doesn't appear in his surviving fragments. What we have are just over a hundred short sayings quoted by other authors, since his own book is lost."
+},
+{
+"q": "Why does fire matter in his philosophy?",
+"a": "He saw fire as the best picture of reality: it stays the same flame only by constantly consuming fuel and changing. He said the world is an ever-living fire, kindling and going out in measures, a way of describing order that exists through change."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219g",
+"topic": "philosophy",
+"title": "Locke: you are what you remember",
+"level": 3,
+"hook": "If a prince's mind woke up in a cobbler's body, who would actually be the prince?",
+"body": "In 1694 John Locke added a chapter to his Essay Concerning Human Understanding asking what makes you the same person over time. Not the same body, he said, since your cells change. Not even the same soul, which nobody can check. What matters is consciousness: you are the same person as anyone whose experiences you can remember from the inside.\n\nHis thought experiment: the soul of a prince, with all his memories, enters the body of a cobbler. Everyone would see a cobbler, but the person would be the prince. Thomas Reid later found a snag. A boy is flogged for stealing apples; as a young officer he remembers it; as an old general he remembers being an officer but not the flogging. By Locke's logic, the general both is and isn't that boy.",
+"example": "Ask yourself whether you're the same person as the five-year-old in your baby photos, even though you remember almost nothing from back then.",
+"fact": "Locke argued this mattered for justice: on his view, you can only be fairly punished for actions that belong to your consciousness.",
+"quiz": {
+"q": "According to Locke, what makes you the same person over time?",
+"opts": [
+"Continuity of consciousness and memory",
+"Having the same body",
+"Having the same soul",
+"Having the same name"
+],
+"a": 0,
+"why": "Locke tied personal identity to consciousness reaching back through memory, not to body or soul."
+},
+"followups": [
+{
+"q": "What is Reid's objection really showing?",
+"a": "Identity is transitive: if the general is the officer and the officer is the boy, the general must be the boy. But memory isn't transitive, since the general doesn't remember the boy's flogging. So pure memory can't be what identity consists in, at least not in Locke's simple form."
+},
+{
+"q": "How have philosophers tried to fix Locke's theory?",
+"a": "Many switched to overlapping chains of memory: you are the same person as the boy if each stage remembers the one before. Derek Parfit went further, arguing that what matters is psychological continuity, and that identity itself might not be as important as we feel."
+},
+{
+"q": "Does this matter for real life?",
+"a": "It comes up with dementia, severe amnesia and advance medical decisions: should a wish you made years ago bind the person you become? It also shapes debates about punishing someone for a crime they can no longer remember committing."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219h",
+"topic": "psychology",
+"title": "Clive Wearing: the man who kept waking up",
+"level": 2,
+"hook": "For decades, one man has felt as if he has just woken up for the very first time, every few seconds.",
+"body": "In 1985 Clive Wearing, a respected British musician and conductor, caught a brain infection, herpes simplex encephalitis. It destroyed parts of his brain needed to form new memories, including the hippocampus. Since then his memory of what just happened has lasted only seconds. His diary is page after page of entries like 'Now I am really, completely awake', each earlier one crossed out.\n\nYet two things survived. He can still play the piano and conduct, because skills are stored differently from events. And he still loves his wife, Deborah. Every time she enters the room he greets her with overwhelming joy, as if they had been apart for years. His case shows memory isn't one thing but several systems that can break separately.",
+"example": "You can forget learning to ride a bike and still ride one: that's the same split between remembering events and remembering how.",
+"fact": "Deborah Wearing wrote a memoir of their life together called Forever Today.",
+"quiz": {
+"q": "Which ability did Clive Wearing keep despite his amnesia?",
+"opts": [
+"Playing the piano",
+"Remembering what he ate for breakfast",
+"Recalling conversations from an hour earlier",
+"Learning new people's names"
+],
+"a": 0,
+"why": "Skills like music rely on procedural memory, which survived the damage to his episodic memory."
+},
+"followups": [
+{
+"q": "What's the difference between episodic and procedural memory?",
+"a": "Episodic memory stores events, what happened, where and when. Procedural memory stores skills and habits, like typing or playing scales, and works largely without conscious recall. They depend on different brain networks, which is why damage can wipe out one and leave the other."
+},
+{
+"q": "Can he remember anything from before the illness?",
+"a": "Much of his past was also badly affected, though not equally. He kept some general knowledge and his musical ability, and knows Deborah, but has struggled to recall specific events from his earlier life. Losing old memories as well as new ones is called retrograde amnesia."
+},
+{
+"q": "Has anyone else had a similar case?",
+"a": "The most famous is Henry Molaison, known as patient H.M., whose hippocampi were largely removed in 1953 to treat epilepsy. He couldn't form new long-term memories but could still learn new motor skills, like drawing from a mirror, without remembering ever practising."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219i",
+"topic": "psychology",
+"title": "Robbers Cave: how to start, and stop, a boys' war",
+"level": 2,
+"hook": "Psychologists split a summer camp in two, and within days the boys were burning each other's flag.",
+"body": "In 1954 Muzafer Sherif took 22 boys, about 11 years old, to a camp at Robbers Cave State Park in Oklahoma. They arrived in two groups that didn't know the other existed. Each bonded and chose a name: the Eagles and the Rattlers. Then the researchers set up competitions with prizes. Name-calling turned to raids on cabins and a burned flag.\n\nSimply putting the groups together, at meals or fireworks, made it worse. What worked were shared problems. Staff secretly cut off the camp's water supply and the boys had to find the fault together. When a truck 'broke down', both groups pulled it with the rope from their tug of war. By the end, many wanted to ride home on the same bus.",
+"example": "Rival fans of two clubs who'd never speak suddenly hug when their national team scores: a shared goal beats old divisions.",
+"fact": "A 1953 trial run in New York State collapsed when the boys refused to turn on each other and grew suspicious of the staff instead.",
+"quiz": {
+"q": "What finally reduced hostility between the Eagles and the Rattlers?",
+"opts": [
+"Working together on shared problems",
+"Eating meals together",
+"Watching fireworks together",
+"More competitions"
+],
+"a": 0,
+"why": "Sherif found that 'superordinate goals', which both groups needed to achieve together, worked where simple contact failed."
+},
+"followups": [
+{
+"q": "Has the study been criticised?",
+"a": "Yes. Psychologist Gina Perry studied the archives for her 2018 book The Lost Boys and argued the staff did more to stir up conflict than the published account suggests. Most researchers still see the core findings on competition and shared goals as broadly supported by later studies."
+},
+{
+"q": "What is realistic conflict theory?",
+"a": "It's the idea that hostility between groups grows when they compete for something only one can have, such as prizes, land or status. Sherif's camp was meant to show this: the boys turned hostile once the competitions began, and calmed down once their goals lined up."
+},
+{
+"q": "How has this been used in real life?",
+"a": "One example is the 'jigsaw classroom', developed by Elliot Aronson in the 1970s in newly desegregated US schools. Each pupil holds one piece of the lesson, so the group can only succeed if everyone cooperates, which studies found reduced prejudice between pupils."
+}
+],
+"added": "2026-12-19"
+},
+{
+"id": "x20261219j",
+"topic": "politics",
+"title": "Magna Carta: the failed deal that lasted 800 years",
+"level": 1,
+"hook": "The most famous document in English law was a peace treaty that collapsed within three months.",
+"body": "In June 1215, at Runnymede beside the Thames, King John agreed to a charter drawn up by rebel barons sick of his rule. Magna Carta tried to limit what the king could do to his subjects. Its most famous line, clause 39, says no free man may be seized or imprisoned except by the lawful judgement of his equals or by the law of the land.\n\nIt failed almost at once. The Pope annulled it that summer and civil war broke out. But after John died in 1216, the new king's advisers reissued it, and versions were confirmed again and again. Over centuries it became a symbol: the idea that even rulers are bound by law. It influenced the US Bill of Rights, though in 1215 it protected only 'free men', not the many who were unfree.",
+"example": "When someone says 'nobody is above the law', they're echoing the idea Magna Carta came to stand for.",
+"fact": "Of the 63 clauses in 1215, one ordered the removal of fish traps from the Thames and Medway.",
+"quiz": {
+"q": "What happened to Magna Carta shortly after 1215?",
+"opts": [
+"The Pope annulled it and civil war broke out",
+"It became the law of every European country",
+"King John framed it in his palace",
+"Parliament voted it into law the next day"
+],
+"a": 0,
+"why": "Pope Innocent III declared it void within weeks, and war between John and the barons followed."
+},
+"followups": [
+{
+"q": "Is any of Magna Carta still law?",
+"a": "Only three clauses remain in force in England and Wales, from the 1297 version: the freedom of the English Church, the ancient liberties of the City of London and other towns, and the famous promise of lawful judgement and justice. The rest has been repealed or replaced over the centuries."
+},
+{
+"q": "How many original copies survive?",
+"a": "Four copies of the 1215 charter survive. Two are in the British Library, one in Lincoln Castle and one at Salisbury Cathedral. Copies were sent around the kingdom so it could be read out, which is why more than one exists."
+},
+{
+"q": "Why did Magna Carta matter to Americans?",
+"a": "American colonists saw it as proof that their rights as Englishmen limited the Crown. Its ideas of due process and lawful judgement flowed into the US Constitution's Fifth Amendment. The American Bar Association even built a memorial at Runnymede in 1957."
+}
+],
+"added": "2026-12-19"
 }
 ]
 }

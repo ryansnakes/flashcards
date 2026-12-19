@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "quick": [
 {
 "id": "qf1",
@@ -6001,6 +6001,256 @@
 ],
 "example": "He gave a supercilious smile when she admitted she hadn't read the book.",
 "origin": "From Latin supercilium, 'eyebrow', suggesting a raised, disdainful brow."
+},
+{
+"id": "q20261219a",
+"topic": "politics",
+"type": "myth",
+"text": "Every US president was first elected as either president or vice-president.",
+"answer": false,
+"why": "Gerald Ford was appointed vice-president in 1973 after Spiro Agnew resigned, then became president when Nixon resigned in 1974, without ever winning a national election.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219b",
+"topic": "history",
+"type": "pick",
+"q": "Who said 'I came, I saw, I conquered'?",
+"opts": [
+"Julius Caesar",
+"Alexander the Great",
+"Napoleon"
+],
+"a": 0,
+"why": "Caesar's 'Veni, vidi, vici' reported his lightning victory at Zela, in modern Turkey, in 47 BC.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219c",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: how old was Alexander the Great when he died?",
+"opts": [
+"32",
+"45",
+"58"
+],
+"a": 0,
+"why": "He died in Babylon in 323 BC, aged 32, having built an empire from Greece to India.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219d",
+"topic": "history",
+"type": "wow",
+"text": "In his twenties, Napoleon wrote a short romantic novel, Clisson et Eugénie, about a brilliant soldier unlucky in love.",
+"why": "Written around 1795, it is often read as based on his romance with Désirée Clary, and was only published long after his death.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219e",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The first recorded ancient Olympic Games",
+"The legendary founding of Rome"
+],
+"a": 0,
+"why": "The Olympics are traditionally dated to 776 BC; Rome's founding by Romulus to 753 BC.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219f",
+"topic": "history",
+"type": "wow",
+"text": "Hadrian's Wall wasn't Rome's furthest frontier in Britain: about 20 years later they built the Antonine Wall further north, across central Scotland.",
+"why": "Begun around AD 142 under Emperor Antoninus Pius, it was abandoned after roughly two decades.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219g",
+"topic": "politics",
+"type": "wow",
+"text": "A newly elected Speaker of the House of Commons is traditionally 'dragged' to the chair by fellow MPs, pretending to resist.",
+"why": "It recalls a time when the job was dangerous: several early Speakers came to violent ends after clashing with the monarch.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219h",
+"topic": "psychology",
+"type": "wow",
+"text": "Trying hard not to think of a white bear tends to make you think about it more.",
+"why": "Daniel Wegner's 1987 experiments showed that suppressing a thought can make it rebound, which he called ironic processes.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219i",
+"topic": "politics",
+"type": "pick",
+"q": "How often is every seat in the US House of Representatives up for election?",
+"opts": [
+"Every 2 years",
+"Every 4 years",
+"Every 6 years"
+],
+"a": 0,
+"why": "All 435 House seats are contested every two years, so members are almost always campaigning.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219j",
+"topic": "history",
+"type": "myth",
+"text": "The Colosseum's original name was the Flavian Amphitheatre.",
+"answer": true,
+"why": "It was built by the Flavian emperors Vespasian and Titus; the name 'Colosseum' probably came later from a giant statue of Nero nearby.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219k",
+"topic": "history",
+"type": "myth",
+"text": "The Battle of Hastings was fought in the town of Hastings.",
+"answer": false,
+"why": "It was fought about 7 miles away, where the town of Battle now stands, named after the fight.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219l",
+"topic": "history",
+"type": "pick",
+"q": "Who was the last Tsar of Russia?",
+"opts": [
+"Nicholas II",
+"Alexander III",
+"Peter the Great"
+],
+"a": 0,
+"why": "Nicholas II abdicated in 1917 and was killed with his family by the Bolsheviks in 1918.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219m",
+"topic": "philosophy",
+"type": "pick",
+"q": "Legend says which Greek philosopher leapt into Mount Etna to prove he was a god?",
+"opts": [
+"Empedocles",
+"Pythagoras",
+"Thales"
+],
+"a": 0,
+"why": "The tale, told by Diogenes Laërtius, adds that the volcano threw back one of his bronze sandals; it is almost certainly invented.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219n",
+"topic": "politics",
+"type": "myth",
+"text": "By tradition, the monarch does not enter the House of Commons chamber.",
+"answer": true,
+"why": "No monarch has entered it since Charles I burst in to arrest five MPs in 1642, which helped spark the Civil War.",
+"added": "2026-12-19"
+},
+{
+"id": "q20261219o",
+"topic": "psychology",
+"type": "myth",
+"text": "After something happens, people tend to think they 'knew it all along' more than they really did.",
+"answer": true,
+"why": "This is hindsight bias: once we know an outcome, we misremember our earlier predictions as closer to it.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219a",
+"topic": "politics",
+"type": "word",
+"word": "Ochlocracy",
+"pos": "noun",
+"defn": "Government by a mob or the masses, rather than by law or institutions.",
+"wrong": [
+"Government by a small group of the oldest members of society.",
+"Government in which religious leaders hold all political power."
+],
+"example": "Critics of direct democracy warned that it could slide into ochlocracy, with decisions made by whoever shouted loudest.",
+"origin": "From Greek okhlos, 'crowd' or 'mob', and kratos, 'rule'; Polybius used it for democracy's degenerate form.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219b",
+"topic": "politics",
+"type": "word",
+"word": "Jingoism",
+"pos": "noun",
+"defn": "Extreme, boastful patriotism, especially in support of an aggressive foreign policy.",
+"wrong": [
+"A policy of staying neutral and avoiding all foreign alliances.",
+"The practice of appointing friends and relatives to government posts."
+],
+"example": "The newspaper's headlines slipped into jingoism, cheering for war before any talks had been tried.",
+"origin": "From a British music-hall song of 1878, whose chorus began 'We don't want to fight, but by Jingo if we do'.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219c",
+"topic": "politics",
+"type": "word",
+"word": "Apparatchik",
+"pos": "noun",
+"defn": "A loyal official of a party or organisation, especially one who follows orders without question.",
+"wrong": [
+"An independent politician who refuses to join any party.",
+"A journalist who specialises in exposing government secrets."
+],
+"example": "The leader surrounded himself with apparatchiks who would never challenge his decisions.",
+"origin": "Russian, from apparat, the Soviet Communist Party's administrative machine.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219d",
+"topic": "words",
+"type": "word",
+"word": "Iconoclast",
+"pos": "noun",
+"defn": "A person who attacks cherished beliefs, traditions or institutions.",
+"wrong": [
+"A person who collects and preserves religious paintings.",
+"A person who strictly follows established customs and rules."
+],
+"example": "Diogenes was the original iconoclast, mocking Athens' most respected customs in public.",
+"origin": "From Greek eikōn, 'image', and klastēs, 'breaker'; first used of those who smashed religious images in the Byzantine Empire.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219e",
+"topic": "words",
+"type": "word",
+"word": "Obdurate",
+"pos": "adjective",
+"defn": "Stubbornly refusing to change your opinion or course of action.",
+"wrong": [
+"Easily persuaded and quick to change your mind.",
+"Deliberately vague so as to avoid giving an answer."
+],
+"example": "Despite every argument from his friends, he remained obdurate about not revising until the night before.",
+"origin": "From Latin obduratus, 'hardened'.",
+"added": "2026-12-19"
+},
+{
+"id": "w20261219f",
+"topic": "words",
+"type": "word",
+"word": "Prevaricate",
+"pos": "verb",
+"defn": "To speak or act evasively in order to avoid telling the whole truth.",
+"wrong": [
+"To predict events before they happen.",
+"To speak at great length with passion and conviction."
+],
+"example": "When asked directly about the missing files, the minister began to prevaricate.",
+"origin": "From Latin praevaricari, 'to walk crookedly', used of a ploughman who couldn't keep a straight furrow.",
+"added": "2026-12-19"
 }
 ]
 }
