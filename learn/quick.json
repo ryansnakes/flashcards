@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "quick": [
 {
 "id": "qf1",
@@ -6480,6 +6480,249 @@
 "example": "Doctors warned of a recrudescence of the disease once winter arrived.",
 "origin": "From Latin recrudescere, 'to become raw again', used of a wound reopening.",
 "added": "2026-12-19"
+},
+{
+"id": "q20261220a",
+"topic": "history",
+"type": "myth",
+"text": "Napoleon's soldiers shot the nose off the Great Sphinx.",
+"answer": false,
+"why": "Drawings made decades before Napoleon reached Egypt already show the Sphinx without a nose. A 15th-century Egyptian historian blamed a man who damaged it in the 1300s.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220b",
+"topic": "history",
+"type": "myth",
+"text": "Gladiators always greeted the emperor with 'We who are about to die salute you' before fighting.",
+"answer": false,
+"why": "The phrase is recorded only once, by Suetonius, at a staged naval battle under Emperor Claudius. There's no evidence it was a regular ritual.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220c",
+"topic": "psychology",
+"type": "myth",
+"text": "Your brain contains an unchanged 'lizard brain' left over from reptiles.",
+"answer": false,
+"why": "The popular 'triune brain' idea is outdated. Brain regions evolved together across species; ours aren't a reptile core with newer layers stacked on top.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220d",
+"topic": "philosophy",
+"type": "myth",
+"text": "In the Republic, Plato argued that philosophers should rule the ideal city.",
+"answer": true,
+"why": "Plato's Socrates says cities won't be free of trouble until philosophers become kings or kings become philosophers.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220e",
+"topic": "politics",
+"type": "myth",
+"text": "The US Constitution never mentions political parties.",
+"answer": true,
+"why": "Many founders distrusted 'factions'. Parties grew up within a few years anyway, without any mention in the Constitution.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220f",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Battle of Waterloo",
+"The first public steam railway"
+],
+"a": 0,
+"why": "Waterloo was in 1815; the Stockton and Darlington Railway opened in 1825.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220g",
+"topic": "history",
+"type": "pick",
+"q": "Who said: 'I have nothing to offer but blood, toil, tears and sweat'?",
+"opts": [
+"Abraham Lincoln",
+"Winston Churchill",
+"Franklin D. Roosevelt"
+],
+"a": 1,
+"why": "Churchill said it in his first speech to the Commons as Prime Minister, on 13 May 1940.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220h",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: from Augustus becoming emperor in 27 BC to the fall of the Western Roman Empire in AD 476 was roughly…",
+"opts": [
+"About 200 years",
+"About 500 years",
+"About 900 years"
+],
+"a": 1,
+"why": "It's just over 500 years, and the Eastern Empire went on for almost another 1,000.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220i",
+"topic": "philosophy",
+"type": "pick",
+"q": "Where was the famous motto 'Know thyself' carved?",
+"opts": [
+"The Temple of Apollo at Delphi",
+"The Parthenon in Athens",
+"The Roman Senate House"
+],
+"a": 0,
+"why": "It was one of the maxims inscribed at Delphi, home of the oracle, and Socrates made it central to his philosophy.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220j",
+"topic": "psychology",
+"type": "pick",
+"q": "In Harry Harlow's 1950s experiments, which 'mother' did baby monkeys cling to most?",
+"opts": [
+"A wire one that gave milk",
+"A soft cloth one that gave no milk"
+],
+"a": 1,
+"why": "They went to the wire mother to feed but spent most of their time with the cloth one, showing comfort mattered, not just food.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220k",
+"topic": "history",
+"type": "wow",
+"text": "Cleopatra was reportedly the first ruler of her Greek-speaking dynasty to learn Egyptian, and Plutarch says she spoke many languages.",
+"why": "Her family, the Ptolemies, had ruled Egypt for almost 300 years.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220l",
+"topic": "history",
+"type": "wow",
+"text": "As a boy of nine, Hannibal reportedly swore at an altar never to be a friend of Rome, and spent his life keeping that promise.",
+"why": "The story comes from the ancient historians Polybius and Livy.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220m",
+"topic": "psychology",
+"type": "wow",
+"text": "After brain surgery in 1953, patient Henry Molaison couldn't form new long-term memories, yet he got better at a mirror-drawing task day after day without remembering ever doing it.",
+"why": "It showed that skills and facts are stored by different memory systems.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220n",
+"topic": "philosophy",
+"type": "wow",
+"text": "Jean-Jacques Rousseau, who wrote a hugely influential book on raising children, admitted that he left all five of his own children at a foundling hospital.",
+"why": "He confessed it in his autobiography, the Confessions.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220o",
+"topic": "politics",
+"type": "wow",
+"text": "Iceland's parliament, the Althing, was founded around AD 930, making it one of the oldest parliaments still in existence.",
+"why": "It first met in the open air at Thingvellir.",
+"added": "2026-12-20"
+},
+{
+"id": "w20261220a",
+"topic": "politics",
+"type": "word",
+"word": "Caesarism",
+"pos": "noun",
+"defn": "Rule by a strong leader who takes sweeping power while claiming to act for the people.",
+"wrong": [
+"A system in which the army chooses the head of state by vote.",
+"The tradition of passing power from a ruler to an adopted heir."
+],
+"example": "Commentators warned that the general's growing popularity could slide into Caesarism.",
+"origin": "Named after Julius Caesar; 19th-century writers used it about rulers such as Napoleon III.",
+"added": "2026-12-20"
+},
+{
+"id": "w20261220b",
+"topic": "politics",
+"type": "word",
+"word": "Plenipotentiary",
+"pos": "noun",
+"defn": "A diplomat or envoy given full power to act and make agreements on behalf of their government.",
+"wrong": [
+"A junior official who records the minutes of diplomatic meetings.",
+"A neutral judge appointed to settle disputes between two countries."
+],
+"example": "The king sent a plenipotentiary to negotiate the treaty on his behalf.",
+"origin": "From Latin plenus, 'full', and potentia, 'power'.",
+"added": "2026-12-20"
+},
+{
+"id": "w20261220c",
+"topic": "politics",
+"type": "word",
+"word": "Cloture",
+"pos": "noun",
+"defn": "A procedure for ending a debate in a legislature and forcing a vote.",
+"wrong": [
+"A rule that suspends a parliament during a national emergency.",
+"The formal signing of a bill into law by the head of state."
+],
+"example": "Supporters failed to win enough votes for cloture, so the debate dragged on.",
+"origin": "From French clôture, 'closure'; the US Senate adopted its cloture rule in 1917.",
+"added": "2026-12-20"
+},
+{
+"id": "w20261220d",
+"topic": "words",
+"type": "word",
+"word": "Mellifluous",
+"pos": "adjective",
+"defn": "Sweet, smooth and pleasant to listen to.",
+"wrong": [
+"Loud, harsh and hard to ignore.",
+"Rambling, vague and difficult to follow."
+],
+"example": "The narrator's mellifluous voice made even the dullest chapter bearable.",
+"origin": "From Latin mel, 'honey', and fluere, 'to flow'.",
+"added": "2026-12-20"
+},
+{
+"id": "w20261220e",
+"topic": "words",
+"type": "word",
+"word": "Lachrymose",
+"pos": "adjective",
+"defn": "Tearful, or inclined to make people cry.",
+"wrong": [
+"Slow-moving and reluctant to take action.",
+"Bitterly sarcastic and quick to mock others."
+],
+"example": "The film's lachrymose ending left half the cinema reaching for tissues.",
+"origin": "From Latin lacrima, 'tear'.",
+"added": "2026-12-20"
+},
+{
+"id": "w20261220f",
+"topic": "words",
+"type": "word",
+"word": "Insidious",
+"pos": "adjective",
+"defn": "Spreading or causing harm gradually and subtly, so it's hard to notice.",
+"wrong": [
+"Openly aggressive and impossible to ignore.",
+"Harmless at first but quickly forgotten."
+],
+"example": "Doubt can be insidious, creeping into every decision before you notice it.",
+"origin": "From Latin insidiae, 'ambush'.",
+"added": "2026-12-20"
 }
 ]
 }

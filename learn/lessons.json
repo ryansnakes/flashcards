@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -10382,6 +10382,380 @@
 }
 ],
 "added": "2026-12-19"
+},
+{
+"id": "x20261220a",
+"topic": "news",
+"title": "Iraq orders an Iran-backed militia to disband",
+"level": 1,
+"hook": "Iraq's prime minister gave one of the country's most powerful armed groups 72 hours to stop existing.",
+"body": "On Tuesday 15 December, Iraqi Prime Minister Ali al-Zaidi ordered three brigades of Kataib Hezbollah, an Iran-backed militia, to dissolve. Its fighters had 72 hours to report to new camps and hand over weapons, vehicles and buildings, or be treated as outlaws. The army then moved on Jurf al-Sakhar, a town south of Baghdad the group has controlled since 2014.\n\nBy Thursday the government said the town was under state control and that about 4,000 members had joined other units. Al-Zaidi visited on Friday, as the deadline ran out. Kataib Hezbollah called the order 'impulsive' but told fighters to show restraint.\n\nSupporters say a country can't have armed groups outside state control. Critics in the militias say the move broke a deal within the ruling bloc and risks Iraqis fighting Iraqis.",
+"example": "Fighters from the dissolved brigades were sent to camps in Balad, Diyala and Karbala, escorted by Federal Police.",
+"fact": "Kataib Hezbollah has been on the US list of foreign terrorist organisations since 2009, yet it also sat inside Iraq's official Popular Mobilisation Forces.",
+"quiz": {
+"q": "What was Kataib Hezbollah ordered to do?",
+"opts": [
+"Join the Iraqi parliament",
+"Dissolve three brigades and hand over weapons",
+"Leave Iraq for Iran",
+"Hold new elections"
+],
+"a": 1,
+"why": "The order dissolved brigades 45, 46 and 47 and required members to hand over weapons, vehicles and buildings within 72 hours."
+},
+"followups": [
+{
+"q": "What are the Popular Mobilisation Forces?",
+"a": "An umbrella of mostly Shia armed groups formed in 2014 to fight Islamic State after it seized large parts of Iraq. They were later made part of the state's forces on paper, but some groups, including Kataib Hezbollah, kept their own leaders, loyalties and links to Iran."
+},
+{
+"q": "Why does Jurf al-Sakhar matter so much?",
+"a": "The town, about 60 km south of Baghdad, was retaken from Islamic State in 2014 and then became a closed stronghold of Kataib Hezbollah. Thousands of mostly Sunni families displaced from it were kept from returning, so state control there is both symbolic and practical."
+},
+{
+"q": "What happens next?",
+"a": "Baghdad has set 30 June 2027 as the deadline for bringing all weapons under exclusive state control, so other armed factions face similar pressure. Much depends on whether Kataib Hezbollah's fighters really comply and whether other Iran-aligned groups resist or accept the change."
+}
+],
+"added": "2026-12-20",
+"sources": [
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold"
+},
+{
+"name": "The National",
+"url": "https://www.thenationalnews.com/news/mena/2026/12/17/kataib-hezbollah-starts-withdrawal-after-iraqi-pms-order-to-dissolve-brigades/"
+},
+{
+"name": "Iran International",
+"url": "https://www.iranintl.com/en/202612188187"
+}
+]
+},
+{
+"id": "x20261220b",
+"topic": "history",
+"title": "Boudica burns Roman London",
+"level": 1,
+"hook": "Seventeen years after Rome conquered Britain, a betrayed queen nearly threw the legions out.",
+"body": "When Prasutagus, king of the Iceni in East Anglia, died around AD 60, he left his kingdom jointly to his daughters and the emperor Nero, hoping to keep it safe. Rome simply seized it. According to Tacitus, his widow Boudica was flogged and her daughters assaulted.\n\nBoudica raised a huge revolt. Her army burned Camulodunum (Colchester), then Londinium and Verulamium (St Albans). Tacitus claims around 70,000 people died. The Roman governor, Suetonius Paulinus, was away attacking the druids on Anglesey.\n\nHe rushed back and chose his ground carefully: a narrow valley with woods behind him. His disciplined force of about 10,000 crushed Boudica's far larger army. She died soon after, by poison according to Tacitus.",
+"example": "Tacitus says the rebels took no prisoners at all: they meant to destroy, not capture.",
+"fact": "Archaeologists digging under the City of London still find a layer of burnt red debris from Boudica's fire.",
+"quiz": {
+"q": "Who was away on Anglesey when Boudica's revolt began?",
+"opts": [
+"Julius Caesar",
+"Nero",
+"Suetonius Paulinus",
+"Agricola"
+],
+"a": 2,
+"why": "Governor Suetonius Paulinus was attacking the druids' stronghold on Anglesey, leaving the south-east exposed."
+},
+"followups": [
+{
+"q": "Where was Boudica's final battle?",
+"a": "Nobody knows. Tacitus describes the ground but not the place. Suggestions include sites along Watling Street, the Roman road through the Midlands, such as Mancetter in Warwickshire, but no battlefield has been confirmed by archaeology."
+},
+{
+"q": "Why did the Romans win against such big numbers?",
+"a": "Paulinus picked a narrow front so Boudica couldn't use her numbers to surround him. Roman javelins and a tight wedge formation broke the charge, and the Britons' own wagons, parked behind them with families watching, blocked their escape."
+},
+{
+"q": "How did Boudica become a British heroine?",
+"a": "Rediscovered through Tacitus in the Renaissance, she became a symbol of British defiance, especially in the Victorian era. Thomas Thornycroft's bronze statue of her in a chariot stands at Westminster Bridge, beside Parliament, unveiled in 1902."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220c",
+"topic": "history",
+"title": "Alesia: Caesar builds a wall around a wall",
+"level": 2,
+"hook": "To win Gaul, Julius Caesar besieged an army while being besieged himself.",
+"body": "In 52 BC the Gaulish chief Vercingetorix united the tribes against Rome, then fell back into the hilltop town of Alesia, in modern Burgundy. Caesar didn't storm it. He surrounded it with a ring of ditches, walls and towers to starve it out.\n\nThen he heard a giant Gaulish relief army was coming. So he built a second, longer ring facing outward. His legions now sat between two lines, trapped and trapping at once. When food ran short, the Gauls pushed out the town's civilians; Caesar refused to let them pass, and they were left stranded between the armies.\n\nThe Gauls attacked from both sides at once. Caesar, in his red general's cloak, led the reserves himself. The relief army broke, and Vercingetorix surrendered.",
+"example": "According to Plutarch, Vercingetorix rode out in his finest armour and threw his weapons at Caesar's feet.",
+"fact": "In the 1860s, Emperor Napoleon III paid for excavations at Alise-Sainte-Reine that uncovered traces of Caesar's siege ditches.",
+"quiz": {
+"q": "Why did Caesar build a second, outer ring at Alesia?",
+"opts": [
+"To keep his own soldiers from deserting",
+"To defend against a Gaulish relief army",
+"To divert a river",
+"To protect his supply ships"
+],
+"a": 1,
+"why": "The outer ring faced outwards to hold off the huge army coming to rescue Vercingetorix."
+},
+"followups": [
+{
+"q": "What happened to Vercingetorix?",
+"a": "He was taken to Rome and kept prisoner for about six years. In 46 BC he was paraded in Caesar's triumph and then executed, as defeated enemy leaders often were. Today he's a French national hero, with a huge statue at Alesia."
+},
+{
+"q": "How do we know what happened?",
+"a": "Mostly from Caesar's own account, his Commentaries on the Gallic War, which is vivid but also propaganda written to impress Romans back home. Archaeology at Alise-Sainte-Reine has confirmed the siege lines broadly match his description."
+},
+{
+"q": "Why did Alesia matter so much?",
+"a": "It ended the last great united Gaulish revolt. Gaul stayed Roman for centuries, and the victory gave Caesar fame, loyal veteran legions and the confidence to defy the Senate, which led him to cross the Rubicon three years later."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220d",
+"topic": "history",
+"title": "Waterloo: 'the nearest-run thing'",
+"level": 2,
+"hook": "Napoleon's last battle was decided by rain, a farmhouse and a Prussian army arriving just in time.",
+"body": "On 18 June 1815, near Brussels, Napoleon faced the Duke of Wellington's mixed British, Dutch and German army. Heavy overnight rain had soaked the fields, so Napoleon waited until late morning to attack, letting the ground dry for his cannon. Those lost hours mattered.\n\nAll day the French battered Wellington's line. The walled farm of Hougoumont held out against wave after wave. Marshal Ney threw massed cavalry at British infantry squares, which refused to break. Meanwhile Blücher's Prussians were marching in from the east.\n\nIn the evening Napoleon sent in his feared Imperial Guard. It was driven back, the cry went up that the Guard was retreating, and the French army collapsed. Napoleon was exiled to St Helena, where he died in 1821.",
+"example": "Wellington afterwards called the battle 'the nearest-run thing you ever saw in your life'.",
+"fact": "The French often call it the Battle of Mont-Saint-Jean; 'Waterloo' was the village where Wellington had his headquarters.",
+"quiz": {
+"q": "Why did Napoleon delay his attack on the morning of Waterloo?",
+"opts": [
+"He was ill",
+"He wanted the wet ground to dry",
+"He was waiting for Ney",
+"He hoped Wellington would retreat"
+],
+"a": 1,
+"why": "Overnight rain had turned the fields to mud, so he waited for the ground to firm up for his artillery."
+},
+"followups": [
+{
+"q": "Why were infantry squares so hard for cavalry to break?",
+"a": "Soldiers formed a hollow square with bayonets facing outwards on every side. Horses generally won't charge into a solid hedge of steel, so cavalry swirled around the squares while the infantry fired. Squares were vulnerable to cannon, though, which is why Ney's unsupported charges failed."
+},
+{
+"q": "How close did the Prussians come to not arriving?",
+"a": "Blücher's army had been beaten at Ligny two days earlier and the 72-year-old commander had been trapped under his horse. Still, he kept his promise to Wellington and marched through muddy lanes, arriving in the afternoon and pinning down crucial French reserves."
+},
+{
+"q": "Why was Napoleon sent as far as St Helena?",
+"a": "He had already escaped from his first exile on Elba, close to Italy, to start the Hundred Days. The allies chose St Helena, a remote island in the South Atlantic, so he could never return. He died there six years later."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220e",
+"topic": "history",
+"title": "Hannibal's oath and Rome's long revenge",
+"level": 3,
+"hook": "A boy's promise at an altar shaped half a century of war between Rome and Carthage.",
+"body": "The ancient historians Polybius and Livy tell how Hamilcar Barca, a Carthaginian general, took his nine-year-old son Hannibal to an altar and made him swear never to be a friend of Rome. Whether word-for-word true or not, Hannibal spent his life living up to it, crossing the Alps and destroying Roman armies in Italy for 15 years.\n\nRome never forgot. It eventually beat him at Zama in 202 BC, and Hannibal spent his later years as a fugitive, advising Rome's enemies around the eastern Mediterranean. Around 183 BC, cornered by Roman agents in Bithynia, he took poison rather than be handed over.\n\nThirty-seven years later, in 146 BC, Rome destroyed Carthage itself.",
+"example": "The Roman senator Cato the Elder reportedly ended his speeches with a version of 'Carthage must be destroyed', whatever the topic.",
+"fact": "Hannibal's victor at Zama, Scipio, is said to have died in the same year as Hannibal.",
+"quiz": {
+"q": "How did Hannibal die?",
+"opts": [
+"Killed in battle at Zama",
+"Executed in Rome",
+"He took poison to avoid capture",
+"Shipwrecked off Sicily"
+],
+"a": 2,
+"why": "Cornered in Bithynia by Roman agents, Hannibal chose poison over being handed to Rome."
+},
+"followups": [
+{
+"q": "Why did Rome fear Hannibal even in exile?",
+"a": "He was still a brilliant general who had nearly brought Rome to its knees. He served the Seleucid king Antiochus III and later the king of Bithynia, and the Romans worried he might lead another army against them, so they kept hunting him."
+},
+{
+"q": "What happened to Carthage in 146 BC?",
+"a": "After a three-year siege in the Third Punic War, Roman troops broke in and fought street by street. The city was burned and the survivors were enslaved. A century later the Romans built a new Roman Carthage on the site."
+},
+{
+"q": "Did the Romans really sow Carthage with salt?",
+"a": "Almost certainly not. No ancient source mentions it; the story seems to have appeared in modern times. Rome did destroy the city and curse the ground, but salting the earth is a later legend."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220f",
+"topic": "philosophy",
+"title": "Pyrrho: the man who doubted everything",
+"level": 2,
+"hook": "Alexander the Great's army brought back gold, elephants and one philosopher who refused to believe anything.",
+"body": "Pyrrho of Elis travelled with Alexander's campaign as far as India, where he is said to have met 'naked wise men'. He came home with a radical idea: we can never know how things really are, only how they seem. Every argument can be met by an equal argument on the other side.\n\nSo the wise response is to suspend judgement, which the Greeks called epoché. Pyrrho claimed the reward was not despair but ataraxia: calm. Stop insisting things are good or bad, and they stop tormenting you.\n\nAncient gossip said friends had to steer him away from carts and cliff edges, though others insisted he lived perfectly sensibly. His ideas, preserved by the later writer Sextus Empiricus, rocked European thought when rediscovered in the 1500s.",
+"example": "Caught in a storm at sea, Pyrrho reportedly pointed to a pig calmly eating on deck: that, he said, is how a wise person should be.",
+"fact": "Pyrrho wrote nothing at all; everything we know of him comes from his followers and later writers.",
+"quiz": {
+"q": "What did Pyrrho say suspending judgement would bring?",
+"opts": [
+"Wealth",
+"Calm, or ataraxia",
+"Certain knowledge",
+"Fame"
+],
+"a": 1,
+"why": "Pyrrho taught that giving up firm beliefs about how things really are leads to peace of mind."
+},
+"followups": [
+{
+"q": "Isn't 'we can't know anything' self-defeating?",
+"a": "Critics have always said so: if you claim to know nothing, you claim to know that. Later Pyrrhonists dodged this by not asserting even their scepticism. They said they merely reported how things seemed to them, like a chronicle, not a doctrine."
+},
+{
+"q": "Who rediscovered Pyrrho's ideas?",
+"a": "Sextus Empiricus's writings were printed in Latin in the 1560s. Montaigne carved sceptical sayings into his library beams, and the challenge of doubt pushed Descartes to search for one thing he could be certain of, leading to 'I think, therefore I am'."
+},
+{
+"q": "How is this like Stoicism?",
+"a": "Both aimed at a calm mind. The Stoics thought you reach it by knowing what's in your control and judging correctly. Pyrrho thought calm comes from not judging at all. They argued fiercely over whether knowledge was possible."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220g",
+"topic": "philosophy",
+"title": "Boethius: philosophy in a death cell",
+"level": 2,
+"hook": "A Roman senator awaiting execution wrote one of the most-read books of the Middle Ages.",
+"body": "Boethius had everything: a brilliant mind, a consulship, and a top job at the court of Theodoric, the Ostrogothic king ruling Italy. Then around 523 he was accused of treason, stripped of everything and jailed in Pavia.\n\nWaiting for death, he wrote The Consolation of Philosophy. In it, a majestic woman, Lady Philosophy, visits his cell. She tells him to stop complaining about Fortune, who spins her wheel and lifts people up only to drop them. Riches, power and fame were never truly his. Real happiness lies in what Fortune can't take away: a good mind and a turn towards the highest good.\n\nBoethius was executed around 524. His little book became a medieval bestseller.",
+"example": "Lady Philosophy's image of Fortune's wheel became one of the most familiar pictures in medieval art and literature.",
+"fact": "The Consolation was translated into English by King Alfred the Great, by Geoffrey Chaucer and by Queen Elizabeth I.",
+"quiz": {
+"q": "Who visits Boethius in his cell in The Consolation of Philosophy?",
+"opts": [
+"Socrates",
+"Lady Philosophy",
+"The goddess Athena",
+"King Theodoric"
+],
+"a": 1,
+"why": "Lady Philosophy appears to him and argues that true happiness can't depend on Fortune."
+},
+"followups": [
+{
+"q": "Was Boethius guilty?",
+"a": "Most historians think not. He said he was framed for defending a fellow senator accused of plotting with the emperor in Constantinople. Theodoric, an Arian Christian ruling Catholic Romans, was increasingly suspicious, and Boethius got caught in that political tension."
+},
+{
+"q": "How is this like Stoicism?",
+"a": "Very close. Like Epictetus, Lady Philosophy says outside goods were never really yours and can't make you happy. Boethius adds a Christian-Platonic layer: the mind should turn upwards towards a supreme good, which he identifies with God."
+},
+{
+"q": "What else did Boethius do?",
+"a": "He planned to translate all of Plato and Aristotle into Latin. He only managed some of Aristotle's logic, but those translations were for centuries almost all the Aristotle that Western Europe could read, shaping medieval universities."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220h",
+"topic": "psychology",
+"title": "Cryptomnesia: stealing an idea without knowing",
+"level": 2,
+"hook": "Sometimes a memory comes back so quietly that you think you invented it.",
+"body": "Cryptomnesia is when a forgotten memory returns but feels like a brand-new idea. You aren't lying; your brain has lost the source tag, the note saying where the thought came from.\n\nThe most famous case went to court. In 1976 a US judge ruled that George Harrison's hit 'My Sweet Lord' copied the melody of the Chiffons' 'He's So Fine'. He accepted that Harrison hadn't done it on purpose: he had copied it subconsciously.\n\nLab studies find the same thing. When people brainstorm in groups and later try to list only their own ideas, many confidently claim some of other people's. It's a reminder that memory stores content better than it stores where content came from.",
+"example": "You pitch a 'brilliant new idea' in a meeting, and a friend gently points out they suggested it to you last week.",
+"fact": "Carl Jung spotted that a passage in Nietzsche's Thus Spoke Zarathustra closely matched a story Nietzsche had probably read as a boy, and called it cryptomnesia.",
+"quiz": {
+"q": "What does cryptomnesia lose track of?",
+"opts": [
+"The meaning of a memory",
+"Where a memory came from",
+"The emotions in a memory",
+"The date you were born"
+],
+"a": 1,
+"why": "The content comes back, but the source is lost, so the old idea feels new."
+},
+"followups": [
+{
+"q": "How can I avoid accidentally copying?",
+"a": "Keep notes of where ideas come from as you read and talk. Before claiming something as original, search for it. Writers and musicians often run new work past friends partly to catch unconscious borrowing they can't see themselves."
+},
+{
+"q": "Is this related to false memories?",
+"a": "Yes. Both are 'source monitoring' errors: the brain mixes up where information came from. In false memories you misattribute something imagined or suggested to real experience; in cryptomnesia you misattribute a real memory to your own imagination."
+},
+{
+"q": "Who named it?",
+"a": "The Swiss psychologist Théodore Flournoy, who studied a medium around 1900 whose 'messages from the spirit world' turned out to be built from things she had read or heard and forgotten. Jung, influenced by Flournoy, took up the idea."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220i",
+"topic": "psychology",
+"title": "The pratfall effect: why a slip makes you likeable",
+"level": 1,
+"hook": "Spilling your coffee might make people like you more, but only if they already rate you.",
+"body": "In 1966 psychologist Elliot Aronson played students tape recordings of a man taking a quiz. In some, he was brilliant, answering almost everything right. In others, he was average. Then, in some versions, he clumsily spilled coffee over himself.\n\nThe brilliant contestant who spilled coffee was rated the most likeable of all. The slip made him seem human and approachable rather than intimidatingly perfect. But the average contestant who spilled coffee became less likeable.\n\nThe lesson: a small blunder helps only once people already see you as competent. For everyone else, it just confirms the doubts.",
+"example": "A star lecturer who laughs off tripping on a cable often wins the room over more than a flawless speaker.",
+"fact": "Later research suggests the effect depends on the audience too: people with very high or low self-esteem reacted differently from those in the middle.",
+"quiz": {
+"q": "In Aronson's study, who was rated most likeable?",
+"opts": [
+"The average contestant with no slip",
+"The brilliant contestant with no slip",
+"The brilliant contestant who spilled coffee",
+"The average contestant who spilled coffee"
+],
+"a": 2,
+"why": "A small mistake made the highly competent contestant seem more relatable."
+},
+"followups": [
+{
+"q": "Should I make mistakes on purpose?",
+"a": "Probably not. Staged blunders tend to look staged, and the effect only works if people already see you as capable. Better to stop hiding small, genuine slips and to admit minor mistakes openly, which reads as confidence."
+},
+{
+"q": "Does this explain why we like flawed heroes?",
+"a": "Partly. Characters who are skilled but have quirks or weaknesses feel easier to relate to than flawless ones. The pratfall effect suggests a touch of imperfection lowers the distance between us and someone impressive."
+},
+{
+"q": "How does this connect to the halo effect?",
+"a": "The halo effect means one good trait colours our whole impression. Competence creates a halo strong enough that a small slip gets read kindly, as charming. Without that halo, the same slip just looks like more evidence of weakness."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220j",
+"topic": "politics",
+"title": "The Electoral College: why Americans vote for electors",
+"level": 1,
+"hook": "In a US presidential election, nobody actually votes for the president directly.",
+"body": "Americans vote state by state for 'electors', who then formally choose the president. Each state gets electors equal to its members of Congress, plus three for Washington DC: 538 in total. Win 270 and you win. In almost every state, the candidate who tops the vote takes all its electors; Maine and Nebraska split theirs by district.\n\nThis means a candidate can win the presidency while losing the national popular vote. It happened in 1876, 1888, 2000 and 2016, and in 1824 the House of Representatives picked the winner.\n\nSupporters say the system protects smaller states and makes candidates build support across many regions. Critics say it makes some votes count more than others and focuses campaigns on a handful of swing states.",
+"example": "A candidate who wins California by millions of votes gets the same 54 electors as one who wins it by a single vote.",
+"fact": "If no candidate wins 270 electoral votes, the House of Representatives chooses the president, with each state's delegation casting one vote.",
+"quiz": {
+"q": "How many electoral votes does a candidate need to win?",
+"opts": [
+"218",
+"270",
+"300",
+"538"
+],
+"a": 1,
+"why": "270 is a majority of the 538 electoral votes."
+},
+"followups": [
+{
+"q": "Why did the founders choose this system?",
+"a": "At the 1787 Constitutional Convention, delegates rejected both a direct national vote and having Congress pick the president. The Electoral College was a compromise, balancing large and small states, and worries about how voters in a vast country could judge national candidates."
+},
+{
+"q": "What is a 'faithless elector'?",
+"a": "An elector who doesn't vote for the candidate they pledged to support. It's rare and has never changed a result. In 2020 the Supreme Court ruled that states can require electors to follow their state's popular vote."
+},
+{
+"q": "Could the system be changed?",
+"a": "Abolishing it needs a constitutional amendment, which requires broad support in Congress and the states. An alternative plan, the National Popular Vote Interstate Compact, has states pledge their electors to the national vote winner once states holding 270 votes have joined."
+}
+],
+"added": "2026-12-20"
 }
 ]
 }
