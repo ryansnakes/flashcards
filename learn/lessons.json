@@ -10756,6 +10756,376 @@
 }
 ],
 "added": "2026-12-20"
+},
+{
+"id": "x20261220k",
+"topic": "news",
+"title": "Hormuz: Iran targets the tanker workaround",
+"level": 1,
+"hook": "Iran says ships quietly passing oil between each other off its coast are now fair game.",
+"body": "Since early March 2026, Iran has restricted the Strait of Hormuz, the narrow channel out of the Gulf, and the US has answered with a naval blockade of Iranian shipping. To get round Iran's restrictions, shipping firms began 'ship-to-ship' transfers: small shuttle tankers switch off their trackers, slip through the strait and hand cargo to bigger ships in the Gulf of Oman.\n\nOn 18 December Iran's Revolutionary Guard warned that unauthorised transfers face monitoring 'without any limitation', and on 19 December it said two more tankers had hit mines. Its claims haven't been independently verified, and one maritime security expert argues drones, not mines, are doing the damage.\n\nIran says ships must follow its rules and coordinate with its forces. The US says freedom of navigation must be upheld and that its blockade is working.",
+"example": "Monitors recorded 174 transits through the strait in the week to 16 December, around 80% below pre-war levels.",
+"fact": "The shipping lanes through the strait are only about 3 km (2 miles) wide in each direction.",
+"quiz": {
+"q": "What are 'ship-to-ship' transfers in this story?",
+"opts": [
+"Ships towing each other through the strait",
+"Shuttle tankers handing cargo to bigger ships outside the strait",
+"Iranian navy ships escorting tankers",
+"Tankers swapping flags mid-voyage"
+],
+"a": 1,
+"why": "Small ships run the strait and pass their cargo to larger tankers in the Gulf of Oman, avoiding Iran's restrictions."
+},
+"followups": [
+{
+"q": "Why does the Strait of Hormuz matter so much?",
+"a": "It's the only sea route out of the Gulf for countries such as Kuwait, Qatar and Iraq, so a large share of the world's seaborne oil and gas normally passes through it. Whoever can threaten shipping there gains huge leverage over the wider world."
+},
+{
+"q": "Why can't anyone confirm Iran's mine claims?",
+"a": "Tankers on these runs often switch off their location trackers, attacks happen at sea, and Iran names no vessels. Monitoring groups such as the UK's UKMTO log incidents, but they often can't say exactly what hit a ship, so claims and counter-claims are hard to check."
+},
+{
+"q": "What does the US say it is doing?",
+"a": "US Central Command says about 4,500 commercial vessels have crossed the strait under US military protection in recent months. It offers wide surveillance and deterrence rather than escorting individual ships, and says the blockade has stopped Iranian seaborne exports."
+}
+],
+"added": "2026-12-20",
+"sources": [
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+},
+{
+"name": "The National",
+"url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation"
+}
+]
+},
+{
+"id": "x20261220l",
+"topic": "history",
+"title": "The Rosetta Stone: cracking the pharaohs' code",
+"level": 1,
+"hook": "For 1,400 years nobody on Earth could read a single Egyptian hieroglyph, until a broken slab turned up in a fort.",
+"body": "In July 1799, French soldiers on Napoleon's Egyptian campaign were rebuilding a fort near the town of Rashid, which Europeans called Rosetta. In the rubble they found a dark stone slab carved with the same decree, issued in 196 BC for King Ptolemy V, in three scripts: hieroglyphs, an everyday Egyptian script called Demotic, and ancient Greek.\n\nScholars could read the Greek, so the stone was a key. The British took it in 1801 after defeating the French in Egypt, and it has been in the British Museum since 1802. Thomas Young made early breakthroughs, but in 1822 Jean-François Champollion cracked it, realising hieroglyphs mixed signs for sounds with signs for ideas. Legend says he ran to his brother shouting 'I've got it!', then fainted.",
+"example": "The names of rulers, like Ptolemy and Cleopatra, were circled in ovals called cartouches, which helped decoders match signs to sounds.",
+"fact": "The stone is a fragment of a larger slab, and the missing pieces, including most of the hieroglyphic section, have never been found.",
+"quiz": {
+"q": "Which script on the Rosetta Stone could scholars already read?",
+"opts": [
+"Hieroglyphs",
+"Demotic",
+"Ancient Greek",
+"Latin"
+],
+"a": 2,
+"why": "Ancient Greek was well known, so it gave decoders a translation to work from."
+},
+"followups": [
+{
+"q": "Why had people forgotten how to read hieroglyphs?",
+"a": "As Egypt became Christian under Roman rule, the old temples closed and fewer priests learned the script. The last known hieroglyphic inscription dates from AD 394. After that, the knowledge died out, and later scholars wrongly assumed the signs were mystical symbols rather than a working language."
+},
+{
+"q": "What did Champollion know that others didn't?",
+"a": "He had studied Coptic, the late form of the Egyptian language written in a Greek-based alphabet. That let him recognise Egyptian words once he had worked out the sounds of the signs, turning a code-breaking puzzle into reading a language he partly knew."
+},
+{
+"q": "Does Egypt want the stone back?",
+"a": "Yes. Egyptian officials and campaigners have repeatedly called for its return, arguing it was taken as a spoil of war. The British Museum's position is that it is legally held and seen by millions of visitors, so the debate continues."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220m",
+"topic": "history",
+"title": "The Defenestration of Prague: a war began at a window",
+"level": 1,
+"hook": "In 1618 three men were thrown out of a castle window. All of them survived, and Europe went to war for thirty years.",
+"body": "On 23 May 1618, angry Protestant nobles burst into Prague Castle. They believed the Catholic Habsburg rulers of Bohemia were trampling on their religious freedoms. After a heated trial-like argument, they seized two royal officials, Vilém Slavata and Jaroslav Martinic, and threw them out of a high window, then hurled their secretary after them.\n\nAll three survived a fall of around 20 metres. Catholics said angels or the Virgin Mary had caught them. Protestants mocked that they'd landed in a pile of dung.\n\nThe incident sparked a Bohemian revolt that grew into the Thirty Years' War, which drew in most of Europe's great powers and killed millions.",
+"example": "The secretary, Philip Fabricius, was later given a noble title by the emperor: 'von Hohenfall', meaning 'of the high fall'.",
+"fact": "It wasn't Prague's first defenestration: in 1419, followers of the reformer Jan Hus threw town councillors from a window of the New Town Hall.",
+"quiz": {
+"q": "What did Protestants claim broke the officials' fall?",
+"opts": [
+"Angels",
+"A pile of dung",
+"A moat",
+"A haycart"
+],
+"a": 1,
+"why": "Catholics credited divine help, but Protestant pamphlets mocked that a dung heap saved them."
+},
+"followups": [
+{
+"q": "Why were the Bohemians so angry?",
+"a": "Bohemia had a strong Protestant tradition, and nobles believed the Habsburgs were breaking promises of religious tolerance. Churches had been closed and Catholic hardliners like Ferdinand of Styria were rising. The defenestration was meant as a defiant act of rebellion."
+},
+{
+"q": "How did the revolt turn into a European war?",
+"a": "The Bohemians crowned a Protestant prince, Frederick of the Palatinate, as their king. The Habsburgs crushed them at the Battle of White Mountain in 1620, but the conflict spread as Denmark, Sweden and eventually Catholic France joined in against Habsburg power."
+},
+{
+"q": "Is that where the word 'defenestration' comes from?",
+"a": "The word comes from Latin 'de' (out of) and 'fenestra' (window), and became well known through the Prague incidents. Today it's also used jokingly for suddenly removing someone from a job, such as a leader being ousted."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220n",
+"topic": "history",
+"title": "Sulla: the first general to march on Rome",
+"level": 2,
+"hook": "Forty years before Caesar crossed the Rubicon, another Roman general showed it could be done.",
+"body": "In 88 BC, Lucius Cornelius Sulla was given command of a war in the east. His rival Gaius Marius had the command transferred to himself. Sulla's answer was shocking: he led his legions into Rome itself, something no Roman general had ever done. Nearly all his officers refused to follow.\n\nAfter more civil war, Sulla won control in 82 BC and was made dictator. He published 'proscription' lists of enemies who could be killed by anyone, and hundreds of senators and knights died.\n\nThen he did something stranger still: he gave up power and retired to the countryside, dying in 78 BC. Julius Caesar later sneered that Sulla 'did not know his ABC' for stepping down.",
+"example": "Young Caesar, married into Marius's family, was nearly killed in the purges. Sulla reportedly spared him, warning that 'in this Caesar there are many Mariuses'.",
+"fact": "Sulla's self-written epitaph was said to boast that no friend had ever served him, and no enemy wronged him, without being repaid in full.",
+"quiz": {
+"q": "What made Sulla's march in 88 BC so shocking?",
+"opts": [
+"He attacked Carthage",
+"He led Roman legions into Rome itself",
+"He crowned himself king",
+"He burned the Senate house"
+],
+"a": 1,
+"why": "No Roman general had marched his army on the city before, setting a precedent Caesar later followed."
+},
+"followups": [
+{
+"q": "Why did his soldiers follow him against Rome?",
+"a": "Roman armies were increasingly loyal to their generals, who recruited them, led them and promised them land and rewards. Sulla's men also feared losing the rich eastern campaign. Personal loyalty to a commander was starting to beat loyalty to the Republic."
+},
+{
+"q": "Did Sulla try to save the Republic?",
+"a": "In his own view, yes. He strengthened the Senate, limited the tribunes and set rules for political careers. But he had shown that an army could seize Rome, and within decades men like Pompey and Caesar used that lesson against his system."
+},
+{
+"q": "Why did he retire?",
+"a": "Nobody knows for sure. He may have thought his reforms were finished, been ill, or simply wanted a life of pleasure. Ancient writers describe him spending his last year writing memoirs and partying with actors before dying in 78 BC."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220o",
+"topic": "history",
+"title": "St Helena: Napoleon's last battle was for his legend",
+"level": 3,
+"hook": "Exiled to a speck of rock in the South Atlantic, Napoleon fought his final campaign with words.",
+"body": "After Waterloo, the British took no chances. In October 1815 Napoleon arrived on St Helena, around 1,900 km from the African coast, and was housed at Longwood, a damp, windswept house. He feuded constantly with the governor, Sir Hudson Lowe, over guards, visitors and even what to call him: the British insisted on 'General Bonaparte'.\n\nHe spent his days dictating his memories to companions. Emmanuel de Las Cases turned these into the Memorial of St Helena, which became a huge bestseller and recast Napoleon as a defender of the Revolution's ideals.\n\nHe died on 5 May 1821, aged 51. In 1840 France brought his body home to a hero's welcome, and he lies in Les Invalides in Paris.",
+"example": "The legend worked: in 1848 his nephew Louis-Napoleon won France's first presidential election by a landslide, largely on the family name.",
+"fact": "Britain also put a garrison on Ascension Island, over 1,000 km away, in 1815 to stop any rescue attempt.",
+"quiz": {
+"q": "In what year did Napoleon die on St Helena?",
+"opts": [
+"1815",
+"1821",
+"1830",
+"1840"
+],
+"a": 1,
+"why": "He died on 5 May 1821; his remains returned to Paris in 1840."
+},
+"followups": [
+{
+"q": "Was Napoleon poisoned with arsenic?",
+"a": "Tests from the 1960s found high arsenic in his hair, fuelling murder theories. But later studies found similar levels in hair from his childhood and in his family's hair, pointing to everyday exposure. His autopsy found stomach cancer, which most historians accept as the cause."
+},
+{
+"q": "Why didn't he try to escape?",
+"a": "He had already escaped once, from Elba in 1815, so St Helena was chosen because it was remote and easy to guard. Thousands of troops and naval ships watched the island. Various rescue plots were rumoured, but none came close."
+},
+{
+"q": "Who went with him into exile?",
+"a": "A small court followed him, including generals Bertrand, Montholon and Gourgaud, Las Cases and servants. They kept up imperial etiquette at Longwood, and several wrote memoirs, which is why we know his final years in such detail."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220p",
+"topic": "philosophy",
+"title": "Spinoza: God or Nature",
+"level": 3,
+"hook": "Excommunicated at 23 with one of the harshest curses on record, Spinoza went on to redefine God.",
+"body": "In 1656, Amsterdam's Jewish community expelled young Baruch Spinoza for 'abominable heresies', forbidding anyone to speak to him or read his writings. What had he said? Something radical: God isn't a person outside the universe, making choices and answering prayers. God is the universe. His phrase was 'Deus sive Natura': God, or Nature.\n\nIn his masterpiece, the Ethics, written like a geometry textbook with axioms and proofs, Spinoza argued that everything happens by necessity, like a theorem following from its premises. There are no miracles and no free will in the usual sense.\n\nYet he thought this was liberating. True freedom, he argued, comes from understanding the causes that drive us, which loosens the grip of fear, anger and envy.",
+"example": "For Spinoza, raging at a friend who let you down is like raging at rain: understand why it happened, and the anger fades.",
+"fact": "Albert Einstein, asked if he believed in God, replied that he believed in 'Spinoza's God', revealed in the orderly harmony of the world.",
+"quiz": {
+"q": "What did Spinoza mean by 'Deus sive Natura'?",
+"opts": [
+"God created nature",
+"God and Nature are the same thing",
+"Nature is evil and God is good",
+"God rules over nature like a king"
+],
+"a": 1,
+"why": "He identified God with the whole of reality rather than a separate creator."
+},
+"followups": [
+{
+"q": "Was Spinoza an atheist?",
+"a": "His critics thought so, and his God doesn't love, judge or answer prayers. But he wrote about God constantly and described the highest happiness as the 'intellectual love of God'. Some call him a pantheist; others say he was an atheist in all but name."
+},
+{
+"q": "Why was the Ethics published only after he died?",
+"a": "Spinoza knew it would cause a storm. His earlier work on religion and politics had been condemned and banned. His friends published the Ethics in 1677, shortly after his death at 44, and it was quickly banned too."
+},
+{
+"q": "Did he ever get a university job?",
+"a": "In 1673 he was offered a professorship at Heidelberg. He turned it down, partly because the offer said he must not disturb the established religion. He preferred a quiet, independent life to giving up his freedom to think."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220q",
+"topic": "philosophy",
+"title": "Leibniz vs Voltaire: is this the best possible world?",
+"level": 2,
+"hook": "A philosopher argued we live in the best of all possible worlds. Then an earthquake flattened Lisbon.",
+"body": "Gottfried Leibniz faced an old puzzle: if God is all-good and all-powerful, why is there evil? His answer, in 1710, was bold. A perfect God would choose the best possible world. Ours might contain suffering, but every alternative would be worse overall, the way a painting needs shadows.\n\nOn 1 November 1755, an earthquake, tsunami and fires destroyed Lisbon, killing tens of thousands, many of them in churches on All Saints' Day. Voltaire was outraged by optimism. In his satire Candide (1759), the tutor Pangloss insists all is for the best while disaster after disaster strikes.\n\nCandide ends with a quieter answer: 'we must cultivate our garden'. Stop theorising about the cosmos; do useful work.",
+"example": "When Pangloss loses an eye and his health to disease, he calmly explains why it was all necessary for the best.",
+"fact": "Jean-Jacques Rousseau wrote to Voltaire that humans shared the blame: in nature, people wouldn't have crammed into 20,000 tall houses.",
+"quiz": {
+"q": "What event shook Voltaire's faith in optimism?",
+"opts": [
+"The Great Fire of London",
+"The Lisbon earthquake",
+"The French Revolution",
+"The eruption of Vesuvius"
+],
+"a": 1,
+"why": "The 1755 Lisbon earthquake killed tens of thousands and sparked debate across Europe."
+},
+"followups": [
+{
+"q": "Is Voltaire being fair to Leibniz?",
+"a": "Not entirely. Leibniz never claimed suffering was good or that we should ignore it; he argued the world as a whole was the best possible. Candide mocks a cruder version of the idea, though that's what made it funny and so widely read."
+},
+{
+"q": "What else is Leibniz famous for?",
+"a": "He invented calculus independently of Isaac Newton, leading to a bitter row over who came first. He also championed binary numbers, built an early calculating machine, and worked as a diplomat and librarian. He's often called one of history's great polymaths."
+},
+{
+"q": "What does 'cultivate our garden' really mean?",
+"a": "Readers still argue. It may mean focus on practical, local work instead of grand theories, or that meaning comes from shared effort. Either way, Voltaire offers no cosmic answer, just a way to live with uncertainty."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220r",
+"topic": "psychology",
+"title": "Ego depletion: the willpower muscle that wasn't?",
+"level": 3,
+"hook": "A famous experiment with cookies and radishes suggested willpower runs out like fuel. Then labs tried to repeat it.",
+"body": "In 1998, Roy Baumeister's team put hungry students in a room smelling of freshly baked chocolate cookies. Some could eat them; others had to resist and eat radishes. Then everyone tried unsolvable puzzles. The radish eaters gave up after about eight minutes; the cookie eaters lasted about nineteen.\n\nThe conclusion: self-control is a limited resource, like a muscle that tires. 'Ego depletion' became one of psychology's most famous ideas, with hundreds of follow-up studies.\n\nThen, in 2016, a coordinated replication across 23 labs and more than 2,000 participants found an effect close to zero. Other research suggested people who believe willpower is limited are the ones most likely to run out. The debate continues, but the simple fuel-tank story looks shaky.",
+"example": "If you think 'I've worked hard all day, I've no willpower left', that belief itself may be doing some of the work.",
+"fact": "One follow-up claimed a sugary drink restored willpower, but critics pointed out the brain's actual use of glucose barely changes during self-control tasks.",
+"quiz": {
+"q": "What did the 2016 multi-lab replication of ego depletion find?",
+"opts": [
+"A huge effect",
+"An effect close to zero",
+"That radishes boost willpower",
+"That the effect only works in men"
+],
+"a": 1,
+"why": "Across 23 labs and over 2,000 participants, the effect was near zero."
+},
+"followups": [
+{
+"q": "Does this mean willpower never gets tired?",
+"a": "Not necessarily. People clearly feel mentally tired after long effort, and some researchers still find depletion effects with other tasks. What's in doubt is the strong claim that every act of self-control drains one shared tank."
+},
+{
+"q": "Why did so many studies find the effect at first?",
+"a": "Many early studies were small, and journals favoured exciting positive results. Researchers could also choose among several ways to analyse data. Together these can produce a pile of 'findings' that vanish when large, pre-planned replications are run."
+},
+{
+"q": "What helps self-control, if not willpower?",
+"a": "Research points to avoiding temptation rather than fighting it: changing your environment, building habits and making plans like 'if X happens, I'll do Y'. People with good self-control often seem to use willpower less, not more."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220s",
+"topic": "psychology",
+"title": "Lost in the mall: planting a memory that never happened",
+"level": 2,
+"hook": "Psychologists convinced adults they'd been lost in a shopping centre as children. It never happened.",
+"body": "In the 1990s, Elizabeth Loftus and Jacqueline Pickrell gave volunteers booklets of four childhood stories, supposedly supplied by relatives. Three were real. One was invented: getting lost in a shopping mall around age five, crying, and being rescued by an elderly stranger.\n\nAfter being asked to remember the events over a few interviews, about a quarter of participants came to recall the false event, sometimes adding details of their own, like the stranger's clothes.\n\nLater studies went further, using doctored photos of a hot-air balloon ride that never took place. The lesson isn't that memory is useless. It's that memory is rebuilt every time we recall it, and suggestion from trusted sources can slip new material in.",
+"example": "A sibling insisting 'you remember, you cried for ages!' can be enough to start your brain filling in the scene.",
+"fact": "Loftus has served as an expert witness in hundreds of court cases, warning juries about how memories can be distorted.",
+"quiz": {
+"q": "Roughly what share of participants came to remember being lost in the mall?",
+"opts": [
+"Almost none",
+"About a quarter",
+"About three-quarters",
+"Everyone"
+],
+"a": 1,
+"why": "Around 25% recalled the false event fully or partly."
+},
+"followups": [
+{
+"q": "Why does the source of the story matter?",
+"a": "Participants were told family members supplied the stories, so they had good reason to trust them. People are much more likely to accept false memories when the suggestion comes from someone credible and the event seems plausible for their life."
+},
+{
+"q": "Are some false memories easier to plant than others?",
+"a": "Yes. Ordinary, plausible events like getting lost are easier to implant than bizarre or highly unusual ones. Imagining the event vividly and repeating it over several sessions also makes a false memory more likely to take hold."
+},
+{
+"q": "Has this research been criticised?",
+"a": "Some researchers argue that being lost in a mall is a mild, common event, unlike the traumatic memories debated in court, so the findings may not transfer. Others question how 'full' the false memories really were. The broader finding, that suggestion can shape memory, is widely accepted."
+}
+],
+"added": "2026-12-20"
+},
+{
+"id": "x20261220t",
+"topic": "politics",
+"title": "Westphalia: the peace that invented the modern state?",
+"level": 2,
+"hook": "Textbooks say a peace deal in 1648 created the world map of sovereign countries. Many historians aren't so sure.",
+"body": "The Thirty Years' War ended in 1648 with treaties signed in two Westphalian towns, Münster and Osnabrück, after years of talks while the fighting went on. The deal confirmed that rulers within the Holy Roman Empire could largely run their own affairs, including religion.\n\nPolitical scientists later called the idea 'Westphalian sovereignty': each state has supreme authority within its borders, and outsiders shouldn't interfere. It underpins today's system, from UN membership to arguments about meddling in elections.\n\nBut many historians call this a myth. The treaties actually gave foreign powers, France and Sweden, the right to guarantee the settlement inside the Empire. The debate matters today: supporters of strong sovereignty see it as protection for weaker states; critics say it can shield governments that abuse their own people.",
+"example": "When a country says another's criticism is 'interference in our internal affairs', it is appealing to Westphalian principles.",
+"fact": "The negotiations took about five years, and the parties met in two towns partly so Catholic and Protestant delegations could keep apart.",
+"quiz": {
+"q": "Which two towns hosted the Peace of Westphalia talks?",
+"opts": [
+"Vienna and Prague",
+"Münster and Osnabrück",
+"Paris and Berlin",
+"Rome and Madrid"
+],
+"a": 1,
+"why": "Delegations met in Münster and Osnabrück, both in Westphalia."
+},
+"followups": [
+{
+"q": "What is the case for strong sovereignty?",
+"a": "Supporters argue it protects smaller states from bigger neighbours, keeps order between very different societies and lets people govern themselves. Without it, they say, powerful countries could justify invading others whenever they disapproved of their politics."
+},
+{
+"q": "What is the case against it?",
+"a": "Critics argue sovereignty can be a shield for rulers who persecute their own citizens. This led to the 'Responsibility to Protect' idea, endorsed at the UN in 2005, which says the world may act when a state fails to stop mass atrocities."
+},
+{
+"q": "Do countries ever give up sovereignty voluntarily?",
+"a": "Yes, in part. Countries sign treaties that limit what they can do, from human rights courts to bodies like the EU, where members agree to shared laws. Whether that's giving sovereignty away or using it is itself a lively debate."
+}
+],
+"added": "2026-12-20"
 }
 ]
 }

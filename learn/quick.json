@@ -6723,6 +6723,243 @@
 "example": "Doubt can be insidious, creeping into every decision before you notice it.",
 "origin": "From Latin insidiae, 'ambush'.",
 "added": "2026-12-20"
+},
+{
+"id": "q20261220p",
+"topic": "history",
+"type": "myth",
+"text": "Many soldiers in the Roman army weren't Roman citizens.",
+"answer": true,
+"why": "Auxiliary units were recruited from non-citizens across the empire. From the reign of Claudius, they were usually granted citizenship after 25 years' service.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220q",
+"topic": "history",
+"type": "myth",
+"text": "The Spanish Inquisition executed millions of people.",
+"answer": false,
+"why": "Historians estimate around 3,000 to 5,000 executions over its roughly 350 years. It was brutal, but the 'millions' figure is a myth.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220r",
+"topic": "history",
+"type": "myth",
+"text": "Galileo spent his final years locked in a prison dungeon.",
+"answer": false,
+"why": "After his 1633 trial he was sentenced to house arrest, and lived his last years at his villa at Arcetri, near Florence.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220s",
+"topic": "psychology",
+"type": "myth",
+"text": "If you feel very confident about a memory, it's almost certainly accurate.",
+"answer": false,
+"why": "Confidence and accuracy can come apart. Memories can grow more confident with each retelling, even when details have changed.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220t",
+"topic": "politics",
+"type": "myth",
+"text": "UK voters directly elect the Prime Minister.",
+"answer": false,
+"why": "Voters elect MPs. The Prime Minister is whoever can command the confidence of the House of Commons, usually the leader of the largest party.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220u",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The destruction of Pompeii",
+"The building of Hadrian's Wall"
+],
+"a": 0,
+"why": "Vesuvius buried Pompeii in AD 79; work on Hadrian's Wall began around AD 122.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220v",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote: 'Whereof one cannot speak, thereof one must be silent'?",
+"opts": [
+"Martin Heidegger",
+"Ludwig Wittgenstein",
+"Bertrand Russell"
+],
+"a": 1,
+"why": "It's the famous last line of Wittgenstein's Tractatus Logico-Philosophicus (1921).",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220w",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: roughly how long did Queen Victoria reign?",
+"opts": [
+"48 years",
+"63 years",
+"71 years"
+],
+"a": 1,
+"why": "She reigned from 1837 to 1901, a record later overtaken by Elizabeth II's 70 years.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220x",
+"topic": "history",
+"type": "pick",
+"q": "Which is older?",
+"opts": [
+"The earliest phase of Stonehenge",
+"The Great Pyramid of Giza"
+],
+"a": 0,
+"why": "Stonehenge's first ditch and bank date to around 3000 BC; the Great Pyramid was built around 2560 BC.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220y",
+"topic": "psychology",
+"type": "pick",
+"q": "Which psychologist is famous for the 'hierarchy of needs'?",
+"opts": [
+"B. F. Skinner",
+"Abraham Maslow",
+"Carl Jung"
+],
+"a": 1,
+"why": "Maslow set out the idea in 1943, with basic needs like food and safety beneath belonging, esteem and 'self-actualisation'.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220z",
+"topic": "history",
+"type": "wow",
+"text": "The last emperor of the Western Roman Empire was named Romulus Augustulus, combining the names of Rome's legendary founder and its first emperor.",
+"why": "He was a teenager when he was deposed in AD 476 by the Germanic general Odoacer.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220za",
+"topic": "science",
+"type": "wow",
+"text": "There are more possible games of chess than atoms in the observable universe.",
+"why": "Claude Shannon estimated around 10^120 possible games, compared with roughly 10^80 atoms.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220zb",
+"topic": "history",
+"type": "wow",
+"text": "Abraham Lincoln is in the US National Wrestling Hall of Fame.",
+"why": "As a young man in Illinois he was a renowned wrestler, reportedly losing only one of around 300 bouts.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220zc",
+"topic": "psychology",
+"type": "wow",
+"text": "Six-month-old babies can tell individual monkey faces apart, but most lose this ability by nine months.",
+"why": "As babies tune in to the faces they see most, their brains specialise in human faces, a process called perceptual narrowing.",
+"added": "2026-12-20"
+},
+{
+"id": "q20261220zd",
+"topic": "philosophy",
+"type": "wow",
+"text": "Thomas Aquinas was so big and quiet as a student that classmates nicknamed him 'the Dumb Ox'.",
+"why": "His teacher Albert the Great reportedly replied that this ox's bellowing would one day be heard across the world.",
+"added": "2026-12-20"
+},
+{
+"id": "w20261220g",
+"topic": "politics",
+"type": "word",
+"word": "Suzerainty",
+"pos": "noun",
+"defn": "Control by one state over another that keeps its own internal government but not its foreign policy.",
+"wrong": [
+"The right of a ruling monarch to pass the throne to a chosen heir.",
+"A formal alliance in which two states agree to defend each other equally."
+],
+"example": "The kingdom kept its own laws and courts but accepted the empire's suzerainty in foreign affairs.",
+"origin": "From French 'suzerain', modelled on 'souverain' (sovereign) and Old French 'sus', meaning above."
+},
+{
+"id": "w20261220h",
+"topic": "politics",
+"type": "word",
+"word": "Comity",
+"pos": "noun",
+"defn": "The courtesy by which states or courts recognise each other's laws and decisions.",
+"wrong": [
+"A formal committee set up to investigate a government department.",
+"The rule that a law cannot be applied to actions taken before it passed."
+],
+"example": "Out of comity, the British court agreed to respect the French court's ruling.",
+"origin": "From Latin 'comitas', meaning friendliness or courtesy."
+},
+{
+"id": "w20261220i",
+"topic": "politics",
+"type": "word",
+"word": "Polity",
+"pos": "noun",
+"defn": "A politically organised community, such as a state, or its form of government.",
+"wrong": [
+"A policy proposal published by a party before an election.",
+"The set of unwritten customs that govern behaviour in parliament."
+],
+"example": "Medieval Venice was a polity unlike any kingdom of its time.",
+"origin": "From Greek 'politeia', meaning citizenship or constitution, from 'polis', city."
+},
+{
+"id": "w20261220j",
+"topic": "words",
+"type": "word",
+"word": "Apocryphal",
+"pos": "adjective",
+"defn": "Describing a story that is widely told but probably not true.",
+"wrong": [
+"Describing a prediction that foretells a coming disaster.",
+"Describing a text that has been officially approved as authentic."
+],
+"example": "The tale of Newton's apple hitting him on the head is probably apocryphal.",
+"origin": "From the Apocrypha, biblical books of doubtful authenticity, from Greek 'apokryphos', hidden."
+},
+{
+"id": "w20261220k",
+"topic": "words",
+"type": "word",
+"word": "Mercurial",
+"pos": "adjective",
+"defn": "Prone to sudden, unpredictable changes of mood or mind.",
+"wrong": [
+"Extremely quick at mental arithmetic and solving puzzles.",
+"Deliberately secretive about one's plans and intentions."
+],
+"example": "The band's mercurial lead singer could be charming one minute and furious the next.",
+"origin": "From the Roman god Mercury, and the restless liquid metal named after him."
+},
+{
+"id": "w20261220l",
+"topic": "words",
+"type": "word",
+"word": "Hagiography",
+"pos": "noun",
+"defn": "A biography that praises its subject so much it ignores their faults.",
+"wrong": [
+"A detailed study of a person's handwriting to judge their character.",
+"A collection of a writer's private letters published after death."
+],
+"example": "Critics dismissed the new book on the prime minister as a hagiography.",
+"origin": "Originally the writing of saints' lives, from Greek 'hagios', holy."
 }
 ]
 }
