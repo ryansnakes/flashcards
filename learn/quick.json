@@ -7208,6 +7208,250 @@
 "example": "Many critics see the film as the apotheosis of his career.",
 "origin": "From Greek apotheoun, 'to make a god of'; Roman emperors such as Augustus were officially deified after death.",
 "added": "2026-12-21"
+},
+{
+"id": "q20261221p",
+"topic": "history",
+"type": "myth",
+"text": "Spartan boys were taken from their families at about the age of seven to start military training.",
+"answer": true,
+"why": "According to Plutarch, boys entered the agoge, a tough state training system, at around seven, and lived in groups away from home.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221q",
+"topic": "politics",
+"type": "myth",
+"text": "The American Declaration of Independence was signed by everyone on 4 July 1776.",
+"answer": false,
+"why": "Congress approved the text on 4 July, but most delegates signed the handwritten copy on 2 August 1776, and a few signed even later.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221r",
+"topic": "philosophy",
+"type": "myth",
+"text": "Plato wrote most of his philosophy as dialogues, usually with Socrates as the main speaker.",
+"answer": true,
+"why": "Socrates wrote nothing himself. Most of what we know of him comes through Plato's dialogues, where it's often hard to tell Socrates' ideas from Plato's.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221s",
+"topic": "psychology",
+"type": "myth",
+"text": "Becoming an expert always takes exactly 10,000 hours of practice.",
+"answer": false,
+"why": "Malcolm Gladwell popularised the figure from Anders Ericsson's research on violinists, where it was roughly an average. Ericsson said there's no magic number and the kind of practice matters more.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221t",
+"topic": "history",
+"type": "myth",
+"text": "Alexander the Great never lost a major pitched battle.",
+"answer": true,
+"why": "Over about 11 years of campaigning, from Greece to India, he won every major set-piece battle he fought, including Issus and Gaugamela.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221u",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The fall of the Western Roman Empire",
+"The birth of the Prophet Muhammad"
+],
+"a": 0,
+"why": "The last Western emperor was deposed in 476; Muhammad was born around 570.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221v",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote the idea, later made famous by Viktor Frankl, that someone with a 'why' to live can bear almost any 'how'?",
+"opts": [
+"Friedrich Nietzsche",
+"Søren Kierkegaard",
+"Seneca"
+],
+"a": 0,
+"why": "It comes from Nietzsche's Twilight of the Idols (1889). Frankl quoted it in Man's Search for Meaning.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221w",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: in Greek legend, how long did the siege of Troy last?",
+"opts": [
+"One year",
+"Ten years",
+"Thirty years"
+],
+"a": 1,
+"why": "Tradition says ten years. The Iliad covers just a few weeks in the final year.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221x",
+"topic": "psychology",
+"type": "pick",
+"q": "Who popularised the terms 'introvert' and 'extravert'?",
+"opts": [
+"Carl Jung",
+"Sigmund Freud",
+"Ivan Pavlov"
+],
+"a": 0,
+"why": "Jung set out the two attitudes in his 1921 book Psychological Types.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221y",
+"topic": "politics",
+"type": "pick",
+"q": "Who wrote the Federalist Papers, arguing for the new US Constitution under the pen name 'Publius'?",
+"opts": [
+"Hamilton, Madison and Jay",
+"Jefferson and Adams",
+"Washington and Franklin"
+],
+"a": 0,
+"why": "Alexander Hamilton, James Madison and John Jay wrote 85 essays in 1787–88 to persuade New Yorkers to ratify the Constitution.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221z",
+"topic": "history",
+"type": "wow",
+"text": "As a young man, Julius Caesar was captured by pirates. He joked that he'd come back and crucify them all, and after he was freed, he did.",
+"why": "The story is told by Plutarch and Suetonius and dates to around 75 BC.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221aa",
+"topic": "philosophy",
+"type": "wow",
+"text": "The Stoic philosopher Seneca was tutor and adviser to the young Emperor Nero, who later ordered him to take his own life.",
+"why": "In AD 65 Nero accused Seneca of joining a plot against him. Tacitus describes his calm, drawn-out death in the Stoic style.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221ab",
+"topic": "politics",
+"type": "wow",
+"text": "The House of Commons has 650 MPs but seats for only about 427, so on big days MPs stand in the aisles and crowd round the doors.",
+"why": "When the chamber was rebuilt after wartime bombing, Churchill insisted it stay small and oblong to keep debates intimate and face-to-face.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221ac",
+"topic": "psychology",
+"type": "wow",
+"text": "In a 2010 trial, people with irritable bowel syndrome improved more on sugar pills than with no treatment, even though they were told openly that the pills were placebos.",
+"why": "The 'open-label placebo' study, led by Ted Kaptchuk at Harvard, suggests the ritual of treatment itself can help some symptoms.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221ad",
+"topic": "history",
+"type": "wow",
+"text": "In 260 the Roman Emperor Valerian was captured in battle by the Persian king Shapur I, and he died a prisoner.",
+"why": "He was the first Roman emperor taken captive by a foreign enemy. Shapur celebrated the victory in huge rock carvings in Iran.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221g",
+"topic": "politics",
+"type": "word",
+"word": "Caucus",
+"pos": "noun",
+"defn": "A group of members of a political party or movement who meet to decide policy or choose candidates.",
+"wrong": [
+"A formal vote of the whole parliament to remove a government from office.",
+"A written list of promises a party publishes before an election."
+],
+"example": "The party's caucus met behind closed doors to decide whom to back for leader.",
+"origin": "First recorded in 18th-century Boston; its origin is uncertain.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221h",
+"topic": "politics",
+"type": "word",
+"word": "Sedition",
+"pos": "noun",
+"defn": "Speech or action that stirs up people to rebel against the authority of a state or ruler.",
+"wrong": [
+"The formal transfer of power from one elected government to the next.",
+"A temporary suspension of parliament ordered by the head of state."
+],
+"example": "The pamphleteer was charged with sedition for urging readers to defy the king.",
+"origin": "From Latin seditio, literally 'a going apart'.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221i",
+"topic": "politics",
+"type": "word",
+"word": "Usurp",
+"pos": "verb",
+"defn": "To take a position of power illegally or by force.",
+"wrong": [
+"To pass power on peacefully to a chosen successor.",
+"To give up a position of power voluntarily."
+],
+"example": "Richard III was accused of usurping the throne from his young nephew.",
+"origin": "From Latin usurpare, 'to seize for use'.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221j",
+"topic": "words",
+"type": "word",
+"word": "Pugnacious",
+"pos": "adjective",
+"defn": "Eager or quick to argue, quarrel or fight.",
+"wrong": [
+"Easily persuaded to change one's mind.",
+"Shy and reluctant to speak in public."
+],
+"example": "His pugnacious style made every seminar feel like a boxing match.",
+"origin": "From Latin pugnax, from pugnare, 'to fight'.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221k",
+"topic": "words",
+"type": "word",
+"word": "Ineluctable",
+"pos": "adjective",
+"defn": "Impossible to avoid or escape; inevitable.",
+"wrong": [
+"Impossible to understand or explain clearly.",
+"Impossible to measure with any precision."
+],
+"example": "The tragedy's ending feels ineluctable from the very first scene.",
+"origin": "From Latin ineluctabilis, 'that cannot be struggled out of'.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221l",
+"topic": "words",
+"type": "word",
+"word": "Sesquipedalian",
+"pos": "adjective",
+"defn": "Using, or full of, long and elaborate words.",
+"wrong": [
+"Walking with an uneven or limping step.",
+"Happening once every century and a half."
+],
+"example": "His sesquipedalian essay used 'perambulate' where 'walk' would have done.",
+"origin": "From the Roman poet Horace's mocking phrase sesquipedalia verba, 'words a foot and a half long'.",
+"added": "2026-12-21"
 }
 ]
 }

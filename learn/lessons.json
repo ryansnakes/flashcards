@@ -11500,6 +11500,380 @@
 }
 ],
 "added": "2026-12-21"
+},
+{
+"id": "x20261221k",
+"topic": "news",
+"title": "The US defence bill Congress couldn't pass",
+"level": 1,
+"hook": "For 65 years in a row, Congress has passed its yearly defence law. On Sunday that streak hit a wall over the war with Iran.",
+"body": "The National Defense Authorization Act (NDAA) is the yearly law that sets US military policy: troop pay rises, special allowances, new weapons and bases. On Sunday 20 December the Senate voted 56–42 to move it forward, four short of the 60 needed. The House had already rejected its version.\n\nThe sticking point was Iran. The US has been at war with Iran since US and Israeli strikes in February, launched without a vote in Congress. Most Democrats wanted the bill to limit offensive operations against Iran.\n\nRepublicans and President Trump say Democrats are holding troops' pay hostage in wartime and breaking a bipartisan tradition. Democrats say Congress has a constitutional duty to have its say on war, and plan to pass their own version when they take control of both chambers on 3 January.",
+"example": "Without a deal soon, more than 30 kinds of special military pay and bonuses are due to lapse at the end of December, though day-to-day Pentagon funding comes through separate laws and carries on.",
+"fact": "Congress had passed an NDAA every year since 1961, one of the longest unbroken habits in American lawmaking.",
+"quiz": {
+"q": "Why did the Senate vote fail even though more senators voted for the bill than against?",
+"opts": [
+"It needed 60 votes to move forward",
+"The President vetoed it first",
+"The Supreme Court blocked it",
+"Only the House can pass defence bills"
+],
+"a": 0,
+"why": "Most Senate bills need 60 votes to end debate and advance, and the bill got 56."
+},
+"followups": [
+{
+"q": "Who has the power to declare war in the US?",
+"a": "The Constitution gives Congress the power to declare war, while the President is commander in chief. Since 1945 presidents have often used force without a formal declaration, and Congress tried to rein this in with the 1973 War Powers Resolution. Arguments over where the line sits come back with almost every conflict."
+},
+{
+"q": "Why does the Senate need 60 votes rather than a simple majority?",
+"a": "Senate rules allow unlimited debate, so a minority can stall a bill with a filibuster. Ending debate needs 'cloture', which takes 60 of the 100 senators. Supporters say it forces compromise; critics say it lets a minority block the majority."
+},
+{
+"q": "What happens to the bill now?",
+"a": "The Senate has no more sitting days planned this session. Some lawmakers have floated a slimmed-down bill to keep key military pay going, while Democratic leaders say they will pass a full NDAA under their new majorities in January. The Iran dispute will travel with it."
+}
+],
+"sources": [
+{
+"name": "IBTimes UK",
+"url": "https://www.ibtimes.co.uk/us-senate-ndaa-defence-bill-stalled-iran-war-powers-1839877"
+},
+{
+"name": "Political.org",
+"url": "https://political.org/2026/12/20/senate-fails-to-advance-annual-defense-bill-ending-congresss-65-year-streak-of-passing-the-ndaa/"
+},
+{
+"name": "Legis1",
+"url": "https://legis1.com/news/ndaa-vote-senate-fails-to-advance-as-parties"
+}
+],
+"added": "2026-12-21"
+},
+{
+"id": "x20261221l",
+"topic": "history",
+"title": "AD 69: the year of four emperors",
+"level": 2,
+"hook": "In a single year, Rome had four emperors, and three of them died violently.",
+"body": "When Nero killed himself in June 68, his family line died with him. The old governor Galba marched on Rome and took the throne, then refused to reward the soldiers who backed him. In January 69 the Praetorian Guard murdered him in the Forum and hailed Otho instead.\n\nMeanwhile the Rhine legions had proclaimed their own man, Vitellius. His army beat Otho near Cremona in April, and Otho took his own life. Then the eastern legions backed Vespasian, a tough general fighting in Judaea. His supporters crushed Vitellius' army and stormed Rome in December; Vitellius was dragged through the streets and killed.\n\nThe historian Tacitus spotted the terrifying lesson: an emperor could be made somewhere other than Rome. Whoever had the legions had the throne.",
+"example": "Vespasian's family, the Flavians, went on to build the Colosseum, officially the Flavian Amphitheatre.",
+"fact": "According to Suetonius, the dying Vespasian joked: 'Oh dear, I think I'm becoming a god', mocking the Roman habit of deifying dead emperors.",
+"quiz": {
+"q": "Who finally won the year of the four emperors?",
+"opts": [
+"Vespasian",
+"Otho",
+"Galba",
+"Vitellius"
+],
+"a": 0,
+"why": "Vespasian, backed by the eastern and Danube legions, took Rome in December 69 and founded the Flavian dynasty."
+},
+"followups": [
+{
+"q": "Who was the Praetorian Guard?",
+"a": "An elite unit set up by Augustus to protect the emperor in Rome. Because they were the only big armed force in the city, they became kingmakers. They murdered Galba in 69, killed Caligula in 41 and, in 193, even put the throne up for grabs after murdering Pertinax."
+},
+{
+"q": "What happened to Vespasian's sons?",
+"a": "His elder son Titus finished the Colosseum and ruled for just two years, dying in 81. His younger son Domitian then ruled for 15 years, growing ever more paranoid, until he was stabbed to death in a palace plot in 96, ending the Flavian line."
+},
+{
+"q": "Did this happen again later?",
+"a": "Yes, on a bigger scale. In 193 there were five claimants, ending with Septimius Severus, and in the third century Rome went through dozens of emperors in about 50 years, most of them generals raised by their troops and many killed by them."
+}
+],
+"added": "2026-12-21"
+},
+{
+"id": "x20261221m",
+"topic": "history",
+"title": "Ain Jalut: the day the Mongols lost",
+"level": 2,
+"hook": "After decades of crushing everyone from China to Hungary, a Mongol army finally met an enemy who beat them at their own game.",
+"body": "In 1258 Genghis Khan's grandson Hulagu sacked Baghdad and then swept into Syria. He sent envoys to the Mamluk sultan of Egypt, Qutuz, demanding surrender. Qutuz had the envoys killed and marched out to fight.\n\nLuck helped. The Great Khan Möngke had died, and Hulagu pulled most of his army back east, leaving his general Kitbuqa with a smaller force. On 3 September 1260 the armies met at Ain Jalut, the 'Spring of Goliath', in Galilee.\n\nThe Mamluks were former slave-soldiers, many of them Turks from the same steppes as the Mongols. Their commander Baybars used a classic Mongol trick, the fake retreat, to pull the enemy into a trap. Kitbuqa was killed, and the Mongol advance on Egypt was stopped for good.",
+"example": "It's like a chess grandmaster being beaten with their own favourite opening.",
+"fact": "Weeks after the victory, Qutuz was murdered on the way home, and Baybars, one of the plotters, became sultan himself.",
+"quiz": {
+"q": "Which tactic did the Mamluks use against the Mongols at Ain Jalut?",
+"opts": [
+"A feigned retreat",
+"A naval landing",
+"Siege towers",
+"War elephants"
+],
+"a": 0,
+"why": "The fake retreat was a Mongol speciality, and Baybars used it to lure Kitbuqa's army into the main Mamluk force."
+},
+"followups": [
+{
+"q": "Who were the Mamluks?",
+"a": "Mamluk means 'owned'. Rulers in Egypt bought boys, often Turks from the Eurasian steppe, converted them to Islam and trained them as elite cavalry. In 1250 these soldiers seized power themselves, and Mamluk sultans ruled Egypt until the Ottomans conquered it in 1517."
+},
+{
+"q": "Why did Möngke's death matter so much?",
+"a": "Mongol custom meant the royal family gathered to choose a new Great Khan. Hulagu withdrew most of his troops partly for this and partly because of tension with his cousin Berke. That left Kitbuqa outnumbered at exactly the wrong moment."
+},
+{
+"q": "Was this really the Mongols' first defeat?",
+"a": "Not quite: they had suffered setbacks before. But Ain Jalut was the first major defeat they never avenged. Mongol armies invaded Syria several more times, once briefly taking Damascus, but they never conquered Egypt."
+}
+],
+"added": "2026-12-21"
+},
+{
+"id": "x20261221n",
+"topic": "history",
+"title": "The Princes in the Tower",
+"level": 1,
+"hook": "In 1483 two boys, one of them the rightful king of England, went into the Tower of London and were never seen again.",
+"body": "When Edward IV died suddenly in April 1483, his 12-year-old son became Edward V. His uncle Richard, Duke of Gloucester, was named Protector, and lodged the boy king in the Tower, then the royal residence, soon joined by his nine-year-old brother Richard.\n\nWithin weeks, preachers and then Parliament declared the boys illegitimate, claiming their father's marriage was invalid. Their uncle was crowned Richard III in July. The princes were seen playing in the Tower garden less and less, and by the end of the summer they had vanished.\n\nMost historians think Richard had them killed, but nobody has proved it. Other suspects include the Duke of Buckingham and Henry Tudor, who took the crown in 1485 and had his own reasons to want them gone.",
+"example": "Shakespeare's Richard III made the uncle a cackling child-killer, which is why many people still see him that way.",
+"fact": "In 1674 workmen found the bones of two children under a staircase in the Tower; Charles II had them buried in an urn in Westminster Abbey.",
+"quiz": {
+"q": "What reason was given for removing Edward V from the throne?",
+"opts": [
+"His parents' marriage was declared invalid",
+"He was too ill to rule",
+"He had been born abroad",
+"He refused to be crowned"
+],
+"a": 0,
+"why": "Parliament's act Titulus Regius declared Edward IV's marriage invalid, making his sons illegitimate and clearing Richard's path."
+},
+"followups": [
+{
+"q": "Have the bones in Westminster Abbey been tested?",
+"a": "They were examined in 1933, when experts judged them to be two children of roughly the right ages. Modern DNA testing has not been allowed, so it's still unproven whether they are the princes."
+},
+{
+"q": "Where was Richard III's body found?",
+"a": "Under a council car park in Leicester, on the site of a lost friary, in 2012. DNA matched living relatives of his sister, and the skeleton showed severe scoliosis and battle wounds from Bosworth in 1485. He was reburied in Leicester Cathedral in 2015."
+},
+{
+"q": "Did anyone claim to be one of the princes later?",
+"a": "Yes. Perkin Warbeck claimed in the 1490s to be the younger prince, Richard, and won support from foreign rulers. He was captured in 1497 and executed in 1499, still a riddle to Henry VII's enemies and a headache to Henry himself."
+}
+],
+"added": "2026-12-21"
+},
+{
+"id": "x20261221o",
+"topic": "history",
+"title": "Strasbourg 1518: the dancing plague",
+"level": 1,
+"hook": "In the summer of 1518, people in Strasbourg started dancing in the streets and couldn't stop.",
+"body": "In July 1518 a woman known as Frau Troffea began dancing in a Strasbourg street and kept going for days. Within weeks dozens of others had joined her, twitching and dancing in the summer heat, many begging for help.\n\nThe city's doctors decided it was 'hot blood' and that the cure was more dancing. So the authorities opened guildhalls, hired musicians and even built a stage. It made things worse. They reversed course, banned public music and sent dancers to a shrine of St Vitus in the hills.\n\nHistorian John Waller argues it was mass psychogenic illness: after years of hunger and disease, people who believed an angry saint could curse them with dancing fell into trance-like states, and fear spread it.",
+"example": "Similar outbreaks of shared, stress-driven symptoms still happen, like schools where fainting or twitching spreads from pupil to pupil.",
+"fact": "It wasn't the first: an even bigger wave of dancing mania spread along the Rhine and into the Low Countries in 1374.",
+"quiz": {
+"q": "What was Strasbourg's first 'cure' for the dancing?",
+"opts": [
+"More dancing, with hired musicians",
+"Locking dancers in the cathedral",
+"Banning all festivals for a year",
+"Sending dancers to sea"
+],
+"a": 0,
+"why": "Officials thought dancers needed to sweat it out, so they provided halls, music and a stage, which seems to have spread it further."
+},
+"followups": [
+{
+"q": "Did people really dance to death?",
+"a": "Some later accounts say several people a day died, but the surviving records from 1518 are less clear about deaths. What's well documented is that the city took it seriously enough to hire musicians and then organise trips to a shrine."
+},
+{
+"q": "Who was St Vitus?",
+"a": "An early Christian martyr. In the region, people believed he could punish sinners by making them dance. That's why the dancers were taken to his shrine, and why an old name for a movement disorder, Sydenham's chorea, is 'St Vitus' dance'."
+},
+{
+"q": "What is mass psychogenic illness?",
+"a": "Real physical symptoms, like fainting, shaking or dizziness, that spread through a group under stress without a germ or poison behind them. Expectation and fear drive them, and they tend to strike close-knit groups, such as schools, convents or factories."
+}
+],
+"added": "2026-12-21"
+},
+{
+"id": "x20261221p",
+"topic": "philosophy",
+"title": "Zeno: the shipwreck that started Stoicism",
+"level": 2,
+"hook": "Stoicism, the philosophy of staying calm when life goes wrong, began when its founder's life went badly wrong.",
+"body": "In the late 4th century BC a young man named Zeno, from Citium in Cyprus, was shipwrecked near Athens. Stranded, he wandered into a bookshop and read an account of Socrates. Gripped, he asked where he could find men like that. At that moment the Cynic philosopher Crates walked past, and the bookseller said: 'Follow him.'\n\nZeno did, then developed his own system. He taught that the goal of life is to live in agreement with nature and reason, and that virtue is the only true good.\n\nHe lectured in the Stoa Poikile, the 'Painted Porch' on the Athenian marketplace, which is why his followers were called Stoics. Later Zeno is said to have joked: 'I made a good voyage when I was shipwrecked.'",
+"example": "Every time you hear 'stoic' used for someone calm under pressure, you're quoting the name of a porch in Athens.",
+"fact": "None of Zeno's books survive; we know his ideas mainly through later writers like Diogenes Laërtius, Cicero and the Roman Stoics.",
+"quiz": {
+"q": "Where does the word 'Stoic' come from?",
+"opts": [
+"A painted porch in Athens",
+"A Greek word for 'calm'",
+"Zeno's home city",
+"A type of ship"
+],
+"a": 0,
+"why": "Zeno taught at the Stoa Poikile, the Painted Porch, so his followers were 'those of the stoa'."
+},
+"followups": [
+{
+"q": "How did Zeno's ideas differ from the Cynics?",
+"a": "He kept the Cynic idea that virtue is all you need, but dropped their shock tactics and rejection of society. Zeno built a full system of logic, physics and ethics, and Stoics said a wise person should take part in public life."
+},
+{
+"q": "How did Stoicism reach Marcus Aurelius?",
+"a": "Through more than four centuries of teachers. Later Stoics like Chrysippus expanded Zeno's system, and in Rome it was taught by Seneca, Musonius Rufus and the former slave Epictetus, whose lectures shaped Marcus Aurelius' Meditations."
+},
+{
+"q": "What did 'living according to nature' mean?",
+"a": "Not living in the woods. For the Stoics, nature was a rational order, and humans are rational and social. Living according to nature meant using reason well, accepting what you can't control and acting justly towards others."
+}
+],
+"added": "2026-12-21"
+},
+{
+"id": "x20261221q",
+"topic": "philosophy",
+"title": "Nagel: what is it like to be a bat?",
+"level": 3,
+"hook": "You could know every fact about a bat's brain and still have no idea what it's like to be one.",
+"body": "In a famous 1974 paper, the philosopher Thomas Nagel argued that a creature is conscious if there is 'something it is like' to be it. There's something it's like to be you; presumably nothing it's like to be a toaster.\n\nHe chose bats because they're mammals, so probably conscious, yet they experience the world mostly through echolocation, a sense utterly unlike ours. You can imagine hanging upside down and squeaking, but that only tells you what it would be like for you to act like a bat.\n\nNagel's point: science describes things objectively, from no particular viewpoint. But experience is subjective, from a particular point of view. So a complete physical account of the brain might still leave something out.",
+"example": "A scientist could map every neuron a bat uses to 'see' a moth with sound, and still not know what that echo-picture feels like from the inside.",
+"fact": "Nagel didn't claim that the mind isn't physical; he argued we don't yet have the concepts to understand how it could be.",
+"quiz": {
+"q": "Why did Nagel pick bats for his example?",
+"opts": [
+"They're probably conscious but sense the world very differently",
+"They're the smartest mammals",
+"They have no brains",
+"They're closely related to humans"
+],
+"a": 0,
+"why": "Bats are mammals, so likely conscious, but echolocation is so alien that we can't imagine their experience."
+},
+"followups": [
+{
+"q": "How is this linked to Mary's room?",
+"a": "Both argue that physical facts might not capture experience. Mary knows all the science of colour but learns something new when she sees red. Nagel says knowing all the bat facts wouldn't tell us what echolocation is like. Frank Jackson's Mary argument came in 1982, eight years after Nagel."
+},
+{
+"q": "What's the 'hard problem of consciousness'?",
+"a": "A phrase coined by David Chalmers in the 1990s. The 'easy' problems are explaining how the brain processes information and controls behaviour. The hard problem is why any of that processing is accompanied by experience at all, the 'what it's like' Nagel pointed at."
+},
+{
+"q": "What do critics say?",
+"a": "Physicalists such as Daniel Dennett argue the 'what it's like' idea is misleading. They say once you explain all of a bat's abilities and reactions, there's no extra mystery left over, and our sense that something is missing is an illusion produced by how we think about minds."
+}
+],
+"added": "2026-12-21"
+},
+{
+"id": "x20261221r",
+"topic": "psychology",
+"title": "Phineas Gage: the myth of the ruined man",
+"level": 2,
+"hook": "An iron rod blasted through his skull and made him psychology's most famous patient, but the story most textbooks tell may be wrong.",
+"body": "In September 1848 Phineas Gage, a railway foreman in Vermont, was packing explosive powder into a rock with an iron bar over a metre long. A spark set it off. The bar shot up through his left cheek, behind his eye and out of the top of his head. He was talking within minutes.\n\nHis doctor, John Harlow, reported that the polite, steady Gage became rude, impulsive and profane, so much so that friends said he was 'no longer Gage'. Textbooks turned him into proof that the frontal lobes shape personality.\n\nBut historian Malcolm Macmillan found evidence he recovered much more than people think. Gage later worked for years driving stagecoaches in Chile, a job needing planning, skill and self-control.",
+"example": "Gage's skull and the iron bar are still on display at Harvard's Warren Anatomical Museum.",
+"fact": "Gage carried the iron bar with him for the rest of his life.",
+"quiz": {
+"q": "What does newer research suggest about Gage's later life?",
+"opts": [
+"He recovered enough to drive stagecoaches in Chile",
+"He never spoke again",
+"He became a famous surgeon",
+"He died within a week"
+],
+"a": 0,
+"why": "Macmillan's work shows Gage held down a demanding job for years, suggesting a significant social recovery."
+},
+"followups": [
+{
+"q": "Which part of his brain was damaged?",
+"a": "Mainly the left frontal lobe, especially the region behind the eyes. Modern reconstructions from his skull suggest the bar destroyed much of the left prefrontal cortex and the connections running through it, areas linked to planning, judgement and controlling impulses."
+},
+{
+"q": "Why did his story get exaggerated?",
+"a": "There was little detail in the original reports, so later writers filled the gaps to suit their theories. Some made him a drunken, boastful drifter. Macmillan found that many of these details had no source at all."
+},
+{
+"q": "What does his recovery tell us?",
+"a": "Probably that brains can adapt. Macmillan suggests that the structured routine of stagecoach work may have helped Gage rebuild social skills, an early hint of what rehabilitation after brain injury can do."
+}
+],
+"added": "2026-12-21"
+},
+{
+"id": "x20261221s",
+"topic": "psychology",
+"title": "The Pygmalion effect: teachers who saw 'bloomers'",
+"level": 2,
+"hook": "Tell a teacher a child is about to bloom, and the child might really do better, even if the prediction was random.",
+"body": "In the mid-1960s psychologist Robert Rosenthal and headteacher Lenore Jacobson gave pupils at a California primary school a test, which teachers were told could spot children about to 'bloom' intellectually. In fact, the 'bloomers' were picked at random.\n\nBy the end of the year, those children had gained more on IQ tests than their classmates, especially in the youngest years. Their 1968 book, Pygmalion in the Classroom, argued that teachers' expectations had quietly changed how they treated the children: more warmth, attention and feedback.\n\nCritics attacked the study's methods, and later research found real expectation effects but usually much smaller ones. Still, the idea stuck: what others expect of us can nudge what we become.",
+"example": "A coach who believes a new player is talented may give them more chances, more feedback and more confidence, and then point to how well they did.",
+"fact": "The name comes from the Greek myth of Pygmalion, a sculptor whose statue came to life, and from George Bernard Shaw's play about turning a flower seller into a 'lady'.",
+"quiz": {
+"q": "How were the 'bloomers' in Rosenthal's study actually chosen?",
+"opts": [
+"At random",
+"By the highest test scores",
+"By teacher vote",
+"By parents"
+],
+"a": 0,
+"why": "The point of the study was that the label, not any real ability, made the difference."
+},
+"followups": [
+{
+"q": "What's the opposite of the Pygmalion effect?",
+"a": "The 'golem effect': low expectations from a teacher, boss or coach can lead to worse performance. It's harder to study ethically, because researchers can't deliberately tell teachers that real children are going to fail."
+},
+{
+"q": "Did Rosenthal find this in animals too?",
+"a": "Yes. Earlier, he told students their lab rats were either 'maze-bright' or 'maze-dull', though they were ordinary rats assigned at random. The 'bright' rats did better, suggesting the students handled and treated them differently."
+},
+{
+"q": "How big are expectation effects really?",
+"a": "Reviews by researcher Lee Jussim and others suggest teacher expectations mostly reflect real differences between pupils, and the self-fulfilling part is usually small. It can be bigger for younger children and pupils from stigmatised groups."
+}
+],
+"added": "2026-12-21"
+},
+{
+"id": "x20261221t",
+"topic": "politics",
+"title": "Ostracism: Athens' vote to exile",
+"level": 1,
+"hook": "Once a year, Athenians could vote to kick their most powerful politician out of the city for ten years.",
+"body": "In 5th-century BC Athens, the assembly voted each year on whether to hold an ostracism. If it did, citizens scratched a name on an ostrakon, a piece of broken pottery. If enough votes were cast, 6,000 by most accounts, the man named most had to leave Athens for ten years. No trial, no crime needed.\n\nThe idea was to stop anyone becoming a tyrant. In practice it was also a weapon between rival leaders, and victims included the general Themistocles.\n\nIt fell apart around 416 BC, when the rivals Nicias and Alcibiades apparently teamed up so that a third man, Hyperbolus, got exiled instead. The trick made the whole system look ridiculous, and it was never used again.",
+"example": "It worked a bit like a reality show vote-off, except the loser left the city for a decade.",
+"fact": "Archaeologists found around 190 ostraka with Themistocles' name written in just a few hands, which suggests ballots were prepared in advance to hand out to voters.",
+"quiz": {
+"q": "How long did an ostracised Athenian have to leave the city?",
+"opts": [
+"Ten years",
+"One year",
+"For life",
+"Until the next election"
+],
+"a": 0,
+"why": "Exile lasted ten years, though Athens sometimes recalled people early in emergencies."
+},
+"followups": [
+{
+"q": "Who was Aristides the Just?",
+"a": "An Athenian statesman ostracised in 482 BC. Plutarch says a voter who couldn't write asked a stranger to write 'Aristides' on his shard, without realising it was Aristides himself. Asked why, the man said he was sick of hearing him called 'the Just'. Aristides wrote it."
+},
+{
+"q": "Did exiles ever come back early?",
+"a": "Yes. As the Persians invaded in 480 BC, Athens recalled those it had ostracised, and Aristides returned to fight at Salamis. It shows the system was about removing political rivals, not punishing criminals."
+},
+{
+"q": "Is there anything like it today?",
+"a": "No modern democracy exiles people by vote. Recall elections, where voters can remove an official before their term ends, are the nearest relative. In the UK, recall petitions can force a by-election if an MP is convicted of certain offences or suspended for long enough."
+}
+],
+"added": "2026-12-21"
 }
 ]
 }
