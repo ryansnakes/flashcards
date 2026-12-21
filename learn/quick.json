@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "quick": [
 {
 "id": "qf1",
@@ -6960,6 +6960,254 @@
 ],
 "example": "Critics dismissed the new book on the prime minister as a hagiography.",
 "origin": "Originally the writing of saints' lives, from Greek 'hagios', holy."
+},
+{
+"id": "q20261221a",
+"topic": "history",
+"type": "myth",
+"text": "King Cnut sat on the beach and ordered the tide back because he believed he could control the sea.",
+"answer": false,
+"why": "In the earliest version of the story, from the 12th-century chronicler Henry of Huntingdon, Cnut stages it to show his courtiers that even a king's power has limits.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221b",
+"topic": "psychology",
+"type": "myth",
+"text": "Most adults can genuinely remember events from when they were one year old.",
+"answer": false,
+"why": "Thanks to 'childhood amnesia', most people's earliest memories date from around age three or four. Earlier 'memories' are usually built later from photos and stories.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221c",
+"topic": "philosophy",
+"type": "myth",
+"text": "Socrates was executed by being made to drink poison hemlock.",
+"answer": true,
+"why": "Condemned by an Athenian jury in 399 BC, he drank hemlock in prison, a scene Plato describes in the Phaedo.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221d",
+"topic": "politics",
+"type": "myth",
+"text": "Big Ben is the official name of the clock tower at the Houses of Parliament.",
+"answer": false,
+"why": "Big Ben is the nickname of the great bell inside. The tower was renamed the Elizabeth Tower in 2012.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221e",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Cleopatra's death",
+"The birth of Jesus"
+],
+"a": 0,
+"why": "Cleopatra died in 30 BC; Jesus is generally thought to have been born a few decades later, around 6 to 4 BC.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221f",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who is traditionally credited with writing The Art of War?",
+"opts": [
+"Sun Tzu",
+"Confucius",
+"Laozi"
+],
+"a": 0,
+"why": "The classic Chinese text on strategy is attributed to Sun Tzu, though scholars think it was compiled over time.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221g",
+"topic": "psychology",
+"type": "pick",
+"q": "Who ran the 1960s 'Bobo doll' experiments, where children copied an adult hitting an inflatable doll?",
+"opts": [
+"Albert Bandura",
+"Stanley Milgram",
+"Philip Zimbardo"
+],
+"a": 0,
+"why": "Bandura's studies showed children learn aggression by watching others, a cornerstone of social learning theory.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221h",
+"topic": "politics",
+"type": "pick",
+"q": "How many permanent members does the UN Security Council have?",
+"opts": [
+"5",
+"10",
+"15"
+],
+"a": 0,
+"why": "China, France, Russia, the UK and the US are permanent and hold vetoes; 10 more members are elected for two-year terms.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221i",
+"topic": "politics",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Robert Walpole becoming Britain's first Prime Minister",
+"The American Declaration of Independence"
+],
+"a": 0,
+"why": "Walpole took office in 1721, 55 years before the Declaration of Independence in 1776.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221j",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: roughly how long did the Battle of Hastings last?",
+"opts": [
+"About an hour",
+"Most of a day",
+"Three days"
+],
+"a": 1,
+"why": "It's thought to have begun in the morning and ended around dusk on 14 October 1066, unusually long for a medieval battle.",
+"added": "2026-12-21"
+},
+{
+"id": "q20261221k",
+"topic": "history",
+"type": "wow",
+"text": "The Byzantines had 'Greek fire', a liquid weapon that kept burning on water. Its exact recipe was a closely guarded state secret and is still unknown today.",
+"added": "2026-12-21",
+"why": "It helped Constantinople fight off Arab fleets in the 7th and 8th centuries."
+},
+{
+"id": "q20261221l",
+"topic": "history",
+"type": "wow",
+"text": "Vikings reached North America about 500 years before Columbus. Tree rings in wood cut at L'Anse aux Meadows in Newfoundland show it was felled in AD 1021.",
+"added": "2026-12-21",
+"why": "The precise date came from a 2021 study using a burst of cosmic radiation recorded in tree rings in 993."
+},
+{
+"id": "q20261221m",
+"topic": "psychology",
+"type": "wow",
+"text": "Each of your eyes has a blind spot where the optic nerve leaves the retina, with no light sensors at all. You never notice it because your brain fills in the gap.",
+"added": "2026-12-21",
+"why": "You can find it by closing one eye and moving a dot on paper slowly sideways until it vanishes."
+},
+{
+"id": "q20261221n",
+"topic": "philosophy",
+"type": "wow",
+"text": "René Descartes, who loved lying in bed thinking until late morning, died in Stockholm in 1650 after Queen Christina had him give her philosophy lessons at 5am in the Swedish winter.",
+"added": "2026-12-21",
+"why": "He caught pneumonia within months of arriving."
+},
+{
+"id": "q20261221o",
+"topic": "history",
+"type": "wow",
+"text": "Stonehenge's main axis lines up with the midwinter sunset and the midsummer sunrise, which is why crowds still gather there at the solstices.",
+"added": "2026-12-21",
+"why": "The winter solstice falls on 21 or 22 December."
+},
+{
+"id": "w20261221a",
+"topic": "politics",
+"type": "word",
+"word": "Stare decisis",
+"pos": "noun",
+"defn": "The legal principle that courts should follow earlier rulings on the same point of law.",
+"wrong": [
+"The legal principle that a judge must step aside from any case involving a friend.",
+"The legal principle that new laws cannot punish actions done before they were passed."
+],
+"example": "The judges were reluctant to overturn the old precedent, citing stare decisis.",
+"origin": "Latin for 'to stand by things decided'.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221b",
+"topic": "politics",
+"type": "word",
+"word": "Raison d'état",
+"pos": "noun",
+"defn": "The idea that a state may justify an action purely because it serves the state's own interests or survival.",
+"wrong": [
+"The idea that a state must hold a referendum before any major change to its laws.",
+"The idea that a state's leaders are bound by the same moral rules as private citizens."
+],
+"example": "Critics said the secret deal was pure raison d'état, chosen for security rather than principle.",
+"origin": "French for 'reason of state'; the Italian writer Giovanni Botero popularised the phrase in 1589, and it's linked with Cardinal Richelieu.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221c",
+"topic": "politics",
+"type": "word",
+"word": "Fifth column",
+"pos": "noun",
+"defn": "A group inside a country that secretly works to help its enemies.",
+"wrong": [
+"A group of independent MPs who hold the balance of power in a parliament.",
+"A group of journalists given special access to cover a government's work."
+],
+"example": "During the war, rumours of a fifth column made people suspicious of their neighbours.",
+"origin": "From the Spanish Civil War: in 1936 General Emilio Mola reportedly said four columns were marching on Madrid, and a fifth was waiting inside the city.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221d",
+"topic": "words",
+"type": "word",
+"word": "Shibboleth",
+"pos": "noun",
+"defn": "A custom, word or belief that marks someone as belonging to a particular group, often an outdated one.",
+"wrong": [
+"A carefully worded promise that is designed to be broken later without blame.",
+"A sudden insight that solves a problem which has puzzled people for years."
+],
+"example": "Wearing a tie to lectures was once a shibboleth of the serious student.",
+"origin": "From the Book of Judges, where the Gileadites identified enemy Ephraimites because they couldn't pronounce the Hebrew word 'shibboleth'.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221e",
+"topic": "words",
+"type": "word",
+"word": "Halcyon",
+"pos": "adjective",
+"defn": "Describing a past time remembered as idyllically happy and peaceful.",
+"wrong": [
+"Describing a speech or argument that is deliberately confusing and hard to follow.",
+"Describing a person who stays stubbornly loyal to a cause long after it's lost."
+],
+"example": "He talked about the halcyon days of first-year summers in Exeter.",
+"origin": "From the Greek for kingfisher: legend said the bird calmed the sea to nest around the winter solstice.",
+"added": "2026-12-21"
+},
+{
+"id": "w20261221f",
+"topic": "words",
+"type": "word",
+"word": "Apotheosis",
+"pos": "noun",
+"defn": "The highest point or perfect example of something, or the raising of a person to the status of a god.",
+"wrong": [
+"The gradual decline of an idea or institution after its most successful period.",
+"A short summary placed at the start of a book to explain its main argument."
+],
+"example": "Many critics see the film as the apotheosis of his career.",
+"origin": "From Greek apotheoun, 'to make a god of'; Roman emperors such as Augustus were officially deified after death.",
+"added": "2026-12-21"
 }
 ]
 }
