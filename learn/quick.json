@@ -7694,6 +7694,243 @@
 "example": "Getting up before dawn is anathema to most students, unless the surf is good.",
 "origin": "From Greek for 'a thing devoted'; the Church later used it for a formal curse cutting someone off from the faithful.",
 "added": "2026-12-22"
+},
+{
+"id": "q20261222p",
+"topic": "history",
+"type": "myth",
+"text": "Charlemagne, emperor of much of western Europe, never really managed to learn to write.",
+"answer": true,
+"why": "His biographer Einhard says he kept writing tablets under his pillow to practise, but started too late in life and had little success.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222q",
+"topic": "psychology",
+"type": "myth",
+"text": "Sigmund Freud's famous therapy couch was a gift from a grateful patient.",
+"answer": true,
+"why": "A patient, Madame Benvenisti, gave it to him around 1890. It's now in the Freud Museum in London.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222r",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who said 'If God did not exist, it would be necessary to invent him'?",
+"opts": [
+"Voltaire",
+"Rousseau",
+"Nietzsche"
+],
+"a": 0,
+"why": "Voltaire wrote it in a 1768 verse letter, arguing that belief in God helps hold society together.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222s",
+"topic": "history",
+"type": "wow",
+"text": "In 1859 a San Francisco man named Joshua Norton proclaimed himself 'Emperor of the United States'. The city humoured him for two decades, and thousands turned out for his funeral in 1880.",
+"why": "Newspapers printed his royal decrees, including one ordering a bridge across San Francisco Bay, decades before one was built.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222t",
+"topic": "history",
+"type": "wow",
+"text": "One of history's most powerful pirates was a woman: in the early 1800s Ching Shih led a pirate confederation of hundreds of ships off southern China.",
+"why": "In 1810 she negotiated a surrender with the Qing government and retired, avoiding the fate of most pirate leaders.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222u",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: how old was Joan of Arc when she was burned at the stake in 1431?",
+"opts": [
+"About 19",
+"About 27",
+"About 35"
+],
+"a": 0,
+"why": "Born around 1412, she had led French armies at 17 and was executed at about 19.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222v",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The fall of Constantinople to the Ottomans",
+"The printing of the Gutenberg Bible"
+],
+"a": 0,
+"why": "Constantinople fell in 1453; Gutenberg's Bible was finished around 1455. The two events were only a couple of years apart.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222w",
+"topic": "history",
+"type": "wow",
+"text": "Tutankhamun was a fairly minor pharaoh who died at about 19. He's famous mainly because Howard Carter found his tomb almost untouched in 1922.",
+"why": "Most royal tombs in the Valley of the Kings had been robbed in ancient times.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222x",
+"topic": "history",
+"type": "myth",
+"text": "The Mongol Empire was the largest empire in history by total land area.",
+"answer": false,
+"why": "The British Empire covered more land at its peak. The Mongol Empire was the largest contiguous one, an unbroken block of land.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222y",
+"topic": "politics",
+"type": "myth",
+"text": "To become President of the United States, you must be at least 35 years old.",
+"answer": true,
+"why": "The Constitution also requires presidents to be natural-born citizens and to have lived in the US for 14 years.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222z",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The split between the Catholic and Orthodox Churches",
+"The Battle of Hastings"
+],
+"a": 0,
+"why": "The Great Schism is dated to 1054, twelve years before William the Conqueror won at Hastings in 1066.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222aa",
+"topic": "politics",
+"type": "wow",
+"text": "New popes are elected by cardinals locked in the Sistine Chapel, and the world learns the result from smoke: black for no decision, white for a new pope.",
+"why": "The ballots are burned after each round, with chemicals added to make the colour clear.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222ab",
+"topic": "history",
+"type": "wow",
+"text": "Britain and Spain fought the War of Jenkins' Ear (1739), named after a British sea captain whose ear was reportedly cut off by Spanish coastguards.",
+"why": "Robert Jenkins' story, told to MPs years after the incident, helped stir up public anger for war.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222ac",
+"topic": "psychology",
+"type": "myth",
+"text": "In lab studies, playing Tetris soon after watching a disturbing film reduced later intrusive memories of it.",
+"answer": true,
+"why": "Oxford researchers found the game's heavy visual demands seem to interfere with how vivid images get stored, and are testing the idea for trauma.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222ad",
+"topic": "history",
+"type": "wow",
+"text": "Roman Emperor Commodus fought in the arena as a gladiator, while senators were made to watch and cheer.",
+"why": "The historian Cassius Dio was one of those senators and described the shows himself.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222g",
+"topic": "politics",
+"type": "word",
+"word": "Suffrage",
+"pos": "noun",
+"defn": "The right to vote in political elections.",
+"wrong": [
+"A formal protest made by members leaving a parliament.",
+"The period of suffering a nation endures during war."
+],
+"example": "The campaign for women's suffrage in Britain won partial success in 1918.",
+"origin": "From Latin suffragium, a vote or voting tablet; it has nothing to do with 'suffering'.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222h",
+"topic": "politics",
+"type": "word",
+"word": "Lèse-majesté",
+"pos": "noun",
+"defn": "The crime of insulting or offending a monarch or other ruler.",
+"wrong": [
+"The ceremony in which a new monarch is formally crowned.",
+"The right of a ruler to ignore the decisions of a court."
+],
+"example": "Some countries still have lèse-majesté laws that make mocking the monarch a criminal offence.",
+"origin": "From French, based on Latin laesa maiestas, 'injured majesty'.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222i",
+"topic": "politics",
+"type": "word",
+"word": "Regicide",
+"pos": "noun",
+"defn": "The killing of a king or queen, or a person who takes part in it.",
+"wrong": [
+"The removal of a monarch's powers by an act of parliament.",
+"The rule of a kingdom by a regent while the monarch is young."
+],
+"example": "After the Restoration in 1660, several of the regicides who had signed Charles I's death warrant were executed.",
+"origin": "From Latin rex, 'king', and -cidium, 'killing'.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222j",
+"topic": "words",
+"type": "word",
+"word": "Prolix",
+"pos": "adjective",
+"defn": "Using too many words, so that writing or speech becomes tediously long.",
+"wrong": [
+"Producing many ideas or works quickly and easily.",
+"Arguing in favour of something before anyone has asked."
+],
+"example": "His essay was so prolix that the tutor asked him to cut it by half.",
+"origin": "From Latin prolixus, 'extended' or 'poured forth'.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222k",
+"topic": "words",
+"type": "word",
+"word": "Jejune",
+"pos": "adjective",
+"defn": "Naive and simplistic, or dull and lacking in interest.",
+"wrong": [
+"Youthful and full of energy in a charming way.",
+"Carefully balanced between two opposing views."
+],
+"example": "Looking back, she found her first-year opinions on politics a little jejune.",
+"origin": "From Latin jejunus, 'fasting' or 'barren'; the sense of 'childish' came from confusion with French jeune, 'young'.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222l",
+"topic": "words",
+"type": "word",
+"word": "Solipsism",
+"pos": "noun",
+"defn": "The view that only one's own mind is sure to exist, or extreme self-absorption.",
+"wrong": [
+"The belief that every event has a single, simple cause.",
+"The habit of speaking aloud to oneself when alone."
+],
+"example": "Posting a selfie at every landmark struck his friends as a kind of holiday solipsism.",
+"origin": "From Latin solus, 'alone', and ipse, 'self'.",
+"added": "2026-12-22"
 }
 ]
 }

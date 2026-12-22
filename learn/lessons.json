@@ -12244,6 +12244,376 @@
 }
 ],
 "added": "2026-12-22"
+},
+{
+"id": "x20261222k",
+"topic": "news",
+"level": 1,
+"title": "Beirut blast: ex-president faces arrest warrant",
+"hook": "More than four years after one of the biggest non-nuclear explosions ever recorded, a judge has finally named who he thinks is to blame.",
+"body": "On 21 December, Lebanese judge Tarek Bitar issued arrest warrants over the 2020 Beirut port explosion, including for former President Michel Aoun and former Prime Minister Hassan Diab. Aoun is accused of negligence and Diab of homicide with 'probable intent'. At least ten former army officers, including ex-commander Jean Kahwaji, were detained.\n\nThe blast, on 4 August 2020, came from 2,750 tonnes of ammonium nitrate badly stored at the port since 2013. It killed more than 220 people and injured about 6,500. The inquiry then stalled for years amid legal challenges, and in 2023 a top prosecutor ordered it halted.\n\nSupporters, including many victims' families and Prime Minister Nawaf Salam, call it a long-overdue step towards accountability. Sceptics note the warrants still need the Court of Cassation's approval, several accused hold immunity, and inquiries into Lebanon's elite are often seen as politicised.",
+"example": "Aoun and Diab have not been arrested: their warrants only become enforceable if Lebanon's highest court approves them.",
+"fact": "The explosion was heard in Cyprus, roughly 240 km away across the Mediterranean.",
+"quiz": {
+"q": "What must happen before the warrants for Aoun and Diab can be enforced?",
+"opts": [
+"Approval by the Court of Cassation",
+"A vote by Lebanon's parliament",
+"A national referendum",
+"Approval by the United Nations"
+],
+"a": 0,
+"why": "The warrants were referred to the Court of Cassation, which must approve them before they take effect."
+},
+"followups": [
+{
+"q": "Why was so much ammonium nitrate sitting in the port?",
+"a": "It arrived in 2013 on the Moldovan-flagged ship Rhosus, which was impounded in Beirut. The cargo was unloaded into a port warehouse and left there for years. Investigations suggest many officials were warned it was dangerous but nobody moved or secured it."
+},
+{
+"q": "Why did the inquiry take so long?",
+"a": "Senior figures refused questioning, citing immunity, and some accused politicians challenged the judges in court, freezing the case repeatedly. The first investigator was replaced after a legal complaint, and in 2023 the then chief prosecutor ordered the probe halted and detained suspects released."
+},
+{
+"q": "What changed to let the case move forward?",
+"a": "Lebanon got a new president, Joseph Aoun (no relation to Michel Aoun), and a new prime minister, Nawaf Salam, in 2025. Both promised justice for the blast, and a new chief prosecutor cleared the way for Judge Bitar to resume his investigation."
+}
+],
+"sources": [
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+},
+{
+"name": "Democracy Now! headlines, 22 December 2026",
+"url": "https://www.democracynow.org/2026/12/22/headlines"
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222l",
+"topic": "history",
+"level": 1,
+"title": "Toulon: Napoleon's first big break",
+"hook": "In 1793 an unknown 24-year-old artillery captain looked at a map and saw how to beat the Royal Navy from dry land.",
+"body": "In 1793 French royalists handed Toulon, France's great naval base, to a British-led fleet. The Revolution's army laid siege but got nowhere, until a young Corsican captain, Napoleon Bonaparte, took charge of its guns.\n\nHis idea was simple: forget the town walls. Seize the high ground at the harbour's edge, where a fort the British called 'Little Gibraltar' stood, and cannon there could pound the fleet at anchor. Without its ships, the enemy couldn't hold the town.\n\nOn the night of 17 December the French stormed the fort in driving rain. Napoleon was wounded in the thigh by a bayonet, but the plan worked: within two days the British fleet had sailed away, setting fire to French ships as it left. He was promoted to brigadier general at just 24.",
+"example": "Napoleon reportedly named one exposed gun position the 'Battery of Men Without Fear', and gunners competed to serve there.",
+"fact": "At Toulon the young officer was still spelling his name the Italian way, 'Buonaparte'; he switched to the French 'Bonaparte' a few years later.",
+"quiz": {
+"q": "What was the key to Napoleon's plan at Toulon?",
+"opts": [
+"Capturing high ground that overlooked the harbour",
+"Digging tunnels under the town walls",
+"Starving the town for a year",
+"Bribing the royalist leaders"
+],
+"a": 0,
+"why": "Guns on the heights could hit the enemy fleet, which made the town impossible to hold."
+},
+"followups": [
+{
+"q": "Why had Toulon gone over to the British?",
+"a": "In 1793 the Revolution was at its most radical, with the King executed and the Terror beginning. Many in southern cities opposed the Paris government. Toulon's royalists invited in the British and Spanish fleets, hoping to restore the monarchy."
+},
+{
+"q": "Who noticed Napoleon at Toulon?",
+"a": "Augustin Robespierre, brother of the revolutionary leader Maximilien, was a political commissioner with the army and praised the young officer. That link helped his rise but nearly ruined him: after the Robespierres fell in 1794, Napoleon was briefly arrested."
+},
+{
+"q": "What happened to Napoleon right after Toulon?",
+"a": "After a bumpy few years he got his next break in Paris in October 1795, when he used cannon to break up a royalist uprising, the famous 'whiff of grapeshot'. In 1796 he was given command of the army in Italy, where his legend really began."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222m",
+"topic": "history",
+"level": 2,
+"title": "The body snatching of Alexander the Great",
+"hook": "When Alexander the Great died, his generals fought over his empire, and one of them stole his corpse.",
+"body": "Alexander died in Babylon in 323 BC, aged 32, with no adult heir. His generals carved up his empire, and his body became a prize: whoever buried the great king could claim to be his true successor.\n\nAn enormous golden funeral carriage took about two years to build. In 321 BC, as it rolled west, the general Ptolemy met it in Syria and diverted it to Egypt, the land he now ruled. The regent Perdiccas was furious and invaded Egypt, but his army failed to cross the Nile and his own officers murdered him.\n\nPtolemy's gamble paid off. His dynasty ruled Egypt for nearly 300 years, ending with Cleopatra, and Alexander's tomb in Alexandria became a place of pilgrimage. Then, somewhere in late antiquity, it vanished.",
+"example": "Ptolemy used the corpse like a crown: owning Alexander's body was proof he deserved a share of Alexander's power.",
+"fact": "According to the historian Cassius Dio, when Augustus visited the tomb he touched the mummy and accidentally broke off a piece of Alexander's nose.",
+"quiz": {
+"q": "Who hijacked Alexander's funeral procession?",
+"opts": [
+"Ptolemy",
+"Perdiccas",
+"Darius III",
+"Julius Caesar"
+],
+"a": 0,
+"why": "Ptolemy diverted the funeral carriage to Egypt in 321 BC to strengthen his claim to rule."
+},
+"followups": [
+{
+"q": "Has anyone found Alexander's tomb?",
+"a": "No. It was visited by Roman emperors, but ancient writers stop mentioning it after the late 300s AD. Archaeologists and enthusiasts have proposed hundreds of locations in and beyond Alexandria, but none has been confirmed."
+},
+{
+"q": "How did Alexander die so young?",
+"a": "He fell ill after a banquet and died about two weeks later. Ancient writers suggested poison; modern guesses include malaria, typhoid, alcohol-related illness or a combination. Nobody knows for sure."
+},
+{
+"q": "What happened to the rest of his empire?",
+"a": "His generals, the Diadochi or 'Successors', fought each other for about 40 years. Eventually three big kingdoms emerged: the Ptolemies in Egypt, the Seleucids in Asia and the Antigonids in Macedonia. Rome swallowed them all over the next centuries."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222n",
+"topic": "history",
+"level": 2,
+"title": "The Mongols' great raid: 5,000 miles of chaos",
+"hook": "Two Mongol generals were sent to chase one fleeing king, and accidentally discovered Europe.",
+"body": "In 1220 Genghis Khan sent his best generals, Subutai and Jebe, with perhaps 20,000 riders to hunt down Muhammad II, the shah of Khwarazm. The shah fled until he died on an island in the Caspian Sea. Rather than turn back, the generals kept going.\n\nThey rode through Persia, smashed a Georgian army, crossed the Caucasus mountains in winter, and beat the steppe peoples beyond. In 1223 they met a large army of Rus princes. The Mongols retreated for days, stretching the Rus columns out, then turned and destroyed them at the Kalka River.\n\nThen they rode home to rejoin Genghis. In about three years they had covered something like 5,000 miles, the greatest cavalry raid in history. It was a reconnaissance trip: the Mongols returned to conquer the Rus lands in the 1230s.",
+"example": "The fake retreat at the Kalka was a classic Mongol move: lure a proud enemy into chasing you until they're strung out and exhausted.",
+"fact": "According to Rus chronicles, the captured princes were laid under wooden boards, and the Mongol commanders feasted on top until they were crushed to death.",
+"quiz": {
+"q": "How did the Mongols win at the Kalka River?",
+"opts": [
+"A days-long feigned retreat",
+"A naval attack",
+"Gunpowder cannon",
+"Besieging a fortress"
+],
+"a": 0,
+"why": "They pulled back for days, then turned on the overstretched Rus forces."
+},
+"followups": [
+{
+"q": "Why were the princes crushed rather than beheaded?",
+"a": "Mongol custom held that the blood of high-ranking people should not be spilled on the ground, so 'bloodless' executions were used for nobles. The Rus princes had also killed Mongol envoys before the battle, which the Mongols treated as an unforgivable crime."
+},
+{
+"q": "Who was Subutai?",
+"a": "Subutai, who came from a humble family rather than the Mongol nobility, rose to become one of the most successful generals in history. He planned or led campaigns from China to Hungary, and in 1241 helped crush European armies in Poland and Hungary on almost the same days."
+},
+{
+"q": "Why didn't the Mongols conquer Western Europe?",
+"a": "In 1241 their armies were in Hungary, but they pulled back in 1242. Ögedei Khan had died, which may have drawn leaders home to choose a successor. Historians also point to poor grazing for their horses and tough stone castles."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222o",
+"topic": "philosophy",
+"level": 1,
+"title": "Thoreau goes to the woods",
+"hook": "In 1845 a young American built a tiny cabin by a lake to find out what life actually needs.",
+"body": "Henry David Thoreau was 27 when he moved into a one-room cabin he'd built himself beside Walden Pond, near Concord, Massachusetts. He stayed two years and two months, growing beans, reading, walking and writing.\n\nIt was an experiment. Most people, he thought, 'lead lives of quiet desperation', so busy keeping up with what they think they need that they never stop to ask what life is for. He wanted to strip it back and see what was left. 'I went to the woods because I wished to live deliberately,' he wrote in Walden (1854), 'to front only the essential facts of life.'\n\nThe point wasn't to run away forever. It was to wake up: to notice the present, and to choose your life rather than drift into it.",
+"example": "Leaving your phone at home for a dawn surf and noticing how much more you see is a small Walden experiment.",
+"fact": "Thoreau's cabin wasn't remote wilderness: it was about a mile and a half from town, and he often walked in for dinner with friends and family.",
+"quiz": {
+"q": "Why did Thoreau move to Walden Pond?",
+"opts": [
+"To live deliberately and see what life really needs",
+"To hide from the law",
+"To start a farming business",
+"To prove humans can survive alone forever"
+],
+"a": 0,
+"why": "He described it as an experiment in living deliberately and facing only the essentials."
+},
+"followups": [
+{
+"q": "Was Thoreau a hermit?",
+"a": "Not really. He had visitors, walked into Concord regularly and left after two years because, he said, he had 'several more lives to live'. He saw Walden as an experiment, not a permanent escape from other people."
+},
+{
+"q": "What else is Thoreau famous for?",
+"a": "His essay now known as 'Civil Disobedience' (1849) argued that people should refuse to obey unjust laws, peacefully, and accept the consequences. Gandhi and Martin Luther King Jr both said it influenced them."
+},
+{
+"q": "Which philosophers influenced him?",
+"a": "His friend and mentor Ralph Waldo Emerson led the Transcendentalists, who believed truth could be found through nature and personal intuition. Thoreau also read Stoic and ancient Indian texts, including the Bhagavad Gita, which he took with him to Walden."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222p",
+"topic": "philosophy",
+"level": 2,
+"title": "Montaigne: 'What do I know?'",
+"hook": "At 38, a French nobleman locked himself in a tower to study the most confusing subject he could find: himself.",
+"body": "In 1571 Michel de Montaigne retired to a round tower on his estate near Bordeaux, surrounded by about a thousand books. There he invented a new kind of writing: the essay, from the French essayer, 'to try'. Each piece was an attempt, not a final answer.\n\nHe wrote about anything: friendship, cannibals, sleep, cowardice, his kidney stones, his cat. Underneath ran one big theme, inherited from the ancient sceptics: human beings are changeable and unreliable, so we should hold our certainties lightly. His motto was a question, 'Que sais-je?', 'What do I know?'\n\nThat made him unusually tolerant for an age of brutal religious wars. If nobody can be completely sure, he reasoned, burning people over doctrine looks less like faith and more like arrogance.",
+"example": "Montaigne asked: when I play with my cat, who knows whether she is passing time with me more than I am with her?",
+"fact": "Montaigne was brought up speaking Latin as his first language: his father hired a tutor and ordered the household to speak to the boy only in Latin.",
+"quiz": {
+"q": "What does the French word essayer, which gave us 'essay', mean?",
+"opts": [
+"To try",
+"To argue",
+"To confess",
+"To prove"
+],
+"a": 0,
+"why": "Montaigne saw each essay as an attempt to explore a question, not a finished proof."
+},
+"followups": [
+{
+"q": "Why did Montaigne retire so young?",
+"a": "He had been a magistrate in Bordeaux and was shaken by the deaths of his close friend Étienne de La Boétie, his father and others. He also nearly died after a riding accident. Retreating to write was partly a way to make sense of death and life."
+},
+{
+"q": "Did he really stay in the tower?",
+"a": "No. He travelled across Europe, served two terms as mayor of Bordeaux, and acted as a go-between for rival leaders during the French Wars of Religion. The tower was his retreat, not a prison."
+},
+{
+"q": "Who did Montaigne influence?",
+"a": "Shakespeare appears to borrow from an English translation of his essays in The Tempest. Descartes and Pascal wrote partly in reply to his scepticism, and writers ever since have copied his personal, wandering style, including many modern bloggers."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222q",
+"topic": "psychology",
+"level": 2,
+"title": "The overjustification effect: rewards that kill fun",
+"hook": "Give children a prize for doing something they already love, and they may start loving it less.",
+"body": "In a famous 1973 study, psychologists Mark Lepper, David Greene and Richard Nisbett found nursery children who enjoyed drawing with felt-tip pens. Some were promised a 'Good Player' certificate for drawing; others weren't.\n\nA week or two later, the researchers watched the children during free play. Those who had drawn for the expected reward spent noticeably less time drawing than the others. Drawing had shifted from 'something I like' to 'something I do for a prize', and without the prize, why bother?\n\nThis is the overjustification effect: an outside reward can crowd out the inner pleasure that was already there. It mostly bites when the reward is expected and tied to simply doing the task. Unexpected praise, or feedback about doing it well, tends to do far less damage.",
+"example": "A hobby you turn into a side hustle with targets can suddenly start feeling like homework.",
+"fact": "Children who got the certificate as a surprise, without being promised it, didn't lose interest the way the promised-reward group did.",
+"quiz": {
+"q": "In the 1973 study, which children later drew the least in free play?",
+"opts": [
+"Those who were promised a reward",
+"Those who got a surprise reward",
+"Those who got no reward",
+"All groups drew the same"
+],
+"a": 0,
+"why": "The expected reward turned drawing into a means to an end, and interest dropped once it was gone."
+},
+"followups": [
+{
+"q": "Does this mean rewards are always bad?",
+"a": "No. Rewards work well for boring tasks nobody enjoys in the first place. The risk is for activities people already find interesting. Rewards that give information, like praise for real improvement, can even increase motivation."
+},
+{
+"q": "Why does it happen?",
+"a": "One explanation is self-perception: we work out our own motives by watching our behaviour. If I see myself drawing for a prize, I may conclude I'm doing it for the prize, not because I enjoy it."
+},
+{
+"q": "How can I protect my own motivation?",
+"a": "Keep the focus on why you enjoy something and on getting better at it, rather than on outside scores. Self-determination theory says we're most driven when we feel autonomy, growing skill and connection to others."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222r",
+"topic": "psychology",
+"level": 3,
+"title": "Blindsight: seeing without knowing you see",
+"hook": "A man who was blind across his whole visual field walked down a cluttered corridor without bumping into a thing.",
+"body": "Some people with damage to the primary visual cortex, at the back of the brain, lose conscious sight in part or all of their visual field. Yet when researchers force them to guess about things there, such as where a light is or which way a line points, they are often right far more than chance. This is blindsight.\n\nIn a striking 2008 experiment, a patient known as TN, left cortically blind by two strokes, was asked to walk down a corridor filled with boxes and chairs. He insisted he could see nothing, but he weaved around every obstacle.\n\nThe likely explanation is that older pathways carry visual signals to other parts of the brain, bypassing the damaged area. Blindsight shows that a lot of 'seeing' happens without awareness, which makes consciousness even more puzzling.",
+"example": "A blindsight patient may say 'I'm just guessing' while correctly pointing to a light they can't consciously see.",
+"fact": "Some blindsight patients can respond to the emotion on a face, such as fear, that they say they cannot see at all.",
+"quiz": {
+"q": "What is unusual about people with blindsight?",
+"opts": [
+"They respond to things they say they can't see",
+"They see only in black and white",
+"They can see in the dark",
+"They see things that aren't there"
+],
+"a": 0,
+"why": "They report no conscious vision in an area, yet their guesses about it are far better than chance."
+},
+"followups": [
+{
+"q": "Who discovered blindsight?",
+"a": "Oxford psychologist Lawrence Weiskrantz and colleagues named and studied it in the 1970s, especially with a patient known as DB. Earlier hints came from work on monkeys and on soldiers with brain injuries in the First World War."
+},
+{
+"q": "What does it tell us about consciousness?",
+"a": "It suggests the brain can process information and guide behaviour without any feeling of awareness. That makes the 'hard problem' sharper: if a lot of seeing can happen in the dark, what does conscious experience add, and why does it exist?"
+},
+{
+"q": "Do healthy people have anything like it?",
+"a": "In a sense. Experiments with images flashed too fast or masked so you can't consciously see them show they can still influence choices and reactions slightly. Your brain registers much more than you are aware of."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222s",
+"topic": "politics",
+"level": 1,
+"title": "The day a king stormed Parliament",
+"hook": "Every year, Parliament slams a door in the King's messenger's face, because of something that happened in 1642.",
+"body": "On 4 January 1642, King Charles I marched into the House of Commons with armed men to arrest five MPs he accused of treason. Tipped off, they had already slipped away by boat. Looking at the empty benches, Charles is said to have muttered, 'I see all the birds are flown.'\n\nHe demanded that the Speaker, William Lenthall, reveal where they were. Lenthall knelt and refused, saying he had no eyes to see or tongue to speak except as the House directed. Within months, King and Parliament were at war.\n\nNo monarch has entered the Commons since. At every State Opening of Parliament, the King's messenger, Black Rod, has the Commons door shut in their face and must knock three times to be let in, a ritual reminder that the elected House is independent of the Crown.",
+"example": "When Black Rod knocks on the door at a State Opening, the dents from centuries of knocks are visible in the wood.",
+"fact": "Speaker Lenthall's reply in 1642 helped establish that the Speaker serves the House, not the monarch.",
+"quiz": {
+"q": "Why does Black Rod knock on the Commons door at the State Opening?",
+"opts": [
+"To mark the Commons' independence from the Crown",
+"To check that MPs are awake",
+"Because the door has no handle",
+"To announce a vote of no confidence"
+],
+"a": 0,
+"why": "The ritual recalls Charles I's 1642 attempt to arrest MPs and the Commons' right to refuse the monarch entry."
+},
+"followups": [
+{
+"q": "Who were the five members?",
+"a": "John Pym, John Hampden, Denzil Holles, Arthur Haselrig and William Strode. They were leading critics of the King in Parliament. Charles accused them of treason, partly over claims that they had encouraged the Scots, who had invaded England in 1640."
+},
+{
+"q": "How did the dispute turn into war?",
+"a": "Charles left London soon after his failed arrest, and both sides argued over who should control the army. In August 1642 he raised his royal standard at Nottingham, starting the first English Civil War. He was eventually executed in 1649."
+},
+{
+"q": "What happens at a modern State Opening?",
+"a": "The monarch sits in the House of Lords and sends Black Rod to summon MPs. After the door ritual, MPs walk to the Lords to hear the King's Speech, which sets out the government's plans for the new session, written by ministers."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222t",
+"topic": "science",
+"level": 1,
+"title": "Surfer's ear: bone that grows in the cold",
+"hook": "Surf in cold water for long enough and your skull may slowly start sealing off your ears.",
+"body": "Surfer's ear, or external auditory exostosis, is a set of bony lumps that grow inside the ear canal. The cause seems to be repeated exposure to cold water and wind. Each chilly session irritates the bone around the canal, and over years it responds by building extra bone, possibly as a kind of protective response.\n\nAt first you won't notice. But as the canal narrows, water and wax get trapped, leading to blocked ears, infections and muffled hearing. In severe cases surgeons have to drill or chisel the growths away, and you then stay out of the water for weeks.\n\nIt is common among people who surf, swim or kayak in cold seas, such as around Britain. The good news: it's largely preventable with earplugs designed for surfing, and a hood in winter.",
+"example": "A surfer who has paddled out in Cornwall every winter for a decade without earplugs might find water sloshing in one ear for hours after a session.",
+"fact": "Exostoses have been found in ancient human skulls, and archaeologists use them as clues that a population spent a lot of time diving or fishing in cold water.",
+"quiz": {
+"q": "What mainly causes surfer's ear?",
+"opts": [
+"Repeated exposure to cold water and wind",
+"Loud waves",
+"Swallowing seawater",
+"Sunburn on the ears"
+],
+"a": 0,
+"why": "Cold and wind repeatedly irritate the ear canal, which responds by growing extra bone."
+},
+"followups": [
+{
+"q": "Can surfer's ear go away on its own?",
+"a": "No. The bone growth is permanent, though wearing earplugs can slow or stop further growth. If symptoms become a problem, the only fix is surgery to remove the bone, and the growths can come back if you keep surfing unprotected."
+},
+{
+"q": "Do earplugs affect balance or hearing?",
+"a": "Surf earplugs are designed to block water and wind while letting some sound through, so you can still hear people shouting. Some surfers find plugs slightly affect their sense of balance at first, but most get used to them."
+},
+{
+"q": "Is swimmer's ear the same thing?",
+"a": "No. Swimmer's ear is an infection of the skin of the ear canal, usually from trapped water. It can be treated with drops and clears up. Surfer's ear is bone growth, though the narrowing can make swimmer's ear infections more likely."
+}
+],
+"added": "2026-12-22"
 }
 ]
 }
