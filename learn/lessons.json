@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-21",
+"updated": "2026-12-22",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -11874,6 +11874,376 @@
 }
 ],
 "added": "2026-12-21"
+},
+{
+"id": "x20261222a",
+"topic": "news",
+"title": "Malaysia's coalition splits: Anwar loses a key partner",
+"level": 1,
+"hook": "Malaysia's prime minister lost his biggest coalition partner overnight, and insists he can carry on anyway.",
+"body": "On Monday 21 December, Barisan Nasional (BN), the coalition led by the UMNO party, said it had lost confidence in Prime Minister Anwar Ibrahim and would leave his government. Its chairman, Ahmad Zahid Hamidi, who was also deputy prime minister, announced that all BN ministers and deputy ministers would resign.\n\nThe two sides were long-time rivals. After the 2022 election left no one with a majority, they agreed to govern together in a 'unity government'. BN says Anwar broke that deal by moving to replace Zahid as his deputy without its leaders' approval, and wants Parliament dissolved for a fresh election.\n\nAnwar says he still commands a 'comfortable majority' with other parties and will govern to the end of the term. His critics say he has lost his mandate; his supporters say stability matters more than an early vote.",
+"example": "It's a bit like a junior partner in a UK coalition walking out and demanding an election, while the prime minister insists the numbers still add up without them.",
+"fact": "Without BN, Anwar's side no longer has the two-thirds majority needed to change Malaysia's constitution, which matters for promised reforms such as limiting how long a prime minister can serve.",
+"quiz": {
+"q": "What did Barisan Nasional demand after leaving the government?",
+"opts": [
+"An immediate dissolution of Parliament for a fresh election",
+"A new king",
+"A referendum on leaving the coalition",
+"More seats in the Cabinet"
+],
+"a": 0,
+"why": "Zahid called for Parliament to be dissolved straight away so voters could give a fresh mandate."
+},
+"followups": [
+{
+"q": "Who replaced Zahid as deputy prime minister?",
+"a": "Anwar named Mohamed Khaled Nordin, an UMNO politician who had been defence minister, as his new deputy, and took on the home affairs job himself. His supporters see this as keeping the government running; BN leaders see it as an attempt to split their party."
+},
+{
+"q": "When must Malaysia hold its next election?",
+"a": "The next general election must be held by February 2028. Anwar could call an earlier snap election, but he says he intends to serve until the end of the parliamentary term. BN and other opposition groups are pushing for a vote sooner."
+},
+{
+"q": "Why was this coalition unusual in the first place?",
+"a": "BN and its forerunner governed Malaysia from independence in 1957 until 2018, often against Anwar's movement. After the November 2022 election produced a hung parliament, Anwar's Pakatan Harapan and BN signed a unity agreement to govern together, which BN now says Anwar has broken."
+}
+],
+"added": "2026-12-22",
+"sources": [
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+},
+{
+"name": "Malay Mail",
+"url": "https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946"
+}
+]
+},
+{
+"id": "x20261222b",
+"topic": "history",
+"title": "Pompey's head: the gift that horrified Caesar",
+"level": 2,
+"hook": "Caesar chased his greatest rival to Egypt, and was handed his head.",
+"body": "After losing to Julius Caesar at Pharsalus in 48 BC, Pompey the Great fled across the sea to Egypt. He had backed the Egyptian king's father, so he expected shelter from the teenage king Ptolemy XIII.\n\nThe king's advisers had other ideas. Sheltering a loser was dangerous; pleasing the winner was useful. A small boat rowed out to collect Pompey, and as he reached the shore he was stabbed to death, watched by his wife from his ship.\n\nWhen Caesar arrived days later, Ptolemy's men presented him with Pompey's head. According to Plutarch, Caesar turned away and wept. Whether his grief was real or political theatre, the murder backfired: Caesar stayed in Egypt, sided with Ptolemy's sister Cleopatra, and the boy king ended up dead.",
+"example": "Ptolemy's advisers made a cold bet that a dead Pompey would win Caesar's favour. It cost the young king his throne and his life.",
+"fact": "One of Pompey's killers, Lucius Septimius, was a Roman who had once served under him.",
+"quiz": {
+"q": "Where was Pompey killed?",
+"opts": [
+"Egypt",
+"Greece",
+"Spain",
+"Rome"
+],
+"a": 0,
+"why": "He fled to Egypt after Pharsalus and was murdered as he landed, on the orders of Ptolemy XIII's court."
+},
+"followups": [
+{
+"q": "Why were Caesar and Pompey enemies?",
+"a": "They had been allies, and Pompey married Caesar's daughter Julia. After Julia died in 54 BC and their partner Crassus was killed in 53 BC, the alliance fell apart. Pompey sided with senators who wanted to strip Caesar of his army, and Caesar answered by crossing the Rubicon."
+},
+{
+"q": "What happened at Pharsalus?",
+"a": "In 48 BC in Greece, Pompey had the bigger army, especially in cavalry. Caesar hid an extra line of infantry, who charged Pompey's horsemen using their javelins as thrusting spears and routed them. Pompey's army collapsed and he fled the field."
+},
+{
+"q": "What happened to Pompey's sons?",
+"a": "They kept fighting. Gnaeus Pompey was beaten by Caesar at Munda in Spain in 45 BC and killed soon after. Sextus Pompey became a powerful naval commander who troubled Octavian for years, until he was defeated in 36 BC and later executed."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222c",
+"topic": "history",
+"title": "Trafalgar: Nelson's last gamble",
+"level": 2,
+"hook": "Nelson tore up the rulebook of naval battle at Trafalgar, and it cost him his life.",
+"body": "On 21 October 1805, off the coast of Spain, Admiral Horatio Nelson faced a combined French and Spanish fleet of 33 battleships with 27 of his own. The usual tactic was for fleets to sail in parallel lines and pound each other. Nelson instead split his ships into two columns and drove them straight through the enemy line.\n\nIt was risky: his leading ships took heavy fire before they could reply. But once inside, the British cut the enemy fleet apart. About 20 enemy ships were captured or destroyed; Britain lost none.\n\nBefore the fighting, Nelson signalled: 'England expects that every man will do his duty.' During the battle a marksman in the rigging of the French ship Redoutable shot him. He died below deck hours later, knowing he had won.",
+"example": "Imagine charging head-on at a line of cannon, betting you'll survive long enough to get close: that was Nelson's plan.",
+"fact": "Nelson's body was sent home preserved in a cask of brandy, which gave rise to the sailors' legend of 'tapping the admiral'.",
+"quiz": {
+"q": "What was Nelson's famous signal before Trafalgar?",
+"opts": [
+"England expects that every man will do his duty",
+"Never surrender",
+"For king and country",
+"Victory or death"
+],
+"a": 0,
+"why": "It was hoisted as the fleets closed in; his last signal of the battle was 'Engage the enemy more closely'."
+},
+"followups": [
+{
+"q": "Did Trafalgar stop Napoleon invading Britain?",
+"a": "Not directly. Napoleon had already marched his invasion army away from the Channel to fight Austria, forcing an Austrian army to surrender at Ulm the day before Trafalgar. But the battle left Britain's navy dominant for the rest of the war, making any later invasion practically impossible."
+},
+{
+"q": "How exactly was Nelson hit?",
+"a": "A musket ball fired from the mizzen top of the Redoutable struck his shoulder, passed through his lung and lodged in his spine. He was carried below and died about three hours later. His reported last words included 'Thank God I have done my duty.'"
+},
+{
+"q": "What happened to HMS Victory?",
+"a": "Nelson's flagship survived and is preserved in dry dock at Portsmouth. It is still a commissioned Royal Navy ship and the oldest naval ship in commission anywhere in the world, serving as the flagship of the First Sea Lord."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222d",
+"topic": "history",
+"title": "Xerxes punishes the sea",
+"level": 1,
+"hook": "When a storm wrecked his bridges, the king of Persia had the sea itself whipped.",
+"body": "In 480 BC Xerxes, king of the vast Persian Empire, set out to conquer Greece. To get his army from Asia into Europe, his engineers built bridges of boats across the Hellespont, the narrow strait now called the Dardanelles.\n\nA storm smashed the first bridges. According to the Greek historian Herodotus, Xerxes was furious. He ordered the water to be given 300 lashes and a pair of shackles thrown into it, while his men shouted insults at the sea. The men in charge of the bridges reportedly lost their heads.\n\nNew, stronger bridges were built, and Herodotus says the army took seven days and seven nights to cross. To Greek readers, the whipping was the perfect picture of a king whose pride had no limits.",
+"example": "Herodotus told the story as a lesson in hubris: a man so powerful he thought even nature should obey him.",
+"fact": "Xerxes also had a canal dug across the Athos peninsula so his fleet could avoid a deadly headland, and archaeologists have found traces of it.",
+"quiz": {
+"q": "How many lashes did Xerxes order the sea to receive, according to Herodotus?",
+"opts": [
+"300",
+"30",
+"1,000",
+"40"
+],
+"a": 0,
+"why": "Herodotus says 300 lashes, plus shackles thrown into the water."
+},
+"followups": [
+{
+"q": "Did this really happen?",
+"a": "We have only Herodotus's account, written by a Greek a few decades later, so it may be exaggerated to make Xerxes look arrogant. No Persian source mentions it. The bridges themselves, though, were real and remarkable feats of engineering."
+},
+{
+"q": "How did the invasion end?",
+"a": "Xerxes won at Thermopylae and burned Athens, but his navy was beaten at Salamis in 480 BC. He went home, leaving his general Mardonius, who was defeated and killed at Plataea in 479 BC. Persia never again seriously tried to conquer mainland Greece."
+},
+{
+"q": "Where exactly is the Hellespont?",
+"a": "It's the Dardanelles, the narrow strait in north-west Turkey linking the Aegean to the Sea of Marmara. In Greek legend Leander swam it each night to see Hero, and in 1810 Lord Byron swam across to prove it could be done."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222e",
+"topic": "philosophy",
+"title": "Plato's charioteer: the two horses in your head",
+"level": 2,
+"hook": "Plato pictured your mind as a chariot pulled by one noble horse and one wild one, with you holding the reins.",
+"body": "In his dialogue Phaedrus, Plato has Socrates describe the soul as a charioteer driving two winged horses. One is noble and obedient, loves honour and responds to a word of command. The other is unruly and greedy, straining towards every pleasure and barely controlled by the whip.\n\nThe charioteer stands for reason, the good horse for spirit (pride, courage, a sense of honour) and the bad horse for appetite. Living well is a steering job: if the wild horse wins, the chariot lurches towards whatever looks tempting right now.\n\nPlato's point isn't to destroy your desires. The charioteer needs both horses to move at all. The skill is getting them to pull in the same direction.",
+"example": "The alarm goes for a dawn surf: the wild horse wants bed, the noble horse wants to be someone who goes, and reason has to get them moving together.",
+"fact": "Plato describes the good horse as white with dark eyes, and the unruly one as dark-coloured, crooked and lumbering, with grey, bloodshot eyes.",
+"quiz": {
+"q": "In Plato's image, what does the charioteer represent?",
+"opts": [
+"Reason",
+"Desire",
+"Courage",
+"The gods"
+],
+"a": 0,
+"why": "The charioteer is reason, trying to steer spirit (the good horse) and appetite (the bad one)."
+},
+"followups": [
+{
+"q": "How does this link to Plato's Republic?",
+"a": "In the Republic, Plato divides the soul into the same three parts: reason, spirit and appetite. He matches them to classes in his ideal city: rulers, guardians and producers. Justice, in a person or a city, is each part doing its own job with reason in charge."
+},
+{
+"q": "Did Freud borrow the idea?",
+"a": "Freud never said so, but the comparison is common. In The Ego and the Id he likened the ego to a rider trying to control a stronger horse, the id. Many hear an echo of Plato, though Freud's model is about unconscious drives rather than reason ruling."
+},
+{
+"q": "Why do the horses have wings?",
+"a": "In Plato's myth, souls once flew with the gods and glimpsed true reality, the Forms. When the bad horse drags a soul down, it loses its wings and falls into a body. Beauty and love can make the wings grow back, which is why Phaedrus is also a dialogue about love."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222f",
+"topic": "philosophy",
+"title": "Seneca on anger: a brief madness",
+"level": 3,
+"hook": "Seneca wrote a whole book on anger, and it reads like a manual for surviving an argument.",
+"body": "Seneca, the Stoic who advised Emperor Nero, thought anger was the most destructive emotion of all. In On Anger, written for his brother Novatus, he quotes the old saying that anger is a brief madness: it seizes control, ignores reason and often wrecks the very thing it wanted to protect.\n\nHis cure is practical. The greatest remedy for anger, he says, is delay: it burns hottest at first, so wait before acting. Remember that everyone, including you, gets things wrong. And ask whether the offence is worth the damage your fury will do.\n\nHe also describes his own nightly habit. Once the lamp is out and the house is quiet, he reviews his whole day, asking what fault he cured, what he resisted and how he can do better.",
+"example": "When a flatmate leaves the kitchen wrecked, Seneca's advice is simple: don't send the message in the first ten minutes.",
+"fact": "Seneca argued that animals can't truly be angry: for Stoics, anger involves a judgement that you've been wronged, and only reasoning creatures can make one.",
+"quiz": {
+"q": "What does Seneca call the greatest remedy for anger?",
+"opts": [
+"Delay",
+"Exercise",
+"Wine",
+"Revenge"
+],
+"a": 0,
+"why": "Anger is strongest at the start, so Seneca says waiting lets reason catch up."
+},
+"followups": [
+{
+"q": "Did Seneca practise what he preached?",
+"a": "Not always. He praised a simple life while living in great luxury at court, and he stayed on as Nero's adviser through crimes including the murder of Nero's mother, Agrippina. Critics called him a hypocrite; Seneca admitted he was not a wise man, only someone trying to improve."
+},
+{
+"q": "Do modern psychologists agree with him?",
+"a": "Broadly, yes on delay and rethinking. Studies suggest venting, like punching a pillow, tends to keep aggression high, while reappraising what happened lowers anger. Cognitive behavioural therapy, which traces feelings back to the beliefs behind them, was partly inspired by Stoic thinkers."
+},
+{
+"q": "How did Seneca's life end?",
+"a": "In AD 65 Nero accused him of joining a plot and ordered him to take his own life. Tacitus describes him calmly comforting his weeping friends and telling them he left them the one thing he still had, and the finest: the pattern of his life."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222g",
+"topic": "psychology",
+"title": "Groupthink: how clever people agreed to a disaster",
+"level": 2,
+"hook": "In 1961 a room full of brilliant advisers approved an invasion plan that several of them privately doubted.",
+"body": "In April 1961 about 1,400 Cuban exiles, trained by the CIA, landed at the Bay of Pigs to overthrow Fidel Castro. Within three days they were defeated. President Kennedy's advisers were some of the sharpest minds in America, so how did they back such a weak plan?\n\nThe psychologist Irving Janis called it groupthink: when a close-knit group values agreement so much that people stop raising doubts. Members censor themselves, take silence as agreement and start to feel invulnerable.\n\nAdviser Arthur Schlesinger later admitted he had kept his objections to himself. Kennedy learned the lesson. During the Cuban Missile Crisis in 1962 he encouraged open argument, sometimes left the room so people would speak freely, and had advisers test each other's plans.",
+"example": "If a group project meeting ends with everyone nodding and nobody asking 'what if this fails?', that's exactly when to worry.",
+"fact": "Schlesinger wrote that he 'bitterly reproached' himself for having kept so silent during those crucial discussions.",
+"quiz": {
+"q": "What did Kennedy change during the Cuban Missile Crisis?",
+"opts": [
+"He encouraged open debate and sometimes left the room",
+"He made every decision alone",
+"He listened only to the military",
+"He let the public vote on options"
+],
+"a": 0,
+"why": "Having seen groupthink at the Bay of Pigs, he deliberately invited disagreement in 1962."
+},
+"followups": [
+{
+"q": "What are the warning signs of groupthink?",
+"a": "Janis listed several: an illusion of invulnerability, belief in the group's moral rightness, stereotyping outsiders, pressure on anyone who disagrees, self-censorship, an illusion that everyone agrees, and 'mindguards' who shield the leader from awkward information."
+},
+{
+"q": "How can a group avoid it?",
+"a": "Janis suggested that leaders hold back their own views at first, assign someone to play devil's advocate, invite outside experts, split into subgroups, and hold a 'second chance' meeting to air any lingering doubts before the final decision."
+},
+{
+"q": "Has the idea been criticised?",
+"a": "Yes. Later researchers found real groups rarely show all of Janis's symptoms together, and lab tests have produced mixed results. Many psychologists still see groupthink as a useful warning label, even if it isn't a precise scientific model."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222h",
+"topic": "psychology",
+"title": "Sleep paralysis: the demon on your chest",
+"level": 2,
+"hook": "You wake up, can't move a muscle and feel certain someone is in the room. Your brain is only half awake.",
+"body": "During REM sleep, when most vivid dreams happen, your brain switches off almost all your muscles so you don't act out your dreams. Sleep paralysis happens when you wake before that switch flips back. You're conscious, but your body is still locked.\n\nBecause the dreaming brain is partly still running, people often sense a menacing presence, see shadowy figures or feel pressure on their chest. Cultures across history have blamed an 'old hag' sitting on the sleeper, a demon or a spirit.\n\nThe Swiss-born painter Henry Fuseli captured it in The Nightmare (1781): a woman sprawled asleep with a goblin-like creature crouched on her chest. Episodes are terrifying but generally harmless, and usually pass within seconds to a couple of minutes.",
+"example": "Waking after a night of little sleep before an exam and being unable to lift your arm for a few seconds is a classic set-up: sleep deprivation makes episodes more likely.",
+"fact": "A 2011 review estimated that about 8% of people have had sleep paralysis at least once, rising to around 28% among students.",
+"quiz": {
+"q": "What causes the paralysis in sleep paralysis?",
+"opts": [
+"REM sleep's muscle shutdown carrying on after you wake",
+"A lack of oxygen to the limbs",
+"Lying on a nerve all night",
+"An inner-ear infection"
+],
+"a": 0,
+"why": "The brain normally keeps muscles switched off in REM sleep; in an episode, you wake up before they switch back on."
+},
+"followups": [
+{
+"q": "Why does it feel like someone is there?",
+"a": "One idea is that the brain's threat-detection system fires while dream activity spills into waking. Unable to move and primed for danger, the mind builds an intruder to explain the fear. Breathing feels restricted partly because the chest muscles are relaxed."
+},
+{
+"q": "Can you break out of an episode?",
+"a": "Some people find that concentrating on moving something small, like a finger or toes, or slowing their breathing, helps end it. Knowing what's happening reduces the fear. Regular sleep and avoiding sleep deprivation make episodes less frequent."
+},
+{
+"q": "What has it got to do with alien abductions?",
+"a": "Researchers including Harvard psychologist Susan Clancy noticed that many abduction stories describe waking paralysed with strange beings in the room, closely matching sleep paralysis. They suggest some people now explain the experience through aliens, as earlier generations did with demons."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222i",
+"topic": "politics",
+"title": "Cincinnatus: the man who gave power back",
+"level": 1,
+"hook": "Rome handed a farmer near-total power in an emergency, and he gave it back after about two weeks.",
+"body": "In 458 BC, according to the Roman historian Livy, a Roman army was trapped by the Aequi, a neighbouring people. In a panic, the Senate named Lucius Quinctius Cincinnatus dictator, a legal emergency office with sweeping powers. Messengers found him ploughing his small farm.\n\nHe raised an army, rescued the trapped soldiers and defeated the enemy. Then, Livy says, he resigned after just 16 days and went back to his fields, though he could have held the post for six months.\n\nWhether every detail is true or not, Cincinnatus became Rome's model of a leader who serves and then steps aside. The idea still matters, because political systems depend on people with power agreeing to hand it over.",
+"example": "When George Washington gave up command of the army in 1783 and went home to his estate, admirers hailed him as the American Cincinnatus.",
+"fact": "The US city of Cincinnati is named after the Society of the Cincinnati, a group of American revolutionary officers who took Cincinnatus as their model.",
+"quiz": {
+"q": "According to Livy, roughly how long did Cincinnatus hold the dictatorship?",
+"opts": [
+"16 days",
+"Six months",
+"Ten years",
+"For life"
+],
+"a": 0,
+"why": "He won his war and resigned after 16 days, well short of the six-month limit."
+},
+"followups": [
+{
+"q": "What was a Roman dictator?",
+"a": "An emergency official appointed for up to six months, with power over the normal magistrates, to deal with a war or crisis. The word didn't yet mean a tyrant. The office fell out of use in the late 3rd century BC, until Sulla and Caesar revived it in very different forms."
+},
+{
+"q": "Did he really leave his plough?",
+"a": "Livy wrote about four centuries later, so the story was probably polished into a moral tale. Romans loved the image of simple farmer-citizens. Historians treat the outline as possible, but details like the exact 16 days as uncertain."
+},
+{
+"q": "Who refused to give power back?",
+"a": "Sulla made himself dictator with no time limit in 82 BC, though he later retired. Julius Caesar was named dictator for life in early 44 BC, weeks before he was assassinated. Both showed how the emergency office could become a path to one-man rule."
+}
+],
+"added": "2026-12-22"
+},
+{
+"id": "x20261222j",
+"topic": "science",
+"title": "Glowing waves: why the sea lights up at night",
+"level": 1,
+"hook": "On some summer nights, every breaking wave on parts of the British coast flashes electric blue.",
+"body": "That glow is bioluminescence: light made by living things. In coastal seas it usually comes from tiny single-celled plankton called dinoflagellates, such as Noctiluca scintillans, whose name means roughly 'sparkling night light'.\n\nEach cell makes light through a chemical reaction between a molecule called luciferin and an enzyme, luciferase. It flashes only when disturbed, so breaking waves, a paddling hand or a passing fish set off bursts of blue.\n\nWhy bother? One leading idea is the 'burglar alarm' theory. When a small animal starts eating the plankton, the flashes attract bigger predators that eat the grazer. Light is the plankton's way of calling for backup. Warm, calm spells that let plankton multiply make displays more likely.",
+"example": "Surfers who paddle out after dark during a bloom see sparks trailing from their hands and board with every stroke.",
+"fact": "A single dinoflagellate flash lasts only about a tenth of a second.",
+"quiz": {
+"q": "What usually makes these plankton glow?",
+"opts": [
+"Being physically disturbed",
+"Moonlight",
+"Cold water",
+"Thunder"
+],
+"a": 0,
+"why": "Movement in the water, from waves to a swimmer's hand, triggers the flash."
+},
+"followups": [
+{
+"q": "Is it safe to swim in?",
+"a": "The glowing plankton themselves are usually harmless to touch, but big blooms of some species can lower oxygen in the water or come with toxic algae. Night swimming or surfing has its own risks, so go with others, know the spot and check local advice."
+},
+{
+"q": "Do other creatures glow?",
+"a": "Yes. Many deep-sea animals make light, including anglerfish that dangle a glowing lure. On land, fireflies and some fungi glow. Fireflies also use a luciferin and luciferase reaction, although their molecules are different from the plankton's."
+},
+{
+"q": "Where and when might you see it in the UK?",
+"a": "Displays are most often reported in summer and early autumn, after warm, calm weather, on coasts such as Cornwall and Wales. You need a dark spot away from streetlights and little moonlight. Stirring the water at the shoreline is the easiest way to check."
+}
+],
+"added": "2026-12-22"
 }
 ]
 }

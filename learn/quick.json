@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-21",
+"updated": "2026-12-22",
 "quick": [
 {
 "id": "qf1",
@@ -7452,6 +7452,248 @@
 "example": "His sesquipedalian essay used 'perambulate' where 'walk' would have done.",
 "origin": "From the Roman poet Horace's mocking phrase sesquipedalia verba, 'words a foot and a half long'.",
 "added": "2026-12-21"
+},
+{
+"id": "q20261222a",
+"topic": "politics",
+"type": "myth",
+"text": "It is illegal to die in the Houses of Parliament.",
+"answer": false,
+"why": "No such law exists. Prime Minister Spencer Perceval was even shot dead in the lobby of the House of Commons in 1812.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222b",
+"topic": "psychology",
+"type": "myth",
+"text": "Many adults have a true 'photographic memory' that stores pages like a camera.",
+"answer": false,
+"why": "There's no good evidence of camera-like memory in adults. People with amazing recall usually rely on practice and memory techniques.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222c",
+"topic": "philosophy",
+"type": "myth",
+"text": "The Stoics taught that you should feel no emotions at all.",
+"answer": false,
+"why": "They aimed to be free of destructive passions like rage and fear, but welcomed 'good feelings' such as joy and goodwill.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222d",
+"topic": "history",
+"type": "myth",
+"text": "Some Roman gladiators were free men who signed up voluntarily.",
+"answer": true,
+"why": "Most were slaves or prisoners, but some free men chose to fight, swearing an oath and accepting the harsh discipline of a gladiator school.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222e",
+"topic": "history",
+"type": "myth",
+"text": "At his 1804 coronation, the Pope placed the imperial crown on Napoleon's head.",
+"answer": false,
+"why": "Pope Pius VII was there at Notre-Dame, but Napoleon took the crown and placed it on his own head.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222f",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Magna Carta",
+"Genghis Khan's death"
+],
+"a": 0,
+"why": "Magna Carta was sealed in 1215; Genghis Khan died in 1227.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222g",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote Beyond Good and Evil?",
+"opts": [
+"Friedrich Nietzsche",
+"Immanuel Kant",
+"Arthur Schopenhauer"
+],
+"a": 0,
+"why": "Nietzsche published it in 1886, attacking the idea that morality is fixed and the same for everyone.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222h",
+"topic": "psychology",
+"type": "pick",
+"q": "B. F. Skinner famously trained pigeons to do which of these?",
+"opts": [
+"Play a version of ping-pong",
+"Count to 100",
+"Mimic human speech"
+],
+"a": 0,
+"why": "By rewarding small steps, he shaped pigeons to peck a ball back and forth across a table. In the Second World War he even worked on pigeon-guided missiles.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222i",
+"topic": "politics",
+"type": "pick",
+"q": "How many times did Winston Churchill switch parties?",
+"opts": [
+"Once",
+"Twice",
+"Never"
+],
+"a": 1,
+"why": "He left the Conservatives for the Liberals in 1904 and rejoined the Conservatives in the 1920s. He reportedly joked that anyone can rat, but it takes ingenuity to re-rat.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222j",
+"topic": "history",
+"type": "pick",
+"q": "Which battle came first?",
+"opts": [
+"Trafalgar",
+"Austerlitz"
+],
+"a": 0,
+"why": "Trafalgar was fought on 21 October 1805; Austerlitz followed on 2 December 1805.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222k",
+"topic": "history",
+"type": "wow",
+"text": "Abraham Lincoln and Charles Darwin were born on the very same day: 12 February 1809.",
+"why": "One was born in a log cabin in Kentucky, the other in a comfortable house in Shrewsbury.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222l",
+"topic": "politics",
+"type": "wow",
+"text": "Andorra has two heads of state at the same time: the Bishop of Urgell in Spain and the President of France.",
+"why": "The co-prince arrangement goes back to a 13th-century agreement; the French role passed from the counts of Foix to French kings and then presidents.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222m",
+"topic": "psychology",
+"type": "wow",
+"text": "In Capgras delusion, people become convinced that someone close to them has been replaced by an identical impostor.",
+"why": "One theory is that the brain recognises the face but the usual emotional response is missing, so the familiar person feels like a stranger.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222n",
+"topic": "history",
+"type": "wow",
+"text": "In 897 Pope Stephen VI had the corpse of an earlier pope, Formosus, dug up, dressed in papal robes and put on trial.",
+"why": "The 'Cadaver Synod' found the dead pope guilty, and his body was later thrown into the River Tiber.",
+"added": "2026-12-22"
+},
+{
+"id": "q20261222o",
+"topic": "philosophy",
+"type": "wow",
+"text": "Albert Camus played in goal for a junior team of Racing Universitaire d'Alger until tuberculosis ended his football.",
+"why": "He later said that what he knew most surely about morality and duty, he owed to football.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222a",
+"topic": "politics",
+"type": "word",
+"word": "Carpetbagger",
+"pos": "noun",
+"defn": "A politician who seeks election in an area where they have no real local connection.",
+"wrong": [
+"A politician who switches parties shortly before an election.",
+"A campaigner who travels door to door collecting signatures."
+],
+"example": "Local rivals dismissed the newcomer as a carpetbagger who had moved to the constituency only months before the vote.",
+"origin": "From the years after the American Civil War, when Northerners who moved South were mocked as arriving with their belongings in carpet bags.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222b",
+"topic": "politics",
+"type": "word",
+"word": "Enfranchise",
+"pos": "verb",
+"defn": "To give a person or group the right to vote.",
+"wrong": [
+"To remove an official from office before their term ends.",
+"To formally release someone from military service."
+],
+"example": "The Representation of the People Act 1918 enfranchised millions of British women for the first time.",
+"origin": "From Old French enfranchir, 'to set free'.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222c",
+"topic": "politics",
+"type": "word",
+"word": "Cabal",
+"pos": "noun",
+"defn": "A small, secret group of people plotting to gain or use political power.",
+"wrong": [
+"A formal committee that advises a monarch in public.",
+"A coalition of parties that openly agree to share power."
+],
+"example": "Critics claimed a cabal of unelected advisers was really running the government.",
+"origin": "From Hebrew kabbalah via French; it became famous in England when the initials of five of Charles II's ministers happened to spell CABAL.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222d",
+"topic": "words",
+"type": "word",
+"word": "Lacuna",
+"pos": "noun",
+"defn": "A gap or missing part, especially in a piece of writing, an argument or a body of knowledge.",
+"wrong": [
+"A sudden burst of inspiration after a long creative block.",
+"A small decorative mark added to the margin of a manuscript."
+],
+"example": "Her essay was strong, but there was an obvious lacuna where the counter-argument should have been.",
+"origin": "Latin for 'pool' or 'hollow', related to lacus, 'lake'.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222e",
+"topic": "words",
+"type": "word",
+"word": "Inveigle",
+"pos": "verb",
+"defn": "To persuade someone to do something by flattery or trickery.",
+"wrong": [
+"To argue angrily and at length about something trivial.",
+"To hide your true feelings behind polite manners."
+],
+"example": "He inveigled his way onto the committee by flattering everyone who might vote for him.",
+"added": "2026-12-22"
+},
+{
+"id": "w20261222f",
+"topic": "words",
+"type": "word",
+"word": "Anathema",
+"pos": "noun",
+"defn": "Something or someone that is intensely disliked or completely unacceptable.",
+"wrong": [
+"A formal speech of praise delivered at a funeral.",
+"A belief so widely held that nobody questions it."
+],
+"example": "Getting up before dawn is anathema to most students, unless the surf is good.",
+"origin": "From Greek for 'a thing devoted'; the Church later used it for a formal curse cutting someone off from the faithful.",
+"added": "2026-12-22"
 }
 ]
 }
