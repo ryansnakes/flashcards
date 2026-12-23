@@ -8174,6 +8174,250 @@
 "example": "Convinced the shapes in the clouds were spelling out a warning, he was a textbook case of apophenia.",
 "origin": "Coined in 1958 by the German psychiatrist Klaus Conrad.",
 "added": "2026-12-23"
+},
+{
+"id": "q20261223p",
+"topic": "history",
+"type": "myth",
+"text": "Vikings wore horned helmets into battle.",
+"answer": false,
+"why": "No horned helmet has been found from Viking warriors. The image was popularised in the 19th century, notably by costumes for Wagner's operas.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223q",
+"topic": "history",
+"type": "myth",
+"text": "Napoleon was unusually short.",
+"answer": false,
+"why": "He was about 1.69 m, roughly average or slightly above for a Frenchman of his time. British cartoons and confusion between French and English inches spread the myth.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223r",
+"topic": "history",
+"type": "wow",
+"text": "The Great Fire of London in 1666 destroyed about 13,000 houses, yet only six deaths were officially recorded.",
+"why": "Historians think the real toll was higher, as deaths of poorer people often went unrecorded.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223s",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Teaching at Oxford University",
+"The Aztecs founding Tenochtitlan"
+],
+"a": 0,
+"why": "Teaching at Oxford existed by 1096; Tenochtitlan was founded around 1325.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223t",
+"topic": "history",
+"type": "wow",
+"text": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid of Giza.",
+"why": "The pyramid was built around 2560 BC; Cleopatra died in 30 BC, about 2,000 years before 1969.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223u",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Battle of Hastings",
+"The founding of the Ottoman Empire"
+],
+"a": 0,
+"why": "Hastings was in 1066; the Ottoman state was founded around 1299.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223v",
+"topic": "psychology",
+"type": "myth",
+"text": "Humans only use 10% of their brains.",
+"answer": false,
+"why": "Brain scans show activity across virtually every region over the course of a day, and damage to almost any area causes problems.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223w",
+"topic": "psychology",
+"type": "pick",
+"q": "In Solomon Asch's 1950s line experiments, roughly what share of people went along with an obviously wrong group answer at least once?",
+"opts": [
+"About a quarter",
+"About half",
+"About three-quarters"
+],
+"a": 2,
+"why": "Around 75% conformed at least once, though most answers overall were still correct.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223x",
+"topic": "psychology",
+"type": "myth",
+"text": "People are either 'left-brained' and logical or 'right-brained' and creative.",
+"answer": false,
+"why": "A 2013 University of Utah study of over 1,000 brain scans found no sign that people rely more on one hemisphere overall.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223y",
+"topic": "politics",
+"type": "myth",
+"text": "The UK has no written constitution at all.",
+"answer": false,
+"why": "It's uncodified: not in a single document, but much of it is written down in laws such as the Bill of Rights 1689, alongside unwritten conventions.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223z",
+"topic": "politics",
+"type": "pick",
+"q": "Guess the number: how many member states does the United Nations have?",
+"opts": [
+"153",
+"193",
+"213"
+],
+"a": 1,
+"why": "There are 193; the newest, South Sudan, joined in 2011.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223za",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote 'Man is born free, and everywhere he is in chains'?",
+"opts": [
+"Jean-Jacques Rousseau",
+"John Locke",
+"Karl Marx"
+],
+"a": 0,
+"why": "It's the opening of Rousseau's The Social Contract (1762).",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223zb",
+"topic": "philosophy",
+"type": "myth",
+"text": "Socrates wrote several books setting out his philosophy.",
+"answer": false,
+"why": "He wrote nothing. We know his ideas mainly through his students Plato and Xenophon, and the playwright Aristophanes.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223zc",
+"topic": "philosophy",
+"type": "wow",
+"text": "Legend says Alexander the Great offered Diogenes anything he wanted. Diogenes asked him to stand out of his sunlight.",
+"why": "Plutarch reports that Alexander replied: 'If I were not Alexander, I would wish to be Diogenes.'",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223zd",
+"topic": "science",
+"type": "wow",
+"text": "Octopuses have three hearts and blue blood.",
+"why": "Two hearts pump blood through the gills and one round the body; a copper-based protein makes their blood blue.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223g",
+"topic": "politics",
+"type": "word",
+"word": "Oligarchy",
+"pos": "noun",
+"defn": "A system in which power is held by a small group of people.",
+"wrong": [
+"A system in which power is shared equally by all adult citizens.",
+"A system in which a single ruler inherits power from a parent."
+],
+"example": "Critics argued that the republic had slowly become an oligarchy run by a few old families.",
+"origin": "From Greek oligoi, 'few', and arkhein, 'to rule'.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223h",
+"topic": "politics",
+"type": "word",
+"word": "Abdication",
+"pos": "noun",
+"defn": "The act of a monarch or ruler formally giving up their position.",
+"wrong": [
+"The act of a parliament formally removing a monarch by vote.",
+"The act of a ruler formally naming who will succeed them."
+],
+"example": "Edward VIII's abdication in 1936 put his brother George VI on the throne.",
+"origin": "From Latin abdicare, 'to disown' or 'renounce'.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223i",
+"topic": "politics",
+"type": "word",
+"word": "Martial law",
+"pos": "noun",
+"defn": "Direct military control over normal civilian government and laws, usually in an emergency.",
+"wrong": [
+"A set of international rules that governs how wars must be fought.",
+"A law passed by parliament to raise or fund the armed forces."
+],
+"example": "After the coup, the generals declared martial law and imposed a curfew.",
+"origin": "From Mars, the Roman god of war.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223j",
+"topic": "words",
+"type": "word",
+"word": "Pedantic",
+"pos": "adjective",
+"defn": "Overly concerned with minor details or rules, especially in showing off knowledge.",
+"wrong": [
+"Overly eager to please others, especially people in authority.",
+"Overly gloomy about the future, especially in small matters."
+],
+"example": "It's a bit pedantic to correct his grammar in the middle of a funeral speech.",
+"origin": "From pedant, an old word for a schoolmaster.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223k",
+"topic": "words",
+"type": "word",
+"word": "Peripatetic",
+"pos": "adjective",
+"defn": "Travelling from place to place, or working in several places for short periods.",
+"wrong": [
+"Speaking at great length, or using far more words than needed.",
+"Changing moods suddenly, or reacting in unpredictable ways."
+],
+"example": "As a peripatetic surf instructor, she spent summers in Cornwall and winters in Portugal.",
+"origin": "From Greek peripatein, 'to walk about'; Aristotle's followers were called Peripatetics, supposedly because he taught while walking.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223l",
+"topic": "words",
+"type": "word",
+"word": "Vacillate",
+"pos": "verb",
+"defn": "To keep changing your mind between different opinions or actions.",
+"wrong": [
+"To deliberately avoid giving a clear answer in order to mislead.",
+"To strongly refuse to change your mind despite good arguments."
+],
+"example": "He vacillated between history and philosophy for weeks before choosing his module.",
+"origin": "From Latin vacillare, 'to sway' or 'totter'.",
+"added": "2026-12-23"
 }
 ]
 }

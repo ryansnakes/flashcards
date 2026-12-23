@@ -12988,6 +12988,376 @@
 }
 ],
 "added": "2026-12-23"
+},
+{
+"id": "x20261223k",
+"topic": "news",
+"title": "Finland shoots down a mystery drone",
+"level": 1,
+"hook": "A Finnish fighter jet tracked an unknown flying object from the border, waited until it was over empty forest, then fired.",
+"body": "Just before noon on 23 December, a Finnish F/A-18 Hornet shot down a suspected drone over Havukkamäki, a sparsely populated area about 20 km north-east of Pihtipudas. The defence minister, Antti Häkkänen, had authorised the Air Force to open fire somewhere safe. Nobody was hurt. Its origin is unknown, and the Border Guard has contacted Russia's border service.\n\nIt matters because drones have been straying into Nordic and Baltic skies all year. Some were Ukrainian drones aimed at Russian oil ports that drifted off course, possibly pushed by Russian jamming. Others were Russian-made. Earlier in 2026 Finland let crashing drones come down rather than shoot them.\n\nFinland's leaders say the shoot-down proves the country is alert and ready to defend its airspace. The open questions are who sent it and how to handle such incidents without raising tensions.",
+"example": "President Alexander Stubb said: 'War is being waged close to our borders, and we are feeling the effects.'",
+"fact": "In March 2026 a stray drone that came down near Kouvola in Finland turned out to be carrying an unexploded warhead.",
+"quiz": {
+"q": "Why did the Finnish jet follow the drone before firing?",
+"opts": [
+"To reach an area where the risk to people was lowest",
+"To force it to land at an airport",
+"To wait for NATO permission",
+"To photograph it for Russia"
+],
+"a": 0,
+"why": "Crews followed it well into Finnish airspace so it could be brought down over a sparsely populated area."
+},
+"followups": [
+{
+"q": "Why are drones straying into countries near Russia?",
+"a": "Ukraine has been attacking Russian oil ports such as Primorsk and Ust-Luga with long-range drones. Some have veered off course, possibly because Russian electronic jamming scrambles their navigation, and come down in Finland, Estonia, Latvia or Lithuania. Russian-made drones have also strayed in."
+},
+{
+"q": "Has anyone else shot a drone down this year?",
+"a": "Yes. NATO jets on Baltic air-policing duty have done it several times in 2026, including a Romanian F-16 over Estonia in May and a French Rafale over Latvia in June. Lithuania also downed a Russian Gerbera drone in September."
+},
+{
+"q": "What happens next?",
+"a": "Finnish authorities are searching for the wreckage, which should reveal what kind of drone it was and possibly who launched it. The Border Guard is treating it as a suspected airspace violation, and Finland says it has shared information with its allies."
+}
+],
+"added": "2026-12-23",
+"sources": [
+{
+"name": "Reuters via The Jerusalem Post",
+"url": "https://www.jpost.com/international/article-919150"
+},
+{
+"name": "Dronewatch Europe",
+"url": "https://www.dronewatch.eu/finnish-fighter-jets-shoot-down-suspected-drone-over-central-finland/"
+}
+]
+},
+{
+"id": "x20261223l",
+"topic": "history",
+"title": "Teutoburg: 'Varus, give me back my legions!'",
+"level": 2,
+"hook": "Augustus's most trusted German ally spent years planning to wipe out three Roman legions, and Rome never saw it coming.",
+"body": "In AD 9 the Roman governor Publius Quinctilius Varus was marching three legions through Germania. His adviser was Arminius, a German chief raised as a Roman officer and even made a Roman citizen. Arminius warned of a local revolt and steered the column into the dense Teutoburg Forest.\n\nThen he switched sides. Over several days of rain and mud, tribesmen attacked the strung-out Romans from the trees. About 15,000 to 20,000 soldiers died, and Varus killed himself.\n\nThe historian Suetonius says Augustus banged his head against a door, crying, 'Quinctilius Varus, give me back my legions!' Rome never again tried seriously to rule the lands east of the Rhine, which became a lasting frontier between the Latin and Germanic worlds.",
+"example": "Arminius was later celebrated in Germany as 'Hermann', with a giant statue built in his honour in the 1800s.",
+"fact": "The legion numbers lost in the battle, XVII, XVIII and XIX, were never used again by the Roman army.",
+"quiz": {
+"q": "Who led the ambush that destroyed Varus's legions?",
+"opts": [
+"Arminius",
+"Vercingetorix",
+"Spartacus",
+"Boudica"
+],
+"a": 0,
+"why": "Arminius, a German chief trained in the Roman army, betrayed Varus and organised the attack."
+},
+"followups": [
+{
+"q": "Where exactly was the battle?",
+"a": "For centuries nobody knew. In 1987 a British army officer, Tony Clunn, found Roman coins with a metal detector near Kalkriese in Lower Saxony. Digs there uncovered weapons, bones and a turf wall, and most historians now think it was the main battle site."
+},
+{
+"q": "What happened to Arminius?",
+"a": "He fought off later Roman campaigns led by Germanicus, but he never united the tribes for long. Rivals feared he wanted to make himself king, and around AD 21 he was murdered by members of his own family."
+},
+{
+"q": "Did Rome take revenge?",
+"a": "Yes. Germanicus led big campaigns from AD 14 to 16, visited the battlefield to bury the bones, and recovered two of the three lost eagle standards. But Rome decided conquest wasn't worth the cost and settled on the Rhine as its border."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223m",
+"topic": "history",
+"title": "Tyre: Alexander builds a road into the sea",
+"level": 2,
+"hook": "When an island city laughed at Alexander the Great, he decided to turn it into a peninsula.",
+"body": "In 332 BC Alexander marched down the coast towards Egypt. The Phoenician city of Tyre sat on an island about 800 metres offshore, ringed by high walls. When Alexander asked to sacrifice at its temple, the Tyrians said no.\n\nWithout a strong navy, Alexander began building a causeway across the water, using stone and timber. Tyrian ships attacked the builders and burned his siege towers with a blazing fireship. He simply rebuilt, gathered ships from Phoenician and Cypriot cities that had joined him, and blockaded the harbours.\n\nAfter about seven months, his rams broke through the walls. The punishment was brutal: thousands were killed and around 30,000 sold into slavery. His message to every other city was clear.",
+"example": "Sand piled up along the causeway over the centuries, and Tyre is still joined to the mainland today.",
+"fact": "Greeks identified Tyre's chief god, Melqart, with Heracles, whom Alexander claimed as an ancestor: that's why he wanted to sacrifice there.",
+"quiz": {
+"q": "How did Alexander reach the island city of Tyre?",
+"opts": [
+"He built a causeway across the sea",
+"He dug a tunnel under the seabed",
+"He waited for the sea to freeze",
+"He bribed the guards to open a gate"
+],
+"a": 0,
+"why": "He built a long mole of stone and timber out to the island so his siege engines could reach the walls."
+},
+"followups": [
+{
+"q": "Why didn't Alexander just go around Tyre?",
+"a": "He was worried about the Persian fleet, which relied on Phoenician ports. Leaving Tyre untouched behind him while he went to Egypt risked a naval base cutting his supply lines. Taking the coast's ports meant the Persian navy had nowhere to go."
+},
+{
+"q": "How long was the siege compared with his others?",
+"a": "At about seven months, it was one of his longest. Gaza, the next city south, held out for around two months. Most cities simply opened their gates when they saw his army arrive, which was the point of making an example of Tyre."
+},
+{
+"q": "What happened to Tyre afterwards?",
+"a": "It recovered and became an important city again under later rulers and the Romans. Its ruins, including a Roman hippodrome, are now a UNESCO World Heritage Site in southern Lebanon."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223n",
+"topic": "history",
+"title": "Agincourt: mud, arrows and a tired army",
+"level": 1,
+"hook": "A sick, starving English army trapped deep in France won one of history's most lopsided battles, thanks largely to a ploughed field.",
+"body": "In October 1415 Henry V was marching his exhausted army to safe English-held Calais after a long siege. Many men had dysentery. Near the village of Agincourt, a far bigger French army blocked the road.\n\nHenry's men stood between two woods, so the French couldn't spread out. The field was freshly ploughed and soaked by rain. French knights in heavy armour struggled forward through deep mud, crammed together, while English and Welsh longbowmen shot volley after volley from behind sharpened stakes.\n\nThe French front lines piled up so tightly that men could barely lift their weapons. Several thousand French died, including many great nobles. English losses were tiny by comparison. Shakespeare later made it immortal: 'We few, we happy few, we band of brothers.'",
+"example": "Henry's victory helped him win the Treaty of Troyes in 1420, which named him heir to the French throne.",
+"fact": "Henry ordered many French prisoners killed during the battle, fearing they would rearm, which shocked even some of his own men.",
+"quiz": {
+"q": "What made the French charge so difficult at Agincourt?",
+"opts": [
+"Deep mud in a narrow, ploughed field",
+"A river they had to swim across",
+"Snow and freezing fog",
+"A steep hill covered with rocks"
+],
+"a": 0,
+"why": "Rain had turned the ploughed field to mud, and the woods on either side squeezed the French together."
+},
+"followups": [
+{
+"q": "Is the 'two-finger salute' really from Agincourt?",
+"a": "Probably not. The story says French captors cut off archers' fingers, so archers waved two fingers to show they still had theirs. There's no contemporary evidence for it, and historians treat it as a later legend."
+},
+{
+"q": "How big were the armies?",
+"a": "Nobody knows exactly. Historians usually put the English at roughly 6,000 to 9,000, mostly archers. French estimates range widely, from around 12,000 to over 20,000. Either way, the English were clearly outnumbered."
+},
+{
+"q": "Did England keep its gains in France?",
+"a": "No. Henry V died in 1422, leaving a baby son. Joan of Arc's campaigns from 1429 turned the war, and by 1453 England had lost everything in France except Calais."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223o",
+"topic": "history",
+"title": "The Bounty: mutiny, a tiny boat and a hidden island",
+"level": 1,
+"hook": "Cast adrift with 18 men in an overcrowded boat, Captain Bligh sailed 3,600 nautical miles to safety.",
+"body": "In 1789 HMS Bounty was carrying breadfruit plants from Tahiti. After months on the island, many crew were reluctant to leave. On 28 April, the master's mate, Fletcher Christian, led a mutiny against the sharp-tongued captain, William Bligh.\n\nBligh and 18 loyal men were forced into a 7-metre open boat with little food. One man was killed by islanders when they landed on Tofua. With no charts, Bligh navigated across the Pacific to Timor in about 47 days, rationing bread by weighing it against a pistol ball.\n\nChristian, a few mutineers and some Tahitians vanished. They settled on remote Pitcairn Island and burned the Bounty. When an American ship found them in 1808, only one mutineer, John Adams, was still alive.",
+"example": "Descendants of the mutineers and Tahitians still live on Pitcairn, one of the world's least populated territories.",
+"fact": "Bligh later faced a second rebellion: as governor of New South Wales, he was deposed by soldiers in the 1808 'Rum Rebellion'.",
+"quiz": {
+"q": "Where did Fletcher Christian and his group finally hide?",
+"opts": [
+"Pitcairn Island",
+"Tahiti",
+"Timor",
+"New Zealand"
+],
+"a": 0,
+"why": "They settled on Pitcairn, which was wrongly placed on charts, and burned the ship so it couldn't be spotted."
+},
+"followups": [
+{
+"q": "Was Bligh really a brutal tyrant?",
+"a": "Less than films suggest. He flogged fewer men than many captains, but he had a fierce temper and humiliated officers in public, especially Christian. Historians usually see the mutiny as a mix of his insults and crews tempted by life on Tahiti."
+},
+{
+"q": "What happened to the mutineers who stayed on Tahiti?",
+"a": "HMS Pandora arrested 14 of them in 1791. Four drowned when it wrecked on the Great Barrier Reef. Ten were tried in England, and three were hanged."
+},
+{
+"q": "How did Pitcairn end so badly for most mutineers?",
+"a": "The settlers fought among themselves and with the Tahitian men, who were treated as servants. Most were killed in violence or died from drink. By 1808 only John Adams survived, leading a small community of women and children."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223p",
+"topic": "philosophy",
+"title": "Arendt: the banality of evil",
+"level": 2,
+"hook": "Hannah Arendt expected to meet a monster at a Nazi's trial. What she found was far more unsettling.",
+"body": "In 1961 Arendt, a German-Jewish philosopher who had fled the Nazis, went to Jerusalem to report on the trial of Adolf Eichmann, who had organised the transport of Jews to death camps.\n\nShe was struck by how ordinary he seemed. Eichmann spoke in clichés and office jargon, and he talked about his career more than his victims. Her conclusion, in Eichmann in Jerusalem (1963), was that huge evil can be done by people who simply fail to think about what they're doing: careerists following rules, not sadists.\n\nShe called this 'the banality of evil'. Many were furious, feeling it excused him. Arendt insisted it didn't: he was guilty and rightly hanged. Her warning was that thoughtlessness, not wickedness, may be the bigger danger.",
+"example": "Someone who processes cruel orders at work and never asks what they lead to is, in Arendt's sense, not thinking.",
+"fact": "Arendt had been a student, and briefly the lover, of the philosopher Martin Heidegger, who later joined the Nazi Party.",
+"quiz": {
+"q": "What did Arendt mean by 'the banality of evil'?",
+"opts": [
+"Terrible evil can come from thoughtless, ordinary people",
+"Evil is rare and only done by monsters",
+"Evil doesn't really exist",
+"Only governments can commit evil"
+],
+"a": 0,
+"why": "She argued that Eichmann was frighteningly normal and did great evil through a failure to think."
+},
+"followups": [
+{
+"q": "Was Arendt right about Eichmann?",
+"a": "Historians are divided. Later research, including the 'Sassen interviews' he recorded in Argentina, shows he was a committed antisemite proud of his work. Many think he played the dull bureaucrat at trial. Her general idea about thoughtless evil remains influential."
+},
+{
+"q": "How does this link to Milgram's experiment?",
+"a": "Stanley Milgram began his obedience studies in 1961, the year of the trial, asking whether ordinary people would harm others when told to. Many saw his results as support for Arendt's idea, though both have been debated since."
+},
+{
+"q": "What else is Arendt famous for?",
+"a": "The Origins of Totalitarianism (1951), on how Nazism and Stalinism used terror and lies, and The Human Condition (1958), on what it means to act together in public life. She is one of the 20th century's most read political thinkers."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223q",
+"topic": "philosophy",
+"title": "Buridan's ass: starving between two haystacks",
+"level": 1,
+"hook": "Picture a donkey exactly between two identical haystacks: with no reason to choose one, does it starve?",
+"body": "The puzzle is named after Jean Buridan, a 14th-century French philosopher, though the idea is older. Aristotle mentioned a man equally hungry and thirsty, stuck between food and drink.\n\nIf you only ever act for a reason, and both options are perfectly equal, you have no reason to pick either. So a purely rational chooser would freeze. Yet it seems absurd that any donkey would starve. That suggests either we're not purely rational, or there's a kind of free choice that can break a tie.\n\nThe idea is sometimes used to mock overthinkers. When two options are genuinely close, the cost of agonising is often bigger than the difference between them. Picking either quickly can be the smartest move.",
+"example": "Spending 40 minutes choosing between two near-identical films is a very modern Buridan's ass.",
+"fact": "The donkey doesn't appear in Buridan's surviving writings; his critics seem to have invented it to mock his views.",
+"quiz": {
+"q": "What does Buridan's ass show?",
+"opts": [
+"Perfectly equal options can seem to paralyse a purely rational chooser",
+"Donkeys prefer water to hay",
+"Humans always pick the left option",
+"Hunger is stronger than thirst"
+],
+"a": 0,
+"why": "With no reason to prefer either haystack, a chooser who acts only on reasons would never choose."
+},
+"followups": [
+{
+"q": "Did any philosopher take the paradox seriously?",
+"a": "Yes. Spinoza discussed it, admitting such a person would perish, and said wryly that he didn't know whether to call him a man or an ass. Leibniz argued that perfect balance never really happens: something always tips the scale, however tiny."
+},
+{
+"q": "Does it show up outside philosophy?",
+"a": "Engineers face a version called metastability: a circuit deciding between 0 and 1 can hover undecided if its input arrives at exactly the wrong moment. Designers add extra steps to force a quick decision."
+},
+{
+"q": "How can you avoid it in real life?",
+"a": "Set a time limit, decide what 'good enough' looks like, or flip a coin. If you feel disappointed when the coin lands, you've found out what you actually wanted, and the stalemate is broken."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223r",
+"topic": "psychology",
+"title": "Reactance: why 'don't' makes you want to",
+"level": 1,
+"hook": "Tell people they can't have something and many suddenly want it more.",
+"body": "In 1966 psychologist Jack Brehm named this 'psychological reactance': when we feel our freedom is threatened, we're driven to win it back, often by doing exactly what we were told not to.\n\nIt explains a lot. Banned books sell out. Teenagers keep seeing a couple their parents forbid. Heavy-handed health warnings can make some people dig in. The more forceful and controlling the message, the stronger the push-back tends to be.\n\nThe flip side is useful. People are more open to persuasion when their freedom is made explicit. Studies of a technique called 'but you are free' found that adding a line like 'but of course, it's up to you' to a request made people more likely to agree.",
+"example": "A sign saying 'Absolutely no swimming!' can tempt more people into the water than 'Strong currents: swim between the flags.'",
+"fact": "In a 1977 study, two-year-old boys went more for more with a toy behind a tall barrier than for an identical one they could easily reach.",
+"quiz": {
+"q": "What triggers psychological reactance?",
+"opts": [
+"Feeling that your freedom is being threatened",
+"Being offered too many choices",
+"Hearing the same advert repeatedly",
+"Getting a reward for good work"
+],
+"a": 0,
+"why": "Brehm argued that a threat to our freedom creates an urge to restore it, often by resisting."
+},
+"followups": [
+{
+"q": "Does reactance affect everyone equally?",
+"a": "No. Some people are much more reactance-prone than others, and psychologists have scales to measure it. It also tends to be stronger in adolescence, when independence matters most, which partly explains teenage rebellion."
+},
+{
+"q": "How do good persuaders avoid triggering it?",
+"a": "They use softer language, offer choices, and ask questions rather than issuing orders. Telling a story also helps, because people get absorbed and are less likely to notice they're being persuaded."
+},
+{
+"q": "Is reverse psychology the same thing?",
+"a": "Reverse psychology deliberately uses reactance, for example forbidding something so someone does it. It can work on highly reactant people, but it's risky: if the person sees through it, they may feel manipulated."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223s",
+"topic": "psychology",
+"title": "The bias blind spot: everyone's biased but me",
+"level": 2,
+"hook": "Learning about thinking errors can make you better at spotting them in others, and no better at spotting them in yourself.",
+"body": "In 2002 Emily Pronin and colleagues at Stanford asked people to rate how prone they were to various biases, then how prone the average person was. Almost everyone said they were less biased than others.\n\nThe reason is how we judge. For ourselves, we look inward at our thoughts and intentions, which feel fair and reasonable. For others, we look at behaviour, where bias is easy to see. Since bias mostly works unconsciously, introspection doesn't reveal it.\n\nLater research found that being clever doesn't protect you. In a 2012 study, people with higher cognitive ability had a slightly bigger blind spot. The best defence isn't trusting your gut: it's asking others to check your reasoning and seeking out views you disagree with.",
+"example": "Both fans of rival football teams are sure the referee was biased against their side, and that they are judging fairly.",
+"fact": "In Pronin's studies, people still rated themselves less biased even after the bias blind spot was explained to them.",
+"quiz": {
+"q": "Why do we spot bias more easily in others than in ourselves?",
+"opts": [
+"We judge ourselves by our intentions but others by their actions",
+"Other people are genuinely more biased",
+"Bias only affects people with low intelligence",
+"We remember our own decisions perfectly"
+],
+"a": 0,
+"why": "Our own introspection feels fair, while bias in others shows up clearly in what they do."
+},
+"followups": [
+{
+"q": "Does knowing about biases help at all?",
+"a": "A little, but less than you'd hope. Some training studies, such as ones using games, have reduced specific biases. Simply reading about them, though, mostly makes people better at criticising others."
+},
+{
+"q": "What is naive realism?",
+"a": "It's the related belief that we see the world as it really is, so anyone who disagrees must be uninformed, irrational or biased. Lee Ross, who worked with Pronin, argued it fuels many arguments and political conflicts."
+},
+{
+"q": "How can I actually reduce my own bias?",
+"a": "Use outside checks. Ask someone to argue the opposite, write down predictions and see how they turn out, and judge evidence before you know which side it supports. Processes beat willpower."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223t",
+"topic": "politics",
+"title": "The Putney Debates: soldiers argue about the vote",
+"level": 2,
+"hook": "In 1647, soldiers who had just won a civil war sat down in a church and argued over whether every man should get a vote.",
+"body": "After defeating Charles I, Parliament's New Model Army was full of radical ideas. In October and November 1647, officers and elected soldiers' representatives met in St Mary's Church in Putney to debate a new constitution.\n\nOn one side were the Levellers and their allies, who pushed a document called the Agreement of the People. Colonel Thomas Rainsborough argued that 'the poorest he that is in England hath a life to live, as the greatest he', so every man should consent to the government over him. On the other side, Henry Ireton argued that votes should stay with men who had a lasting stake in the country, such as landowners.\n\nThe debates ended without agreement, but they were an early public argument over equal votes.",
+"example": "Rainsborough's words are often quoted today in debates about who should have a say in elections.",
+"fact": "The debates are known in detail only because a secretary, William Clarke, took shorthand notes that were rediscovered in an Oxford college library in the 1890s.",
+"quiz": {
+"q": "What was the main question at the Putney Debates?",
+"opts": [
+"Who should have the right to vote",
+"Whether to invade Scotland",
+"Which religion should be banned",
+"Whether to restore Charles I immediately"
+],
+"a": 0,
+"why": "The core argument was over whether all men, or only property owners, should vote."
+},
+"followups": [
+{
+"q": "Who were the Levellers?",
+"a": "A movement of the 1640s, led by writers such as John Lilburne, who called for wider voting rights, religious tolerance, equality before the law and regular elections. Opponents gave them the name, suggesting they wanted to level everyone down."
+},
+{
+"q": "Why did the debates stop?",
+"a": "Charles I escaped from custody in November 1647, and the army's leaders, including Cromwell, ended discussion to restore discipline. A mutiny by Leveller supporters soon after was crushed, and the movement was suppressed by 1649."
+},
+{
+"q": "When did all men in Britain actually get the vote?",
+"a": "Not until the Representation of the People Act 1918, which gave the vote to nearly all men over 21, and to some women over 30. Equal voting ages for men and women came in 1928."
+}
+],
+"added": "2026-12-23"
 }
 ]
 }
