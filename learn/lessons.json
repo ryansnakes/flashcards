@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -12614,6 +12614,380 @@
 }
 ],
 "added": "2026-12-22"
+},
+{
+"id": "x20261223a",
+"topic": "news",
+"title": "The UN gets a caretaker boss",
+"level": 1,
+"hook": "For only the second time in its history, the UN is about to start a year without a properly chosen leader.",
+"body": "António Guterres's second term as UN Secretary-General ends on 31 December. The Security Council is meant to agree a successor, but after 11 secret straw polls since July, no candidate has won the nine votes needed without a permanent member objecting.\n\nSo on 21 December the Council unanimously recommended Catherine Pollard, a Guyanese UN official who runs its management department, as 'caretaker' for January and February 2027. The General Assembly still has to approve. The resolution says she won't be considered for the full job.\n\nSupporters call it a sensible way to keep the lights on. Critics say it papers over a deadlock: the reported front-runners, Costa Rica's Rebeca Grynspan and the UAE's Lana Nusseibeh, are each said to be blocked by different permanent members, and nobody has explained why.",
+"example": "It's a bit like a club whose committee can't agree a new captain, so the club secretary holds the armband for two months.",
+"fact": "The only precedent was 1961, when Dag Hammarskjöld died in a plane crash and the UN went 46 days without a Secretary-General.",
+"quiz": {
+"q": "Why does the UN need a caretaker Secretary-General?",
+"opts": [
+"The Security Council couldn't agree on a permanent successor",
+"Guterres resigned early in protest",
+"The General Assembly abolished the post",
+"Pollard won a public election"
+],
+"a": 0,
+"why": "Eleven straw polls failed to produce a candidate with nine votes and no permanent-member objection."
+},
+"followups": [
+{
+"q": "How is a Secretary-General normally chosen?",
+"a": "The 15-member Security Council holds secret straw polls and recommends one candidate, who needs at least nine votes and no veto from the five permanent members (the US, UK, France, China and Russia). The 193-member General Assembly then formally appoints them, usually by consensus."
+},
+{
+"q": "Will Pollard be the first woman to lead the UN?",
+"a": "Yes. If the General Assembly approves her, she will be the first woman to head the UN in its 81-year history, even if only for two months. Women's leadership was widely expected to be a big theme of this year's race, which makes the deadlock more striking to many observers."
+},
+{
+"q": "What happens after February?",
+"a": "Nobody knows yet. Five non-permanent Council members change on 1 January, which could shift some votes, and the search for a permanent successor continues. Analysts at the Council on Foreign Relations warn that no candidate has a clear path and no new names have surfaced."
+}
+],
+"added": "2026-12-23",
+"sources": [
+{
+"name": "UN News",
+"url": "https://news.un.org/en/story/2026/12/1169042"
+},
+{
+"name": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next"
+},
+{
+"name": "Council on Foreign Relations",
+"url": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+}
+]
+},
+{
+"id": "x20261223b",
+"topic": "history",
+"title": "Salamis: the trick that sank Persia",
+"level": 2,
+"hook": "A month after Thermopylae, the Greeks won by convincing Xerxes they were about to run away.",
+"body": "In 480 BC Xerxes' army had burned Athens, which had been evacuated. The Greek fleet sheltered in the narrow strait between the island of Salamis and the mainland, and its commanders were arguing about retreating.\n\nThe Athenian general Themistocles sent a trusted slave, Sicinnus, to Xerxes with a secret message: the Greeks are about to flee, attack now. Xerxes believed it. His ships rowed into the strait at night to block the exits.\n\nAt dawn the Persian fleet found itself crammed into a space where its numbers counted for nothing. The heavier Greek triremes rammed ship after ship. Xerxes, who had set up a throne on the hillside to watch his victory, instead watched his navy break apart. Within a year the invasion was over.",
+"example": "Themistocles used the classic trick of choosing the ground: he made a bigger enemy fight in a space where size was a handicap.",
+"fact": "Herodotus says that when Queen Artemisia of Halicarnassus rammed a ship during the battle, Xerxes praised her: 'My men have become women, and my women men.'",
+"quiz": {
+"q": "How did Themistocles lure the Persian fleet into the strait?",
+"opts": [
+"He sent a message saying the Greeks were about to flee",
+"He set fire to the Greek ships as bait",
+"He bribed Persian admirals",
+"He blocked the strait with sunken ships"
+],
+"a": 0,
+"why": "Xerxes believed Sicinnus's message and sent his ships into the narrows to trap a fleet that wasn't leaving."
+},
+"followups": [
+{
+"q": "Why did a narrow strait help the Greeks?",
+"a": "The Persians had far more ships, but in a tight channel only a few could fight at once and they kept fouling each other's oars. The Greek triremes were built for ramming, so packed, confused enemies were perfect targets. Geography cancelled out numbers, the same logic as Thermopylae."
+},
+{
+"q": "What happened to Themistocles afterwards?",
+"a": "Despite saving Greece, he made enemies at home. The Athenians later ostracised him, and he was condemned as a traitor. In an extraordinary twist he fled to Persia, where Xerxes' son Artaxerxes welcomed him and made him a governor of cities in Asia Minor."
+},
+{
+"q": "Did Salamis end the war immediately?",
+"a": "Not quite. Xerxes went home, but he left his general Mardonius with a large army in Greece. It was destroyed at the Battle of Plataea in 479 BC, and a Greek fleet won at Mycale around the same time. Together they ended Persia's attempt to conquer mainland Greece."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223c",
+"topic": "history",
+"title": "Constantine: 'In this sign, conquer'",
+"level": 1,
+"hook": "An emperor saw something in the sky before a battle, and Europe's religion changed course.",
+"body": "In October 312, Constantine marched on Rome to fight his rival Maxentius for control of the western empire. Before the battle, he later said, he saw a cross of light above the sun with the words 'In this sign, conquer'. Another writer of the time, Lactantius, says it came in a dream instead.\n\nEither way, Constantine had a Christian symbol, the Chi-Rho, painted on his soldiers' shields. At the Milvian Bridge over the Tiber, Maxentius's army collapsed and Maxentius drowned in the river.\n\nThe next year Constantine and his co-emperor issued the Edict of Milan, allowing Christians to worship freely after years of persecution. Within a century Christianity had gone from a hunted minority faith to the empire's official religion.",
+"example": "Historians still argue whether Constantine had a genuine conversion or a shrewd sense that a new god could unite his empire.",
+"fact": "Constantine wasn't baptised until he was on his deathbed in 337, a quarter of a century after the battle.",
+"quiz": {
+"q": "What did Constantine put on his soldiers' shields?",
+"opts": [
+"The Chi-Rho, a Christian symbol",
+"The eagle of Jupiter",
+"A portrait of himself",
+"The letters SPQR"
+],
+"a": 0,
+"why": "The Chi-Rho combines the first two Greek letters of 'Christ'."
+},
+"followups": [
+{
+"q": "Where does the vision story come from?",
+"a": "Mainly from Eusebius, a bishop who wrote Constantine's biography and said the emperor told him the story himself, under oath, many years later. Lactantius, writing much closer to the event, mentions only a dream. So the most famous version is Constantine's own memory, told long after he'd won."
+},
+{
+"q": "What else did Constantine change?",
+"a": "He founded a new capital on the site of Byzantium, Constantinople, dedicated in 330, which became the heart of the eastern Roman Empire for more than a thousand years. He also called the Council of Nicaea in 325, where bishops met to settle disputes about Christian belief."
+},
+{
+"q": "What happened to Maxentius after he died?",
+"a": "His body was pulled from the Tiber and his head was cut off and paraded through Rome on a spear, then sent to Africa to prove he was really dead. Constantine also rebranded buildings Maxentius had started, including a huge basilica in the Forum."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223d",
+"topic": "history",
+"title": "Churchill's great escape",
+"level": 2,
+"hook": "Before he was a statesman, Churchill was a 25-year-old prisoner climbing a wall in the dark.",
+"body": "In November 1899 Winston Churchill was in South Africa as a war correspondent covering the Boer War. When Boer forces ambushed an armoured train, he helped clear the line, but was captured and locked up in a school in Pretoria used as a prison.\n\nOn the night of 12 December he slipped over the wall from a latrine. His two fellow plotters couldn't follow, so he went alone, with no map and almost no Afrikaans. He jumped onto a goods train, then, exhausted, knocked on a random door near a coal mine. By sheer luck it belonged to a British mine manager, John Howard.\n\nHoward hid him down the mine, then smuggled him out among wool bales on a train to Portuguese East Africa. Churchill came home a national hero.",
+"example": "The escape turned a cocky young journalist into a household name, and he won his first seat in Parliament the following year.",
+"fact": "Churchill spent days hiding in the mine with only candles for light and rats for company.",
+"quiz": {
+"q": "Who sheltered Churchill after his escape?",
+"opts": [
+"A British coal mine manager",
+"A Boer farmer's daughter",
+"A Portuguese diplomat",
+"A fellow prisoner's brother"
+],
+"a": 0,
+"why": "Churchill happened to knock on the door of John Howard, a British mine manager who hid him underground."
+},
+"followups": [
+{
+"q": "Why was Churchill in South Africa?",
+"a": "He was working as a war correspondent for the Morning Post newspaper. He had already served as a cavalry officer in India and Sudan and was determined to make a name for himself, believing fame in war would launch a political career. The escape proved him right."
+},
+{
+"q": "What happened to the men he left behind?",
+"a": "Aylmer Haldane and Sergeant-Major Brockie, who planned the escape with him, couldn't get over the wall when a guard looked their way. Haldane later escaped separately and felt Churchill had gone without them. The question of whether Churchill acted fairly followed him for years."
+},
+{
+"q": "How did he use the escape later?",
+"a": "He wrote about it in his books, toured giving lectures, and in 1900 was elected MP for Oldham. The adventure gave him a public image of daring that he cultivated for the rest of his life, all the way to his wartime leadership in 1940."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223e",
+"topic": "philosophy",
+"title": "The footbridge: why you won't push",
+"level": 2,
+"hook": "Most people would pull a lever to kill one and save five, but refuse to push one person to do exactly the same.",
+"body": "In the classic trolley problem, a runaway tram will kill five people unless you divert it onto a side track, where it will kill one. Most people say pull the lever.\n\nThe philosopher Judith Jarvis Thomson, who gave the puzzle its name, added a twist. Now you're on a footbridge above the track. The only way to stop the tram is to push a large stranger off the bridge into its path. One dies, five live. The numbers haven't changed, yet most people say no.\n\nWhy? Perhaps using someone as a tool is worse than harming them as a side effect. Or perhaps, as the psychologist Joshua Greene argued, up-close physical harm fires our emotions in a way a lever doesn't, and our principles are partly rationalising that gut reaction.",
+"example": "A drone strike and a knife attack might cause the same harm, yet most of us feel very differently about pressing a button and wielding a blade.",
+"fact": "MIT's Moral Machine experiment gathered around 40 million moral decisions on self-driving-car dilemmas from people in 233 countries and territories.",
+"quiz": {
+"q": "What changes between the lever case and the footbridge case?",
+"opts": [
+"How the one person dies, not the numbers",
+"The number of people saved",
+"Whether the tram can be stopped",
+"Who owns the railway"
+],
+"a": 0,
+"why": "It's one life for five in both; only the means of killing differs."
+},
+"followups": [
+{
+"q": "Who invented the trolley problem?",
+"a": "The British philosopher Philippa Foot introduced the runaway tram in 1967, in a paper about abortion and the doctrine of double effect. Judith Jarvis Thomson later coined the name 'trolley problem' and created many variations, including the footbridge, to test exactly what our intuitions were tracking."
+},
+{
+"q": "What did Joshua Greene's brain scans show?",
+"a": "In 2001 Greene and colleagues scanned people answering dilemmas. 'Personal' ones like pushing someone engaged brain areas linked to emotion more strongly, while impersonal ones like the lever looked more like cool calculation. He argued our moral sense runs on two systems that can clash."
+},
+{
+"q": "Is pushing the man just wrong, full stop?",
+"a": "Kantians say yes: you'd be treating him merely as a means, a human brake. Strict utilitarians say five lives beat one, so you should push, and refusing is squeamishness. Many people land in between, accepting that consequences matter but that some acts are off-limits."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223f",
+"topic": "philosophy",
+"title": "Kierkegaard: Abraham and the knife",
+"level": 3,
+"hook": "Kierkegaard asked a terrifying question: is the father of faith a hero, or a would-be murderer?",
+"body": "In Genesis, God commands Abraham to sacrifice his son Isaac. Abraham climbs the mountain, raises the knife, and only then is stopped. Preachers praised his faith. In Fear and Trembling (1843), Søren Kierkegaard refused to let anyone get comfortable.\n\nEthically, he said, Abraham was about to murder his child. If he's admirable, faith must sometimes override ethics itself, which Kierkegaard called a 'teleological suspension of the ethical'. Abraham can't justify himself to anyone, so he stays silent and utterly alone.\n\nKierkegaard contrasts the 'knight of infinite resignation', who gives up what he loves, with the 'knight of faith', who gives it up yet somehow still believes he'll get it back. He admits he can't make that leap himself, and he isn't sure anyone can.",
+"example": "The book is a warning against cheap faith: if you nod along to the Abraham story on a Sunday, you haven't understood how frightening it is.",
+"fact": "Kierkegaard published Fear and Trembling under the pseudonym Johannes de Silentio, 'John of Silence'.",
+"quiz": {
+"q": "What is the 'teleological suspension of the ethical'?",
+"opts": [
+"Faith overriding ordinary moral rules for a higher purpose",
+"Ignoring ethics when it's inconvenient",
+"Pausing judgement until all facts are known",
+"Letting the state decide what is right"
+],
+"a": 0,
+"why": "Kierkegaard asks whether Abraham's faith puts him above the ethical, which is what makes him either great or monstrous."
+},
+"followups": [
+{
+"q": "Why does Abraham's silence matter so much?",
+"a": "Ethics, for Kierkegaard, is universal: you can explain your choices to others in shared terms. Abraham can't. Saying 'God told me to' sounds like madness. So the knight of faith is cut off from human understanding, which Kierkegaard saw as faith's real cost."
+},
+{
+"q": "Was the book about his own life?",
+"a": "Many readers think so. In 1841 Kierkegaard broke off his engagement to Regine Olsen, whom he loved, apparently believing he had to sacrifice her. The book's knights who give up what they love, and the hope of getting it back, are often read as him working through that decision."
+},
+{
+"q": "How did this influence existentialism?",
+"a": "Kierkegaard's focus on the lonely individual making a choice no rule can justify fed directly into later existentialists like Sartre. Sartre even used Abraham to illustrate anguish: you can never be sure a voice is really from God, so you alone bear the responsibility for obeying it."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223g",
+"topic": "psychology",
+"title": "Impostor syndrome: 'they'll find me out'",
+"level": 1,
+"hook": "Some of the most capable people in the room are quietly convinced they're frauds.",
+"body": "In 1978 psychologists Pauline Clance and Suzanne Imes described something they kept seeing in high-achieving students and professionals: people with real success who believed they'd fooled everyone. They called it the 'impostor phenomenon'.\n\nThe pattern is consistent. Success gets explained away as luck, timing or charm. Mistakes feel like proof. Praise makes it worse, because now there's further to fall. Many people overprepare out of fear, succeed, and then credit the overpreparation rather than their ability, so the cycle repeats.\n\nIt isn't a mental illness, and it often shows up during transitions, like starting university. One useful move is to separate feelings from evidence: 'I feel like a fraud' is true; 'I am a fraud' is a claim you can test against your actual record.",
+"example": "A first-year who got into Exeter but assumes the admissions team made a mistake is showing a textbook case.",
+"fact": "'Impostor syndrome' isn't in the DSM, the main diagnostic manual used by psychiatrists, despite being one of the best-known ideas in pop psychology.",
+"quiz": {
+"q": "How do people with impostor feelings typically explain their successes?",
+"opts": [
+"As luck or other outside factors",
+"As proof of their talent",
+"As the result of others' failures",
+"They don't notice them at all"
+],
+"a": 0,
+"why": "Crediting success to luck while blaming failure on yourself keeps the feeling alive."
+},
+"followups": [
+{
+"q": "Is it only women who feel it?",
+"a": "Clance and Imes first studied high-achieving women, so it was originally framed that way. Later research found plenty of men report it too. Studies vary on whether one sex feels it more, but it clearly isn't limited to either."
+},
+{
+"q": "Is a bit of self-doubt actually useful?",
+"a": "Possibly. Some researchers argue that 'impostor thoughts' can push people to work harder and listen more. The trouble comes when the doubt becomes chronic, blocks you from taking chances, or turns every success into anxiety rather than confidence."
+},
+{
+"q": "What's the best way to deal with it?",
+"a": "Talking about it helps, because people often discover their peers feel the same. Keeping a record of achievements and feedback gives you evidence to check against the feeling. And reframing 'I don't know this yet' as normal learning, not exposure, takes the sting out."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223h",
+"topic": "psychology",
+"title": "The Kuleshov effect: one face, three feelings",
+"level": 2,
+"hook": "Audiences praised an actor's subtle performance, not realising his expression never changed.",
+"body": "Around 1920, the young Soviet filmmaker Lev Kuleshov ran a famous experiment. He took a shot of the actor Ivan Mozzhukhin with a neutral face and cut it next to different images: a bowl of soup, a child in a coffin, a woman lying on a sofa.\n\nAccording to Kuleshov, viewers raved about the acting: the hunger, the grief, the desire. But it was the same clip of the face every time. The audience's brains were supplying the emotion from the context.\n\nPsychologists see the same thing well beyond film. We don't read faces in isolation; we read them through the situation around them. That's why the same blank look can seem bored in a lecture, sinister in a dark alley and heroic on a battlefield.",
+"example": "Next time you watch a reaction shot in a film, ask whether the actor is showing the emotion or whether the edit is putting it there.",
+"fact": "Alfred Hitchcock explained the effect in a TV interview by showing his own face cut with a mother and baby (a kind old man) versus a woman in a bikini (a dirty old man).",
+"quiz": {
+"q": "What did the Kuleshov experiment show?",
+"opts": [
+"Context changes how we read a neutral face",
+"Actors can't fake emotions on film",
+"Audiences prefer close-ups",
+"Silent films need more music"
+],
+"a": 0,
+"why": "Identical footage of the face seemed to express different feelings depending on the image beside it."
+},
+"followups": [
+{
+"q": "Has anyone tested it properly?",
+"a": "Kuleshov's original film is lost, and our accounts come from him and his student Pudovkin, so it may have been exaggerated. Modern studies, including a 2016 replication, have found a real but more modest effect: context nudges how people rate neutral faces rather than transforming them completely."
+},
+{
+"q": "Why does the brain work this way?",
+"a": "Faces are often ambiguous, so the brain uses everything it knows to guess what's going on. This 'top-down' processing is usually efficient: someone crying at a wedding probably isn't sad. But it means our judgements of others can be driven more by the setting than by what we actually see."
+},
+{
+"q": "Does this matter outside cinema?",
+"a": "Yes. News footage, political adverts and social media clips can all frame the same expression very differently depending on what comes before or after. Knowing about the effect is a decent defence against being told what to feel by a clever edit."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223i",
+"topic": "politics",
+"title": "Peterloo: the massacre named after Waterloo",
+"level": 1,
+"hook": "In 1819 a peaceful crowd in Manchester asked for the vote, and cavalry rode into them with sabres.",
+"body": "On 16 August 1819, tens of thousands of people gathered at St Peter's Field in Manchester. They wore their best clothes, carried banners and came to hear the radical speaker Henry Hunt demand reform of Parliament. Manchester, a huge industrial town, didn't elect a single MP of its own.\n\nThe local magistrates, fearing revolution after what had happened in France, ordered Hunt's arrest. Mounted yeomanry charged into the packed crowd, followed by regular cavalry. Around 15 to 18 people were killed and hundreds injured.\n\nA local paper nicknamed it 'Peterloo', mocking the Battle of Waterloo four years earlier. The government defended the magistrates and passed tough laws against mass meetings. Reformers turned Peterloo into a rallying cry, and the Great Reform Act finally came in 1832.",
+"example": "The name was the protest: comparing British soldiers sabring their own people to the army that had defeated Napoleon.",
+"fact": "One victim, John Lees, had fought at Waterloo; he reportedly said that at Waterloo it was man to man, but at Peterloo it was downright murder.",
+"quiz": {
+"q": "What were the Peterloo crowd demanding?",
+"opts": [
+"Reform of how Parliament was elected",
+"Independence for Lancashire",
+"The return of Napoleon",
+"An end to the monarchy"
+],
+"a": 0,
+"why": "They came to hear Henry Hunt call for parliamentary reform and a wider vote."
+},
+"followups": [
+{
+"q": "Why were the authorities so scared?",
+"a": "The French Revolution and the long wars with France had left Britain's rulers terrified of mass movements. Huge, organised crowds drilling and marching looked to them like the start of an uprising, even when organisers insisted they were peaceful. Defenders of the magistrates argued they were preventing disorder."
+},
+{
+"q": "What did Shelley write about it?",
+"a": "The poet Percy Bysshe Shelley, then in Italy, wrote The Masque of Anarchy in fury, ending with the famous lines urging people to 'Rise like Lions after slumber', 'Ye are many — they are few'. It was considered too dangerous to publish until 1832."
+},
+{
+"q": "Did Peterloo lead to anything lasting?",
+"a": "The government's immediate response was the Six Acts, restricting meetings and radical newspapers. But Peterloo became a symbol for reformers for decades. A witness, John Edward Taylor, went on to found the Manchester Guardian in 1821, the paper now known as The Guardian."
+}
+],
+"added": "2026-12-23"
+},
+{
+"id": "x20261223j",
+"topic": "skills",
+"title": "Find north using the Plough",
+"level": 1,
+"hook": "On a clear night anywhere in Britain, two stars will point you north without a phone.",
+"body": "Find the Plough, seven bright stars shaped like a saucepan (Americans call it the Big Dipper). In Britain it never sets, so it's up every clear night, though it wheels around the sky.\n\nTake the two stars at the end of the pan, opposite the handle. Draw a line through them, upwards out of the pan's open top, and go about five times the gap between them. You'll reach a moderately bright, lonely star: Polaris, the North Star. Drop straight down from it to the horizon, and that's north.\n\nBonus trick: Polaris's height above the horizon roughly equals your latitude. In Exeter it sits about halfway up the sky, about 50 degrees.",
+"example": "Walking back from a night surf on the north Devon coast with a dead phone, the Plough can get you heading the right way.",
+"fact": "Polaris isn't especially bright: it's only around the 48th brightest star in the night sky. It's useful because it barely moves.",
+"quiz": {
+"q": "How far along the pointer line is Polaris?",
+"opts": [
+"About five times the gap between the pointers",
+"Exactly the same as the gap",
+"About twenty times the gap",
+"Right next to the handle"
+],
+"a": 0,
+"why": "Extend the line from the two pointer stars about five times their separation."
+},
+"followups": [
+{
+"q": "Why doesn't Polaris move?",
+"a": "It lies almost directly above Earth's North Pole, along the line of Earth's spin axis. As the planet rotates, every other star appears to circle around it, while Polaris stays nearly fixed, less than a degree from the true celestial pole."
+},
+{
+"q": "Has Polaris always been the pole star?",
+"a": "No. Earth's axis slowly wobbles like a spinning top, in a cycle of about 26,000 years. Around the time the Egyptian pyramids were built, a star called Thuban in the constellation Draco was closest to the pole. In thousands of years' time, Vega will take a turn."
+},
+{
+"q": "What if I'm in the southern hemisphere?",
+"a": "Polaris is below the horizon there. Surfers in Australia or South America can use the Southern Cross instead: extend its long axis about four and a half times its length to find the south celestial pole, an empty patch of sky, then drop down to the horizon for south."
+}
+],
+"added": "2026-12-23"
 }
 ]
 }

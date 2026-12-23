@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "quick": [
 {
 "id": "qf1",
@@ -7931,6 +7931,249 @@
 "example": "Posting a selfie at every landmark struck his friends as a kind of holiday solipsism.",
 "origin": "From Latin solus, 'alone', and ipse, 'self'.",
 "added": "2026-12-22"
+},
+{
+"id": "q20261223a",
+"topic": "history",
+"type": "myth",
+"text": "Wellington's British army beat Napoleon at Waterloo on its own.",
+"answer": false,
+"why": "Wellington's army included many Dutch, Belgian and German troops, and the late arrival of Blücher's Prussians was decisive.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223b",
+"topic": "history",
+"type": "wow",
+"text": "In 211 AD the Roman emperor Caracalla had his brother and co-emperor Geta murdered, then ordered Geta's name and portraits erased across the empire.",
+"why": "A surviving painted family portrait, the Severan Tondo, still has Geta's face scrubbed out.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223c",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The founding of the Roman Republic",
+"The Battle of Salamis"
+],
+"a": 0,
+"why": "Tradition dates the Roman Republic to 509 BC; Salamis was fought in 480 BC.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223d",
+"topic": "psychology",
+"type": "myth",
+"text": "Most people who live through a traumatic event go on to develop PTSD.",
+"answer": false,
+"why": "Most people recover naturally over time; only a minority develop post-traumatic stress disorder.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223e",
+"topic": "psychology",
+"type": "pick",
+"q": "In a 1968 study, a room slowly filled with smoke. Who were least likely to report it?",
+"opts": [
+"People sitting alone",
+"People with two calm strangers who ignored it"
+],
+"a": 1,
+"why": "Most people alone reported the smoke, but only about one in ten did when the others in the room stayed passive.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223f",
+"topic": "philosophy",
+"type": "myth",
+"text": "Aristotle studied at Plato's Academy for about 20 years.",
+"answer": true,
+"why": "He joined at about 17 and stayed until Plato died around 347 BC.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223g",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote 'The owl of Minerva spreads its wings only with the falling of the dusk'?",
+"opts": [
+"Hegel",
+"Kant",
+"Spinoza"
+],
+"a": 0,
+"why": "Hegel meant that philosophy understands an era only once it's ending.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223h",
+"topic": "philosophy",
+"type": "wow",
+"text": "Kierkegaard's surname is an old Danish spelling of the word for 'churchyard', meaning a graveyard.",
+"why": "Fitting, perhaps, for a philosopher obsessed with anxiety and death.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223i",
+"topic": "politics",
+"type": "myth",
+"text": "Women in Britain won the vote on the same terms as men in 1918.",
+"answer": false,
+"why": "In 1918 only women over 30 meeting certain conditions could vote; equal voting rights with men came in 1928.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223j",
+"topic": "politics",
+"type": "pick",
+"q": "Guess the number: how many UN Secretaries-General have there been, up to and including António Guterres?",
+"opts": [
+"6",
+"9",
+"12"
+],
+"a": 1,
+"why": "Guterres, who took office in 2017, is the ninth.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223k",
+"topic": "politics",
+"type": "wow",
+"text": "In 1975 Australia's Governor-General, the King's representative, sacked the elected Prime Minister, Gough Whitlam.",
+"why": "It remains the most controversial moment in Australian political history.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223l",
+"topic": "science",
+"type": "myth",
+"text": "Old church windows are thicker at the bottom because glass slowly flows like a liquid.",
+"answer": false,
+"why": "Old glass-making produced uneven panes, and builders often put the thick edge at the bottom. Glass doesn't visibly flow over centuries.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223m",
+"topic": "science",
+"type": "wow",
+"text": "Wombats produce cube-shaped poo.",
+"why": "Varying stiffness in their intestine walls shapes it, and the cubes are less likely to roll away from the spots they use to mark territory.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223n",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Battle of Hastings",
+"Teaching begins at Oxford"
+],
+"a": 0,
+"why": "Hastings was in 1066; there's evidence of teaching at Oxford from 1096.",
+"added": "2026-12-23"
+},
+{
+"id": "q20261223o",
+"topic": "history",
+"type": "myth",
+"text": "Historians know for certain that Cleopatra died from the bite of an asp.",
+"answer": false,
+"why": "Even ancient writers like Plutarch admitted nobody knew the truth; poison she brought herself is another possibility.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223a",
+"topic": "politics",
+"type": "word",
+"word": "putsch",
+"pos": "noun",
+"defn": "A sudden, usually violent attempt by a small group to overthrow a government.",
+"wrong": [
+"A formal vote of no confidence held in a parliament.",
+"A peaceful mass protest that demands new elections."
+],
+"example": "The army officers' putsch collapsed within hours when the troops refused to follow them.",
+"origin": "A Swiss German word meaning a knock or blow, made famous by attempted coups in 1920s Germany.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223b",
+"topic": "politics",
+"type": "word",
+"word": "primus inter pares",
+"pos": "noun",
+"defn": "A person who leads a group of formal equals, holding the top position without greater official rank.",
+"wrong": [
+"A ruler whose power is absolute and unchecked by any other body.",
+"A deputy who takes charge only when the leader is absent."
+],
+"example": "In theory the Prime Minister is primus inter pares in the Cabinet, though in practice the role carries far more clout.",
+"origin": "Latin for 'first among equals'.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223c",
+"topic": "politics",
+"type": "word",
+"word": "cordon sanitaire",
+"pos": "noun",
+"defn": "An agreement among parties or states to isolate and refuse to cooperate with a group seen as dangerous or extreme.",
+"wrong": [
+"A law requiring politicians to declare their outside interests.",
+"A neutral zone where opposing armies agree to hold peace talks."
+],
+"example": "Mainstream parties kept a cordon sanitaire around the far-right party, refusing to form a coalition with it.",
+"origin": "French for 'sanitary cordon': originally a guarded line to stop a disease spreading.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223d",
+"topic": "words",
+"type": "word",
+"word": "Sisyphean",
+"pos": "adjective",
+"defn": "Describing a task that is endless and futile, however much effort is put in.",
+"wrong": [
+"Describing a task that is completed with surprising speed and ease.",
+"Describing a plan that is secret and deliberately misleading."
+],
+"example": "Keeping the shared kitchen clean in a house of six students felt utterly Sisyphean.",
+"origin": "From Sisyphus, the Greek king condemned forever to push a boulder uphill, only for it to roll back down.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223e",
+"topic": "words",
+"type": "word",
+"word": "quotidian",
+"pos": "adjective",
+"defn": "Ordinary or everyday, especially in a way that is mundane.",
+"wrong": [
+"Rare and occurring only once in a lifetime.",
+"Relating to quotations or quoted speech."
+],
+"example": "The novel finds beauty in quotidian details like making tea and waiting for the bus.",
+"origin": "From Latin quotidianus, 'daily'.",
+"added": "2026-12-23"
+},
+{
+"id": "w20261223f",
+"topic": "words",
+"type": "word",
+"word": "apophenia",
+"pos": "noun",
+"defn": "The tendency to see meaningful connections or patterns in random or unrelated things.",
+"wrong": [
+"The loss of the ability to recognise familiar faces.",
+"A deep fear of making decisions in public."
+],
+"example": "Convinced the shapes in the clouds were spelling out a warning, he was a textbook case of apophenia.",
+"origin": "Coined in 1958 by the German psychiatrist Klaus Conrad.",
+"added": "2026-12-23"
 }
 ]
 }
