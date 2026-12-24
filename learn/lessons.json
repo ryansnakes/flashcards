@@ -13732,6 +13732,376 @@
 }
 ],
 "added": "2026-12-24"
+},
+{
+"id": "x20261224k",
+"topic": "news",
+"title": "Lebanon: Hezbollah supporters shut Beirut",
+"level": 1,
+"hook": "For six hours on Wednesday, travellers to Beirut's airport had to drag their suitcases past cement blocks and burning tyres.",
+"body": "On 23 December, supporters of Hezbollah, Lebanon's powerful Shia armed group and political party, blocked main roads across Beirut for more than six hours, the biggest blockade since protests began three weeks ago. The airport road was sealed with cement blocks and sand.\n\nThe protests began on 1 December, after the government sent a case about half a tonne of seized Hezbollah explosives to its top national-security court. Hezbollah says the explosives were for fighting Israel, whose forces still hold part of southern Lebanon, and wants detainees freed and a March ban on its military activities reversed.\n\nPrime Minister Nawaf Salam says blocking roads 'will not recover an inch of occupied land' and risks strife; he has promised firmer action. Supporters say the protests keep pressure on Israel. The deeper question is whether a state can share power with an armed movement.",
+"example": "One woman flying to Qatar told AFP her family had to walk for half an hour with their bags and children to reach the terminal.",
+"fact": "Protesters also blocked roads on the same day that a revamped second international airport in northern Lebanon welcomed its first flight.",
+"quiz": {
+"q": "What triggered the protests on 1 December?",
+"opts": [
+"A court case over seized Hezbollah explosives",
+"A new tax on fuel",
+"A disputed election result",
+"An Israeli withdrawal from the south"
+],
+"a": 0,
+"why": "The government referred the seizure of half a tonne of Hezbollah explosives to its top national-security court."
+},
+"followups": [
+{
+"q": "What is Hezbollah?",
+"a": "Hezbollah is a Shia Islamist movement founded in the 1980s, during Israel's occupation of southern Lebanon. It is both a political party with MPs and an armed force, and is closely backed by Iran. Supporters see it as resistance to Israel; critics, including many Lebanese, see a state within a state."
+},
+{
+"q": "What was the March decision Hezbollah wants reversed?",
+"a": "In March the government banned the group's military and security activities, after Hezbollah drew Lebanon into the wider Middle East war. Hezbollah wants that ban overturned; the government has said only the state should hold weapons and decide on war."
+},
+{
+"q": "Has anyone been hurt?",
+"a": "Yes. After a huge Hezbollah rally in central Beirut on Sunday, shots were fired at people heading home and the army said one person was killed, the first death among Hezbollah supporters in these protests. State Security says it has arrested a suspect."
+}
+],
+"added": "2026-12-24",
+"sources": [
+{
+"name": "Al-Monitor (AFP)",
+"url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-block-beirut-roads-protests-expand"
+},
+{
+"name": "Euronews",
+"url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-morning"
+}
+]
+},
+{
+"id": "x20261224l",
+"topic": "history",
+"title": "Attila turns back from Rome",
+"level": 1,
+"hook": "In 452 the most feared warlord in Europe was marching on Rome, and an elderly pope rode out to meet him.",
+"body": "Attila the Hun had already ravaged the Balkans and Gaul. In 452 he crossed into Italy, destroyed the great city of Aquileia and pushed into the north. Rome had no army that could stop him.\n\nSo the emperor sent an embassy: two senators and Pope Leo I. They met Attila near the River Mincio, close to Mantua. Nobody knows exactly what was said, but Attila turned round and went home.\n\nLater legend claimed Saints Peter and Paul appeared above the pope, swords drawn. Historians prefer duller reasons: Attila's army was suffering from hunger and disease, and Eastern Roman troops were attacking his homeland. Either way, the pope got the credit, and the papacy's prestige soared.",
+"example": "Raphael painted the meeting in the Vatican, with the two saints floating in the sky above a terrified Hun army.",
+"fact": "Attila died the following year on the night of his wedding, apparently choking on a severe nosebleed.",
+"quiz": {
+"q": "Who rode out to persuade Attila to leave Italy in 452?",
+"opts": [
+"Pope Leo I",
+"Emperor Constantine",
+"Julius Caesar",
+"Charlemagne"
+],
+"a": 0,
+"why": "Pope Leo I joined a Roman embassy that met Attila near Mantua."
+},
+"followups": [
+{
+"q": "Who were the Huns?",
+"a": "The Huns were nomadic horse warriors from the steppes who burst into Europe around 370. Their mounted archers terrified the Romans and pushed other peoples, like the Goths, across the Roman frontier, which helped set off the crisis of the Western Empire."
+},
+{
+"q": "Did Attila ever fight a big battle against Rome?",
+"a": "Yes. In 451, the year before Italy, a Roman and Visigothic army under the general Aetius fought him at the Catalaunian Plains in Gaul. It was bloody and indecisive, but Attila withdrew, and it became one of the famous battles of late antiquity."
+},
+{
+"q": "Is it true Attila helped create Venice?",
+"a": "That's the tradition. People fleeing his attacks on cities like Aquileia took refuge on islands in the lagoon, and Venetians later told this as part of their city's origin story. Settlement there grew over centuries, so Attila was a push, not a founding moment."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224m",
+"topic": "history",
+"title": "Brumaire: the coup Napoleon nearly fumbled",
+"level": 2,
+"hook": "Napoleon's seizure of power almost ended with him being shouted down, shoved and declared an outlaw.",
+"body": "By November 1799 France's government, the Directory, was weak and unpopular. Napoleon, back from Egypt, joined a plot to replace it. The two parliamentary councils were moved to Saint-Cloud outside Paris, on the pretext of a plot.\n\nOn 10 November Napoleon marched into the Council of Five Hundred to win them over. It was a disaster. Deputies jostled him and shouted 'Outlaw him!', and he was bundled out, shaken, his face bleeding.\n\nHis brother Lucien saved him. As president of the council, Lucien went out to the soldiers, claimed deputies had attacked with daggers, and held a sword to Napoleon's chest, swearing to kill his own brother if he ever betrayed liberty. The troops charged in and cleared the hall. Within weeks Napoleon was First Consul.",
+"example": "A government that began with a soldier clearing parliament at bayonet point ended, five years later, with Napoleon crowning himself emperor.",
+"fact": "Brumaire, the month in France's revolutionary calendar, means roughly 'fog month', from the French brume, mist.",
+"quiz": {
+"q": "Who rescued the coup when Napoleon's speech went badly?",
+"opts": [
+"His brother Lucien",
+"Josephine",
+"The Duke of Wellington",
+"Robespierre"
+],
+"a": 0,
+"why": "Lucien, president of the Five Hundred, rallied the troops with a dramatic speech."
+},
+"followups": [
+{
+"q": "Why was it called 18 Brumaire?",
+"a": "Revolutionary France had its own calendar with new month names based on the seasons. The coup began on 18 Brumaire, Year VIII, which was 9 November 1799. Marx later borrowed the name for an essay on Napoleon's nephew's coup in 1851."
+},
+{
+"q": "Who else was in the plot?",
+"a": "The leading civilian was Emmanuel-Joseph Sieyès, a Director and famous revolutionary writer, who wanted a strong new constitution and thought Napoleon would be a useful sword. He badly misjudged it: Napoleon quickly sidelined him and took the real power himself."
+},
+{
+"q": "What was the Consulate?",
+"a": "It was the new regime: three Consuls, copying the Roman title, with Napoleon as First Consul holding almost all real power. A referendum approved the new constitution, and in 1802 he became Consul for life before declaring himself Emperor in 1804."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224n",
+"topic": "history",
+"title": "Alcibiades: Athens' most dazzling turncoat",
+"level": 2,
+"hook": "He switched from Athens to Sparta to Persia and back again, and somehow each side welcomed him.",
+"body": "Alcibiades was rich, handsome, a ward of Pericles and a favourite of Socrates. In 415 BC he talked Athens into a vast invasion of Sicily. Then, just before the fleet sailed, statues of Hermes across the city were mysteriously smashed, and he was accused of mocking sacred rites.\n\nRecalled for trial, he fled to Sparta and told Athens' enemies exactly how to hurt it. He also, it was said, seduced the Spartan king's wife. When Sparta turned on him, he slipped away to a Persian governor.\n\nIncredibly, Athens took him back. He won naval victories and returned home in triumph in 407 BC. One defeat by a deputy later, he was exiled again. He died in Phrygia, shot down as he charged out of a house his killers had set alight.",
+"example": "His advice to Sparta to fortify Decelea, near Athens, kept the city under permanent pressure for the rest of the war.",
+"fact": "In Plato's Symposium, Alcibiades crashes the party drunk and gives a speech praising Socrates.",
+"quiz": {
+"q": "Which city did Alcibiades first defect to?",
+"opts": [
+"Sparta",
+"Rome",
+"Carthage",
+"Troy"
+],
+"a": 0,
+"why": "Facing trial in Athens, he fled to its arch-enemy Sparta."
+},
+"followups": [
+{
+"q": "Was he actually guilty of smashing the statues?",
+"a": "Nobody knows. He was never tried for the Herms; the charge that stuck was mocking the Eleusinian Mysteries at private parties. His enemies probably used the panic to get rid of him while his supporters were away with the fleet."
+},
+{
+"q": "What happened to the Sicilian expedition without him?",
+"a": "It was a catastrophe. Partly on his advice, Sparta sent the general Gylippus to help Syracuse. In 413 BC the Athenian fleet and army were destroyed; thousands of prisoners were left in stone quarries. It was the turning point of the war."
+},
+{
+"q": "Why did Socrates' friendship with him matter?",
+"a": "Alcibiades and another of Socrates' associates, Critias, did Athens enormous harm. When Socrates was tried in 399 BC, many Athenians remembered that. Plato and Xenophon wrote partly to argue that Socrates was not to blame for his pupils."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224o",
+"topic": "history",
+"title": "Zama: Hannibal finally meets his match",
+"level": 3,
+"hook": "After fifteen years of beating Rome, Hannibal lost one afternoon in Africa, partly because his elephants ran down open lanes.",
+"body": "Hannibal had wrecked Roman armies in Italy for years, yet he could not take Rome. So a young general, Publius Cornelius Scipio, took the war to Carthage itself. Carthage panicked and recalled Hannibal home.\n\nIn 202 BC they met at Zama. Hannibal opened with about 80 war elephants. Scipio had arranged his troops with gaps between the units, and blasted trumpets; many elephants panicked, some ran down the lanes, others stampeded back into their own side.\n\nThe infantry fight was brutal and close. It was decided by cavalry: Scipio's Numidian ally Masinissa chased off Hannibal's horsemen, then returned and hit his rear. Carthage sued for peace, and Scipio earned the name Africanus.",
+"example": "Scipio had studied Hannibal closely: at Zama, the Roman cavalry striking the enemy's rear echoed Hannibal's own trick at Cannae.",
+"fact": "Ancient historians say Hannibal and Scipio met face to face for talks just before the battle, but couldn't agree terms.",
+"quiz": {
+"q": "How did Scipio deal with Hannibal's elephants?",
+"opts": [
+"He left lanes in his lines and scared them with noise",
+"He dug a huge moat",
+"He used fire arrows only",
+"He bribed the handlers"
+],
+"a": 0,
+"why": "Gaps between units let panicked elephants pass through, while trumpets frightened them."
+},
+"followups": [
+{
+"q": "What happened to Hannibal after Zama?",
+"a": "He stayed on and led Carthage's government for a while, reforming it, but Roman pressure forced him into exile. He advised the Seleucid king Antiochus III against Rome and spent his last years on the run, dying in Bithynia around 183 BC rather than be handed over."
+},
+{
+"q": "Who was Masinissa?",
+"a": "A Numidian prince from North Africa, famous for his cavalry. He had fought for Carthage in Spain before switching to Rome. After Zama he became king of Numidia and stayed Rome's ally for over 50 years, living into his nineties."
+},
+{
+"q": "Did Hannibal and Scipio ever meet again?",
+"a": "A famous story in Livy says they met years later at Ephesus, and Hannibal ranked Alexander first, Pyrrhus second and himself third, adding that if he'd beaten Scipio he'd have put himself first. Livy himself reports it secondhand, and many historians suspect it's invented."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224p",
+"topic": "philosophy",
+"title": "Plato's Myth of Er: choose your next life",
+"level": 3,
+"hook": "Plato ends his greatest book with a dead soldier who wakes on his funeral pyre and reports how souls pick their next lives.",
+"body": "At the end of the Republic, Plato tells the story of Er, a soldier killed in battle. Twelve days later, lying on his pyre, he revives and describes the afterlife. Souls gather to choose their next life from a spread of options: tyrants, athletes, animals, quiet ordinary people.\n\nThe first soul to choose grabs the life of a mighty tyrant, then discovers it includes eating his own children. He had lived decently, but out of habit, never having studied what makes a life good. Odysseus, choosing last and weary of ambition, hunts out the life of a private man minding his own business, and is delighted.\n\nThe moral: 'The blame is the chooser's.' Philosophy is training for choosing well when it counts.",
+"example": "The souls then drink from the River of Forgetfulness, so in the new life they don't remember choosing it.",
+"fact": "In the myth, the singer Orpheus chooses to come back as a swan, and the hero Ajax as a lion.",
+"quiz": {
+"q": "Which life does Odysseus choose in the Myth of Er?",
+"opts": [
+"A quiet private man's",
+"A tyrant's",
+"A king's",
+"An eagle's"
+],
+"a": 0,
+"why": "Cured of ambition by his sufferings, he seeks out an ordinary, untroubled life."
+},
+"followups": [
+{
+"q": "Did Plato believe in reincarnation?",
+"a": "Several dialogues, including the Phaedo and Meno, use the idea that the soul is immortal and reborn. Scholars debate how literally he meant it. The Myth of Er is presented as a story, a way of making an argument about justice vivid, not as a scientific report."
+},
+{
+"q": "Why put this story at the end of the Republic?",
+"a": "The Republic argues that being just is better for you than being unjust, even if no one rewards it. The myth adds a final push: even beyond this life, what matters is understanding what makes a soul good, because that knowledge shapes every choice you make."
+},
+{
+"q": "How does this connect to Plato's cave?",
+"a": "Both are about seeing clearly. The prisoners in the cave mistake shadows for reality; the first soul in Er mistakes power for happiness. In each case philosophy is the escape, teaching you to tell what looks good from what really is."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224q",
+"topic": "philosophy",
+"title": "Hegel's master and slave",
+"level": 3,
+"hook": "Hegel argued that the person who wins a struggle for power can end up the real loser.",
+"body": "In his Phenomenology of Spirit (1807), Hegel asks how we become self-aware. His answer: we need another person to recognise us. But each of us wants recognition without giving it, so two minds meet in a struggle.\n\nIn Hegel's story, one fears death and submits; he becomes the bondsman, the other the master. The master seems to have won, yet he is recognised only by someone he considers beneath him, which is hollow. He also grows dependent on the bondsman's labour.\n\nThe bondsman, meanwhile, works on the world, shaping things and seeing his own mind reflected in what he makes. Through fear and work he gains a deeper independence. The winner stalls; the loser grows. Thinkers from Marx to Frantz Fanon built on the idea.",
+"example": "A boss who surrounds himself with people too scared to disagree gets praise that means nothing, Hegel's master in miniature.",
+"fact": "Hegel finished the Phenomenology as Napoleon's army fought at Jena in 1806, and wrote that he had seen the Emperor, 'this world-soul', riding through the town.",
+"quiz": {
+"q": "Why is the master's victory hollow, for Hegel?",
+"opts": [
+"He is recognised only by someone he doesn't see as an equal",
+"He loses all his property",
+"He forgets the struggle",
+"He becomes a slave the next day"
+],
+"a": 0,
+"why": "Recognition only counts if it comes from someone you see as an equal."
+},
+"followups": [
+{
+"q": "Is Hegel describing real history?",
+"a": "Partly an allegory, partly not. It's a stage in the development of consciousness, but Hegel also links it to history: ancient slavery, then philosophies like Stoicism, which he saw as a slave's escape into inner freedom. Readers have long argued about how literal it is."
+},
+{
+"q": "Who was Kojève and why does he matter here?",
+"a": "Alexandre Kojève was a Russian-born philosopher whose 1930s Paris lectures on Hegel made the master-slave passage famous. His audience included Sartre's circle, Lacan and others, so much French philosophy's focus on recognition and the gaze of others flows from him."
+},
+{
+"q": "How did Fanon use the idea?",
+"a": "In Black Skin, White Masks (1952), Frantz Fanon argued that colonialism twists Hegel's story: the colonial master doesn't want recognition from the colonised, only work. So recognition can't simply be granted from above; Fanon thought it had to be claimed."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224r",
+"topic": "psychology",
+"title": "The testing effect: quiz, don't reread",
+"level": 2,
+"hook": "Rereading your notes feels like revision, but testing yourself beats it by a mile a week later.",
+"body": "In 2006, psychologists Henry Roediger and Jeffrey Karpicke gave students short prose passages to learn. Some read them over and over. Others read once, then repeatedly tried to write down everything they remembered.\n\nFive minutes later, the rereaders did slightly better. A week later, the picture flipped: in one condition the self-testers recalled about 61% of the material, the rereaders about 40%.\n\nThe twist is that the rereaders felt more confident. Rereading makes material feel familiar, and familiarity masquerades as knowledge. Pulling a memory out, on the other hand, is effortful, and that effort strengthens the pathway. Retrieval isn't just checking what's in your head; it changes what stays there.",
+"example": "Instead of rereading lecture slides, close them and write out everything you can, then check what you missed.",
+"fact": "Mistakes help too: guessing an answer before being told it can improve memory even when the guess is wrong.",
+"quiz": {
+"q": "In Roediger and Karpicke's study, who remembered more after a week?",
+"opts": [
+"Students who tested themselves",
+"Students who reread",
+"Both remembered the same",
+"Students who slept less"
+],
+"a": 0,
+"why": "Retrieval practice beat repeated reading by a wide margin after a week."
+},
+"followups": [
+{
+"q": "How does this fit with spaced repetition?",
+"a": "They're partners. Spacing tells you when to review, testing tells you how. Flashcard apps combine both: they make you retrieve an answer and schedule the card for later just as you're about to forget it, which is when retrieval does the most good."
+},
+{
+"q": "Why does struggling to remember help?",
+"a": "Psychologist Robert Bjork calls these 'desirable difficulties'. When retrieval takes effort, the brain reorganises and strengthens the memory and links it to cues you'll need later. Easy, fluent rereading gives your brain little reason to change anything."
+},
+{
+"q": "Does it work for more than facts?",
+"a": "Studies suggest so. Retrieval practice has helped with understanding concepts and applying them to new problems, not just recalling definitions. Practising explaining an idea from memory, Feynman-style, is a form of testing yourself."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224s",
+"topic": "psychology",
+"title": "Pluralistic ignorance: everyone secretly agrees",
+"level": 1,
+"hook": "Sometimes a whole room goes along with something that almost nobody in it actually likes.",
+"body": "Pluralistic ignorance is when most people privately reject a norm but wrongly assume everyone else accepts it, so they all go along.\n\nIn the early 1990s, Deborah Prentice and Dale Miller asked Princeton students how comfortable they were with heavy campus drinking. Most were less comfortable than they thought the average student was. Each person saw others drinking cheerfully and concluded they were the odd one out.\n\nYou see it in lectures too. The lecturer asks, 'Any questions?' Nobody speaks, so everyone assumes they're the only one confused. The silence keeps everyone confused. It's Hans Christian Andersen's story of the emperor's new clothes: the crowd stays quiet until one child says the obvious.",
+"example": "A friendship group keeps going to a club none of them enjoy, because each assumes the others love it.",
+"fact": "In Prentice and Miller's work, male students' attitudes tended to shift towards the norm they wrongly believed in over time.",
+"quiz": {
+"q": "What is pluralistic ignorance?",
+"opts": [
+"Privately rejecting a norm but thinking others accept it",
+"Not knowing many facts",
+"Refusing to listen to others",
+"Believing everyone is ignorant"
+],
+"a": 0,
+"why": "People misread others' private views and conform to a norm few actually hold."
+},
+"followups": [
+{
+"q": "How is this linked to the bystander effect?",
+"a": "In an emergency, people look at each other for clues. If everyone stays calm, each person concludes it must not be serious, so nobody acts. That's pluralistic ignorance, and it's one of the main explanations researchers gave for why crowds sometimes fail to help."
+},
+{
+"q": "How do you break it?",
+"a": "Make private views visible. Anonymous polls, or one person brave enough to speak, can reveal that most people agree with them. Some universities have tried sharing real survey results on drinking attitudes to correct students' mistaken beliefs."
+},
+{
+"q": "Does this happen in politics?",
+"a": "Researchers think so. Under repressive regimes, people may hide their dislike of the government, so everyone thinks they're alone. The scholar Timur Kuran argued this is why some revolutions, like those of 1989 in Eastern Europe, seemed to erupt suddenly once a few people spoke out."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224t",
+"topic": "politics",
+"title": "Queen Anne's 'no': the last royal veto",
+"level": 2,
+"hook": "In 1708 a British monarch refused to approve a law passed by Parliament, and no one has done it since.",
+"body": "Every Act of Parliament needs Royal Assent: the monarch's formal approval. In theory the monarch can refuse. The last time it happened was March 1708, when Queen Anne withheld assent from the Scottish Militia Bill.\n\nHer reason was security. A French fleet carrying the Jacobite claimant, James Stuart, was setting out to land him in Scotland, and ministers feared an armed Scottish militia might side with him. Anne acted on her ministers' advice, not against it.\n\nSince then, refusing has become unthinkable. It's a constitutional convention: an unwritten rule that binds because everyone treats it as binding. That's how much of Britain's constitution works. People still debate what a monarch should do if a government ever asked for something clearly unconstitutional.",
+"example": "When assent is given by Royal Commission, the Clerk of the Parliaments still announces it in Norman French: 'Le Roy le veult', 'the King wills it'.",
+"fact": "No monarch has given Royal Assent in person in Parliament since Queen Victoria in 1854.",
+"quiz": {
+"q": "Why did Queen Anne block the Scottish Militia Bill?",
+"opts": [
+"Fear an armed militia might back a Jacobite invasion",
+"She disliked Scotland",
+"Parliament hadn't voted on it",
+"It was written in French"
+],
+"a": 0,
+"why": "A Jacobite invasion attempt was under way, and ministers worried about arming Scots."
+},
+"followups": [
+{
+"q": "What is a constitutional convention?",
+"a": "A rule that isn't law but is followed because politicians accept it as binding. Examples: the monarch gives assent, appoints the leader who can command the Commons as PM, and acts on ministers' advice. Courts don't enforce conventions, but breaking one would cause a political crisis."
+},
+{
+"q": "Has a monarch ever been close to refusing since?",
+"a": "During the 1913–14 crisis over Irish Home Rule, George V seriously considered whether he could or should refuse assent, and opponents urged him to. He eventually gave assent to the Government of Ireland Act in 1914, though it was suspended because of the First World War."
+},
+{
+"q": "How is Royal Assent given now?",
+"a": "Usually by notification: the Speakers of the two Houses tell each House that assent has been given. On some occasions it's done by a commission of Lords in ceremonial robes. Either way it's a formality, with the monarch signing off on advice."
+}
+],
+"added": "2026-12-24"
 }
 ]
 }

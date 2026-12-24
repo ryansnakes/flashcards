@@ -8664,6 +8664,246 @@
 "example": "Rome treated Carthage as an implacable enemy for more than a century.",
 "origin": "From Latin in- 'not' and placabilis 'able to be appeased', from placare, 'to calm'.",
 "added": "2026-12-24"
+},
+{
+"id": "q20261224p",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Battle of Hastings",
+"The First Crusade"
+],
+"a": 0,
+"why": "Hastings was in 1066; the First Crusade set off thirty years later, in 1096.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224q",
+"topic": "history",
+"type": "wow",
+"text": "Roman emperor Diocletian retired voluntarily in 305 to grow vegetables. Begged to return, he reportedly said that if they could see his cabbages they wouldn't ask.",
+"why": "He was the first Roman emperor to abdicate of his own free will; his retirement palace is the heart of Split in Croatia.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224r",
+"topic": "science",
+"type": "wow",
+"text": "Sharks are older than trees: they appear in the fossil record around 450 million years ago, tens of millions of years before the first trees.",
+"why": "The earliest trees date from roughly 385 million years ago.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224s",
+"topic": "politics",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"England's Bill of Rights",
+"The US Constitution"
+],
+"a": 0,
+"why": "The Bill of Rights, limiting royal power, was passed in 1689; the US Constitution was written in 1787.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224t",
+"topic": "politics",
+"type": "myth",
+"text": "Winston Churchill lost a general election less than three months after victory in Europe.",
+"answer": true,
+"why": "VE Day was 8 May 1945; in the July election Labour under Clement Attlee won a landslide.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224u",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The death of Socrates",
+"The birth of Alexander the Great"
+],
+"a": 0,
+"why": "Socrates was executed in 399 BC; Alexander was born in 356 BC.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224v",
+"topic": "history",
+"type": "wow",
+"text": "The Romans had a goddess of the sewers: Cloacina, named after Rome's great drain, the Cloaca Maxima.",
+"why": "She had a small shrine in the Forum, and the Cloaca Maxima still carries water today.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224w",
+"topic": "politics",
+"type": "wow",
+"text": "US President William Henry Harrison died just 31 days into office in 1841, after giving the longest inaugural address in American history.",
+"why": "His was the shortest presidency ever; the cause of death is usually given as pneumonia, though some now suspect typhoid.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224x",
+"topic": "history",
+"type": "wow",
+"text": "After losing the Battle of Worcester in 1651, the future Charles II hid in an oak tree while soldiers searched below. It's why so many English pubs are called the Royal Oak.",
+"why": "The 'Royal Oak' at Boscobel in Shropshire became a symbol of the monarchy's survival.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224y",
+"topic": "history",
+"type": "myth",
+"text": "Napoleon was sent into exile twice.",
+"answer": true,
+"why": "First to Elba in 1814, from which he escaped, and then, after Waterloo, to remote St Helena in 1815.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224z",
+"topic": "psychology",
+"type": "myth",
+"text": "Your pupils can widen when you look at something you find interesting or exciting.",
+"answer": true,
+"why": "Pupils respond to mental effort and emotional arousal as well as light, which psychologists use as a measure of attention.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224za",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which philosopher was the son of a midwife and called himself a 'midwife' of ideas?",
+"opts": [
+"Socrates",
+"Aristotle",
+"Seneca"
+],
+"a": 0,
+"why": "In Plato's Theaetetus, Socrates says he helps others give birth to their ideas and tests whether they're sound.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224zb",
+"topic": "psychology",
+"type": "wow",
+"text": "Your nose is in your field of view all the time, but your brain usually filters it out so you don't notice it.",
+"why": "The brain tunes out unchanging signals, so a constant image fades from awareness.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224zc",
+"topic": "history",
+"type": "myth",
+"text": "Julius Caesar's last words were 'Et tu, Brute?'",
+"answer": false,
+"why": "That line comes from Shakespeare. The Roman writer Suetonius says Caesar said nothing, though some claimed he said, in Greek, 'You too, child?'",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224zd",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: how old was Sultan Mehmed II when he conquered Constantinople in 1453?",
+"opts": [
+"21",
+"35",
+"50"
+],
+"a": 0,
+"why": "Born in 1432, he was just 21 when his army took the city and ended the Byzantine Empire.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224g",
+"topic": "politics",
+"type": "word",
+"word": "Sectarianism",
+"pos": "noun",
+"defn": "Fierce loyalty to one religious or political group, often leading to division or conflict with others.",
+"wrong": [
+"The policy of dividing a country into separate administrative sectors.",
+"A belief that religion should be kept entirely out of public life."
+],
+"example": "Lebanon's power-sharing system was designed to manage sectarianism between its religious communities.",
+"origin": "From 'sect', from Latin secta, 'a following' or 'a school of thought'.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224h",
+"topic": "politics",
+"type": "word",
+"word": "Entryism",
+"pos": "noun",
+"defn": "The tactic of a group joining a larger political party in order to change its policies or take control from within.",
+"wrong": [
+"The process of officially admitting a new member state to an alliance.",
+"The practice of voting for a party only in its first election."
+],
+"example": "Party officials were accused of ignoring entryism as activists from a rival group signed up in large numbers.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224i",
+"topic": "politics",
+"type": "word",
+"word": "Interpellation",
+"pos": "noun",
+"defn": "A formal question put to a government minister in parliament, which in some countries can lead to a vote on the government.",
+"wrong": [
+"A formal break between two sessions of a parliament.",
+"A word or clause inserted into a bill after its final vote."
+],
+"example": "Opposition MPs in the Italian parliament tabled an interpellation demanding the minister explain his decision.",
+"origin": "From Latin interpellare, 'to interrupt' or 'to call upon'.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224j",
+"topic": "words",
+"type": "word",
+"word": "Sangfroid",
+"pos": "noun",
+"defn": "Calmness and composure, especially in a dangerous or difficult situation.",
+"wrong": [
+"A sudden, passionate outburst of anger or grief.",
+"A cold and unfriendly manner towards strangers."
+],
+"example": "The surfer paddled back out after the wipeout with remarkable sangfroid.",
+"origin": "From French sang-froid, literally 'cold blood'.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224k",
+"topic": "words",
+"type": "word",
+"word": "Lapidary",
+"pos": "adjective",
+"defn": "Elegant, concise and precise, as if suitable for carving in stone.",
+"wrong": [
+"Rambling and full of unnecessary detail.",
+"Heavy, dull and difficult to understand."
+],
+"example": "Caesar's lapidary report, 'I came, I saw, I conquered', is still quoted two thousand years later.",
+"origin": "From Latin lapis, 'stone'; a lapidary is also someone who cuts gems.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224l",
+"topic": "words",
+"type": "word",
+"word": "Inure",
+"pos": "verb",
+"defn": "To make someone used to something unpleasant so that they are less affected by it.",
+"wrong": [
+"To protect something with a legal guarantee or contract.",
+"To make someone more sensitive to pain or criticism."
+],
+"example": "Years of winter surfing had inured her to the cold Atlantic water.",
+"origin": "From an old phrase 'in ure', meaning 'in use' or 'in practice'.",
+"added": "2026-12-24"
 }
 ]
 }
