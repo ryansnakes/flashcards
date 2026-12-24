@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -13358,6 +13358,380 @@
 }
 ],
 "added": "2026-12-23"
+},
+{
+"id": "x20261224a",
+"topic": "news",
+"title": "SpaceX catches both halves of its giant rocket",
+"level": 1,
+"hook": "For the first time, every major part of an orbital rocket flew to space and came back to be caught by the tower that launched it.",
+"body": "On Monday 21 December, SpaceX launched Starship Flight 16 from its Starbase site in Texas. Minutes later the Super Heavy booster flew back and was snatched out of the air by the launch tower's giant 'chopstick' arms. The upper stage released 24 Starlink satellites, circled Earth, and roughly 22 hours later it too was caught by the tower.\n\nRockets are normally thrown away or only partly reused. Catching both stages means they could, in principle, refuel and fly again quickly, like aircraft. Supporters say that could make Moon and Mars missions far more practical; NASA has picked a version of Starship as a lander for its planned crewed Moon missions.\n\nCritics raise other points: the environmental impact of launches near protected coastal wildlife areas, debris from earlier failed flights, astronomers' worries about ever bigger satellite swarms, and how much space now depends on one company.",
+"example": "A month earlier, Flight 15 caught the upper stage but lost the booster, which ended up in the Gulf of Mexico.",
+"fact": "The booster is caught by the very tower it launched from, which SpaceX nicknames 'Mechazilla'.",
+"quiz": {
+"q": "What made Flight 16 a first?",
+"opts": [
+"Both the booster and the upper stage were caught and recovered",
+"It was the first rocket to reach orbit from Texas",
+"It carried astronauts to the Moon",
+"It was the first rocket to launch Starlink satellites"
+],
+"a": 0,
+"why": "SpaceX called it the first time an orbital launch vehicle was fully recovered back on the launch pad."
+},
+"followups": [
+{
+"q": "Why catch a rocket instead of landing it on legs?",
+"a": "Landing legs add weight, and every kilogram of hardware is a kilogram less that can be carried to orbit. Catching the vehicle with arms on the tower also puts it right back where it can be inspected and refuelled, rather than having to be lifted off a landing pad or a ship at sea."
+},
+{
+"q": "Has a caught Starship actually flown again?",
+"a": "Not yet in this flight. Elon Musk said both the ship and the booster were in good shape and will be reflown. Reflying them with little refurbishment is the real test: catching a rocket matters most if it can be turned around and launched again quickly."
+},
+{
+"q": "What does this have to do with the Moon?",
+"a": "NASA has chosen a version of Starship as a lander for its planned crewed return to the Moon. To get there it will need refuelling in orbit by several other Starship flights, so cheap, rapid reuse is central to the plan. Sceptics point out that orbital refuelling at this scale has never been done."
+}
+],
+"added": "2026-12-24",
+"sources": [
+{
+"name": "Fox 4 News: SpaceX achieves first double catch",
+"url": "https://www.fox4news.com/news/starship-returns-texas-spacex-achieves-first-double-catch"
+},
+{
+"name": "Engadget: SpaceX recovers Super Heavy booster on Flight 16",
+"url": "https://engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16"
+},
+{
+"name": "Interesting Engineering: Starship's historic double recovery",
+"url": "https://interestingengineering.com/space/spacex-starship-historic-double-recovery"
+}
+]
+},
+{
+"id": "x20261224b",
+"topic": "history",
+"title": "The Christmas truce of 1914",
+"level": 1,
+"hook": "Five months into the bloodiest war the world had yet seen, enemies climbed out of their trenches on Christmas Eve and shook hands.",
+"body": "By December 1914 the Western Front was a muddy line of trenches, often only a few dozen metres apart. On Christmas Eve, along stretches held by British and German troops, Germans put candles and small trees on their parapets and began singing carols. The British sang back.\n\nThen men crossed no man's land. They swapped cigarettes, food, buttons and hats, showed each other photos of home and buried their dead side by side. In some places there were impromptu kickabouts with a ball.\n\nIt was never official, and it wasn't everywhere: in some sectors fighting went on. Generals on both sides were alarmed. Soldiers who saw the enemy as ordinary men might not want to shoot them, so in later years commanders made sure it wasn't repeated on anything like that scale.",
+"example": "Some units agreed to warn each other before the shooting restarted, firing their first shots deliberately high.",
+"fact": "By some estimates, around 100,000 soldiers took part in the truce along the front.",
+"quiz": {
+"q": "Who organised the 1914 Christmas truce?",
+"opts": [
+"Nobody officially: ordinary soldiers started it",
+"The King and the Kaiser by telegram",
+"The Pope, through a formal treaty",
+"The Red Cross"
+],
+"a": 0,
+"why": "It began spontaneously among frontline troops, and senior commanders disapproved."
+},
+"followups": [
+{
+"q": "Did the famous football match really happen?",
+"a": "Several soldiers' letters and diaries mention kickabouts in no man's land, so something happened in places. But there was no organised match with teams and a final score; the stories of a tidy 'Germany 3–2 England' result are later embellishments. It was more like a scrappy game in a park."
+},
+{
+"q": "Why didn't it happen again in 1915?",
+"a": "Commanders issued strict orders against fraternising, rotated units and sometimes ordered artillery fire over Christmas. The war had also become far more bitter after battles like Ypres and the first use of poison gas. A few small local truces still happened, but nothing like 1914."
+},
+{
+"q": "Did the Germans or British start it?",
+"a": "In most accounts, German soldiers made the first move by putting up lights and singing, and calling across to the British. Many German troops had lived or worked in Britain before the war and spoke English, which made shouted conversations possible."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224c",
+"topic": "history",
+"title": "Charlemagne's Christmas Day surprise",
+"level": 2,
+"hook": "On Christmas Day in the year 800, a king knelt to pray in Rome and stood up as an emperor.",
+"body": "Charles, King of the Franks, already ruled most of western Europe. In 799 Pope Leo III had been attacked in the streets of Rome by enemies who tried to blind him and cut out his tongue. He escaped and fled to Charles for protection.\n\nA year later Charles came to Rome to restore him. During Christmas Mass at St Peter's, as Charles rose from prayer, Leo placed a crown on his head and the crowd hailed him 'Emperor of the Romans'. There hadn't been an emperor in the West for over three centuries.\n\nThe move was a deliberate snub to Constantinople, where the Empress Irene ruled. Some in the West argued that because a woman sat on the throne, the imperial seat was effectively empty.",
+"example": "His biographer Einhard claimed Charles said he would never have entered the church that day had he known what the Pope planned.",
+"fact": "The western imperial title that began with Charlemagne grew into the Holy Roman Empire, which lasted until 1806, when it was dissolved under pressure from Napoleon.",
+"quiz": {
+"q": "Who crowned Charlemagne emperor in 800?",
+"opts": [
+"Pope Leo III",
+"Empress Irene",
+"Charles's father, Pepin",
+"The Senate of Rome"
+],
+"a": 0,
+"why": "Leo crowned him at Christmas Mass in St Peter's, partly to repay his protection."
+},
+"followups": [
+{
+"q": "Did Charlemagne really not know he'd be crowned?",
+"a": "Most historians doubt it. A coronation in St Peter's at Christmas would have needed planning, and the title suited Charles. Einhard's story may have been a way to show modesty, or to suggest Charles didn't want to owe his crown to the Pope."
+},
+{
+"q": "Why did the Pope want an emperor?",
+"a": "Leo needed a powerful protector after the attack on him, and crowning Charles also gave the papacy a claim to make emperors. That idea, that popes conferred imperial authority, fed centuries of struggles between popes and emperors."
+},
+{
+"q": "How did Constantinople react?",
+"a": "With fury at first. The Byzantines saw themselves as the only true Roman Empire and Charles as a barbarian upstart. After years of tension, in 812 they grudgingly recognised him as an emperor, though not as emperor of the Romans."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224d",
+"topic": "history",
+"title": "Hydaspes: Alexander meets the elephants",
+"level": 2,
+"hook": "One of Alexander's hardest battles wasn't against the Persian king but against a giant Indian ruler, a flooded river and a wall of war elephants.",
+"body": "In 326 BC Alexander reached the Hydaspes river, now the Jhelum in Pakistan. On the far bank waited King Porus with an army and a line of war elephants. Horses panic at elephants, so a direct crossing would have been suicide, and monsoon rain had swollen the river.\n\nSo Alexander played mind games. Night after night his troops made noise as if about to cross, until Porus stopped reacting. Then, in a thunderstorm, Alexander slipped upstream and crossed with a picked force. In the brutal fight that followed, panicked elephants trampled soldiers on both sides.\n\nPorus fought on though wounded. When captured and asked how he wished to be treated, he reportedly answered: 'Like a king.' Alexander gave him back his kingdom, and more.",
+"example": "Alexander left part of his army visibly in camp opposite Porus, so the Indian king wouldn't realise the main force had gone.",
+"fact": "Not long after Hydaspes, Alexander's exhausted army refused to march further east, ending his conquests.",
+"quiz": {
+"q": "How did Alexander get across the Hydaspes?",
+"opts": [
+"He faked crossings for nights, then crossed upstream in a storm",
+"He built a stone bridge under fire",
+"He bribed Porus's generals",
+"He waited for the river to dry up in summer"
+],
+"a": 0,
+"why": "Repeated feints dulled Porus's alertness, letting Alexander cross unseen elsewhere."
+},
+"followups": [
+{
+"q": "Why were war elephants so frightening?",
+"a": "They were huge, could crush infantry and toss men with their tusks, and horses unused to their smell and noise often refused to go near them. But wounded or panicked elephants could turn and trample their own side, which happened at Hydaspes."
+},
+{
+"q": "Why did Alexander let Porus keep his kingdom?",
+"a": "Partly admiration, but it was also smart politics. Alexander couldn't garrison every corner of India. A grateful, capable local king made a stronger ally than a resentful conquered people, and Porus remained loyal."
+},
+{
+"q": "What happened to Alexander's horse Bucephalus?",
+"a": "Bucephalus died around the time of the battle, probably of old age or wounds; he was about 30. Alexander founded a city nearby named Bucephala in his honour. Legend says nobody but Alexander could ride him, after the boy tamed him by turning his head away from his own shadow."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224e",
+"topic": "history",
+"title": "Washington crosses the icy Delaware",
+"level": 1,
+"hook": "On Christmas night 1776, with his revolution close to collapse, George Washington gambled everything on a river crossing in a storm.",
+"body": "By December 1776 the American revolutionary army had been chased out of New York and across New Jersey. Men were deserting, and many enlistments expired at the end of the year. Washington needed a win, fast.\n\nOn the night of 25 December, about 2,400 men crossed the ice-choked Delaware River in sleet and snow. The crossing ran hours behind schedule, but at dawn they marched on Trenton, held by Hessian soldiers fighting for Britain.\n\nThe surprise worked. In under an hour around 900 Hessians were captured and their commander, Johann Rall, was mortally wounded. American losses were tiny. It was a small battle, but it gave the revolution something it badly needed: hope.",
+"example": "The army's password that night was 'Victory or Death'.",
+"fact": "The famous painting of the crossing was made in Germany in 1851, and shows the Stars and Stripes flag, which hadn't yet been adopted in 1776.",
+"quiz": {
+"q": "Who held Trenton when Washington attacked?",
+"opts": [
+"Hessian soldiers fighting for Britain",
+"The French army",
+"Loyalist Native American allies",
+"The Royal Navy"
+],
+"a": 0,
+"why": "Britain hired German troops, mostly from Hesse, to help fight the war."
+},
+"followups": [
+{
+"q": "Were the Hessians really drunk from Christmas?",
+"a": "That is a popular legend, but historians mostly reject it. They were exhausted after days of alarms and small raids, and the storm made them think no attack was likely. The surprise came from the weather and timing, not hangovers."
+},
+{
+"q": "What did Thomas Paine have to do with it?",
+"a": "Days earlier Paine published The American Crisis, opening 'These are the times that try men's souls.' Washington had it read to his troops to lift morale before the attack. Paine had marched with the retreating army himself and reportedly began writing it by campfire."
+},
+{
+"q": "What happened next?",
+"a": "A week later Washington struck again, outmanoeuvring British forces and winning at Princeton on 3 January 1777. The two victories persuaded many soldiers to stay and revived support for the revolution."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224f",
+"topic": "philosophy",
+"title": "The Euthyphro dilemma: good because God says so?",
+"level": 2,
+"hook": "On his way to the trial that would kill him, Socrates asked a question that theologians still haven't settled.",
+"body": "In Plato's dialogue Euthyphro, Socrates meets a confident young man outside the courts in Athens. Socrates is about to face charges of impiety. Euthyphro is there to prosecute his own father, and he's sure the gods approve.\n\nSo Socrates asks him what piety actually is. Euthyphro says it's what the gods love. Socrates presses: is something pious because the gods love it, or do the gods love it because it is pious?\n\nBoth answers bite. If it's good just because the gods say so, then goodness looks arbitrary: they could have commanded cruelty. If the gods love it because it's already good, then goodness exists independently of them, and you could know it without them. The dialogue ends with Euthyphro suddenly remembering he has somewhere to be.",
+"example": "Today the question is usually asked about God: is lying wrong because God forbids it, or does God forbid it because it's wrong?",
+"fact": "Euthyphro is set just weeks before Socrates' trial and execution in 399 BC.",
+"quiz": {
+"q": "What is the core of the Euthyphro dilemma?",
+"opts": [
+"Is something good because the gods command it, or do they command it because it's good?",
+"Do the gods exist at all?",
+"Should you ever prosecute a family member?",
+"Can we know anything for certain?"
+],
+"a": 0,
+"why": "Each answer seems to make goodness either arbitrary or independent of the gods."
+},
+"followups": [
+{
+"q": "Why was Euthyphro prosecuting his father?",
+"a": "A labourer on the family farm had killed a slave in a drunken fight. Euthyphro's father tied the labourer up, threw him in a ditch and sent for advice; the man died of cold and hunger first. Euthyphro thought prosecuting was his religious duty, which shocked most Athenians."
+},
+{
+"q": "How do religious thinkers answer it?",
+"a": "A common reply, associated with thinkers like Aquinas, is that goodness isn't separate from God or invented by God but flows from God's own nature. Critics ask whether that just moves the dilemma back a step: is God's nature good because it's God's, or because it meets a standard?"
+},
+{
+"q": "Does it matter if you're not religious?",
+"a": "Yes. The same structure applies to any authority. Is something right because society, the law or your parents say so, or do they say so because it's right? It's a basic test of whether morality is just obedience or something you can reason about."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224g",
+"topic": "philosophy",
+"title": "Bentham's Panopticon: the prison that watches you",
+"level": 2,
+"hook": "An 18th-century philosopher designed a prison where you never know if you're being watched, and some say we now live in it.",
+"body": "In the 1780s and 1790s Jeremy Bentham, founder of utilitarianism, promoted a design he called the Panopticon. Cells sit in a ring around a central tower. The guard in the tower can see into every cell, but the prisoners can't see the guard.\n\nThe trick is uncertainty. Since you never know when you're watched, you behave as if you always are. Eventually you police yourself, and hardly any guards are needed. Bentham thought it could reform prisoners and run schools, hospitals and factories too.\n\nHe spent years campaigning, but it was never built as he planned. Then in 1975 the French philosopher Michel Foucault made it famous, arguing modern societies control people the same way: through constant possible observation that makes us discipline ourselves.",
+"example": "A sign saying 'CCTV in operation' works partly the Panopticon way: you don't know if anyone is watching the screen.",
+"fact": "Bentham described his Panopticon as 'a mill for grinding rogues honest'.",
+"quiz": {
+"q": "Why did the Panopticon need few guards?",
+"opts": [
+"Prisoners never knew when they were watched, so they behaved all the time",
+"The cells had no doors",
+"Prisoners guarded each other in shifts",
+"It was built on an island"
+],
+"a": 0,
+"why": "Uncertainty about being observed makes people regulate their own behaviour."
+},
+"followups": [
+{
+"q": "Where did Bentham get the idea?",
+"a": "From his brother Samuel, an engineer working in Russia on Prince Potemkin's estates, who designed a circular workshop so a few supervisors could oversee many workers. Jeremy adapted it into a general design for prisons and other institutions."
+},
+{
+"q": "Were any Panopticon-style prisons built?",
+"a": "Some were inspired by it. The most famous is the Presidio Modelo on Cuba's Isla de la Juventud, built in the 1920s and 30s with circular blocks around central towers. It's now a museum."
+},
+{
+"q": "How does it relate to social media?",
+"a": "Many writers argue online life is panoptic: posts might be seen by anyone, anytime, so people curate themselves as if always watched. Others say it's different because we watch each other, not one central guard, sometimes called a 'synopticon'."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224h",
+"topic": "psychology",
+"title": "Déjà vu: the glitch of 'I've been here before'",
+"level": 1,
+"hook": "For a few strange seconds, a brand-new moment feels like a memory, and science has a pretty good idea why.",
+"body": "About two-thirds of people say they've had déjà vu, the eerie sense that something new is somehow familiar. It's most common in teenagers and young adults, and tends to fade with age. Being tired or stressed seems to make it more likely.\n\nOne leading explanation is that your brain has two memory signals: a quick feeling of familiarity, and slower, detailed recall. Déjà vu may happen when the familiarity signal fires without any memory to back it up.\n\nThe psychologist Anne Cleary found you can trigger it in the lab. When people saw a new scene laid out like one they'd seen before but forgotten, they were more likely to report déjà vu. The layout felt familiar, even though they couldn't say why.",
+"example": "Walking into a friend's house for the first time feels oddly familiar because the hallway is arranged like your gran's, which you don't consciously think of.",
+"fact": "The term 'déjà vu', French for 'already seen', was popularised by the French researcher Émile Boirac in the 1870s.",
+"quiz": {
+"q": "What's a leading explanation for déjà vu?",
+"opts": [
+"A feeling of familiarity fires without a matching memory",
+"You're remembering a past life",
+"You dreamed the moment beforehand",
+"Your eyes send the image to the brain twice"
+],
+"a": 0,
+"why": "Familiarity and recall are partly separate, so one can occur without the other."
+},
+"followups": [
+{
+"q": "Is déjà vu ever a medical sign?",
+"a": "Usually it's completely normal. But very frequent déjà vu, especially with odd smells, confusion or lost time, can be a symptom of temporal lobe seizures. People with temporal lobe epilepsy often describe déjà vu as the warning feeling before a seizure."
+},
+{
+"q": "Can déjà vu predict the future?",
+"a": "People often feel they know what's about to happen, but studies find that feeling doesn't make them any better at actually predicting the next event. It's a powerful illusion of prediction, not real foresight."
+},
+{
+"q": "Why do younger people get it more?",
+"a": "Nobody is sure. Ideas include that young people travel and meet new situations more, or that the brain's memory-checking systems change with age. It also may just be that older people notice or report it less."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224i",
+"topic": "psychology",
+"title": "False confessions: why innocent people admit it",
+"level": 2,
+"hook": "It seems obvious that nobody would confess to a crime they didn't commit, yet DNA evidence shows it happens again and again.",
+"body": "In the US, false confessions or admissions appear in more than a quarter of the wrongful convictions later overturned by DNA evidence. How can that happen?\n\nPsychologists describe two main kinds. In compliant confessions, exhausted people under long, intense questioning confess just to make it stop, believing they'll clear things up later. In internalised confessions, people come to believe they actually did it, especially if told there's proof.\n\nIn a famous 1996 experiment, Saul Kassin and Katherine Kiechel told students they'd crashed a computer by pressing a forbidden key. None had. When a fake witness claimed to have seen them do it, most signed a confession, and some later 'remembered' details of pressing it. It links to how easily memories can be rewritten.",
+"example": "In 1989 five New York teenagers, the 'Central Park Five', confessed after long interrogations; DNA and another man's confession cleared them in 2002.",
+"fact": "In the Kassin and Kiechel study, 69% of participants signed a false confession, and 28% came to believe they'd really done it.",
+"quiz": {
+"q": "What is an 'internalised' false confession?",
+"opts": [
+"The person comes to believe they really did it",
+"The person confesses only to a lawyer",
+"The person writes the confession themselves",
+"The person confesses to protect a friend"
+],
+"a": 0,
+"why": "Pressure and false 'evidence' can convince people their own memory is wrong."
+},
+"followups": [
+{
+"q": "Which interrogation tactics are riskiest?",
+"a": "Research points to very long sessions, presenting false evidence, and suggesting a confession will lead to leniency. Young people, people with learning disabilities and the very tired are especially vulnerable."
+},
+{
+"q": "Is the UK different?",
+"a": "After miscarriages of justice like the Guildford Four, the UK brought in tighter rules on questioning, including recorded interviews and the PEACE model, which focuses on gathering information rather than extracting a confession. Police in England and Wales don't use the deceptive tactics, like lying about evidence, that US police legally can."
+},
+{
+"q": "Does a confession sway juries even if it's shaky?",
+"a": "Yes, strongly. Studies show mock jurors give heavy weight to confessions even when told they were coerced, because most of us can't imagine confessing falsely ourselves. That intuition is exactly what the research challenges."
+}
+],
+"added": "2026-12-24"
+},
+{
+"id": "x20261224j",
+"topic": "politics",
+"title": "Burke vs Paine: the argument that split left and right",
+"level": 2,
+"hook": "In 1790 two writers argued about the French Revolution, and their pamphlet war still shapes how people think about change.",
+"body": "When revolution broke out in France, the Irish-born MP Edmund Burke wrote Reflections on the Revolution in France. He warned that tearing down old institutions in the name of abstract rights would bring chaos, and predicted it would end in violence and military rule. Society, he said, is a partnership between the living, the dead and those yet to be born.\n\nThomas Paine, the radical who had inspired American revolutionaries, fired back with Rights of Man. Every generation, he argued, has the right to govern itself, and nobody should be bound by 'the vanity and presumption of governing beyond the grave'.\n\nBurke is often called a founder of modern conservatism, Paine a hero of radicals and liberals. Supporters of each still use their arguments about how fast societies should change.",
+"example": "Debates about whether to reform an old institution gradually or replace it outright often echo Burke and Paine.",
+"fact": "Paine was charged with seditious libel in Britain, fled to France and was elected to its revolutionary National Convention, despite speaking little French.",
+"quiz": {
+"q": "What was Burke's main worry about the French Revolution?",
+"opts": [
+"Destroying inherited institutions for abstract ideals would lead to chaos",
+"It didn't go far enough",
+"It would make France too powerful at sea",
+"It would end religion in Ireland"
+],
+"a": 0,
+"why": "Burke valued gradual change built on tradition and experience."
+},
+"followups": [
+{
+"q": "Did Burke's predictions come true?",
+"a": "Admirers point out that the Revolution did descend into the Terror and ended with Napoleon's rule, much as Burke warned. Paine's defenders reply that the old regime had its own cruelties, and that many rights the revolutionaries proclaimed later became widely accepted."
+},
+{
+"q": "Wasn't Burke sympathetic to the American Revolution?",
+"a": "Yes, which puzzled people. Burke argued the American colonists were defending traditional English liberties against a government overreaching, whereas he saw the French as trying to rebuild society from scratch on theory. Paine thought both were struggles for the same universal rights."
+},
+{
+"q": "What happened to Paine in France?",
+"a": "He opposed executing Louis XVI, which made him enemies. During the Terror he was imprisoned and came close to the guillotine before being released in 1794. He later returned to America, where his attacks on organised religion made him unpopular."
+}
+],
+"added": "2026-12-24"
 }
 ]
 }

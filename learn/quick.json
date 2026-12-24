@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "quick": [
 {
 "id": "qf1",
@@ -8418,6 +8418,252 @@
 "example": "He vacillated between history and philosophy for weeks before choosing his module.",
 "origin": "From Latin vacillare, 'to sway' or 'totter'.",
 "added": "2026-12-23"
+},
+{
+"id": "q20261224a",
+"topic": "history",
+"type": "wow",
+"text": "In 1647, Parliament abolished Christmas as a holiday in England. It only came back officially after the monarchy was restored in 1660.",
+"why": "Puritans saw the festival as unbiblical and an excuse for drunken excess; there were riots in some towns in protest.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224b",
+"topic": "history",
+"type": "myth",
+"text": "Coca-Cola invented Santa's red suit.",
+"answer": false,
+"why": "Santa was often shown in red long before Coca-Cola's famous 1930s adverts, for example in Victorian illustrations and American magazine covers. The ads did help fix his modern look.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224c",
+"topic": "science",
+"type": "wow",
+"text": "Isaac Newton was born on Christmas Day 1642, by the Julian calendar England used at the time.",
+"why": "By the modern Gregorian calendar, his birthday was 4 January 1643.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224d",
+"topic": "politics",
+"type": "pick",
+"q": "Guess the number: how many times was William Gladstone Prime Minister?",
+"opts": [
+"Twice",
+"Four times",
+"Six times"
+],
+"a": 1,
+"why": "Gladstone first took office in 1868 and last left it in 1894, aged 84, making him Britain's oldest PM.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224e",
+"topic": "history",
+"type": "wow",
+"text": "A picture of Queen Victoria, Prince Albert and their children around a decorated tree, published in 1848, helped make Christmas trees a craze across Britain.",
+"why": "Albert brought the German custom with him, though George III's queen, Charlotte, had set up trees decades earlier.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224f",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The First World War Christmas truce",
+"The sinking of the Titanic"
+],
+"a": 1,
+"why": "The Titanic sank in April 1912; the Christmas truce was in December 1914.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224g",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The first commercial Christmas card",
+"The Battle of Waterloo"
+],
+"a": 1,
+"why": "Waterloo was fought in 1815. Henry Cole commissioned the first commercial Christmas card in 1843.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224h",
+"topic": "science",
+"type": "wow",
+"text": "Reindeer eyes change colour with the seasons: the reflective layer at the back is golden in summer and turns deep blue in the dark Arctic winter.",
+"why": "The blue layer scatters light more, helping them see in months of near-darkness.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224i",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: how old was Napoleon when he was crowned Emperor of the French?",
+"opts": [
+"25",
+"35",
+"45"
+],
+"a": 1,
+"why": "Born in August 1769, he was crowned at Notre-Dame in December 1804, aged 35.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224j",
+"topic": "history",
+"type": "wow",
+"text": "During Rome's December festival of Saturnalia, normal rules flipped: people swapped gifts, wore relaxed clothes and masters sometimes served their slaves at dinner.",
+"why": "The poet Catullus called it 'the best of days'.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224k",
+"topic": "philosophy",
+"type": "wow",
+"text": "Archaeologists in Greece have just uncovered a huge pebble mosaic at Mieza, the place where Aristotle is believed to have taught the teenage Alexander the Great.",
+"why": "Greek officials say the roughly 150-square-metre mosaic dates to the mid-4th century BC, the era of Aristotle's lessons.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224l",
+"topic": "politics",
+"type": "myth",
+"text": "No law says the UK Prime Minister has to be an MP.",
+"answer": true,
+"why": "It's a convention, not a law. Lord Salisbury led the government from the House of Lords until 1902, and Alec Douglas-Home became PM in 1963 as a peer before giving up his title to join the Commons.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224m",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Battle of Agincourt",
+"Joan of Arc's execution"
+],
+"a": 0,
+"why": "Agincourt was in 1415; Joan was burned in Rouen in 1431, during the same long Anglo-French war.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224n",
+"topic": "psychology",
+"type": "pick",
+"q": "'Jamais vu' is the eerie feeling that…",
+"opts": [
+"Something familiar suddenly seems strange and new",
+"You've lived this exact moment before",
+"You know what someone will say next"
+],
+"a": 0,
+"why": "It's the opposite of déjà vu. Repeating a word over and over until it looks wrong is a simple way to trigger it.",
+"added": "2026-12-24"
+},
+{
+"id": "q20261224o",
+"topic": "politics",
+"type": "myth",
+"text": "In 1918, British women could be elected as MPs before most of them could vote.",
+"answer": true,
+"why": "A 1918 law let women aged 21 and over stand for Parliament, but women could only vote at 21 from 1928; in 1918 the voting age for women was 30.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224a",
+"topic": "politics",
+"type": "word",
+"word": "Theocracy",
+"pos": "noun",
+"defn": "A system of government in which religious leaders rule in the name of a god or faith.",
+"wrong": [
+"A system of government in which power passes to the oldest member of the ruling family.",
+"A system of government in which elected judges hold supreme power over parliament."
+],
+"example": "Historians debate whether Calvin's Geneva was a true theocracy or a city that simply worked closely with its church.",
+"origin": "From Greek theos, 'god', and kratos, 'rule'.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224b",
+"topic": "politics",
+"type": "word",
+"word": "Nepotism",
+"pos": "noun",
+"defn": "Using power or influence to give jobs or favours to relatives or friends.",
+"wrong": [
+"Refusing to appoint anyone to a post who belongs to a rival party.",
+"Handing a government role to whoever scored highest in a public exam."
+],
+"example": "Critics accused the mayor of nepotism after his nephew was appointed head of the council's planning team.",
+"origin": "From Italian nepotismo, from nipote, 'nephew': Renaissance popes often promoted 'nephews', sometimes their own sons.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224c",
+"topic": "politics",
+"type": "word",
+"word": "Consociationalism",
+"pos": "noun",
+"defn": "A form of power-sharing in which a divided society's main communities are guaranteed a share of government.",
+"wrong": [
+"A policy of merging several small local councils into one larger authority.",
+"A system in which a country's regions take turns to host the national parliament."
+],
+"example": "Northern Ireland's Good Friday Agreement is often cited as an example of consociationalism, with unionists and nationalists sharing power.",
+"origin": "Popularised by the political scientist Arend Lijphart in the 1960s, from Latin consociatio, 'association'.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224d",
+"topic": "words",
+"type": "word",
+"word": "Ignominious",
+"pos": "adjective",
+"defn": "Deserving or causing public shame or humiliation.",
+"wrong": [
+"Done secretly so that nobody else ever finds out.",
+"Showing great courage in the face of certain defeat."
+],
+"example": "After boasting all week, the team made an ignominious exit in the first round.",
+"origin": "From Latin ignominia, roughly 'loss of one's good name', from in- 'not' and nomen 'name'.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224e",
+"topic": "words",
+"type": "word",
+"word": "Fastidious",
+"pos": "adjective",
+"defn": "Very concerned with accuracy, detail and cleanliness, often to a fussy degree.",
+"wrong": [
+"Acting quickly without thinking about the consequences.",
+"Easily bored and always looking for something new."
+],
+"example": "He was so fastidious about his notes that every lecture was colour-coded and dated.",
+"origin": "From Latin fastidium, 'loathing' or 'squeamishness'.",
+"added": "2026-12-24"
+},
+{
+"id": "w20261224f",
+"topic": "words",
+"type": "word",
+"word": "Implacable",
+"pos": "adjective",
+"defn": "Unable to be calmed down, satisfied or persuaded to stop.",
+"wrong": [
+"Impossible to place in any clear category.",
+"Calm and steady even under heavy pressure."
+],
+"example": "Rome treated Carthage as an implacable enemy for more than a century.",
+"origin": "From Latin in- 'not' and placabilis 'able to be appeased', from placare, 'to calm'.",
+"added": "2026-12-24"
 }
 ]
 }
