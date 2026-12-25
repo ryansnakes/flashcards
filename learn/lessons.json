@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -14102,6 +14102,372 @@
 }
 ],
 "added": "2026-12-24"
+},
+{
+"id": "x20261225a",
+"topic": "news",
+"title": "US military planes to fly deportation flights",
+"level": 1,
+"hook": "Leaked memos show the Pentagon lending planes and troops to America's immigration crackdown.",
+"body": "A memo obtained by the Associated Press shows the US Defense Department agreed this week to support immigration enforcement with military aircraft. It authorises up to nine flights a week to move people who are in the country illegally, including flights out of the US, such as from Harlingen, Texas, to San Pedro Sula in Honduras, with 800 flight hours approved through September 2027.\n\nThe memo bars minors, pregnant people and anyone with acute medical or psychological conditions from the planes. A separate September memo allowed up to 5,000 National Guard troops to help with administration and processing at ICE facilities.\n\nSupporters see the military as a ready resource for one of the administration's top priorities; the Pentagon says it 'remains committed to supporting our interagency partners'. Critics, including Democratic lawmakers, argue it pulls troops and aircraft away from defence and disaster duties.",
+"example": "Under the memo, a military flight from Texas to Honduras must be at least 80% full before it can go.",
+"fact": "According to the monitoring group Human Rights First, military removal flights resumed in June 2026, at about three a week from Harlingen to Honduras.",
+"quiz": {
+"q": "How many flights a week does the memo authorise?",
+"opts": [
+"Three",
+"Nine",
+"Twenty",
+"Fifty"
+],
+"a": 1,
+"why": "The memorandum authorises nine flights a week, up to six of them within the US."
+},
+"followups": [
+{
+"q": "What is ICE?",
+"a": "Immigration and Customs Enforcement is the US federal agency, part of the Department of Homeland Security, that detains and deports people found to be in the country illegally. The military planes in this memo would carry people on ICE's behalf, either between US sites or back to their home countries."
+},
+{
+"q": "Is it new for the military to help with immigration?",
+"a": "Not entirely. Presidents of both parties have sent National Guard troops to support border operations, for example under George W. Bush in 2006 and Barack Obama in 2010. What stands out here is the scale and the use of military aircraft for regular removal flights."
+},
+{
+"q": "Are there legal limits on this?",
+"a": "Yes, and courts are watching. US law generally restricts the military from acting as domestic police, so troops here do support work rather than arrests. A week before this report, a federal judge ruled the administration could not use Guantanamo Bay to hold immigration detainees."
+}
+],
+"added": "2026-12-25",
+"sources": [
+{
+"name": "AP via Yahoo News: US military will support immigration enforcement with planes and National Guard troops, memos say",
+"url": "https://www.yahoo.com/news/us/articles/us-military-support-immigration-enforcement-201619579.html"
+}
+]
+},
+{
+"id": "x20261225b",
+"topic": "history",
+"title": "Nero and the Great Fire of Rome",
+"level": 1,
+"hook": "Rome burned for six days, and the emperor accused of fiddling was about 50km away.",
+"body": "In July AD 64 a fire broke out near the Circus Maximus and raged for six days. The historian Tacitus says that of Rome's 14 districts, three were wiped out and seven left as a few scorched ruins.\n\nNero was at his villa in Antium when it started. He hurried back, opened his own gardens and public buildings to the homeless and brought in food. But a rumour spread that he had sung about the fall of Troy while the city burned, and when he began a vast new palace, the Golden House, on the cleared land, suspicion hardened.\n\nTo shift the blame, Tacitus writes, Nero picked on Rome's small Christian community, who were executed in horrific ways. As for the fiddle: it wouldn't be invented for well over a thousand years.",
+"example": "'Fiddling while Rome burns' is still used for leaders who seem busy with trivia during a crisis.",
+"fact": "After the fire, Nero ordered wider streets, limits on building heights and walls of fire-resistant stone.",
+"quiz": {
+"q": "Which Roman historian is our main source for the fire?",
+"opts": [
+"Tacitus",
+"Livy",
+"Julius Caesar",
+"Herodotus"
+],
+"a": 0,
+"why": "Tacitus describes the fire, Nero's response and the blame placed on Christians in his Annals."
+},
+"followups": [
+{
+"q": "Did Nero actually start the fire?",
+"a": "Probably not. Fires were common in crowded, wooden Rome, and Tacitus himself says it was uncertain whether it was an accident or the emperor's doing. The fire also began well away from where the Golden House was later built, which weakens the idea that he cleared land on purpose."
+},
+{
+"q": "What was the Golden House?",
+"a": "The Domus Aurea was a sprawling palace with gardens, a lake and, according to Suetonius, a rotating dining room. After Nero's death it was stripped and buried under later buildings. Renaissance artists, including Raphael, later lowered themselves into its buried rooms to study the wall paintings."
+},
+{
+"q": "What happened to Nero in the end?",
+"a": "In AD 68 armies and governors rebelled, and the Senate declared him a public enemy. He fled Rome and died by his own hand, reportedly saying 'What an artist dies in me'. His death set off the chaotic Year of the Four Emperors."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225c",
+"topic": "history",
+"title": "The Nile: Nelson strands Napoleon in Egypt",
+"level": 2,
+"hook": "In one night, Nelson turned Napoleon's Egyptian adventure into a trap.",
+"body": "In 1798 the young General Bonaparte sailed for Egypt with tens of thousands of soldiers and more than 150 scholars. The aim was to threaten Britain's route to India and win glory. He took Alexandria and won the Battle of the Pyramids.\n\nThen on 1 August, Horatio Nelson found the French fleet anchored in Aboukir Bay. Some British ships slipped between the French line and the shore, where the French guns weren't ready, and pounded them from both sides. Around 10pm the French flagship L'Orient blew up in a blast seen for miles. By morning almost the whole fleet was taken or destroyed.\n\nNapoleon was cut off. In August 1799 he slipped back to France on a frigate, leaving his army behind, and within months seized power.",
+"example": "Nelson's victory at the Nile made him a national hero years before Trafalgar.",
+"fact": "The poem 'The boy stood on the burning deck' is about Giocante Casabianca, the young son of L'Orient's captain, who stayed at his post as the ship burned.",
+"quiz": {
+"q": "Where was the French fleet anchored when Nelson attacked?",
+"opts": [
+"Aboukir Bay",
+"Toulon",
+"Gibraltar",
+"Malta"
+],
+"a": 0,
+"why": "The French fleet was moored in Aboukir Bay, near Alexandria, which is why the battle is also called Aboukir."
+},
+"followups": [
+{
+"q": "What happened to the army Napoleon left behind?",
+"a": "General Kléber took command and fought on, but he was assassinated in Cairo in 1800. His successor faced British and Ottoman forces, and the French in Egypt surrendered in 1801. The soldiers were shipped home, but the campaign was over."
+},
+{
+"q": "What did the scholars achieve?",
+"a": "A lot. Their surveys became the huge Description de l'Égypte, which fuelled a European craze for ancient Egypt. French soldiers also found the Rosetta Stone in 1799, though it passed to Britain under the surrender terms and is now in the British Museum."
+},
+{
+"q": "How did Nelson find the French?",
+"a": "With difficulty. He hunted them across the Mediterranean for weeks and actually reached Alexandria before them, found nothing and sailed off. Only when he doubled back did his scouts spot the French fleet at anchor in Aboukir Bay late on 1 August."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225d",
+"topic": "history",
+"title": "Cleitus: the friend Alexander killed",
+"level": 2,
+"hook": "The man who saved Alexander's life was later killed by him over dinner.",
+"body": "At the River Granicus in 334 BC, Alexander's first big battle against Persia, he charged at the front in a plumed helmet. A Persian noble struck at his head, and another, Spithridates, raised his sword to finish him. Cleitus the Black, a veteran officer from his father Philip's generation, cut off the attacker's arm.\n\nSix years later, at a feast in Maracanda (modern Samarkand), the wine flowed and courtiers praised Alexander above Philip and mocked the older Macedonians. Cleitus, drunk and furious, attacked Alexander's growing Persian ways and reminded him that 'this hand' had saved him at the Granicus.\n\nAlexander grabbed a spear and killed him. Then, the sources say, he shut himself away for days, refusing food, wracked with grief.",
+"example": "Ancient writers used Cleitus's death to show how power and flattery were changing Alexander.",
+"fact": "Cleitus's sister, Lanice, had been Alexander's childhood nurse.",
+"quiz": {
+"q": "Where did Cleitus save Alexander's life?",
+"opts": [
+"At the Granicus",
+"At Gaugamela",
+"At Tyre",
+"At the Hydaspes"
+],
+"a": 0,
+"why": "Cleitus saved Alexander at the Granicus in 334 BC, his first major battle in Asia."
+},
+"followups": [
+{
+"q": "Was Alexander becoming a tyrant?",
+"a": "Many Macedonians feared so. He adopted Persian dress and court customs and later tried to introduce proskynesis, a Persian gesture of homage. The historian Callisthenes refused to perform it and was later arrested and died in custody. To his old comrades it looked like a king turning into an eastern monarch."
+},
+{
+"q": "Where was the Granicus?",
+"a": "It was a river in north-west Anatolia, in what is now Turkey, near the Dardanelles. It is generally identified with the modern Biga river. The battle opened the way into Asia Minor and gave Alexander his first great victory over Persian forces."
+},
+{
+"q": "How reliable are these stories?",
+"a": "They come from writers such as Arrian, Plutarch and Curtius, who wrote centuries later using earlier accounts now lost, including memoirs by Alexander's general Ptolemy. They disagree on details, such as who provoked whom, but all agree Alexander killed Cleitus at a drinking party."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225e",
+"topic": "philosophy",
+"title": "Russell's teapot",
+"level": 1,
+"hook": "Can you prove there isn't a tiny teapot orbiting the Sun?",
+"body": "In 1952 Bertrand Russell imagined a small china teapot orbiting the Sun between Earth and Mars, too small for even the best telescopes to see. Nobody could disprove it. But, he said, it would be absurd to demand that sceptics prove it isn't there.\n\nHis point was about the burden of proof. If you make a claim that can't be checked, it's up to you to support it, not up to everyone else to refute it. Russell aimed the argument at religious belief, but it applies to conspiracy theories, miracle cures and grand claims of every kind.\n\nCritics reply that the analogy is unfair: a teapot explains nothing, while believers argue God explains why there's a universe at all. Whether that changes who must prove what is still argued over.",
+"example": "When a friend insists a supplement works and challenges you to prove it doesn't, you're facing a teapot.",
+"fact": "Russell wrote the teapot argument in an essay commissioned by Illustrated magazine, which never published it.",
+"quiz": {
+"q": "What is Russell's teapot mainly about?",
+"opts": [
+"Who carries the burden of proof",
+"Whether the senses can be trusted",
+"How language shapes thought",
+"Why the universe exists"
+],
+"a": 0,
+"why": "The teapot shows that an unfalsifiable claim isn't made believable just because nobody can disprove it."
+},
+"followups": [
+{
+"q": "Is absence of evidence evidence of absence?",
+"a": "Sometimes. If you'd expect to see evidence and don't, that counts against a claim: no footprints in fresh snow suggests nobody walked there. But if the thing would leave no trace anyway, like Russell's tiny teapot, a lack of evidence tells you very little either way."
+},
+{
+"q": "Was Russell an atheist?",
+"a": "He hedged. In a 1947 essay he said that to a philosophical audience he'd call himself an agnostic, because he couldn't strictly disprove God, but to ordinary people he'd say atheist, since he thought God about as likely as the Greek gods of Olympus."
+},
+{
+"q": "Are there modern versions of the idea?",
+"a": "Yes. Christopher Hitchens put it as 'What can be asserted without evidence can be dismissed without evidence', often called Hitchens's razor. Carl Sagan made a similar point with an invisible dragon in his garage that leaves no footprints and can't be detected in any way."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225f",
+"topic": "philosophy",
+"title": "Zeno: why Achilles can never win",
+"level": 2,
+"hook": "A Greek philosopher 'proved' that the fastest runner can never catch a tortoise.",
+"body": "Zeno of Elea, in the 5th century BC, set out to defend his teacher Parmenides, who claimed that change and motion are illusions. His weapons were paradoxes.\n\nGive a tortoise a head start, said Zeno. By the time Achilles reaches where it was, it has crept on a little. By the time he reaches that point, it has moved again, forever. So he never catches it. Or take a flying arrow: at any single instant it occupies just its own length, so at each instant it is at rest. When is it moving?\n\nCenturies later, mathematicians showed that infinitely many steps can add up to a finite distance: a half plus a quarter plus an eighth, and so on, makes exactly one. Some philosophers still think the arrow hasn't been fully answered.",
+"example": "Every time you walk across a room, you complete infinitely many 'half-way' steps without noticing.",
+"fact": "Zeno's own book is lost; we know his paradoxes mainly because Aristotle described them in order to refute them.",
+"quiz": {
+"q": "Whose ideas was Zeno trying to defend?",
+"opts": [
+"Parmenides",
+"Socrates",
+"Pythagoras",
+"Heraclitus"
+],
+"a": 0,
+"why": "Zeno's paradoxes were meant to support Parmenides' view that motion and change are illusions."
+},
+"followups": [
+{
+"q": "Did calculus really solve the paradoxes?",
+"a": "It solved the maths: it gives a precise meaning to an infinite series adding up to a finite total. Some philosophers argue a puzzle remains about how anyone can actually complete infinitely many tasks, so the debate didn't fully end with Newton and Leibniz."
+},
+{
+"q": "Who was Parmenides?",
+"a": "A philosopher from Elea, in southern Italy, who wrote a poem arguing that reality is one, unchanging and eternal, and that change is impossible. Plato's dialogue Parmenides describes him visiting Athens with Zeno and debating a young Socrates."
+},
+{
+"q": "Does the arrow paradox show up in science?",
+"a": "In a way. Physicists talk of the 'quantum Zeno effect': observing an unstable quantum system very frequently can slow or freeze its change, like an arrow that stops moving because you keep looking at it. The name was coined by Misra and Sudarshan in 1977."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225g",
+"topic": "psychology",
+"title": "The Zeigarnik effect: the itch of unfinished tasks",
+"level": 1,
+"hook": "Why does a half-finished task nag you at 2am while finished ones vanish?",
+"body": "In a Berlin café in the 1920s, the psychologist Kurt Lewin noticed that a waiter remembered every detail of orders still being served, then forgot them as soon as they were done. His student Bluma Zeigarnik tested it.\n\nIn 1927 she gave people simple tasks, such as puzzles, and interrupted them during half. Later, they recalled the interrupted tasks roughly twice as often as the finished ones. Unfinished goals seem to stay switched on in the mind. Later studies have had mixed results, but the urge to resume an interrupted task has held up well.\n\nThis is why cliffhangers work and why a vague to-do list keeps you awake. Helpfully, research suggests that just writing a specific plan for an unfinished task can quieten the mental nagging.",
+"example": "Stopping your revision mid-topic can make it easier to start again the next day, because your mind wants to finish.",
+"fact": "Ernest Hemingway advised stopping a day's writing when you still know what happens next, so it's easy to start the following morning.",
+"quiz": {
+"q": "What did Zeigarnik find people remembered better?",
+"opts": [
+"Interrupted tasks",
+"Completed tasks",
+"Boring tasks",
+"The first task they did"
+],
+"a": 0,
+"why": "Interrupted tasks were recalled about twice as often as completed ones in her experiments."
+},
+"followups": [
+{
+"q": "Why would the brain hold on to unfinished tasks?",
+"a": "Lewin's idea was that starting a goal creates a kind of mental tension that only eases when the goal is reached. Keeping unfinished things active makes sense: it nudges you back to complete them rather than drifting off and forgetting what you meant to do."
+},
+{
+"q": "How can I use this to study better?",
+"a": "Start a hard topic before a break rather than after it, and stop in the middle of a problem. The unfinished feeling makes you more likely to return. Ending each session by writing the very next step also makes restarting much easier."
+},
+{
+"q": "How do I stop unfinished tasks keeping me awake?",
+"a": "A 2011 study by Masicampo and Baumeister found that making a concrete plan for an unfinished goal reduced intrusive thoughts about it. So before bed, write down what's undone and exactly when and how you'll do it."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225h",
+"topic": "psychology",
+"title": "Hindsight bias: 'I knew it all along'",
+"level": 2,
+"hook": "After the fact, your memory quietly edits your predictions to look smarter.",
+"body": "In 1972, before Richard Nixon's historic trips to China and the Soviet Union, psychologist Baruch Fischhoff and his colleague Ruth Beyth asked students to rate how likely various outcomes were, such as Nixon meeting Mao. After the trips, they asked the students to recall their original answers.\n\nPeople remembered giving higher odds to what had actually happened than they really had. Once we know an outcome, it feels obvious, and our memory of what we used to think shifts to match. Fischhoff called this 'creeping determinism'.\n\nIt matters. Hindsight makes juries harsher on doctors and managers, makes history look inevitable, and stops us learning from surprises. One fix is to deliberately imagine how events could have turned out differently.",
+"example": "After a shock election result, pundits often explain why it was always going to happen, even if they predicted the opposite.",
+"fact": "Studies have found that doctors shown a case's real diagnosis rate it as far more predictable than doctors who weren't told.",
+"quiz": {
+"q": "Which events did Fischhoff and Beyth use in their famous study?",
+"opts": [
+"Nixon's trips to China and the USSR",
+"The Moon landing",
+"The fall of the Berlin Wall",
+"The 1966 World Cup"
+],
+"a": 0,
+"why": "Students predicted outcomes of Nixon's 1972 visits, then misremembered their predictions afterwards."
+},
+"followups": [
+{
+"q": "Why does the mind do this?",
+"a": "When you learn an outcome, your knowledge is updated and the new information blends with the old. Trying to recall what you thought before means reconstructing it, and that reconstruction gets pulled towards what you now know. You don't notice the edit, so it feels like you knew it all along."
+},
+{
+"q": "How does it distort history?",
+"a": "Because we know how events ended, we see a clear chain of causes leading there and forget how uncertain things looked at the time. Historians try to counter this by reading what people wrote then, which often shows real surprise at events we now call inevitable."
+},
+{
+"q": "Can you beat it?",
+"a": "Partly. Writing your predictions down beforehand removes the chance to misremember them. 'Consider the opposite', listing reasons the outcome could have gone differently, also reduces the bias. Simply knowing about hindsight bias helps very little."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225i",
+"topic": "politics",
+"title": "Old Sarum: the empty hill with two MPs",
+"level": 1,
+"hook": "An abandoned hilltop sent two MPs to Parliament, while Manchester sent none.",
+"body": "Old Sarum, near Salisbury, was once a busy town with a castle and cathedral. By the 1700s almost nobody lived there, yet as a parliamentary borough it still returned two MPs, chosen by a tiny handful of voters. Dunwich in Suffolk, much of it lost to the sea, also kept two MPs. Fast-growing cities like Manchester and Birmingham had none of their own.\n\nThese 'rotten boroughs', and 'pocket boroughs' controlled by a local landowner, sat at the heart of a long fight. Reformers called the system unrepresentative and corrupt. Defenders argued it worked, let talented young men enter Parliament and represented interests rather than headcounts, and they feared reform would open the door to revolution.\n\nThe Great Reform Act of 1832 abolished Old Sarum and dozens of similar seats and gave MPs to the new industrial towns.",
+"example": "When people today complain that some votes count more than others, critics sometimes call it a modern rotten borough.",
+"fact": "William Pitt the Elder, later Prime Minister, began his career as MP for Old Sarum.",
+"quiz": {
+"q": "How many MPs did Old Sarum return before 1832?",
+"opts": [
+"Two",
+"None",
+"One",
+"Ten"
+],
+"a": 0,
+"why": "Like many old boroughs, Old Sarum returned two MPs despite having almost no inhabitants."
+},
+"followups": [
+{
+"q": "What's the difference between a rotten and a pocket borough?",
+"a": "A rotten borough had shrunk to very few voters but kept its MPs. A pocket borough was one where a patron, usually a big landowner, effectively decided who won, so the seat was 'in his pocket'. Old Sarum was both."
+},
+{
+"q": "Did 1832 give everyone the vote?",
+"a": "Far from it. The Act tidied up the seats and widened the vote among men with property, but most men and all women still couldn't vote. Further Reform Acts in 1867 and 1884, then 1918 and 1928, extended the vote step by step."
+},
+{
+"q": "Could something like this happen now?",
+"a": "Not in the same way. Independent boundary commissions now redraw UK constituencies so most have roughly equal electorates, within 5% of a set quota under the 2020 rules, with a few exceptions such as some island seats. Debates continue about whether the voting system itself is fair."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225j",
+"topic": "skills",
+"title": "The bowline: the king of knots",
+"level": 1,
+"hook": "One knot can make a loop that won't slip, won't jam and unties in seconds.",
+"body": "The bowline makes a fixed loop at the end of a rope. It holds under heavy load but, unlike many knots, you can still undo it easily afterwards, which is why sailors call it the king of knots.\n\nRemember the rabbit. Make a small loop in the rope, the 'hole', with the long part of the rope as the 'tree'. The rabbit, your loose end, comes up out of the hole, runs round the back of the tree and goes back down the hole. Hold the rabbit against the side of the loop and pull the tree tight.\n\nLeave a decent tail. A bowline can shake loose when it isn't under load, so for anything important add a stopper knot or choose a figure-eight.",
+"example": "Tie a bowline to moor a boat to a ring, hang a bag from a branch, or throw someone a rescue loop.",
+"fact": "The knot is named after the bowline, a rope on square-rigged ships that held the edge of a sail towards the wind.",
+"quiz": {
+"q": "In the rabbit trick, what does the rabbit go round?",
+"opts": [
+"The tree",
+"The hole",
+"The log",
+"Its own tail"
+],
+"a": 0,
+"why": "Up out of the hole, round the back of the tree and back down the hole."
+},
+"followups": [
+{
+"q": "Why don't climbers use it?",
+"a": "Climbers usually tie in with a figure-eight follow-through, because it's easy to check by eye and doesn't loosen when unloaded. A bowline can work loose as the rope flaps around, which is dangerous when your life hangs on it."
+},
+{
+"q": "How do I untie it after a heavy load?",
+"a": "'Break its back'. Push the collar, the bend wrapped round the tree, away from the loop. This loosens the whole knot even after it's been yanked hard, which is the bowline's big advantage over knots that jam."
+},
+{
+"q": "Can you tie it one-handed?",
+"a": "Yes. Sailors learn a one-handed bowline so they can tie a loop round their own waist, for example if they fall overboard and are thrown a rope. You twist the end round the standing part with a flick of the wrist and finish it with your fingers."
+}
+],
+"added": "2026-12-25"
 }
 ]
 }

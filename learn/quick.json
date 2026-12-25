@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "quick": [
 {
 "id": "qf1",
@@ -8904,6 +8904,246 @@
 "example": "Years of winter surfing had inured her to the cold Atlantic water.",
 "origin": "From an old phrase 'in ure', meaning 'in use' or 'in practice'.",
 "added": "2026-12-24"
+},
+{
+"id": "q20261225a",
+"topic": "history",
+"type": "wow",
+"text": "Hannibal lost the sight of one eye to an infection while leading his army through flooded marshes in northern Italy in 217 BC.",
+"why": "He was crossing the swamps near the River Arno on his way to ambush the Romans at Lake Trasimene.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225b",
+"topic": "history",
+"type": "wow",
+"text": "The 'Byzantines' never called themselves that. Until 1453 they called themselves Romans.",
+"why": "'Byzantine' is a label later Western scholars took from Byzantium, the old name for Constantinople.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225c",
+"topic": "politics",
+"type": "wow",
+"text": "Voting in Australian federal elections has been compulsory since 1924.",
+"why": "Turnout regularly tops 90%, far higher than in most countries where voting is voluntary.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225d",
+"topic": "history",
+"type": "myth",
+"text": "Winston Churchill was born in a palace.",
+"answer": true,
+"why": "He was born at Blenheim Palace in Oxfordshire in 1874, the home of his grandfather, the Duke of Marlborough.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225e",
+"topic": "history",
+"type": "pick",
+"q": "Who was Napoleon's first wife?",
+"opts": [
+"Joséphine",
+"Marie Louise",
+"Désirée"
+],
+"a": 0,
+"why": "He married Joséphine in 1796, divorced her in 1810 because they had no children, then married the Austrian princess Marie Louise.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225f",
+"topic": "history",
+"type": "wow",
+"text": "To fix Rome's calendar, Julius Caesar made the year 46 BC last 445 days.",
+"why": "The extra months realigned the calendar with the seasons before his new Julian calendar began.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225g",
+"topic": "psychology",
+"type": "wow",
+"text": "People tend to prefer their mirror-image face, while their friends prefer their true face.",
+"why": "It's the mere-exposure effect: we like what's familiar, and you mostly see yourself in mirrors.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225h",
+"topic": "history",
+"type": "wow",
+"text": "Tutankhamun was buried with a dagger whose blade was made from iron from a meteorite.",
+"why": "A 2016 chemical analysis found the blade's nickel and cobalt match meteoritic iron.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225i",
+"topic": "science",
+"type": "wow",
+"text": "Ocean swell has been tracked travelling from storms in the far Southern Ocean all the way to Alaska, over 10,000km away.",
+"why": "Oceanographer Walter Munk's team followed swells across the Pacific in the 1960s; long-period swell loses little energy in deep water.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225j",
+"topic": "politics",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Great Reform Act",
+"The Slavery Abolition Act"
+],
+"a": 0,
+"why": "The Great Reform Act was passed in 1832; the Slavery Abolition Act followed in 1833.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225k",
+"topic": "psychology",
+"type": "pick",
+"q": "Guess the number: roughly how many stable relationships can a person maintain, according to 'Dunbar's number'?",
+"opts": [
+"50",
+"150",
+"500"
+],
+"a": 1,
+"why": "Anthropologist Robin Dunbar linked brain size in primates to group size and suggested about 150 for humans.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225l",
+"topic": "politics",
+"type": "pick",
+"q": "What is the minimum age to become President of the United States?",
+"opts": [
+"30",
+"35",
+"40"
+],
+"a": 1,
+"why": "The US Constitution requires a president to be at least 35 and a natural-born citizen.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225m",
+"topic": "philosophy",
+"type": "wow",
+"text": "The word 'academic' comes from Plato's Academy, named after a grove sacred to the hero Akademos.",
+"why": "Plato taught there just outside Athens from around 387 BC.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225n",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which Greek philosopher was known as 'the laughing philosopher'?",
+"opts": [
+"Democritus",
+"Heraclitus",
+"Diogenes"
+],
+"a": 0,
+"why": "Democritus was said to laugh at human folly; Heraclitus, who wept at it, was 'the weeping philosopher'.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225o",
+"topic": "psychology",
+"type": "wow",
+"text": "In a 2011 study, people remembered information less well when they believed it would be saved on a computer for them to look up later.",
+"why": "Psychologists Sparrow, Liu and Wegner called it the 'Google effect': we remember where to find facts rather than the facts themselves.",
+"added": "2026-12-25"
+},
+{
+"id": "w20261225a",
+"topic": "politics",
+"word": "Recuse",
+"pos": "verb",
+"defn": "To withdraw from a decision, case or vote because of a possible conflict of interest or lack of impartiality.",
+"wrong": [
+"To formally reject a bill that has been sent back from the upper chamber.",
+"To accuse a public official of misconduct during an open hearing."
+],
+"example": "The judge recused herself because she had once worked for one of the parties in the case.",
+"origin": "From Latin recusare, 'to refuse or object'.",
+"added": "2026-12-25",
+"type": "word"
+},
+{
+"id": "w20261225b",
+"topic": "politics",
+"word": "Caesaropapism",
+"pos": "noun",
+"defn": "A system in which the head of state also holds supreme authority over the church.",
+"wrong": [
+"The belief that a successful general should be made ruler for life.",
+"A policy of uniting several kingdoms under one crown through marriage."
+],
+"example": "Historians still debate how far the Byzantine Empire really practised caesaropapism.",
+"origin": "From 'Caesar' and 'pope': the emperor acting as head of the church too.",
+"added": "2026-12-25",
+"type": "word"
+},
+{
+"id": "w20261225c",
+"topic": "politics",
+"word": "Satrap",
+"pos": "noun",
+"defn": "A provincial governor in the ancient Persian Empire, or now a subordinate ruler who acts like a local despot.",
+"wrong": [
+"A senior judge who hears appeals on behalf of the monarch.",
+"A soldier sworn to guard the king's person at all times."
+],
+"example": "Critics dismissed the regional governors as the president's satraps, loyal to him rather than to voters.",
+"origin": "From Old Persian, roughly 'protector of the province'.",
+"added": "2026-12-25",
+"type": "word"
+},
+{
+"id": "w20261225d",
+"topic": "words",
+"word": "Vertiginous",
+"pos": "adjective",
+"defn": "Extremely high or steep, or causing a feeling of dizziness.",
+"wrong": [
+"Growing in a twisting, spiral pattern like a climbing vine.",
+"Changing colour depending on the angle of the light."
+],
+"example": "The surfers stared up at the vertiginous face of the wave at Nazaré.",
+"origin": "From Latin vertigo, 'a whirling or spinning'.",
+"added": "2026-12-25",
+"type": "word"
+},
+{
+"id": "w20261225e",
+"topic": "words",
+"word": "Antediluvian",
+"pos": "adjective",
+"defn": "Ridiculously old-fashioned; literally, belonging to the time before the biblical Flood.",
+"wrong": [
+"Relating to the period of rebuilding just after a major war.",
+"Extremely dry, as if the land had never been touched by rain."
+],
+"example": "The club's antediluvian rules still banned jeans in the bar.",
+"origin": "From Latin ante, 'before', and diluvium, 'flood'.",
+"added": "2026-12-25",
+"type": "word"
+},
+{
+"id": "w20261225f",
+"topic": "words",
+"word": "Inveigh",
+"pos": "verb",
+"defn": "To speak or write about something with great hostility, usually followed by 'against'.",
+"wrong": [
+"To persuade someone gently into doing something through flattery.",
+"To weigh up evidence carefully before reaching a final verdict."
+],
+"example": "The columnist inveighed against the new rules in three furious articles.",
+"origin": "From Latin invehere, 'to carry in', later 'to attack with words'.",
+"added": "2026-12-25",
+"type": "word"
 }
 ]
 }
