@@ -14468,6 +14468,376 @@
 }
 ],
 "added": "2026-12-25"
+},
+{
+"id": "x20261225k",
+"topic": "news",
+"title": "Pope Leo's Christmas plea: 'Let us wake up'",
+"level": 1,
+"hook": "On Christmas Day the pope named just three places on Earth, and every one was about children.",
+"body": "Pope Leo XIV, the first pope from the United States, gave his second Christmas 'Urbi et Orbi' message ('to the city and the world') from the central balcony of St Peter's Basilica. Unusually, instead of listing many conflicts, he named only three: Ukraine, Gaza and Sudan, each through the suffering of children.\n\nHe spoke of the 'darkness and cold' facing children in Ukraine, aid shortages in Gaza and hunger in Sudan, condemned 'grave violations of international humanitarian law' and urged: 'Let us wake up, let us rise.'\n\nSupporters say a moral voice outside politics can keep forgotten crises, like Sudan's, in the headlines. Sceptics argue such appeals rarely change events on the ground, and some say naming places without naming who is responsible softens the message.",
+"example": "He thanked peacemakers as 'those who believe in the power of law and not in the law of power', then greeted the crowd in nine languages.",
+"fact": "The pope gives the Urbi et Orbi blessing only on a few occasions, mainly Christmas and Easter, and the first time after his election.",
+"quiz": {
+"q": "Which three places did Pope Leo name in his Christmas message?",
+"opts": [
+"Ukraine, Gaza and Sudan",
+"Syria, Yemen and Haiti",
+"Ukraine, Taiwan and Iran",
+"Gaza, Lebanon and Libya"
+],
+"a": 0,
+"why": "Unusually, he focused on just those three, each through the suffering of children there."
+},
+"followups": [
+{
+"q": "What does 'Urbi et Orbi' mean?",
+"a": "It is Latin for 'to the city and to the world'. 'The city' is Rome, of which the pope is bishop, and 'the world' is everyone else. The blessing is given from the balcony of St Peter's, traditionally at Christmas, at Easter and when a new pope first appears."
+},
+{
+"q": "Why is it notable that he named so few places?",
+"a": "Christmas messages usually tour many conflicts, from the Middle East to Africa and Asia. By naming only three and focusing on children, Leo kept the message short and pointed. Some read that as making it sharper; others noticed the places he left out."
+},
+{
+"q": "Does a pope's message actually change anything?",
+"a": "Not directly: the Vatican has no army and little leverage. Its influence is moral and diplomatic, through its huge following and envoys who sometimes help with prisoner swaps or talks. Historians still argue over how much past popes shaped events, such as John Paul II in communist Poland."
+}
+],
+"added": "2026-12-25",
+"sources": [
+{
+"name": "Catholic World Report (EWTN News)",
+"url": "https://www.catholicworldreport.com/2026/12/25/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law/"
+},
+{
+"name": "Fox News",
+"url": "https://www.foxnews.com/faith-values/pope-urges-world-wake-up-amid-humanitarian-crises-tech-advances-christmas-address"
+}
+]
+},
+{
+"id": "x20261225l",
+"topic": "history",
+"title": "Alexander's death: poison, fever or something stranger?",
+"level": 2,
+"hook": "The man who conquered the known world died in a fortnight, and nobody agrees on what killed him.",
+"body": "In June 323 BC Alexander the Great fell ill in Babylon after a long night of drinking at a friend's party. Over about two weeks his fever worsened, he lost the power to speak, and he died aged just 32.\n\nRumours of murder spread fast. Some blamed Antipater, his regent back in Macedonia, saying his son Cassander had smuggled in poison. One wild story even dragged in Aristotle, Alexander's old tutor.\n\nModern doctors have suggested malaria, typhoid, pancreatitis or years of heavy drinking and battle wounds. In 2018 a New Zealand doctor, Katherine Hall, proposed Guillain-Barré syndrome, which can paralyse the body while the mind stays clear. It might explain an eerie ancient report: his body reportedly lay for days without decaying.",
+"example": "Plutarch says that despite the Babylonian heat, Alexander's corpse stayed fresh for days, which ancient readers took as a sign he was more than human.",
+"fact": "Asked on his deathbed who should inherit his empire, Alexander reportedly answered: 'To the strongest.'",
+"quiz": {
+"q": "Where did Alexander the Great die?",
+"opts": [
+"Babylon",
+"Alexandria",
+"Pella",
+"Persepolis"
+],
+"a": 0,
+"why": "He died in Babylon in 323 BC, far from his Macedonian homeland."
+},
+"followups": [
+{
+"q": "Who was suspected of poisoning him?",
+"a": "Ancient rumour pointed at Antipater, the regent he had left in charge of Macedonia and who was about to be replaced. His son Cassander was at court, and a younger son, Iolaus, served as Alexander's cupbearer. Cassander later had Alexander's mother, widow and son killed, which hardly helped his reputation."
+},
+{
+"q": "How could his body not decay?",
+"a": "If Hall's Guillain-Barré theory is right, Alexander may have been paralysed and barely breathing, so doctors of the time could have declared him dead before he truly was. Others think the story is simply legend, written to make him seem divine."
+},
+{
+"q": "What happened to his empire?",
+"a": "His generals, the Diadochi or 'successors', fought each other for decades. The empire split into kingdoms: the Ptolemies took Egypt, the Seleucids much of Asia, and the Antigonids Macedonia. Alexander's own family was wiped out within about 15 years."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225m",
+"topic": "history",
+"title": "William's coronation: a Christmas Day riot",
+"level": 2,
+"hook": "England's new king was crowned while the houses outside went up in flames.",
+"body": "On Christmas Day 1066, ten weeks after Hastings, William of Normandy was crowned in Westminster Abbey. To look like a lawful king rather than a mere conqueror, the clergy asked the congregation, in both English and French, whether they accepted him. The crowd roared its approval.\n\nOutside, Norman guards heard the shouting and thought the English were attacking their duke. According to the chronicler Orderic Vitalis, they set fire to nearby houses. Most of the congregation rushed out, some to fight the flames, some to loot, leaving William, reportedly trembling, to be crowned by a handful of churchmen.\n\nIt was an omen of the reign: a king claiming continuity while ruling by force. Westminster Abbey has hosted coronations ever since, including Charles III's in 2023.",
+"example": "A cheer meant as loyalty sounded like revolt to soldiers who knew they were surrounded by a hostile country.",
+"fact": "William was crowned by Ealdred, Archbishop of York, because the Archbishop of Canterbury, Stigand, wasn't recognised by the Pope.",
+"quiz": {
+"q": "Why did Norman guards set fire to houses during the coronation?",
+"opts": [
+"They mistook the crowd's cheering for an attack",
+"William ordered it as a show of strength",
+"A candle had set the abbey alight",
+"It was a Norman Christmas custom"
+],
+"a": 0,
+"why": "Hearing a huge shout from inside, the guards assumed the English had turned on William."
+},
+"followups": [
+{
+"q": "Was William really accepted as king?",
+"a": "Not everywhere. Rebellions broke out over the next few years, especially in the north. William crushed them brutally in the 'Harrying of the North' in 1069 to 1070, when villages, crops and livestock were destroyed and many people starved."
+},
+{
+"q": "Why crown him on Christmas Day?",
+"a": "The date carried huge symbolism. Charlemagne had been crowned emperor on Christmas Day 800, and a coronation on the feast of Christ's birth suggested God's blessing. It also helped William present his rule as a fresh, legitimate start."
+},
+{
+"q": "Was William the first king crowned in Westminster Abbey?",
+"a": "Possibly not. Harold II may have been crowned there in January 1066, the day after Edward the Confessor's burial, though sources are unclear. William's is the first abbey coronation we can be sure of."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225n",
+"topic": "history",
+"title": "Masada: the fortress on the cliff",
+"level": 1,
+"hook": "Rome spent months building a mountain to reach rebels who had a palace on top of a cliff.",
+"body": "Masada is a flat-topped rock rising sharply above the Dead Sea, where Herod the Great once built luxurious palaces. During the Jewish revolt against Rome, a group of rebels held it even after Jerusalem fell in AD 70.\n\nThe Roman commander Flavius Silva surrounded the rock with a wall and camps, then built a huge ramp of earth and stone up its western side. Around AD 73 or 74 his troops finally broke through the defences.\n\nAccording to the historian Josephus, they found the defenders already dead: 960 men, women and children had chosen death over slavery, with two women and five children surviving in hiding. The Roman ramp and camps can still be seen today, but historians debate how much of Josephus' dramatic account is accurate.",
+"example": "Some Israeli army units have held swearing-in ceremonies on Masada, with the vow 'Masada shall not fall again'.",
+"fact": "Josephus himself had been a rebel commander who surrendered to the Romans and became their historian.",
+"quiz": {
+"q": "Whose account is our main source for the fall of Masada?",
+"opts": [
+"Josephus",
+"Tacitus",
+"Livy",
+"Herodotus"
+],
+"a": 0,
+"why": "Josephus, a former rebel turned Roman historian, wrote the only detailed account."
+},
+"followups": [
+{
+"q": "Why do historians doubt Josephus?",
+"a": "He wasn't there, wrote for a Roman audience and loved dramatic speeches. Archaeologists found far fewer remains than 960 people would leave. Some think he shaped the story to echo his own past, when he survived a suicide pact at Jotapata."
+},
+{
+"q": "Who were the rebels on Masada?",
+"a": "Josephus calls them Sicarii, after the sica, a small dagger they used. They were a radical faction even among the rebels and had fled to Masada before the war's end. Their leader was Eleazar ben Yair."
+},
+{
+"q": "Can you visit Masada?",
+"a": "Yes. It is a UNESCO World Heritage Site in Israel. Visitors can walk up the winding Snake Path, take a cable car, or climb the Roman ramp on the western side. Herod's palace terraces and the Roman camps are still visible."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225o",
+"topic": "history",
+"title": "Napoleon's Christmas Eve bomb",
+"level": 2,
+"hook": "A barrel of gunpowder in a narrow street nearly ended Napoleon's story before he became emperor.",
+"body": "On Christmas Eve 1800, First Consul Napoleon Bonaparte was driving through Paris to hear Haydn's The Creation at the Opéra. In the narrow rue Saint-Nicaise, royalist plotters had parked a cart carrying a barrel packed with gunpowder, and lit the fuse as his carriage approached.\n\nHis coachman was driving fast and got through moments before it exploded. The blast wrecked the street, killed several bystanders and wounded dozens. Josephine's carriage, a little behind, escaped too; it had reportedly been delayed while she arranged her shawl.\n\nNapoleon carried on to the Opéra as if nothing had happened. Then he used the attack to crush enemies on the left, deporting scores of Jacobins, even after his police minister Fouché showed that royalists were really to blame.",
+"example": "Two of the plotters, Saint-Réjant and Carbon, were caught and guillotined in 1801.",
+"fact": "The bomb became known as the 'machine infernale', the infernal machine.",
+"quiz": {
+"q": "Who was really behind the Christmas Eve bomb of 1800?",
+"opts": [
+"Royalists loyal to the Bourbons",
+"Jacobin radicals",
+"Napoleon's own generals",
+"Austrian diplomats"
+],
+"a": 0,
+"why": "Royalist conspirators planted it, though Napoleon used it as an excuse to punish the Jacobins."
+},
+"followups": [
+{
+"q": "Why punish the Jacobins if royalists did it?",
+"a": "Napoleon saw the radical left as the bigger long-term threat and wanted an excuse to remove them. The attack gave him one. He had decided on the deportations before the investigation finished, and kept them in place even once the truth came out."
+},
+{
+"q": "Were there more plots against Napoleon?",
+"a": "Yes. In 1804 the royalist Georges Cadoudal plotted to kill him, and Napoleon responded by kidnapping and executing the Duke of Enghien, a Bourbon prince. Weeks later he declared himself emperor, partly arguing that a hereditary throne would make assassination pointless."
+},
+{
+"q": "What happened to the girl holding the horse?",
+"a": "The plotters asked a young girl, Marianne Peusol, to hold the horse pulling the cart while they slipped away. She was killed in the blast. Her death caused great public anger and became one of the most remembered details of the attack."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225p",
+"topic": "philosophy",
+"title": "Lucretius: death is a mirror of before you were born",
+"level": 2,
+"hook": "You've already been dead for billions of years, a Roman poet pointed out, and it didn't bother you.",
+"body": "Around 50 BC the Roman poet Lucretius wrote On the Nature of Things, a long poem spreading Epicurus' ideas. One argument in it still unsettles people: the symmetry argument.\n\nThink of the endless time before you were born. Did it hurt? Did you lie awake worrying about missing Julius Caesar? Of course not. Lucretius says the time after your death is a mirror image of that time. If the first wasn't bad for you, why fear the second?\n\nCritics reply that the two aren't really symmetrical. Death takes away a future you would otherwise have had, while being born late takes nothing you ever possessed. Philosophers still argue about whether that reply works, which is exactly what Lucretius wanted: fear examined calmly rather than obeyed.",
+"example": "If you don't feel cheated about missing the first Olympic Games, Lucretius would ask why you should feel cheated about missing the year 3000.",
+"fact": "The poem nearly vanished. A copy found in a German monastery in 1417 by the book-hunter Poggio Bracciolini helped bring it back into circulation.",
+"quiz": {
+"q": "What does Lucretius compare the time after death to?",
+"opts": [
+"The time before you were born",
+"A deep, dreamless sleep",
+"A long journey to the underworld",
+"A life lived again"
+],
+"a": 0,
+"why": "His symmetry argument says the two stretches of non-existence mirror each other."
+},
+"followups": [
+{
+"q": "Who was Lucretius?",
+"a": "Titus Lucretius Carus lived in the first century BC, and almost nothing reliable is known about his life. His only work, On the Nature of Things, explains Epicurean ideas in poetry, including the theory that everything is made of tiny atoms moving in empty space."
+},
+{
+"q": "Is the symmetry argument convincing?",
+"a": "Many find it comforting, but critics like Thomas Nagel say death deprives you of goods you would have had, so it can be bad even if you never experience it. Others ask why we care more about future experiences than past ones, which is a puzzle in itself."
+},
+{
+"q": "How does this link to Epicurus?",
+"a": "Epicurus taught that 'death is nothing to us', because when death is here, we are not. Lucretius took that idea and added the mirror image of pre-birth. Both aimed at ataraxia, a calm mind free from needless fear."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225q",
+"topic": "philosophy",
+"title": "Hume: look inside and you won't find a self",
+"level": 2,
+"hook": "A young Scot went looking for his own self, and came back empty-handed.",
+"body": "In 1739 David Hume, then in his late twenties, tried a simple experiment. He looked inward for his 'self', the thing that supposedly has all his thoughts. He couldn't find it.\n\nWhenever he looked, he wrote, he always stumbled on some particular perception: heat or cold, love or hatred, pain or pleasure. He never caught himself without one, and never saw anything but the perceptions themselves.\n\nHis conclusion was startling: a person is 'nothing but a bundle or collection of different perceptions', following each other with incredible speed. There's no hidden owner behind the scenes, only the stream. Try it yourself: close your eyes and look for the 'you' doing the looking.",
+"example": "When you feel 'like a different person' after a year at university, Hume would say there was never one fixed person to change, just a bundle that keeps shifting.",
+"fact": "Hume's Treatise of Human Nature sold so poorly that he joked it 'fell dead-born from the press'.",
+"quiz": {
+"q": "What did Hume say a person is?",
+"opts": [
+"A bundle of perceptions",
+"An immortal soul",
+"A thinking substance",
+"A machine made of habits"
+],
+"a": 0,
+"why": "He found only passing perceptions, never a separate self that has them."
+},
+"followups": [
+{
+"q": "Did Hume stick with this view?",
+"a": "Not entirely. In an appendix to the Treatise he admitted he was unhappy with his own account, because he couldn't explain what ties the perceptions together into one bundle. He called it a difficulty 'too hard for my understanding'."
+},
+{
+"q": "Is this like Buddhism?",
+"a": "Many have noticed the similarity with the Buddhist doctrine of anatta, or 'no-self', which also says there is no permanent self, only changing processes. There is no clear evidence Hume knew Buddhist ideas, so it seems to be a striking parallel."
+},
+{
+"q": "How does this differ from Descartes?",
+"a": "Descartes claimed the one thing he could be sure of was himself as a thinking thing. Hume turned that around: when he looked, he found thoughts, but no separate thinker. Later thinkers like Parfit built on Hume's view."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225r",
+"topic": "psychology",
+"title": "The reminiscence bump: why 15 to 25 sticks",
+"level": 2,
+"hook": "Ask people about their whole lives and their memories pile up in one decade, the one you're living now.",
+"body": "When psychologists ask older adults to recall memories from across their lives, a strange pattern appears. Memories from roughly ages 10 to 30 are overrepresented, peaking in the late teens and twenties. It's called the reminiscence bump, and favourite songs, films and books cluster there too.\n\nThere are several explanations. Novelty: firsts like leaving home, first love or a first job are vivid and richly stored. Identity: while you're working out who you are, those memories become anchors of your life story. And culture: we expect the big events, from university to marriage, to happen then, so we file them as important.\n\nIn other words, if you're 19, you're living through the years your future self is most likely to remember.",
+"example": "A 70-year-old asked to name the greatest songs ever will very often pick ones from when they were about 15 to 25.",
+"fact": "Studies of musical taste suggest people tend to stay most attached to the music they first loved in their teens and early twenties.",
+"quiz": {
+"q": "Which part of life do older adults tend to remember most?",
+"opts": [
+"Roughly ages 10 to 30",
+"Early childhood",
+"Their forties",
+"The previous few years"
+],
+"a": 0,
+"why": "That's the reminiscence bump, peaking in the late teens and twenties."
+},
+"followups": [
+{
+"q": "Why can't we remember being a baby?",
+"a": "That's childhood amnesia: most adults have few memories before about age three or four. Likely reasons include an immature hippocampus, the brain region that stores events, and not yet having language or a sense of self to organise memories around."
+},
+{
+"q": "Is the bump the same for sad memories?",
+"a": "Not quite. Research suggests the bump is strongest for happy and important memories. Sad or traumatic events tend to be spread more evenly across life, which supports the idea that the bump is linked to our cultural 'life script' of happy milestones."
+},
+{
+"q": "Can I use this?",
+"a": "In a way. Because novelty helps memories stick, filling your student years with new experiences, places and people is likely to give you a richer store of memories later. Routine days blur together; first-time days stand out."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225s",
+"topic": "psychology",
+"title": "The shaky bridge: mistaking fear for attraction",
+"level": 2,
+"hook": "Men who crossed a terrifying bridge were far more likely to phone the woman waiting on the other side.",
+"body": "In 1974 psychologists Donald Dutton and Arthur Aron sent an attractive woman to the Capilano Suspension Bridge in Vancouver, a narrow, swaying walkway high above a rocky river. She approached men who had just crossed, asked them to fill in a short questionnaire, then gave them her phone number in case they had questions.\n\nCompared with men on a low, sturdy bridge, the men on the scary bridge wrote stories with more sexual content and were far more likely to call her.\n\nThe explanation is misattribution of arousal. A pounding heart and fast breathing feel similar whether you're frightened or attracted, so the brain can mislabel fear as chemistry. Later studies have found the effect is real but weaker and less reliable than this famous result suggests.",
+"example": "It's one reason people joke that a horror film or rollercoaster makes a good first date.",
+"fact": "The idea builds on Stanley Schachter and Jerome Singer's 1962 two-factor theory: an emotion is bodily arousal plus the label we give it.",
+"quiz": {
+"q": "What does 'misattribution of arousal' mean?",
+"opts": [
+"Blaming the wrong cause for your body's excitement",
+"Forgetting why you felt nervous",
+"Feeling calmer when someone is attractive",
+"Hiding fear by pretending to be bored"
+],
+"a": 0,
+"why": "The men's racing hearts came from the bridge, but some put it down to the woman."
+},
+"followups": [
+{
+"q": "Did the woman know what was being tested?",
+"a": "The interviewer was part of the experiment, but she wasn't told the main hypothesis, to reduce the chance of her behaving differently on each bridge. The researchers also ran a version with a male interviewer, and very few men called him."
+},
+{
+"q": "Has the study held up?",
+"a": "Partly. Later research supports the idea that arousal can intensify attraction, but effects are often small and depend on things like whether the person was attractive to begin with. Many psychologists now treat the bridge study as an interesting early example rather than a strong proof."
+},
+{
+"q": "Does exercise work the same way?",
+"a": "Some experiments found that people who had just exercised rated others as more attractive, consistent with misattributed arousal. It's part of why researchers think the effect comes from general bodily excitement, not fear in particular."
+}
+],
+"added": "2026-12-25"
+},
+{
+"id": "x20261225t",
+"topic": "politics",
+"title": "Cicero vs Catiline: execution without trial?",
+"level": 2,
+"hook": "Rome's greatest speaker saved the republic, and was exiled for how he did it.",
+"body": "In 63 BC the consul Cicero exposed a plot by the aristocrat Catiline to seize power in Rome. Before the Senate he thundered: 'How long, Catiline, will you abuse our patience?' Catiline fled to join an army of supporters in Etruria.\n\nFive of his allies in Rome were arrested, and on 5 December the Senate debated their fate. Julius Caesar argued that Roman citizens shouldn't be killed without a trial and proposed life imprisonment instead. Cato demanded death. Cato's side won, and the five were strangled that night.\n\nCicero was hailed as 'father of his country'. But in 58 BC a new law aimed at anyone who had executed citizens without trial forced him into exile. The question at the heart of it, security in an emergency versus the right to a trial, never went away.",
+"example": "Supporters said Cicero acted to save Rome from armed rebellion; critics said he broke the law protecting citizens to do it.",
+"fact": "Catiline himself died fighting at the Battle of Pistoria in 62 BC, reportedly far in front of his own lines.",
+"quiz": {
+"q": "Who argued against executing the conspirators without a trial?",
+"opts": [
+"Julius Caesar",
+"Cato",
+"Cicero",
+"Pompey"
+],
+"a": 0,
+"why": "Caesar proposed imprisonment instead, while Cato argued for death."
+},
+"followups": [
+{
+"q": "Was the execution legal?",
+"a": "That's still debated. The Senate had passed an emergency decree, the 'senatus consultum ultimum', urging the consuls to protect the state. Cicero said that justified his action; opponents said no decree could override a citizen's right to appeal to the people."
+},
+{
+"q": "Who forced Cicero into exile?",
+"a": "The tribune Publius Clodius Pulcher, Cicero's bitter enemy, passed the law in 58 BC. Cicero left Rome, and his house was destroyed. He was recalled about 18 months later, after political winds changed."
+},
+{
+"q": "Why is 'How long, Catiline' so famous?",
+"a": "In Latin it begins 'Quo usque tandem abutere, Catilina, patientia nostra?' It became a model of fiery oratory, taught in schools for centuries. Writers still borrow the line to attack opponents who seem to be pushing their luck."
+}
+],
+"added": "2026-12-25"
 }
 ]
 }

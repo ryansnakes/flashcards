@@ -9144,6 +9144,251 @@
 "origin": "From Latin invehere, 'to carry in', later 'to attack with words'.",
 "added": "2026-12-25",
 "type": "word"
+},
+{
+"id": "q20261225p",
+"topic": "history",
+"type": "wow",
+"text": "Some Roman harbour walls built of concrete have stood in seawater for about 2,000 years, and seem to have grown stronger over time.",
+"added": "2026-12-25",
+"why": "Seawater seeping into the mix of lime and volcanic ash slowly formed new crystals that bind it together."
+},
+{
+"id": "q20261225q",
+"topic": "history",
+"type": "myth",
+"text": "Prince Albert put up Britain's first royal Christmas tree.",
+"answer": false,
+"why": "Queen Charlotte, the German wife of George III, set one up at Windsor around 1800, decades before Albert made trees fashionable.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225r",
+"topic": "history",
+"type": "pick",
+"q": "According to Luke's Gospel, who was Roman emperor when Jesus was born?",
+"opts": [
+"Augustus",
+"Tiberius",
+"Nero"
+],
+"a": 0,
+"why": "Luke says a decree went out from Caesar Augustus that all the world should be registered.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225s",
+"topic": "history",
+"type": "myth",
+"text": "Roman numerals include a symbol for zero.",
+"answer": false,
+"why": "There's no Roman numeral for zero. Medieval scholars sometimes wrote 'nulla', meaning nothing, instead.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225t",
+"topic": "psychology",
+"type": "wow",
+"text": "Say any word out loud over and over, and it soon seems to lose its meaning. Psychologists call this 'semantic satiation'.",
+"added": "2026-12-25",
+"why": "The term was coined by psychologist Leon Jakobovits James in 1962."
+},
+{
+"id": "q20261225u",
+"topic": "science",
+"type": "wow",
+"text": "Try it: you can't hum while pinching your nose shut.",
+"added": "2026-12-25",
+"why": "Humming with your mouth closed needs air escaping through your nose; block it and the sound stops."
+},
+{
+"id": "q20261225v",
+"topic": "psychology",
+"type": "pick",
+"q": "Around what age do most babies first recognise themselves in a mirror?",
+"opts": [
+"About 6 months",
+"About 18 months",
+"About 4 years"
+],
+"a": 1,
+"why": "In the 'rouge test', a dot is put on a baby's nose; from around 18 months most touch their own nose rather than the reflection.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225w",
+"topic": "philosophy",
+"type": "myth",
+"text": "Aristotle wrote that women have fewer teeth than men.",
+"answer": true,
+"why": "He really did claim it in his History of Animals, apparently without checking.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225x",
+"topic": "philosophy",
+"type": "pick",
+"q": "Whose last words were reportedly 'Crito, we owe a cock to Asclepius'?",
+"opts": [
+"Socrates",
+"Diogenes",
+"Seneca"
+],
+"a": 0,
+"why": "Plato's Phaedo says Socrates spoke them after drinking hemlock; Asclepius was the god of healing.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225y",
+"topic": "politics",
+"type": "pick",
+"q": "Guess the number: how many people sit on Switzerland's Federal Council, which runs the country together?",
+"opts": [
+"3",
+"7",
+"12"
+],
+"a": 1,
+"why": "Seven councillors share power, and the presidency rotates among them each year.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225z",
+"topic": "politics",
+"type": "myth",
+"text": "The word 'democracy' appears in the US Constitution.",
+"answer": false,
+"why": "It doesn't appear once. The founders spoke of a republic and many distrusted direct democracy.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225za",
+"topic": "politics",
+"type": "wow",
+"text": "The word 'candidate' comes from Latin 'candidatus', meaning 'dressed in white'.",
+"added": "2026-12-25",
+"why": "Romans seeking office wore a toga whitened with chalk to stand out in the crowd."
+},
+{
+"id": "q20261225zb",
+"topic": "politics",
+"type": "pick",
+"q": "Who became the world's first female prime minister, in 1960?",
+"opts": [
+"Indira Gandhi",
+"Sirimavo Bandaranaike",
+"Golda Meir"
+],
+"a": 1,
+"why": "Bandaranaike led Ceylon, now Sri Lanka, six years before Indira Gandhi took office in India.",
+"added": "2026-12-25"
+},
+{
+"id": "q20261225zc",
+"topic": "history",
+"type": "wow",
+"text": "When William the Conqueror was buried in 1087, his body was reportedly too big for its stone coffin and burst as attendants forced it in.",
+"added": "2026-12-25",
+"why": "The chronicler Orderic Vitalis says the stench drove mourners from the church."
+},
+{
+"id": "q20261225zd",
+"topic": "psychology",
+"type": "myth",
+"text": "Liars give themselves away by avoiding eye contact.",
+"answer": false,
+"why": "Studies find gaze aversion is a poor sign of lying; people are barely better than chance at spotting lies from behaviour.",
+"added": "2026-12-25"
+},
+{
+"id": "w20261225g",
+"topic": "politics",
+"type": "word",
+"word": "Triumvirate",
+"pos": "noun",
+"defn": "A group of three people who share power or leadership.",
+"wrong": [
+"A law that must pass three separate readings before taking effect.",
+"A vote that needs a three-quarters majority to succeed."
+],
+"example": "In 60 BC Caesar, Pompey and Crassus formed an informal triumvirate to dominate Roman politics.",
+"origin": "From Latin 'trium virorum', meaning 'of three men'.",
+"added": "2026-12-25"
+},
+{
+"id": "w20261225h",
+"topic": "politics",
+"type": "word",
+"word": "Abrogate",
+"pos": "verb",
+"defn": "To formally repeal or abolish a law, right or agreement.",
+"wrong": [
+"To hand a power down to a lower level of government.",
+"To delay a vote until a later session of parliament."
+],
+"example": "Critics warned that the new treaty would abrogate long-standing rights.",
+"origin": "From Latin 'abrogare', to repeal a law, from 'ab' (away) and 'rogare' (to propose a law).",
+"added": "2026-12-25"
+},
+{
+"id": "w20261225i",
+"topic": "politics",
+"type": "word",
+"word": "Attainder",
+"pos": "noun",
+"defn": "Declaring someone guilty of a crime, usually treason, by law rather than through a trial.",
+"wrong": [
+"Releasing a prisoner who has been held without charge.",
+"Appealing a sentence directly to the highest court."
+],
+"example": "Thomas Cromwell was condemned by an act of attainder in 1540 and never received a trial.",
+"origin": "The US Constitution specifically bans bills of attainder.",
+"added": "2026-12-25"
+},
+{
+"id": "w20261225j",
+"topic": "words",
+"type": "word",
+"word": "Obviate",
+"pos": "verb",
+"defn": "To remove a need or difficulty, especially by acting in advance.",
+"wrong": [
+"To make something obvious by explaining it in detail.",
+"To avoid a person deliberately out of dislike."
+],
+"example": "Setting off at dawn obviated the need to fight for a parking space at the beach.",
+"origin": "From Latin 'obviare', to meet in the way or prevent.",
+"added": "2026-12-25"
+},
+{
+"id": "w20261225k",
+"topic": "words",
+"type": "word",
+"word": "Sybaritic",
+"pos": "adjective",
+"defn": "Fond of luxury and pleasure, often to an excessive degree.",
+"wrong": [
+"Calm and wise, especially when facing hardship.",
+"Secretive and quietly plotting behind the scenes."
+],
+"example": "After a week of sybaritic hotel breakfasts, the camping trip came as a shock.",
+"origin": "From Sybaris, an ancient Greek city in southern Italy famous for its luxury.",
+"added": "2026-12-25"
+},
+{
+"id": "w20261225l",
+"topic": "words",
+"type": "word",
+"word": "Fractious",
+"pos": "adjective",
+"defn": "Irritable and quarrelsome, and hard to keep under control.",
+"wrong": [
+"Broken into many small pieces that fit together.",
+"Quick to forgive and eager to make peace."
+],
+"example": "The meeting turned fractious once someone raised the question of who would lead.",
+"origin": "Probably from 'fraction' in its old sense of discord, on the pattern of 'factious'.",
+"added": "2026-12-25"
 }
 ]
 }
