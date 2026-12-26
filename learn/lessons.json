@@ -15208,6 +15208,376 @@
 }
 ],
 "added": "2026-12-26"
+},
+{
+"id": "x20261226ea",
+"topic": "news",
+"title": "Serbia's explosives factory blasts: accident or sabotage?",
+"level": 1,
+"hook": "A chain of explosions killed 20 people near Belgrade, and now Western spies suspect Russian drones.",
+"body": "On 12 December a series of explosions tore through the Prva Iskra plant in Barič, near Belgrade, one of Europe's rare makers of TNT and other high explosives. Serbia's Interior Ministry says 20 people have died, and more than 1,700 were injured as houses were damaged and residents evacuated.\n\nThis week the Associated Press reported that US and allied intelligence agencies suspect sabotage directed by Russia's military intelligence, the GRU, possibly using drones. Their sources stressed the findings are preliminary, and Serbian prosecutors say they are weighing both sabotage and safety failures.\n\nRussia rejects the claims as an attempt to drive a wedge between Moscow and Belgrade. On Christmas Eve Donald Trump asked reporters, 'Why would it be Russia?', saying 'Nobody knows.' Critics say he is downplaying his own intelligence services; supporters say it is wise not to blame anyone before the evidence is in.",
+"example": "It matters beyond Serbia: European governments already worry that Russia is waging a 'hybrid war' of sabotage and arson against countries linked to Ukraine's war effort.",
+"fact": "Serbia is formally seeking to join the EU, yet it has refused to join Western sanctions on Russia and depends on Russia for energy.",
+"quiz": {
+"q": "What do US and allied intelligence agencies reportedly suspect caused the blasts?",
+"opts": [
+"A gas leak in nearby homes",
+"Russian sabotage, possibly using drones",
+"A lightning strike",
+"A Serbian army training accident"
+],
+"a": 1,
+"why": "The AP's sources said agencies suspect a GRU-directed operation involving drones, while stressing the findings are preliminary."
+},
+"followups": [
+{
+"q": "Why would anyone target a Serbian factory?",
+"a": "Investigative reports have long said Serbian-made ammunition and explosives reached Ukraine through third countries, even though Serbia officially stays neutral. Russia's officials have previously called European factories supplying Ukraine potential targets. That gives a possible motive, but motive alone is not proof of who did it."
+},
+{
+"q": "What is 'hybrid war'?",
+"a": "Hybrid war means attacking a rival with methods short of open warfare: disinformation, cyber attacks, vandalism, arson and sabotage. These are hard to trace and easy to deny, which lets a state cause damage while avoiding a direct military response. European governments say incidents like these have risen since 2022."
+},
+{
+"q": "How will investigators find the cause?",
+"a": "Prosecutors rely on expert reports: explosives specialists study the blast pattern and debris, look for drone fragments, and check whether safety rules were broken. The US has offered FBI help. Intelligence agencies may also have intercepts or other secret evidence they cannot easily make public."
+}
+],
+"added": "2026-12-26",
+"sources": [
+{
+"name": "AP via Prescott eNews",
+"url": "https://prescottenews.com/2026/12/25/trump-questions-suspected-russian-sabotage-behind-serbia-blasts-associated-press/"
+},
+{
+"name": "Euromaidan Press",
+"url": "https://euromaidanpress.com/2026/12/25/why-would-it-be-russia-trump-asks-about-serbias-deadly-plant-blasts-preliminary-us-intelligence-points-to-moscow"
+}
+]
+},
+{
+"id": "x20261226eb",
+"topic": "history",
+"title": "Joan of Arc: the 17-year-old who turned a war",
+"level": 1,
+"hook": "A peasant girl who heard voices talked her way into the French court and led its army within months.",
+"body": "Joan was born around 1412 in Domrémy, a village in eastern France, in the middle of the Hundred Years' War. From about the age of 13 she said she heard the voices of saints telling her to save France and see the uncrowned Dauphin, Charles, made king.\n\nIn 1429, aged about 17, she reached Charles at Chinon and convinced him to send her with an army to Orléans, which the English had besieged for months. Within nine days of her arrival the siege was broken. That July, Charles was crowned at Reims with Joan beside him.\n\nThe next year she was captured by the Burgundians, England's allies, and handed to the English. A church court in Rouen convicted her of heresy, and on 30 May 1431, aged about 19, she was burned at the stake.",
+"example": "One charge that sealed her fate was 'relapsing' into wearing men's clothing, which she had promised to give up.",
+"fact": "In 1456 a new church trial overturned her conviction, and in 1920 she was made a saint.",
+"quiz": {
+"q": "What did Joan help achieve in 1429?",
+"opts": [
+"She captured London",
+"She broke the siege of Orléans and saw Charles crowned",
+"She signed a peace treaty with England",
+"She founded a convent"
+],
+"a": 1,
+"why": "She relieved Orléans in May 1429 and stood at Charles VII's coronation at Reims that July."
+},
+"followups": [
+{
+"q": "Did Charles VII try to save her?",
+"a": "Not in any serious way. Charles made no real effort to rescue or ransom her after her capture in 1430, possibly because of court rivals and his own peace talks. Two decades later, once he had won the war, he backed the retrial that cleared her name, partly because a king crowned with a 'heretic's' help looked bad."
+},
+{
+"q": "Who ran her trial?",
+"a": "Bishop Pierre Cauchon of Beauvais, who was allied with the English, led the church court in Rouen. Joan, who could not read, answered dozens of hostile theologians with sharp replies. Asked if she was in God's grace, a trick question, she said: if I am not, may God put me there; if I am, may He keep me so."
+},
+{
+"q": "Did the English win the war after killing her?",
+"a": "No. The tide had already turned. France kept advancing, and by 1453 England had lost everything in France except Calais. Joan became a powerful national symbol, used later by very different causes, from Catholic royalists to French republicans and both sides in the Second World War."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226ec",
+"topic": "history",
+"title": "Syracuse: the expedition that broke Athens",
+"level": 3,
+"hook": "Athens sent its greatest armada to Sicily, and an eclipse of the Moon helped destroy it.",
+"body": "In 415 BC, during its long war with Sparta, Athens voted to conquer Syracuse in Sicily. The dazzling Alcibiades championed it; the cautious Nicias opposed it, then was made a commander anyway. Over 130 warships sailed.\n\nIt went wrong fast. Alcibiades was recalled to face charges of sacrilege, fled to Sparta and advised it to send a general, Gylippus, to help Syracuse. The Athenians were slowly hemmed in.\n\nIn 413 BC, with retreat finally agreed, the Moon went into eclipse. Nicias, deeply religious, followed the seers and delayed for 27 days. The Syracusans trapped the fleet in the harbour and smashed it. The army fled overland and was cut down at the Assinarus river. Nicias was executed, and thousands of prisoners were left to suffer in Syracuse's stone quarries.",
+"example": "Thucydides called it the most glorious event for the victors and the most calamitous for the defeated in all Greek history.",
+"fact": "Plutarch says some Athenian prisoners won their freedom by reciting the latest verses of Euripides, whom the Sicilians adored.",
+"quiz": {
+"q": "Why did Nicias delay the Athenian retreat in 413 BC?",
+"opts": [
+"He was waiting for Alcibiades",
+"An eclipse of the Moon was read as a bad omen",
+"The Spartans offered a truce",
+"His ships needed repairs"
+],
+"a": 1,
+"why": "After the lunar eclipse, the seers advised waiting 'thrice nine days', and Nicias obeyed."
+},
+"followups": [
+{
+"q": "Why did Athens want Sicily at all?",
+"a": "Officially, to help Sicilian allies against Syracuse. Underneath were ambition and pride: Thucydides says many Athenians barely knew Sicily's size, and the young were swept up by Alcibiades' vision of an empire stretching west. Nicias tried to scare them off by demanding a huge force, and they simply voted for it."
+},
+{
+"q": "What was the sacrilege Alcibiades was accused of?",
+"a": "Just before the fleet sailed, the herms, sacred stone busts of Hermes across Athens, were smashed in one night. Panic followed, and Alcibiades was also accused of mocking the sacred Eleusinian Mysteries at private parties. Rather than face trial, he escaped on the way home and defected to Sparta."
+},
+{
+"q": "Did Athens survive the disaster?",
+"a": "Remarkably, yes, for nearly a decade. It rebuilt a fleet and even won battles, partly with Alcibiades back on its side. But the losses of men and ships were never recovered. Athens finally surrendered to Sparta in 404 BC, which led to the rule of the Thirty Tyrants."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226ed",
+"topic": "history",
+"title": "Alaric sacks Rome: 410",
+"level": 2,
+"hook": "For the first time in about 800 years, a foreign army walked into Rome, and the emperor wasn't even there.",
+"body": "Alaric was a Gothic leader who had fought for Rome as an ally. He wanted land for his people and a high Roman command. The emperor Honorius, safe behind the marshes of Ravenna, kept refusing.\n\nAfter besieging Rome several times, Alaric lost patience. On 24 August 410 his Visigoths entered the city and looted it for three days. By ancient standards it was restrained: Alaric, a Christian, ordered churches respected, and the great monuments stood.\n\nBut the shock was enormous. The city had not fallen to a foreign enemy since the Gauls around 390 BC. In Bethlehem, Jerome wrote that the whole world had died in one city. Christians and pagans argued over whose fault it was, and Augustine began his huge book The City of God in reply.",
+"example": "A later historian, Procopius, told a story that Honorius, hearing 'Rome' had perished, panicked about his pet chicken named Roma, then relaxed when told it was only the city.",
+"fact": "Alaric died months later; the historian Jordanes says his men diverted a river, buried him in its bed, let the water back and killed the gravediggers to hide the spot.",
+"quiz": {
+"q": "Where was Emperor Honorius when Rome was sacked?",
+"opts": [
+"Constantinople",
+"Inside Rome",
+"Ravenna",
+"Milan"
+],
+"a": 2,
+"why": "Honorius ruled from Ravenna, protected by marshes, and never faced Alaric directly."
+},
+"followups": [
+{
+"q": "Was this the end of the Roman Empire?",
+"a": "Not yet. The Western Empire limped on until 476, when the last emperor, Romulus Augustulus, was deposed. The Eastern Empire, ruled from Constantinople, lasted until 1453. But 410 shattered the idea that Rome itself was untouchable, and the Vandals sacked it far more brutally in 455."
+},
+{
+"q": "Why did Augustine write The City of God?",
+"a": "Pagans blamed the sack on Rome abandoning its old gods for Christianity. Augustine replied that every earthly city, even Rome, rises and falls, while the 'city of God', the community of believers, is eternal. The book became one of the most influential works of Christian thought."
+},
+{
+"q": "Is the chicken story true?",
+"a": "Almost certainly not. Procopius wrote over a century later, and the tale is best read as a joke about how useless and out of touch Honorius was. It sticks because it captures something real: the Western emperor was hiding far away while his ancient capital burned."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226ee",
+"topic": "history",
+"title": "The Vasa: the warship that sank on day one",
+"level": 1,
+"hook": "Sweden built the mightiest warship of its age, and it sank in the harbour on its first trip.",
+"body": "King Gustavus Adolphus wanted a warship to dominate the Baltic. The Vasa was enormous, covered in gilded carvings and armed with 64 guns on two gun decks. On 10 August 1628 crowds in Stockholm watched it set sail.\n\nAfter around 1,300 metres, a gust of wind tipped it over. Water poured through the open gunports and it sank in minutes, killing about 30 people. The ship was simply too top-heavy: too tall, with too little ballast low down. Before launch, a test had 30 men run back and forth across the deck; it rocked so badly the test was stopped. Nobody dared tell the king.\n\nIn 1961 it was raised almost intact. The Baltic's brackish water lacks the shipworm that eats wood elsewhere.",
+"example": "The Vasa is now a famous engineering lesson: when the boss wants something bigger, the warning signs get ignored.",
+"fact": "Around 95% of the ship is original, and the Vasa Museum in Stockholm is one of Scandinavia's most visited museums.",
+"quiz": {
+"q": "Why did the Vasa capsize?",
+"opts": [
+"It hit rocks",
+"It was too top-heavy and unstable",
+"It was attacked by Danish ships",
+"A fire reached the gunpowder"
+],
+"a": 1,
+"why": "With heavy guns high up and too little ballast, a gust of wind was enough to tip it over."
+},
+"followups": [
+{
+"q": "Was anyone punished?",
+"a": "An inquiry was held, but nobody was blamed. The shipbuilder had died during construction, and the design had been approved by the king himself, who had asked for changes. Blaming anyone would have meant blaming Gustavus Adolphus, so the investigation quietly ended."
+},
+{
+"q": "How was it found again?",
+"a": "An amateur researcher, Anders Franzén, searched for years and located it in 1956. Divers dug tunnels under the hull to pass cables through, and it was lifted in stages, finally surfacing in 1961. It was then sprayed with preservative for about 17 years to stop the wood shrinking and cracking."
+},
+{
+"q": "What else did they find inside?",
+"a": "Skeletons of some of those who drowned, clothes, shoes, tools, games, coins and food barrels. Scientists have studied the bones to work out the sailors' ages, injuries and health, and even reconstructed some of their faces, making it a rare snapshot of ordinary 17th-century life."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226ef",
+"topic": "philosophy",
+"title": "Ockham's razor: shave off what you don't need",
+"level": 1,
+"hook": "A medieval friar who fled the Pope gave us one of science's favourite rules of thumb.",
+"body": "William of Ockham was an English Franciscan friar, born around 1287 in Ockham, Surrey. He argued that you should not assume more things exist than you need to explain what you see. As he put it, plurality should never be posited without necessity.\n\nThat idea became known as Ockham's razor: when two explanations fit the facts equally well, prefer the one with fewer assumptions. If your keys are missing, 'I left them in my coat' beats 'a burglar broke in, took only my keys, and locked up again'.\n\nIt isn't a law that the simplest answer is true. It's a tool for choosing where to start, and it only works when the explanations really do fit the evidence equally well.",
+"example": "Doctors have a version: 'When you hear hoofbeats, think horses, not zebras.'",
+"fact": "The famous wording 'entities should not be multiplied beyond necessity' doesn't actually appear in Ockham's surviving writings; it was coined by later writers.",
+"quiz": {
+"q": "What does Ockham's razor recommend?",
+"opts": [
+"The simplest answer is always right",
+"Prefer the explanation with fewer assumptions when both fit the facts",
+"Ignore any evidence that is complicated",
+"Trust the oldest explanation"
+],
+"a": 1,
+"why": "It's a guide for choosing between explanations that fit equally well, not a guarantee of truth."
+},
+"followups": [
+{
+"q": "Why did Ockham flee the Pope?",
+"a": "Ockham was summoned to the papal court at Avignon to answer charges about his teaching. While there he sided with Franciscans who argued that Christ and the apostles owned nothing, which put him at odds with Pope John XXII. In 1328 he fled to the Holy Roman Emperor's court and was excommunicated."
+},
+{
+"q": "When does the razor go wrong?",
+"a": "When the simple explanation doesn't actually fit all the evidence. Nature is sometimes complicated: quantum physics is far stranger than the 'simpler' classical picture, yet it matches experiments. The razor helps you choose a starting guess, but evidence always gets the final word."
+},
+{
+"q": "Are there other philosophical 'razors'?",
+"a": "Yes. Hitchens's razor says what can be asserted without evidence can be dismissed without evidence. Hanlon's razor says never attribute to malice what can be explained by incompetence. A razor is any rule of thumb for cutting away unlikely explanations quickly."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226eg",
+"topic": "philosophy",
+"title": "The problem of evil: Epicurus' riddle",
+"level": 2,
+"hook": "If God is all-good and all-powerful, why is there suffering? It's the oldest challenge to belief.",
+"body": "The puzzle is often credited to Epicurus. Either God wants to stop evil but can't, so isn't all-powerful; or can but won't, so isn't all-good; or both wants to and can, in which case, where does evil come from? The attribution is shaky, as it reaches us through the Christian writer Lactantius around AD 300, but the argument has been debated ever since. David Hume restated it in 1779.\n\nBelievers have offered answers called theodicies. The free will defence says a world with genuine choice must allow people to choose cruelty. The 'soul-making' view says hardship lets courage and compassion grow.\n\nCritics reply that neither explains earthquakes or childhood cancer, which no human chooses.",
+"example": "A believer might say a world of robots who could only do good would have no real love in it; a sceptic might ask why that requires tsunamis.",
+"fact": "The word 'theodicy', meaning a defence of God's goodness despite evil, was coined by Leibniz in 1710.",
+"quiz": {
+"q": "What does the free will defence argue?",
+"opts": [
+"Evil doesn't really exist",
+"Genuine freedom means people must be able to choose wrong",
+"God is not all-powerful",
+"Suffering is always deserved"
+],
+"a": 1,
+"why": "It argues a world with real moral choice must include the possibility of people choosing evil."
+},
+"followups": [
+{
+"q": "What's the difference between moral and natural evil?",
+"a": "Moral evil is suffering caused by people's choices, like war or cruelty. Natural evil comes from nature, like disease, earthquakes and famine. The free will defence handles moral evil more easily; natural evil is the harder part of the problem, which is why the 1755 Lisbon earthquake hit thinkers so hard."
+},
+{
+"q": "Who developed the 'soul-making' idea?",
+"a": "It goes back to the early Christian thinker Irenaeus, and the 20th-century philosopher John Hick developed it fully. Hick argued that a world without danger or pain couldn't produce virtues like courage, patience or compassion, so the world is a 'vale of soul-making' rather than a paradise."
+},
+{
+"q": "Is the problem of evil only about God?",
+"a": "Mostly, but it raises wider questions: what makes suffering meaningful, and whether the universe owes us fairness. Camus, an atheist, took it as a reason to rebel against an indifferent world. Many religions outside Christianity have their own versions, such as Buddhism's focus on suffering itself."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226eh",
+"topic": "psychology",
+"title": "Asch's lines: one ally changes everything",
+"level": 2,
+"hook": "People denied what they could plainly see to fit in, unless just one person disagreed too.",
+"body": "In the early 1950s Solomon Asch showed groups of students a line and asked which of three others matched it. The answer was obvious. But only one person in each group was a real participant; the rest were actors told to give the same wrong answer on certain rounds.\n\nOn those rounds, people went along with the wrong answer about a third of the time, and roughly three in four conformed at least once. About a quarter never gave in.\n\nThe twist people forget: when just one actor gave the right answer, conformity collapsed, falling to a fraction of its previous level. When participants could write their answers privately, it dropped sharply too. The pressure came from standing alone in public.",
+"example": "In a meeting where everyone backs a bad plan, one colleague voicing doubt can make it far easier for others to speak up.",
+"fact": "Asch himself was struck less by the conformity than by how often people stayed independent, even under pressure.",
+"quiz": {
+"q": "What most reduced conformity in Asch's experiments?",
+"opts": [
+"Offering a prize",
+"Making the lines harder to judge",
+"Having one other person give the right answer",
+"Adding more actors"
+],
+"a": 2,
+"why": "A single ally who broke from the group made it far easier for participants to trust their own eyes."
+},
+"followups": [
+{
+"q": "Why did people go along with the group?",
+"a": "Afterwards, some said they knew the group was wrong but didn't want to stand out: that's normative influence, wanting acceptance. Others began doubting their own eyes, assuming the group must know something: that's informational influence. Some even said they had genuinely seen the lines as the group did."
+},
+{
+"q": "Did group size matter?",
+"a": "Yes, up to a point. With one actor, conformity was very low; with two it rose; with three it was near its peak. Adding many more actors beyond that made little extra difference. So it doesn't take a huge crowd to create pressure, just a few people who all agree."
+},
+{
+"q": "Do the results hold up today?",
+"a": "Broadly, though conformity rates vary by era and culture. Later studies found somewhat lower conformity in some Western samples and higher in more collectivist cultures. The core finding, that unanimous groups bend judgement and a single dissenter breaks the spell, has been repeated many times."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226ei",
+"topic": "psychology",
+"title": "Capgras: when your loved ones seem like impostors",
+"level": 3,
+"hook": "Some patients recognise their parents' faces perfectly, yet insist they've been replaced by doubles.",
+"body": "In 1923 the French psychiatrist Joseph Capgras described a woman who believed her husband, children and many others had been swapped for lookalikes. The Capgras delusion has since been seen after brain injury, dementia and psychosis.\n\nThe leading explanation is a broken link. One pathway identifies a face; another produces the warm emotional jolt of familiarity. If the second is cut, you see your mother's face but feel nothing. The brain resolves the clash with a strange conclusion: she must be an impostor.\n\nResearchers found that these patients show normal sweating responses to strangers' photos but lack the extra response most people have to familiar faces. Recognition and feeling, it turns out, travel separately.",
+"example": "V. S. Ramachandran described a patient who thought his father was an impostor face to face, yet accepted him as real on the phone, because the voice pathway still worked.",
+"fact": "Capgras and his co-author called it 'l'illusion des sosies', the illusion of doubles.",
+"quiz": {
+"q": "What is the leading explanation for the Capgras delusion?",
+"opts": [
+"The patient can't see faces at all",
+"Face recognition works but the emotional response to familiar faces is missing",
+"The patient has amnesia",
+"It is caused by poor eyesight"
+],
+"a": 1,
+"why": "Patients recognise the face but lose the feeling of familiarity, and the brain explains the gap as an impostor."
+},
+"followups": [
+{
+"q": "Why doesn't the patient just realise their feelings are off?",
+"a": "That's the deeper puzzle. Many researchers think a second problem is needed: damage that weakens the brain's ability to check beliefs against common sense. Without it, you might just think 'I feel odd about Mum today'. With it, the impostor idea goes unchallenged and can last for years."
+},
+{
+"q": "Are there related delusions?",
+"a": "Yes. In Fregoli delusion, people believe different strangers are one person in disguise. In Cotard delusion, people believe they are dead or don't exist. Each seems to involve the brain making bizarre sense of disrupted signals about identity, familiarity or the body."
+},
+{
+"q": "How is it different from face blindness?",
+"a": "It's almost the reverse. People with face blindness can't recognise faces, but still feel warmth when they hear a loved one's voice. Capgras patients recognise the face but lack the warmth. Together, the two conditions suggest recognising someone and feeling their familiarity are separate jobs in the brain."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226ej",
+"topic": "politics",
+"title": "Duverger's law: why first past the post makes two big parties",
+"level": 2,
+"hook": "A French political scientist spotted why some voting systems keep squeezing out smaller parties.",
+"body": "In 1951 Maurice Duverger argued that voting systems where one winner takes each constituency tend to produce two dominant parties. He named two forces.\n\nThe mechanical effect: a party that comes a decent third everywhere wins few or no seats, because only first place counts. The psychological effect: voters know this, so many switch to whichever big party they dislike least rather than 'waste' their vote.\n\nIt's a tendency, not an iron law. Britain has strong smaller parties where support is concentrated, like the SNP in Scotland. Supporters of first past the post say it produces clear winners and accountable governments; critics say it leaves many voters' choices unrepresented. The US, with two parties dominant since the 1850s, is the classic case.",
+"example": "In the 2024 UK general election, Labour won about 63% of seats on about 34% of the vote, a gap typical of the system's mechanical effect.",
+"fact": "Duverger also suggested the reverse: proportional systems tend to encourage many parties.",
+"quiz": {
+"q": "What is Duverger's 'psychological effect'?",
+"opts": [
+"Voters avoid parties they think can't win locally",
+"Politicians copy each other's slogans",
+"Voters prefer older candidates",
+"Parties merge before elections"
+],
+"a": 0,
+"why": "Knowing only first place wins, voters often back a likely winner instead of their true favourite."
+},
+"followups": [
+{
+"q": "Why do concentrated smaller parties survive?",
+"a": "Because first past the post rewards local, not national, strength. A party with 3% of the national vote can still win many seats if all its voters live in one region, as the SNP and Northern Irish parties show. A party with 12% spread evenly may win almost none."
+},
+{
+"q": "Is the US two-party system only due to voting rules?",
+"a": "Rules matter a lot, but not alone. The presidency is a single winner-takes-all prize, ballot access rules can be hard for new parties, and the two big parties absorb new movements, as the Republicans did with the Tea Party. Political scientists still debate the weight of each factor."
+},
+{
+"q": "What systems avoid this?",
+"a": "Proportional systems give parties seats roughly in line with their vote share, as in the Netherlands or Germany's mixed system. Ranked-choice voting lets voters list preferences so backing a small party isn't wasted. Each has trade-offs, like more coalition bargaining or more complicated counting."
+}
+],
+"added": "2026-12-26"
 }
 ]
 }

@@ -9633,6 +9633,244 @@
 "example": "A week of late nights left him in a lassitude that no amount of coffee could shift.",
 "origin": "From Latin lassitudo, from lassus, 'weary'.",
 "added": "2026-12-26"
+},
+{
+"id": "q20261226ea",
+"topic": "history",
+"type": "wow",
+"text": "The Pope's title 'Pontifex Maximus' was originally held by pagan Rome's chief priest. Julius Caesar held it, and so did the emperors after him.",
+"why": "Christian bishops of Rome later adopted the title, which is why the Pope's Twitter handle is @Pontifex.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226eb",
+"topic": "history",
+"type": "wow",
+"text": "'An eye for an eye' rules were carved in stone around 1754 BC in the Code of Hammurabi, one of the oldest written law codes ever found.",
+"why": "The black stone pillar was discovered in Iran in 1901 and is now in the Louvre.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226ec",
+"topic": "history",
+"type": "wow",
+"text": "China's Terracotta Army, thousands of life-size clay soldiers guarding the tomb of the first emperor, was found by farmers digging a well in 1974.",
+"why": "The figures, buried over 2,200 years ago near Xi'an, were made with varied faces and hairstyles.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226ed",
+"topic": "history",
+"type": "pick",
+"q": "Which Indian emperor turned to Buddhism after being horrified by his own bloody conquest of Kalinga?",
+"opts": [
+"Ashoka",
+"Akbar",
+"Chandragupta"
+],
+"a": 0,
+"why": "Ashoka's rock edicts express remorse for the slaughter and promote non-violence.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226ee",
+"topic": "history",
+"type": "myth",
+"text": "Historians know for certain that a 'thumbs down' from the crowd meant a gladiator should be killed.",
+"answer": false,
+"why": "Roman writers mention a 'turned thumb' but not which way. The thumbs-down image owes a lot to Jean-Léon Gérôme's 1872 painting Pollice Verso.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226ef",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Visigoths sack Rome",
+"Attila the Hun dies"
+],
+"a": 0,
+"why": "Alaric's Visigoths sacked Rome in 410; Attila died in 453.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226eg",
+"topic": "politics",
+"type": "wow",
+"text": "The word 'candidate' comes from the Latin 'candidatus', meaning 'dressed in white': Roman men seeking office wore togas whitened with chalk.",
+"why": "The bright toga made them stand out as they canvassed in the Forum.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226eh",
+"topic": "politics",
+"type": "myth",
+"text": "Churchill came up with the line that democracy is the worst form of government except all the others.",
+"answer": false,
+"why": "In a 1947 Commons speech he introduced it with 'it has been said', presenting it as an existing saying. Its original author is unknown.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226ei",
+"topic": "politics",
+"type": "myth",
+"text": "In ancient Athens' democracy, every adult living in the city could vote in the Assembly.",
+"answer": false,
+"why": "Only adult male citizens could vote. Women, slaves and resident foreigners were all excluded.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226ej",
+"topic": "psychology",
+"type": "wow",
+"text": "Around 2% of people have some degree of face blindness (prosopagnosia). The neurologist Oliver Sacks had it and sometimes failed to recognise people he knew well.",
+"why": "People with it often recognise others by voice, walk or hairstyle instead.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226ek",
+"topic": "psychology",
+"type": "myth",
+"text": "Most people can spot a liar well by reading their body language.",
+"answer": false,
+"why": "A large review of studies found people judge lies correctly only about 54% of the time, barely better than a coin toss.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226el",
+"topic": "psychology",
+"type": "pick",
+"q": "Which rare delusion makes people believe they are already dead?",
+"opts": [
+"Capgras delusion",
+"Cotard delusion",
+"Fregoli delusion"
+],
+"a": 1,
+"why": "It's named after the French neurologist Jules Cotard, who described it in 1880.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226em",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote A Vindication of the Rights of Woman in 1792?",
+"opts": [
+"Mary Wollstonecraft",
+"Jane Austen",
+"Mary Shelley"
+],
+"a": 0,
+"why": "Wollstonecraft argued women only seemed less rational because they were denied education. Her daughter, Mary Shelley, wrote Frankenstein.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226en",
+"topic": "philosophy",
+"type": "myth",
+"text": "Epicurus taught that the good life means feasting and endless indulgence.",
+"answer": false,
+"why": "He praised simple pleasures, friendship and freedom from fear, and said he could be happy on bread and water.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226eo",
+"topic": "science",
+"type": "wow",
+"text": "The cells lining the inner surface of your stomach are replaced every few days, which helps stop your own stomach acid digesting you.",
+"why": "A layer of mucus also protects the lining from the acid.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226ea",
+"topic": "politics",
+"type": "word",
+"word": "tyrannicide",
+"pos": "noun",
+"defn": "The killing of a tyrant, or the argument that killing an unjust ruler can be justified.",
+"wrong": [
+"A ruler's use of terror to silence opposition inside the government.",
+"The formal removal of a ruler by a vote of the legislature."
+],
+"example": "Brutus and Cassius defended the murder of Caesar as tyrannicide, not simple murder.",
+"origin": "From Latin 'tyrannicidium', from 'tyrannus' (tyrant) and '-cidium' (killing).",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226eb",
+"topic": "politics",
+"type": "word",
+"word": "diarchy",
+"pos": "noun",
+"defn": "A system in which power is shared between two rulers or authorities at the same time.",
+"wrong": [
+"A system in which power passes back and forth between two parties at each election.",
+"A government formed by two countries that have merged into one state."
+],
+"example": "Sparta was a diarchy, ruled by two kings from two royal families at once.",
+"origin": "From Greek 'di-' (two) and 'arkhia' (rule); also spelled 'dyarchy'.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226ec",
+"topic": "politics",
+"type": "word",
+"word": "remonstrance",
+"pos": "noun",
+"defn": "A formal protest or statement of grievances, especially one addressed to a ruler or authority.",
+"wrong": [
+"A formal pardon granted by a ruler to political prisoners.",
+"A public ceremony at which a new ruler swears to uphold the law."
+],
+"example": "In 1641 Parliament's Grand Remonstrance listed its grievances against Charles I, deepening the split before the Civil War.",
+"origin": "From medieval Latin 'remonstrare', to show or point out.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226ed",
+"topic": "words",
+"type": "word",
+"word": "palimpsest",
+"pos": "noun",
+"defn": "Something reused or altered that still shows traces of its earlier form, originally a manuscript scraped clean and written over.",
+"wrong": [
+"A short written summary that captures the main points of a much longer text.",
+"A copy of a document made by tracing over the original by hand."
+],
+"example": "The old town is a palimpsest, with Roman walls, medieval lanes and modern shops layered on top of each other.",
+"origin": "From Greek 'palimpsestos', 'scraped again'.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226ee",
+"topic": "words",
+"type": "word",
+"word": "epigone",
+"pos": "noun",
+"defn": "A less gifted follower or imitator of an important artist, thinker or movement.",
+"wrong": [
+"A thinker whose ideas are only recognised long after their death.",
+"A rival who deliberately sets out to undermine a famous predecessor."
+],
+"example": "His novels are competent, but he's an epigone of Hemingway rather than an original voice.",
+"origin": "From Greek 'epigonoi', 'those born after', the sons of the Seven against Thebes.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226ef",
+"topic": "words",
+"type": "word",
+"word": "casuistry",
+"pos": "noun",
+"defn": "Clever but misleading reasoning, especially used to justify doubtful moral behaviour.",
+"wrong": [
+"The careful study of historical cases to find patterns in human behaviour.",
+"A habit of making decisions by chance rather than by reasoning."
+],
+"example": "His claim that it wasn't really lying because he never said the actual words was pure casuistry.",
+"origin": "From Latin 'casus', case: originally the study of how moral rules apply to particular cases.",
+"added": "2026-12-26"
 }
 ]
 }
