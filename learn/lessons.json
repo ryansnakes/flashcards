@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -14838,6 +14838,376 @@
 }
 ],
 "added": "2026-12-25"
+},
+{
+"id": "x20261226a",
+"topic": "news",
+"title": "Ukraine's Christmas truce: a pause, not peace",
+"level": 1,
+"hook": "For 48 hours over Christmas the big missile strikes on Ukraine stopped. The argument now is over whether the quiet should last.",
+"body": "This month the US brokered three short ceasefires between Russia and Ukraine: one at Christmas, one at New Year and one for Orthodox Christmas on 6–7 January. The first began at 21:00 GMT on 24 December, hours after Russia fired more than 80 missiles and 200 drones at Ukraine.\n\nPutin and Zelensky both said the truce was largely holding, though each side accused the other of hundreds of violations, mostly drones and shelling along the front line. Neither side's figures could be independently checked.\n\nUkraine, backed by the UK, France, Germany, Italy, Poland and the EU, wants one unbroken ceasefire into January. Supporters say that would save lives and build trust for talks. The Kremlin says only the three agreed truces are on the table, and sceptics note US-led talks have so far made little progress.",
+"example": "If only the three agreed truces happen, Ukrainians get quiet over each holiday, but fighting can restart in the days between them.",
+"fact": "The US European Command has been monitoring whether each side keeps to the truce.",
+"quiz": {
+"q": "Which holidays are the three US-brokered truces timed around?",
+"opts": [
+"Christmas, New Year and Orthodox Christmas",
+"Christmas, Easter and New Year",
+"Hanukkah, Christmas and New Year",
+"Christmas, Boxing Day and Epiphany"
+],
+"a": 0,
+"why": "The truces cover 25 December, New Year and Orthodox Christmas on 6–7 January."
+},
+"followups": [
+{
+"q": "Why is Orthodox Christmas on 7 January?",
+"a": "Russia's Orthodox Church still dates festivals by the old Julian calendar, which now runs 13 days behind the Gregorian calendar used for everyday life. So its 25 December falls on 7 January. Ukraine moved its official Christmas to 25 December in 2023."
+},
+{
+"q": "Who decides whether a violation happened?",
+"a": "There's no neutral referee on the front line. Each side's military publishes its own counts, which rarely match and can't be independently verified. The US says its European Command is monitoring, but reporters still treat both sides' claims with caution."
+},
+{
+"q": "Could the truces lead to a peace deal?",
+"a": "Possibly, but nothing is guaranteed. Supporters see short truces as trust-building steps towards talks. Sceptics point out that US-led negotiations have made little progress so far, and that Putin's one-off Orthodox Christmas truce in 2023 didn't change the course of the war."
+}
+],
+"added": "2026-12-26",
+"sources": [
+{
+"name": "BBC via Yahoo News: Zelensky and Putin say truce largely holding",
+"url": "https://ca.news.yahoo.com/ukraine-european-allies-call-48-105550127.html"
+},
+{
+"name": "Al Jazeera: Russia, Ukraine begin Christmas ceasefire",
+"url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+}
+]
+},
+{
+"id": "x20261226b",
+"topic": "history",
+"title": "Marengo: the battle Napoleon nearly lost",
+"level": 2,
+"hook": "By mid-afternoon on 14 June 1800 Napoleon was beaten. By nightfall he had won the battle that secured his power.",
+"body": "Napoleon had seized power in France only months earlier and badly needed a victory. In May 1800 he led an army over the Great St Bernard Pass into Italy. But at Marengo, near Alessandria, the Austrian general Melas attacked first, and by afternoon the French were falling back.\n\nThen General Louis Desaix arrived with fresh troops. 'This battle is completely lost,' he reportedly said, 'but there is time to win another.' A counter-attack, a sudden cavalry charge led by Kellermann and an exploding Austrian ammunition wagon broke the enemy.\n\nDesaix was shot dead in the attack. Napoleon later had the official accounts rewritten to make the win look planned all along, and Marengo cemented his hold on France.",
+"example": "It's a classic case of a near-defeat polished into a masterstroke: the official story made Napoleon look in control from start to finish.",
+"fact": "Napoleon's grey horse Marengo, named after the battle, was taken to Britain after Waterloo, and its skeleton is displayed at the National Army Museum in London.",
+"quiz": {
+"q": "Whose arrival turned the battle, though he died in it?",
+"opts": [
+"Desaix",
+"Ney",
+"Murat",
+"Masséna"
+],
+"a": 0,
+"why": "Desaix brought fresh troops and led the counter-attack, but was killed during it."
+},
+"followups": [
+{
+"q": "Why did Napoleon need this win so badly?",
+"a": "He had taken power as First Consul in the Brumaire coup of November 1799. A defeat in Italy could have encouraged rivals in Paris to remove him. Victory made him look indispensable and strengthened his grip on France."
+},
+{
+"q": "How did his army cross the Alps?",
+"a": "In May 1800 his troops crossed the Great St Bernard Pass, dragging cannon through the snow in hollowed-out tree trunks. Jacques-Louis David painted Napoleon on a rearing horse; Paul Delaroche's later painting more realistically shows him on a mule."
+},
+{
+"q": "What happened to Desaix?",
+"a": "He was killed by a bullet early in the counter-attack, aged 31. Napoleon honoured him generously, and his body was later buried at the hospice on the Great St Bernard Pass, the route the army had taken into Italy."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226c",
+"topic": "history",
+"title": "Varennes: the king caught running away",
+"level": 2,
+"hook": "In June 1791 Louis XVI fled Paris in disguise, and was recognised by a small-town postmaster.",
+"body": "Two years into the French Revolution, Louis XVI and Marie-Antoinette felt like prisoners in the Tuileries Palace. On the night of 20 June 1791 they slipped out in disguise, the king dressed as a servant, and set off in a large coach for the eastern frontier, where loyal troops were waiting.\n\nThe journey ran hours late. At Sainte-Menehould the postmaster Jean-Baptiste Drouet thought he recognised the king. He rode ahead to Varennes, where locals blocked the bridge and stopped the coach.\n\nThe royal family was escorted back to Paris past silent crowds. The flight shattered trust in the king, boosted calls for a republic and helped lead to his trial and execution in 1793.",
+"example": "Imagine a modern leader caught at an airport in disguise, heading for a hostile border: that's roughly how Varennes landed with the French public.",
+"fact": "As the king returned to Paris, notices warned that anyone who cheered him would be beaten and anyone who insulted him would be hanged, so the crowds watched in silence.",
+"quiz": {
+"q": "Who recognised the fleeing king?",
+"opts": [
+"A local postmaster",
+"A village priest",
+"A palace guard",
+"A British spy"
+],
+"a": 0,
+"why": "Jean-Baptiste Drouet, postmaster at Sainte-Menehould, raised the alarm."
+},
+"followups": [
+{
+"q": "Where were they going?",
+"a": "To the fortress town of Montmédy, near the border with the Austrian Netherlands, where General Bouillé had loyal troops. From there Louis hoped to bargain with the revolutionaries from a position of strength."
+},
+{
+"q": "Why was the escape so slow?",
+"a": "They travelled in a huge, heavily loaded coach, left later than planned and lost more time on the road. Cavalry detachments posted along the route to protect them gave up and withdrew when the coach failed to arrive on schedule."
+},
+{
+"q": "What happened to Drouet?",
+"a": "He became a revolutionary hero and was elected to the National Convention, where he voted for the king's death. Later captured by the Austrians, he was freed in 1795 in an exchange that released Louis XVI's daughter, Marie-Thérèse."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226d",
+"topic": "history",
+"title": "The Gunpowder Plot: undone by a letter",
+"level": 1,
+"hook": "Thirty-six barrels of gunpowder sat under Parliament. One anonymous letter gave the game away.",
+"body": "In 1605 a group of Catholic conspirators led by Robert Catesby, furious that James I hadn't eased the persecution of Catholics, planned to blow up the House of Lords at the State Opening of Parliament, killing the king.\n\nThey leased a cellar beneath the Lords and filled it with 36 barrels of gunpowder. But on 26 October Lord Monteagle, a Catholic peer, received an anonymous letter warning him to stay away, because Parliament would 'receive a terrible blow'. He passed it to the government.\n\nAround midnight on 4–5 November, searchers found Guy Fawkes guarding the powder. He was tortured, and most of the plotters were killed or executed. Londoners lit bonfires to celebrate the king's survival, and they still do.",
+"example": "Bonfire Night began as a celebration that the plot failed, not of the plot itself.",
+"fact": "Before every State Opening of Parliament, the Yeomen of the Guard still ceremonially search the cellars of the Palace of Westminster.",
+"quiz": {
+"q": "How was the plot discovered?",
+"opts": [
+"An anonymous letter to Lord Monteagle",
+"A fire in the cellar",
+"Fawkes confessed to a priest",
+"A barrel exploded early"
+],
+"a": 0,
+"why": "Monteagle passed the warning letter to the king's ministers, who ordered a search."
+},
+"followups": [
+{
+"q": "Who wrote the Monteagle letter?",
+"a": "Nobody knows for certain. A favourite suspect is Francis Tresham, one of the plotters and Monteagle's brother-in-law, but he denied it. Some historians suspect Monteagle himself, or even the king's chief minister Robert Cecil, had a hand in it."
+},
+{
+"q": "Why is Guy Fawkes the famous one?",
+"a": "He was the man caught red-handed with the gunpowder, using the alias John Johnson. Fawkes was an explosives expert who had fought for Spain in the Netherlands, but the plot's leader was Robert Catesby."
+},
+{
+"q": "Would the gunpowder have worked?",
+"a": "Probably, if it had been lit. Some accounts say the powder had decayed, but a 2005 test for a television documentary suggested that much gunpowder would have wrecked the Lords chamber and killed those inside."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226e",
+"topic": "history",
+"title": "Kamikaze: the storms that saved Japan",
+"level": 2,
+"hook": "Twice the Mongols sailed to conquer Japan, and twice, the story goes, the wind wrecked them.",
+"body": "Genghis Khan's grandson Kublai ruled China and demanded that Japan submit. When it refused, he invaded in 1274. His troops landed at Hakata Bay on Kyushu but withdrew after a short campaign, and a storm reportedly wrecked many ships.\n\nIn 1281 he tried again with a far larger force, one of the biggest seaborne invasions before modern times. The samurai had built a stone wall along the bay and raided the fleet at night in small boats. Then a typhoon struck and destroyed much of the invasion fleet.\n\nThe Japanese called the storms kamikaze, 'divine wind'. Archaeologists studying wrecks off Takashima have found that many ships were hastily built river boats, badly suited to the open sea.",
+"example": "In 1944–45 Japan revived the name for its suicide pilots, hoping they would save the country as the storms once had.",
+"fact": "Divers off Takashima have found ceramic bombs among the 1281 wrecks: early explosive shells packed with gunpowder.",
+"quiz": {
+"q": "What does 'kamikaze' mean?",
+"opts": [
+"Divine wind",
+"Sacred sword",
+"Rising sun",
+"Empty hand"
+],
+"a": 0,
+"why": "Kami means a god or spirit and kaze means wind."
+},
+"followups": [
+{
+"q": "How big was the 1281 force?",
+"a": "Old sources give huge figures, well over 100,000 men in two fleets, one from Korea and one from southern China. Historians think these numbers are exaggerated, but it was still among the largest naval invasions before the modern era."
+},
+{
+"q": "Did the wall really help?",
+"a": "Yes. Stretches of the defensive wall survive near Fukuoka. It stopped the Mongols landing easily in 1281, so much of their fleet stayed anchored offshore for weeks, where it was exposed when the typhoon hit."
+},
+{
+"q": "Why were the ships so weak?",
+"a": "Kublai had only just conquered southern China and ordered its shipyards to build fast. Studies of the wrecks suggest many were flat-bottomed river craft without proper keels, which would have struggled badly in a typhoon on open water."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226f",
+"topic": "philosophy",
+"title": "Marcus Aurelius: why get out of bed?",
+"level": 2,
+"hook": "The most powerful man in the world wrote himself a pep talk about getting up in the morning.",
+"body": "Book 5 of the Meditations opens with Marcus Aurelius arguing with himself. At dawn, when you don't want to get up, remind yourself that you're rising to do the work of a human being. Was I made, he asks, to lie under the blankets and keep warm?\n\nHe points to plants, sparrows, ants, spiders and bees, each doing its own job in the world. Why shouldn't a human do theirs? For a Stoic, our job is to reason well and serve others.\n\nThe Meditations were never meant for readers. They were private notes, some written on campaign along the Danube. That's what makes them striking: an emperor wrestling with the same morning reluctance as a student facing a 9am.",
+"example": "Next time the alarm goes, try his question: what am I actually for today, and does it involve staying under the duvet?",
+"fact": "Some sections of the Meditations carry notes saying they were written 'among the Quadi' and 'at Carnuntum', places on the Danube frontier where Marcus was at war.",
+"quiz": {
+"q": "What did Marcus compare himself to when urging himself to get up?",
+"opts": [
+"Plants, birds and bees doing their work",
+"Soldiers on parade",
+"Gods on Mount Olympus",
+"Ships waiting for the tide"
+],
+"a": 0,
+"why": "He noted that every living thing does its own work, so he should do his."
+},
+"followups": [
+{
+"q": "Wasn't he just tired?",
+"a": "Probably, at times. He ruled a vast empire through long frontier wars and a deadly plague, and ancient writers say his health was poor. The Meditations show a man using philosophy as daily training to keep going."
+},
+{
+"q": "What is 'the work of a human being' for a Stoic?",
+"a": "Stoics believed humans are rational and social by nature. So our work is to think clearly, act justly and help the wider community, which Marcus calls the common good, rather than chasing comfort or pleasure for its own sake."
+},
+{
+"q": "How did the Meditations survive?",
+"a": "Nobody knows exactly how the private notes were kept after his death in 180. They resurfaced in the Byzantine world and were first printed in 1559, with a Latin translation, and have been popular ever since."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226g",
+"topic": "philosophy",
+"title": "Sartre's student: no rulebook can choose for you",
+"level": 3,
+"hook": "A young man asked Sartre what to do in occupied Paris. Sartre's answer was that nobody could tell him.",
+"body": "In his 1945 lecture 'Existentialism Is a Humanism', Sartre described a student who came to him during the Nazi occupation. His brother had been killed in 1940 and he wanted to escape to England to join the Free French. But his mother lived only for him, and leaving might crush her.\n\nChristian ethics says love your neighbour, but which one? Kant says treat people as ends, but both are ends. Even trusting your feelings fails, because you only learn how strong a feeling is by acting on it.\n\nSartre told him: 'You are free, therefore choose, that is to say, invent.' Even picking an adviser is a choice, since you usually know what they'll say. For Sartre, values aren't found first and followed later; we create them by choosing.",
+"example": "Asking the friend you know will say 'follow your heart' isn't avoiding the decision; on Sartre's view, you've already made it.",
+"fact": "The lecture drew such a crowd in October 1945 that people reportedly fainted in the crush, and it became one of the best-known talks in modern philosophy.",
+"quiz": {
+"q": "What was Sartre's advice to the student?",
+"opts": [
+"You are free, so choose",
+"Stay with your mother",
+"Join the Free French",
+"Ask a priest"
+],
+"a": 0,
+"why": "Sartre argued no theory could decide for him; he had to choose and own it."
+},
+"followups": [
+{
+"q": "Isn't that a cop-out?",
+"a": "Critics thought so, and Sartre later had doubts about the lecture. But his point was that no theory can settle a clash between two real duties. Pretending a rule decides for you would be bad faith, dodging responsibility for a choice that's yours."
+},
+{
+"q": "What did the student choose?",
+"a": "Sartre doesn't say. The story is left open on purpose, because his point is that there was no right answer to look up, only a decision the student would have to make and take responsibility for."
+},
+{
+"q": "How does this link to 'existence precedes essence'?",
+"a": "Because Sartre thought there's no fixed human nature or divine plan, there's no pre-written answer about what someone in the student's position should do. Each choice also shapes what kind of person he becomes."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226h",
+"topic": "psychology",
+"title": "The backfire effect: the myth about myths",
+"level": 2,
+"hook": "A famous study suggested correcting false beliefs can make people believe them more. Bigger studies mostly couldn't find it.",
+"body": "In 2010 political scientists Brendan Nyhan and Jason Reifler showed people mock news articles containing a false claim, some with a correction. Among some strongly committed readers, the correction seemed to strengthen the false belief. The 'backfire effect' spread fast: facts, it seemed, could make things worse.\n\nThen Thomas Wood and Ethan Porter tested 52 issues on more than 10,000 people and found corrections usually moved beliefs towards the truth, even among strong partisans. Nyhan himself has since said backfire appears to be rare.\n\nThe catch is that corrections often fade, and people can accept a fact yet keep their wider view. Facts help, but they don't do everything.",
+"example": "Tell a friend a viral quote is fake and they'll usually believe you, though they may still like the politician it was pinned on.",
+"fact": "The clearest backfire result in the original study involved a correction about weapons of mass destruction in Iraq.",
+"quiz": {
+"q": "What did larger later studies find about corrections?",
+"opts": [
+"They usually moved beliefs towards the truth",
+"They nearly always backfired",
+"They had no effect at all",
+"They only worked on undecided people"
+],
+"a": 0,
+"why": "Wood and Porter found backfire was rare and corrections generally worked."
+},
+"followups": [
+{
+"q": "Why did the backfire idea spread so fast?",
+"a": "It was a surprising, slightly gloomy story that seemed to explain political polarisation. Ironically, the claim that corrections don't work became a sticky belief itself, repeated in books and articles long after newer studies cast doubt on it."
+},
+{
+"q": "So why do people stay stubborn?",
+"a": "Corrections can wear off over time, and accepting one fact doesn't mean changing a whole view. People may agree a claim was false yet keep supporting the same side, because their wider opinion rests on values and identity, not that single fact."
+},
+{
+"q": "What's the best way to correct someone?",
+"a": "Researchers often suggest offering a clear alternative explanation rather than just saying 'that's wrong', and not repeating the myth more than needed. A trusted messenger from someone's own side also tends to be more persuasive."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226i",
+"topic": "psychology",
+"title": "Chunking: how one man remembered 80 digits",
+"level": 2,
+"hook": "A student with an ordinary memory trained himself to recall around 80 random digits by thinking about running.",
+"body": "In 1956 psychologist George Miller published a famous paper, 'The Magical Number Seven, Plus or Minus Two'. Most people can hold only about seven items in short-term memory, and later research suggests nearer four.\n\nThe trick is what counts as an item. In the late 1970s William Chase and Anders Ericsson trained a student known as SF. His digit span started at about seven. A keen runner, he began grouping digits into race times: 3492 became 'three minutes 49.2 seconds, nearly a world-record mile'. After more than 200 hours of practice he could recall around 80 digits.\n\nHe hadn't grown his memory. He had learned to pack more into each chunk.",
+"example": "A phone number like 07700900123 is far easier as three chunks: 07700, 900, 123.",
+"fact": "When SF was tested on letters instead of digits, his memory span dropped back to about six items.",
+"quiz": {
+"q": "How did SF remember long strings of digits?",
+"opts": [
+"By turning them into running times",
+"By repeating them aloud",
+"By picturing colours",
+"By writing them on his hand"
+],
+"a": 0,
+"why": "He recoded groups of digits as race times he already understood."
+},
+"followups": [
+{
+"q": "Is the magic number really seven?",
+"a": "Miller's seven was partly playful. Later work, notably by Nelson Cowan, suggests that when people can't rehearse or chunk, the real limit is about three to five items. What feels like seven usually involves some chunking already."
+},
+{
+"q": "How do experts use chunking?",
+"a": "Chess masters can glance at a position from a real game and rebuild it almost perfectly, because they see familiar patterns rather than separate pieces. When pieces are placed randomly, most of their advantage vanishes."
+},
+{
+"q": "Can I use it for revision?",
+"a": "Yes. Group facts into meaningful clusters, link new ideas to things you already know well, and build acronyms or stories. Chunking works best when the groups mean something to you, just as running times meant something to SF."
+}
+],
+"added": "2026-12-26"
+},
+{
+"id": "x20261226j",
+"topic": "politics",
+"title": "The Thirty Tyrants: when Athens lost its democracy",
+"level": 1,
+"hook": "After losing a 27-year war, Athens let 30 men take charge. Within a year they were infamous.",
+"body": "In 404 BC Athens surrendered to Sparta, ending the Peloponnesian War. With Spartan backing, a board of 30 Athenians was appointed to rewrite the laws. They became known as the Thirty Tyrants.\n\nLed by the ruthless Critias, they shrank the citizen body to 3,000 favoured men, disarmed the rest and executed opponents. Ancient writers say about 1,500 people were killed. They even ordered Socrates and four others to arrest an innocent man, Leon of Salamis. Socrates simply went home.\n\nExiled democrats fought back, Critias died in battle and democracy returned in 403 BC with an amnesty forbidding revenge for past wrongs. The episode still fuels debate about how democracies fall and how they heal.",
+"example": "Countries emerging from dictatorship often face Athens' choice: punish everyone involved, or forgive to keep the peace.",
+"fact": "Critias, leader of the Thirty, was a relative of Plato and had once been one of Socrates' companions.",
+"quiz": {
+"q": "What did Socrates do when ordered to arrest Leon of Salamis?",
+"opts": [
+"He went home",
+"He made the arrest",
+"He fled Athens",
+"He warned Sparta"
+],
+"a": 0,
+"why": "Socrates refused by simply walking away, and said later he might have been killed for it."
+},
+"followups": [
+{
+"q": "Why did Sparta back the Thirty?",
+"a": "Sparta wanted a friendly, weakened Athens after decades of war. A narrow group that depended on Spartan support seemed safer than a democracy that might rebuild its navy. A Spartan garrison even occupied the Acropolis to protect the Thirty."
+},
+{
+"q": "How was democracy restored?",
+"a": "The exiled general Thrasybulus seized the fort of Phyle with a small band, then moved on the port of Piraeus, where Critias was killed in the fighting. The Spartan king Pausanias then helped negotiate a settlement, and democracy returned in 403 BC."
+},
+{
+"q": "Did the amnesty work?",
+"a": "Largely, yes: Athens stayed a democracy for most of the next 80 years. But some historians argue bitterness lingered, and that Socrates' trial in 399 BC partly reflected anger that men linked to him, like Critias, had led the Thirty."
+}
+],
+"added": "2026-12-26"
 }
 ]
 }

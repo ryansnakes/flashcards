@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "quick": [
 {
 "id": "qf1",
@@ -9389,6 +9389,250 @@
 "example": "The meeting turned fractious once someone raised the question of who would lead.",
 "origin": "Probably from 'fraction' in its old sense of discord, on the pattern of 'factious'.",
 "added": "2026-12-25"
+},
+{
+"id": "q20261226a",
+"topic": "politics",
+"type": "myth",
+"text": "Winston Churchill popularised the phrase 'iron curtain' in a 1946 speech in Fulton, Missouri.",
+"answer": true,
+"why": "He said an iron curtain had descended across Europe. Others had used the phrase before, but his speech made it famous.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226b",
+"topic": "science",
+"type": "myth",
+"text": "Bats are blind.",
+"answer": false,
+"why": "No bat species is blind. Many hunt by echolocation at night, but they can all see, and some fruit bats have excellent eyesight.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226c",
+"topic": "history",
+"type": "myth",
+"text": "Hadrian's Wall marks the border between England and Scotland.",
+"answer": false,
+"why": "The wall lies entirely in England, and in places it runs well south of the modern border.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226d",
+"topic": "history",
+"type": "myth",
+"text": "The name 'Dracula' means 'son of Dracul', after Vlad the Impaler's father.",
+"answer": true,
+"why": "Vlad III's father, Vlad II, was called Dracul after joining the Order of the Dragon. Bram Stoker borrowed the name for his 1897 novel.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226e",
+"topic": "history",
+"type": "myth",
+"text": "Christopher Columbus died believing he had reached Asia.",
+"answer": true,
+"why": "He made four voyages and, until his death in 1506, insisted the lands he had found were part of Asia.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226f",
+"topic": "history",
+"type": "pick",
+"q": "Which Roman general earned the nickname 'Africanus' for defeating Hannibal?",
+"opts": [
+"Scipio",
+"Pompey",
+"Marius"
+],
+"a": 0,
+"why": "Scipio beat Hannibal at Zama in 202 BC, ending the Second Punic War.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226g",
+"topic": "politics",
+"type": "pick",
+"q": "Guess the number: how many amendments make up the US Bill of Rights?",
+"opts": [
+"10",
+"12",
+"27"
+],
+"a": 0,
+"why": "The first ten amendments to the Constitution, ratified in 1791, are the Bill of Rights. 27 is the total number of amendments today.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226h",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Great Fire of Rome",
+"The opening of the Colosseum"
+],
+"a": 0,
+"why": "The fire was in AD 64 under Nero; the Colosseum opened in AD 80, partly on land Nero had taken for his palace.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226i",
+"topic": "psychology",
+"type": "pick",
+"q": "Guess the number: the 1971 Stanford Prison Experiment was planned for two weeks. How many days did it last?",
+"opts": [
+"6",
+"10",
+"14"
+],
+"a": 0,
+"why": "Philip Zimbardo stopped it after six days, after Christina Maslach, then his girlfriend, objected to what she saw.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226j",
+"topic": "history",
+"type": "pick",
+"q": "Which empire did Suleiman the Magnificent rule?",
+"opts": [
+"Ottoman",
+"Mughal",
+"Persian"
+],
+"a": 0,
+"why": "Suleiman ruled the Ottoman Empire from 1520 to 1566, longer than any other sultan.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226k",
+"topic": "philosophy",
+"type": "wow",
+"text": "Bertrand Russell and Alfred North Whitehead's Principia Mathematica builds up logic so carefully that its groundwork for proving 1 + 1 = 2 arrives hundreds of pages in.",
+"why": "They were trying to show that mathematics could be derived from pure logic, one painstaking step at a time.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226l",
+"topic": "politics",
+"type": "wow",
+"text": "Until 1872, British voters usually declared their votes out loud in public, so anyone could see who they backed.",
+"why": "The Ballot Act of 1872 introduced the secret ballot for parliamentary elections.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226m",
+"topic": "history",
+"type": "wow",
+"text": "In 1581 Ivan the Terrible struck his own son and heir with his staff in a rage, fatally wounding him.",
+"why": "The death, later painted by Ilya Repin, left Russia without a strong heir and helped pave the way to the 'Time of Troubles'.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226n",
+"topic": "politics",
+"type": "wow",
+"text": "In June 1940, as France was collapsing, Britain offered to merge with it, with shared citizenship and a single war cabinet.",
+"why": "Churchill backed the Declaration of Union, but the French government rejected it and soon sought an armistice with Germany.",
+"added": "2026-12-26"
+},
+{
+"id": "q20261226o",
+"topic": "philosophy",
+"type": "wow",
+"text": "Ludwig Wittgenstein finished his first book, the Tractatus, while serving in the Austrian army in the First World War, and had the manuscript with him when he was taken prisoner in Italy.",
+"why": "From the prison camp he sent a copy to Bertrand Russell. It was published in 1921.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226a",
+"topic": "politics",
+"type": "word",
+"word": "Proscription",
+"pos": "noun",
+"defn": "The official banning or condemning of a person, group or practice, historically by publicly listing people as outlaws.",
+"wrong": [
+"A formal written instruction from a doctor for a particular medicine.",
+"A legal right to land gained through long, unchallenged use of it."
+],
+"example": "The new regime's proscription of opposition parties left voters with only one name on the ballot.",
+"origin": "From Latin proscribere, 'to publish in writing'; in 82 BC Sulla posted lists of enemies who could be killed on sight.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226b",
+"topic": "politics",
+"type": "word",
+"word": "Diktat",
+"pos": "noun",
+"defn": "A harsh order or settlement imposed by a ruler or victor without the consent of those affected.",
+"wrong": [
+"A formal vote taken in parliament without any debate beforehand.",
+"A speech read aloud word for word from a prepared script."
+],
+"example": "Critics called the new rules a diktat from headquarters, since nobody had been consulted.",
+"origin": "German for 'something dictated'; many Germans used it for the Treaty of Versailles, which they saw as imposed on them.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226c",
+"topic": "politics",
+"type": "word",
+"word": "Ad hominem",
+"pos": "adjective",
+"defn": "Directed against a person's character or motives rather than the argument they are making.",
+"wrong": [
+"Appealing to what most people already believe in order to win a debate.",
+"Based on a long series of examples rather than a single principle."
+],
+"example": "Calling the minister a hypocrite was an ad hominem attack that dodged her actual proposal.",
+"origin": "Latin for 'to the person'.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226d",
+"topic": "words",
+"type": "word",
+"word": "Otiose",
+"pos": "adjective",
+"defn": "Serving no practical purpose; unnecessary or redundant.",
+"wrong": [
+"Hard-working and constantly busy with useful tasks.",
+"Written in a showy style meant to impress the reader."
+],
+"example": "The editor cut the otiose final paragraph, which only repeated the introduction.",
+"origin": "From Latin otiosus, 'at leisure', from otium, 'leisure'.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226e",
+"topic": "words",
+"type": "word",
+"word": "Mawkish",
+"pos": "adjective",
+"defn": "Sentimental in an exaggerated or sickly way.",
+"wrong": [
+"Clumsy and awkward in movement or speech.",
+"Quietly sad in a dignified, restrained way."
+],
+"example": "With its swelling violins and tearful hugs, the film's final scene struck critics as mawkish.",
+"origin": "From an old word 'mawk', meaning maggot; it first meant 'feeling sick' before it came to mean sickly sentiment.",
+"added": "2026-12-26"
+},
+{
+"id": "w20261226f",
+"topic": "words",
+"type": "word",
+"word": "Lassitude",
+"pos": "noun",
+"defn": "A state of physical or mental tiredness and lack of energy.",
+"wrong": [
+"A relaxed attitude towards rules and standards.",
+"A wide stretch of open, flat country."
+],
+"example": "A week of late nights left him in a lassitude that no amount of coffee could shift.",
+"origin": "From Latin lassitudo, from lassus, 'weary'.",
+"added": "2026-12-26"
 }
 ]
 }
