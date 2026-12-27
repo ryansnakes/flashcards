@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -15578,6 +15578,372 @@
 }
 ],
 "added": "2026-12-26"
+},
+{
+"id": "x20261227a",
+"topic": "news",
+"title": "Boxing Day hunts face a new ban",
+"level": 1,
+"hook": "More than 100 hunts rode out on Boxing Day, and this year many were also protesting.",
+"body": "Boxing Day is the biggest day of the hunting calendar, and more than 100 hunts met across the country. This year there was an edge: Andy Burnham's Labour government has promised to ban trail hunting, and hunt supporters used the meets to push back.\n\nHunting foxes with dogs has been illegal in England and Wales since 2005. Hunts now follow trails, a scent laid along a route. Critics say this is often a cover for chasing real foxes and that prosecutions are rare. Supporters say trail hunting is legal, keeps rural traditions and communities alive, and that a ban is unnecessary.\n\nA government consultation drew 184,000 responses, but no bill has appeared yet. Ministers are expected to set out their next steps in the new year.",
+"example": "At one meet, Will Bryer, joint master of the Duke of Beaufort Hunt, told supporters: 'Christmas survived Cromwell. Boxing Day will survive Burnham.'",
+"fact": "The Hunting Act 2004 only became law after the government used the rarely invoked Parliament Act to override the House of Lords.",
+"quiz": {
+"q": "Since when has hunting foxes with dogs been illegal in England and Wales?",
+"opts": [
+"1985",
+"2005",
+"2015",
+"2024"
+],
+"a": 1,
+"why": "The Hunting Act 2004 came into force in February 2005."
+},
+"followups": [
+{
+"q": "What exactly is trail hunting?",
+"a": "Hunts lay a scent along a route and the hounds follow it, with riders behind, much like a traditional hunt but with no live animal as the target. Opponents argue hounds can easily pick up a real fox's scent instead; hunts say such incidents are accidents."
+},
+{
+"q": "Why is the ban taking so long?",
+"a": "Ministers held a consultation earlier this year on how to make a ban effective and enforceable, and have not yet replied to it. Some Labour MPs worry the government could run out of time before the next election or quietly drop the pledge. The government says it is moving to ban trail hunting."
+},
+{
+"q": "What does each side argue?",
+"a": "Supporters, such as the Countryside Alliance, say trail hunting is a legal activity and part of rural heritage and community life, and call a ban unnecessary and unjustified. Opponents, including the League Against Cruel Sports and some Labour MPs, say it is a smokescreen for illegal hunting and that loopholes make the current law hard to enforce."
+}
+],
+"added": "2026-12-27",
+"sources": [
+{
+"name": "Newswav (from The Independent): Boxing Day hunts 'will survive Burnham'",
+"url": "https://newswav.com/article/boxing-day-hunts-will-survive-burnham-as-prime-minister-eyes-new-ban-A2612_Ini28z"
+}
+]
+},
+{
+"id": "x20261227b",
+"topic": "history",
+"title": "Cleopatra smuggles herself to Caesar",
+"level": 2,
+"hook": "Locked out of her own palace, the 21-year-old queen had herself carried in like luggage.",
+"body": "In 48 BC Julius Caesar arrived in Alexandria chasing his rival Pompey, and found Egypt in a civil war of its own. Cleopatra, about 21, had been pushed out by the advisers of her younger brother, Ptolemy XIII, whose troops blocked her way back.\n\nSo she had herself smuggled in. According to Plutarch, a Sicilian ally called Apollodorus rowed her to the palace at dusk, tied her inside a bedding sack and carried her through the gates on his shoulder, straight to Caesar. The famous rolled-up carpet comes from later retellings and films.\n\nCaesar, in his early fifties, was charmed by her nerve. He backed her claim and fought a dangerous war in the city's streets. Within months her brother was dead and Cleopatra was queen.",
+"example": "The next morning Ptolemy XIII found his sister already at Caesar's side; within months he had drowned in the Nile during the fighting.",
+"fact": "During the street fighting in Alexandria, Caesar reportedly had to swim for his life across the harbour, holding his papers above the water.",
+"quiz": {
+"q": "According to Plutarch, how was Cleopatra smuggled to Caesar?",
+"opts": [
+"Rolled in a carpet",
+"Tied inside a bedding sack",
+"Disguised as a soldier",
+"Hidden in a grain cart"
+],
+"a": 1,
+"why": "Plutarch describes a bedding sack; the carpet is a later embellishment."
+},
+"followups": [
+{
+"q": "Why was Caesar in Egypt at all?",
+"a": "After beating Pompey at Pharsalus in 48 BC, Caesar chased him to Egypt. Ptolemy's advisers had Pompey killed as he landed, hoping to please Caesar, but it horrified him. Caesar stayed on to settle the royal quarrel, which drew him into a war in Alexandria."
+},
+{
+"q": "Did Cleopatra and Caesar have a child?",
+"a": "Yes: a son, Ptolemy Caesar, nicknamed Caesarion, 'little Caesar', born in 47 BC. Cleopatra presented him as Caesar's son, but Caesar's will named his great-nephew Octavian as heir instead. After Cleopatra's death in 30 BC, Octavian had the teenage Caesarion killed."
+},
+{
+"q": "What happened to Cleopatra after Caesar died?",
+"a": "She was in Rome at the Ides of March in 44 BC and soon returned to Egypt. She later allied with Mark Antony, but their fleet lost to Octavian at Actium in 31 BC. As Octavian closed in on Alexandria the next year, both took their own lives."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227c",
+"topic": "history",
+"title": "Thermidor: the day the Terror turned on Robespierre",
+"level": 2,
+"hook": "Robespierre warned of traitors in the room, and every deputy wondered if he meant them.",
+"body": "By July 1794 Maximilien Robespierre, nicknamed 'the Incorruptible', was the leading figure on the Committee of Public Safety, and the guillotine was busier than ever. On 26 July he gave a long speech to the National Convention warning of traitors among the deputies, but refused to name them.\n\nThat was his mistake. Every deputy who feared being on the list now had a reason to strike first. The next day, 9 Thermidor in the revolutionary calendar, they shouted him down with cries of 'Down with the tyrant!' and voted for his arrest.\n\nThat night troops stormed the Paris city hall where he had taken refuge. Robespierre was shot in the jaw, possibly by his own hand. The following evening he was guillotined, and the Terror soon wound down.",
+"example": "As Robespierre struggled to speak in the uproar, one deputy reportedly shouted that it was the blood of Danton, whom he had sent to the guillotine, choking him.",
+"fact": "The revolutionaries renamed the months: Thermidor, their high-summer month, comes from the Greek word for heat.",
+"quiz": {
+"q": "What turned the Convention against Robespierre in July 1794?",
+"opts": [
+"He threatened unnamed traitors among the deputies",
+"He tried to crown himself king",
+"He lost a war with Austria",
+"He fled Paris in disguise"
+],
+"a": 0,
+"why": "By refusing to name names, he made every nervous deputy feel threatened."
+},
+"followups": [
+{
+"q": "Did Robespierre try to kill himself?",
+"a": "Nobody is sure. A young gendarme, Charles-André Merda, later claimed he fired the shot; others think Robespierre fired the pistol himself. Either way, he spent his last hours lying on a table with his shattered jaw bandaged, barely able to speak, before being taken to the guillotine."
+},
+{
+"q": "What was the Terror?",
+"a": "Roughly from September 1793 to July 1794, the revolutionary government used emergency courts to try suspected enemies of the Republic. Around 17,000 people were officially executed across France, and many more died in prison or without trial. Its leaders argued a Republic at war abroad and facing revolt at home needed it to survive."
+},
+{
+"q": "What happened after Thermidor?",
+"a": "In the 'Thermidorian Reaction' the Jacobin Club was closed and many of the Terror's enforcers were punished. A new constitution in 1795 created the Directory, a five-man executive. Its weakness and unpopularity helped open the door to Napoleon Bonaparte's coup in 1799."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227d",
+"topic": "history",
+"title": "Malta 1565: the siege Europe held its breath for",
+"level": 2,
+"hook": "A tiny fort expected to fall in days held out for a month, and the siege turned savage.",
+"body": "In May 1565 a huge Ottoman fleet sent by Suleiman the Magnificent arrived off Malta. Defending it were the Knights of St John, a crusading order, with Maltese soldiers and civilians: a few thousand people against an army many times larger. Their leader, Grand Master Jean de Valette, was about 70.\n\nThe small Fort St Elmo was expected to fall within days. It held for about a month. The siege turned brutal: the Ottomans floated the bodies of dead knights across the harbour, and Valette answered by firing the heads of prisoners back from his cannons.\n\nThe defenders clung on through the summer heat until a relief army landed from Sicily in September. The Ottomans sailed away, and Malta's new capital was named Valletta after the old Grand Master.",
+"example": "The great Ottoman corsair commander Turgut Reis, known in Europe as Dragut, was mortally wounded by a cannon shot during the attack on St Elmo.",
+"fact": "Malta still marks the end of the siege with a national holiday every 8 September.",
+"quiz": {
+"q": "Which small fort held out for about a month instead of a few days?",
+"opts": [
+"Fort St Elmo",
+"Fort St Angelo",
+"Fort Ricasoli",
+"Fort Manoel"
+],
+"a": 0,
+"why": "Fort St Elmo's long resistance cost the Ottomans precious weeks and many men."
+},
+"followups": [
+{
+"q": "Who were the Knights of St John?",
+"a": "They began in Jerusalem during the crusades as the Hospitallers, caring for sick pilgrims, and became a military order. After Suleiman drove them out of Rhodes in 1522, they were given Malta in 1530. Their eight-pointed cross is still known as the Maltese cross."
+},
+{
+"q": "Why did Suleiman want Malta?",
+"a": "It sits in the middle of the Mediterranean between Sicily and North Africa. Taking it would give the Ottomans a base to strike at Sicily and Italy, and remove the Knights, whose galleys kept raiding Ottoman ships. Suleiman had already beaten them once, at Rhodes."
+},
+{
+"q": "Was it really a turning point?",
+"a": "Historians debate it. It ended the Ottoman push into the western Mediterranean for a time and was a huge morale boost for Catholic Europe. But the Ottoman Empire stayed a great power for well over a century, and the naval battle of Lepanto in 1571 was a bigger defeat at sea."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227e",
+"topic": "history",
+"title": "Myeongnyang: 13 ships against 133",
+"level": 1,
+"hook": "Korea's navy had just been destroyed, and its best admiral had been in prison. Then he won anyway.",
+"body": "In 1597 Korea's navy had just been wiped out by Japanese invaders. Admiral Yi Sun-sin, its best commander, had been arrested on the king's orders after rivals at court accused him, and his replacement sailed into disaster. Recalled in a hurry, Yi found he had about a dozen warships left. 'I still have twelve ships,' he wrote to the king.\n\nHe chose his battlefield carefully: the Myeongnyang Strait, a narrow channel where the tide races through. A Japanese fleet of more than 130 warships couldn't use its numbers there, crowded together in the current.\n\nAt first Yi's flagship held the front almost alone, until his other ships joined in. By evening around 30 Japanese ships had been sunk or crippled, and Yi had not lost a single ship.",
+"example": "When some of his captains hung back, Yi signalled them forward and warned one that fleeing would mean execution under military law.",
+"fact": "Yi kept a war diary, the Nanjung Ilgi, which is now on UNESCO's Memory of the World register.",
+"quiz": {
+"q": "Why did Yi choose the Myeongnyang Strait?",
+"opts": [
+"Its narrow channel and fierce currents cancelled out the enemy's numbers",
+"It was close to the Korean capital",
+"It was too shallow for any ships to sink",
+"It was guarded by a fortress full of cannons"
+],
+"a": 0,
+"why": "In a tight channel, only a few Japanese ships could fight at once."
+},
+"followups": [
+{
+"q": "Who was Admiral Yi?",
+"a": "Yi Sun-sin (1545–1598) commanded Korea's navy during the Japanese invasions of 1592–98 and won battle after battle, famously using armoured 'turtle ships' in the early years. In Korea he's a national hero, and his statue stands in the heart of Seoul."
+},
+{
+"q": "How did he die?",
+"a": "At the Battle of Noryang in December 1598, as Japanese forces were leaving Korea, Yi was hit by a bullet. He reportedly told those around him to hide his death so the fight wouldn't falter: 'The battle is at its height; do not announce my death.' The battle was won."
+},
+{
+"q": "Why had Japan invaded Korea?",
+"a": "Toyotomi Hideyoshi, who had just unified Japan, wanted to conquer Ming China and demanded to march through Korea. When Korea refused, he invaded in 1592 and again in 1597. Ming China sent armies to help Korea, and the war ended after Hideyoshi died in 1598."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227f",
+"topic": "philosophy",
+"title": "Thales: the first philosopher fell down a well",
+"level": 1,
+"hook": "Western philosophy starts with a man who said everything is water, then tripped over his own feet.",
+"body": "Thales of Miletus, who lived in the 6th century BC on what is now Turkey's coast, is often called the first Western philosopher. His big idea sounds strange: everything is made of water.\n\nWhat mattered was the method. Instead of explaining the world through the moods of gods, Thales looked for one natural substance behind everything. Water can be solid, liquid or vapour, life needs it, and the land seemed to float on it. He was wrong, but asking 'what is everything made of?' started a line of thought that leads to atoms and physics.\n\nHe also gave philosophers their oldest stereotype. Plato tells how Thales, gazing at the stars, fell into a well, and a witty servant girl laughed that he was so keen to know the heavens he couldn't see what was at his feet.",
+"example": "His successor Anaximander disagreed and proposed a boundless, undefined stuff called the 'apeiron', so philosophy's first argument began almost at once.",
+"fact": "Aristotle reports that Thales believed magnets have souls, because they can make iron move.",
+"quiz": {
+"q": "What did Thales think everything was made of?",
+"opts": [
+"Water",
+"Fire",
+"Air",
+"Atoms"
+],
+"a": 0,
+"why": "Thales picked water, perhaps because it changes form and life depends on it."
+},
+"followups": [
+{
+"q": "Why does a wrong answer count as philosophy?",
+"a": "Because of how he got there: by seeking natural causes and giving reasons others could question, not by telling myths. Later thinkers criticised him and offered air, fire or atoms instead. That habit of open argument about nature is the seed of both philosophy and science."
+},
+{
+"q": "Is the well story true?",
+"a": "Probably not literally. Plato tells it in the Theaetetus, written about two centuries later, to make a point about philosophers being mocked for ignoring everyday life. Other ancient stories show a very practical Thales: Herodotus even reports a tale that he helped an army cross a river by diverting it."
+},
+{
+"q": "Did he really predict an eclipse?",
+"a": "Herodotus says Thales foretold the year of a solar eclipse that halted a battle between the Lydians and the Medes, usually dated to 585 BC. Modern scholars doubt he could have predicted it precisely, but the story made him famous as a wise man."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227g",
+"topic": "philosophy",
+"title": "Plato's divided line: the ladder before the cave",
+"level": 3,
+"hook": "Just before the cave, Plato draws a single line that maps every level of reality.",
+"body": "Just before the cave in the Republic, Plato offers a less famous picture: a line cut into four parts, each a level of how clearly we grasp what's real.\n\nAt the bottom are images: shadows, reflections, pictures. Above them are physical things, the objects those images copy. Next come mathematical ideas, like the perfect triangle a geometer reasons about while drawing a wonky one. At the top are the Forms, such as Justice or the Good itself, grasped by pure reasoning.\n\nThe point is a ratio: each level is to the one above as a reflection is to the thing reflected. The cave then turns this ladder into a story, as a prisoner who has only seen shadows is freed and climbs, step by painful step, into the sunlight.",
+"example": "A maths student who sketches a lopsided circle can still prove truths about the perfect circle, which Plato took as a sign the mind can reach things the eyes cannot.",
+"fact": "Plato's Academy is said to have had 'Let no one ignorant of geometry enter' over its door, though the story appears only in much later sources.",
+"quiz": {
+"q": "On the divided line, what sits at the very top?",
+"opts": [
+"The Forms",
+"Physical objects",
+"Mathematical ideas",
+"Shadows and reflections"
+],
+"a": 0,
+"why": "The Forms, grasped by reason alone, are for Plato the most real things of all."
+},
+"followups": [
+{
+"q": "What are the four stages called?",
+"a": "Plato names four states of mind: imagination (eikasia) for images, belief (pistis) for physical things, thought (dianoia) for mathematics, and understanding (noesis) for the Forms. The bottom two together count as mere opinion; the top two count as knowledge."
+},
+{
+"q": "How does the line connect to the cave?",
+"a": "They are meant to be read together. The shadows on the cave wall match images; the objects carried past the fire match physical things; the reflections and real things outside match mathematics and the Forms. The sun stands for the Form of the Good, which Plato has just compared to the sun."
+},
+{
+"q": "Why is mathematics below the Forms?",
+"a": "Because mathematicians start from assumptions they take for granted and lean on visible diagrams. Plato thought true understanding climbs to a first principle, the Good, without relying on images at all. Mathematics is the bridge, training the mind to look past the senses."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227h",
+"topic": "psychology",
+"title": "The cocktail party effect: how you hear your name",
+"level": 1,
+"hook": "You're ignoring every voice in a crowded room, until one says your name.",
+"body": "You're at a loud party, deep in conversation, tuning out dozens of voices. Then someone across the room says your name and you hear it instantly. How, if you weren't listening?\n\nIn 1953 the British scientist Colin Cherry played people a different message in each ear and asked them to repeat just one. They managed it, but remembered almost nothing of the other ear, often not even noticing when it switched language. Attention works like a spotlight.\n\nYet the spotlight isn't sealed. In 1959 Neville Moray found that about a third of people noticed their own name in the ignored ear. Your brain quietly scans the voices you 'aren't hearing' for anything that matters, and your name is near the top of the list.",
+"example": "It's the same reason you can zone out of a lecture yet snap to attention the moment the lecturer says 'this will be in the exam'.",
+"fact": "In Cherry's experiments, people usually did notice when the ignored voice changed from a man's to a woman's, even though they couldn't say what either had said.",
+"quiz": {
+"q": "In Moray's 1959 study, what did people often notice in the ignored ear?",
+"opts": [
+"Their own name",
+"A change of topic",
+"Every tenth word",
+"A joke"
+],
+"a": 0,
+"why": "About a third of listeners caught their own name, showing ignored speech is still partly processed."
+},
+"followups": [
+{
+"q": "Do we process everything we ignore?",
+"a": "Not fully. Psychologists long argued over whether we filter sounds before or after working out their meaning. The answer seems flexible: when your attention is heavily loaded, little gets through; when it's lighter, more meaning leaks in, such as your name."
+},
+{
+"q": "Why is your own name so special?",
+"a": "It's one of the most practised and personally important sounds you know, so the brain keeps a low threshold for detecting it. Studies have found that hearing your own name triggers a distinctive brain response, even during sleep."
+},
+{
+"q": "How can I hear better in a noisy room?",
+"a": "Face the person you're talking to: watching their lips gives your brain extra information it blends with the sound. Moving closer and putting the noise behind you also helps. That's why conversations feel harder when you can't see the speaker's face."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227i",
+"topic": "psychology",
+"title": "Alien hand: when your hand has a mind of its own",
+"level": 3,
+"hook": "Imagine one hand buttoning your shirt while the other undoes it.",
+"body": "Imagine your left hand undoing your shirt while your right hand buttons it up. For a small number of people with brain damage, this really happens. It's called alien hand syndrome.\n\nIt most often follows damage to the corpus callosum, the bridge between the brain's two halves, or to areas at the front that plan movement, sometimes after a stroke or surgery. The hand moves with purpose: it grabs objects, tugs at clothes, even interferes with the other hand. Yet the person feels they aren't the one doing it.\n\nThat's what makes it fascinating. It pulls apart two things we assume always go together: a movement made by your brain, and the feeling that you made it. That sense of agency, it turns out, is something the brain builds.",
+"example": "Patients have described their hand reaching out to grab things or people nearby, and having to restrain it with the other hand.",
+"fact": "It's sometimes nicknamed 'Dr Strangelove syndrome', after the Peter Sellers film character whose gloved hand keeps trying to make a Nazi salute.",
+"quiz": {
+"q": "Damage to which brain structure is often linked to alien hand syndrome?",
+"opts": [
+"The corpus callosum",
+"The cerebellum",
+"The hippocampus",
+"The amygdala"
+],
+"a": 0,
+"why": "The corpus callosum links the two hemispheres, which normally coordinate the hands."
+},
+"followups": [
+{
+"q": "Can it be treated?",
+"a": "There's no single cure, but it often eases over time, especially after a stroke, as the brain adapts. People manage it by keeping the hand busy, such as by holding an object, or by using spoken commands and visual cues. It's rare, so most evidence comes from individual case reports."
+},
+{
+"q": "How is it linked to split brains?",
+"a": "Split-brain patients had their corpus callosum cut to control severe epilepsy. Some briefly showed 'intermanual conflict', with one hand undoing what the other did, because each hemisphere controls the opposite hand and they could no longer coordinate as usual."
+},
+{
+"q": "What does it say about free will?",
+"a": "It shows that the feeling of 'I did that' is separate from the movement itself. Psychologists such as Daniel Wegner argued the brain infers authorship by matching intentions to outcomes. Philosophers still debate whether that makes conscious will an illusion or simply a monitoring system."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227j",
+"topic": "politics",
+"title": "The Great Compromise: why small states get two senators",
+"level": 2,
+"hook": "America's Constitution nearly collapsed over one question: should Delaware count as much as Virginia?",
+"body": "In the summer of 1787, the delegates drafting the US Constitution in Philadelphia nearly broke apart over one question: how should states be represented? Big states such as Virginia wanted seats by population. Small states such as Delaware feared being swallowed and wanted every state equal.\n\nThe deadlock broke with a plan championed by Connecticut's delegates, including Roger Sherman. Congress would have two chambers: the House of Representatives, with seats by population, and the Senate, with two members per state whatever its size. It passed by a single state's vote.\n\nIt still shapes America today. Wyoming and California each have two senators, though California has more than 60 times as many people. Defenders say it protects smaller states and the federal balance; critics say it gives some voters far more weight than others.",
+"example": "Delaware's Gunning Bedford warned the large states that if pushed too far, the small states might find 'some foreign ally of more honour and good faith' to take them by the hand.",
+"fact": "Article V of the Constitution says no state can lose its equal vote in the Senate without its own consent.",
+"quiz": {
+"q": "Under the Great Compromise, how are seats in the US Senate shared?",
+"opts": [
+"Two per state, whatever its size",
+"By population",
+"By land area",
+"One per state"
+],
+"a": 0,
+"why": "The House is based on population; the Senate gives every state two seats."
+},
+"followups": [
+{
+"q": "Why is it also called the Connecticut Compromise?",
+"a": "Because Connecticut's delegates, Roger Sherman and Oliver Ellsworth, were its leading champions. Sherman had suggested a similar split early in the Convention, and it was finally adopted in July 1787 after weeks of bitter deadlock."
+},
+{
+"q": "Were senators always elected by voters?",
+"a": "No. At first, state legislatures chose senators, giving state governments a direct voice in Washington. The 17th Amendment, ratified in 1913, switched to direct election by each state's voters, after years of deadlocks and complaints about how some legislatures made their choices."
+},
+{
+"q": "Do other countries do this?",
+"a": "Several federations do. Australia's Senate gives each state the same number of senators, 12, regardless of population. The UK's House of Lords works differently: it's appointed and isn't tied to regions, while Scotland, Wales and Northern Ireland have their own devolved parliaments."
+}
+],
+"added": "2026-12-27"
 }
 ]
 }

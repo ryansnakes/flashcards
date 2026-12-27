@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "quick": [
 {
 "id": "qf1",
@@ -9871,6 +9871,247 @@
 "example": "His claim that it wasn't really lying because he never said the actual words was pure casuistry.",
 "origin": "From Latin 'casus', case: originally the study of how moral rules apply to particular cases.",
 "added": "2026-12-26"
+},
+{
+"id": "q20261227a",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Boudica's revolt against Rome",
+"The opening of the Colosseum"
+],
+"a": 0,
+"why": "Boudica rose up around AD 60–61; the Colosseum opened in AD 80 under Emperor Titus.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227b",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Napoleon's birth",
+"The American Declaration of Independence"
+],
+"a": 0,
+"why": "Napoleon was born on Corsica in August 1769, nearly seven years before the Declaration of July 1776.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227c",
+"topic": "history",
+"type": "myth",
+"text": "Admiral Nelson lost an arm in battle.",
+"answer": true,
+"why": "Nelson lost most of his right arm after being shot during a failed attack on Santa Cruz de Tenerife in 1797. He had already lost the sight of his right eye in Corsica.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227d",
+"topic": "history",
+"type": "wow",
+"text": "Alexander the Great's father, King Philip II of Macedon, was stabbed to death by one of his own bodyguards in 336 BC, at his daughter's wedding.",
+"why": "The killer, Pausanias, was caught and killed as he fled. Alexander, then 20, became king.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227e",
+"topic": "history",
+"type": "wow",
+"text": "Japanese soldier Hiroo Onoda kept fighting in the Philippine jungle until 1974, nearly 30 years after the Second World War ended, refusing to believe it was over.",
+"why": "He only surrendered when his former commanding officer flew to Lubang Island to relieve him of duty in person.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227f",
+"topic": "history",
+"type": "pick",
+"q": "Who reigned longer?",
+"opts": [
+"Louis XIV of France",
+"Queen Victoria"
+],
+"a": 0,
+"why": "Louis XIV became king at four and reigned for 72 years (1643–1715). Victoria reigned for 63 years.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227g",
+"topic": "history",
+"type": "myth",
+"text": "Athletes at the ancient Olympic Games competed naked.",
+"answer": true,
+"why": "Greek athletes trained and competed nude; the word 'gymnasium' comes from the Greek 'gymnos', meaning naked.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227h",
+"topic": "psychology",
+"type": "pick",
+"q": "Which sense is most directly wired to the brain's emotion and memory centres?",
+"opts": [
+"Smell",
+"Sight",
+"Hearing"
+],
+"a": 0,
+"why": "Smell signals reach the amygdala and hippocampus without first passing through the thalamus, which may be why a scent can trigger such vivid memories.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227i",
+"topic": "psychology",
+"type": "wow",
+"text": "Watch a video of someone saying 'ga' while the sound plays 'ba', and many people hear a third sound: 'da'. It's called the McGurk effect.",
+"why": "Described in 1976 by Harry McGurk and John MacDonald, it shows your brain merges what you see and hear into one perception.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227j",
+"topic": "psychology",
+"type": "wow",
+"text": "For some people with synaesthesia, one sense triggers another: letters and numbers have their own colours, or music produces shapes.",
+"why": "The most common form links letters or numbers to colours, and a person's pairings tend to stay remarkably consistent over years.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227k",
+"topic": "philosophy",
+"type": "wow",
+"text": "Ludwig Wittgenstein and Adolf Hitler were born six days apart in 1889 and attended the same school in Linz, Austria, at the same time.",
+"why": "Hitler was a couple of years behind, and there's no good evidence the two knew each other.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227l",
+"topic": "philosophy",
+"type": "wow",
+"text": "In 1841 Søren Kierkegaard broke off his engagement to Regine Olsen, whom he loved, and her shadow runs through much of his later writing.",
+"why": "Scholars think his anguish over that choice fed books such as Either/Or and Fear and Trembling.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227m",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which philosopher invented calculus independently of Isaac Newton?",
+"opts": [
+"Gottfried Leibniz",
+"René Descartes",
+"Baruch Spinoza"
+],
+"a": 0,
+"why": "Leibniz published his version in 1684, and his notation, including the ∫ sign, is the one still used. Supporters of the two men fought bitterly over who got there first.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227n",
+"topic": "politics",
+"type": "myth",
+"text": "The US Vice President can vote on any bill in the Senate.",
+"answer": false,
+"why": "The Vice President presides over the Senate but votes only to break a tie, as the Constitution sets out.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227o",
+"topic": "politics",
+"type": "myth",
+"text": "UK law requires the Prime Minister to be an MP in the House of Commons.",
+"answer": false,
+"why": "It's a strong convention, not a law. Lord Salisbury led the government from the House of Lords until 1902, and in 1963 Alec Douglas-Home gave up his peerage to sit in the Commons.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227a",
+"topic": "politics",
+"type": "word",
+"word": "quisling",
+"pos": "noun",
+"defn": "A traitor who collaborates with an enemy force occupying their own country.",
+"wrong": [
+"A minor official who carries out orders without ever questioning them.",
+"A politician who switches party to win a more senior position."
+],
+"example": "After the invasion, the occupiers installed a quisling government to rule in their name.",
+"origin": "From Vidkun Quisling, the Norwegian politician who led a collaborationist government during the Nazi occupation of Norway.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227b",
+"topic": "politics",
+"type": "word",
+"word": "démarche",
+"pos": "noun",
+"defn": "A formal diplomatic step, such as a protest or request, made through official channels to another government.",
+"wrong": [
+"A planned military withdrawal carried out to avoid a defeat.",
+"An informal agreement between rival parties to share power."
+],
+"example": "The foreign ministry delivered a démarche to the ambassador over the detention of its citizens.",
+"origin": "From French, meaning 'step' or 'way of walking'.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227c",
+"topic": "politics",
+"type": "word",
+"word": "persona non grata",
+"pos": "noun",
+"defn": "A person, especially a foreign diplomat, officially declared unwelcome by a government.",
+"wrong": [
+"A person who holds public office without ever having been elected.",
+"A diplomat granted immunity from the host country's laws."
+],
+"example": "After the spying scandal, two embassy staff were declared persona non grata and told to leave within a week.",
+"origin": "Latin for 'an unwelcome person'; under the 1961 Vienna Convention, a host state can declare any diplomat persona non grata without giving reasons.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227d",
+"topic": "words",
+"type": "word",
+"word": "bathos",
+"pos": "noun",
+"defn": "An abrupt, unintended slide from the serious or lofty to the trivial or ridiculous.",
+"wrong": [
+"A deep feeling of sadness brought on by remembering the past.",
+"A style of writing crowded with long and difficult words."
+],
+"example": "The speech built to a moving climax, then collapsed into bathos when he thanked his dentist.",
+"origin": "From Greek for 'depth'; Alexander Pope popularised the sense in 1727 to mock writers who sank from the sublime to the silly.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227e",
+"topic": "words",
+"type": "word",
+"word": "liminal",
+"pos": "adjective",
+"defn": "Relating to a transitional stage or threshold between two states or places.",
+"wrong": [
+"Below the level of conscious awareness, so barely noticed.",
+"Strictly confined to a small, clearly defined area."
+],
+"example": "The first weeks at university can feel liminal: no longer a school pupil, not yet sure who you are.",
+"origin": "From Latin 'limen', threshold.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227f",
+"topic": "words",
+"type": "word",
+"word": "redolent",
+"pos": "adjective",
+"defn": "Strongly suggestive of something, or smelling strongly of it.",
+"wrong": [
+"Feeling or showing deep regret for something done wrong.",
+"Returning again and again to the same subject or theme."
+],
+"example": "The old library was redolent of polished wood and a century of exam nerves.",
+"origin": "From Latin 'redolere', to give off a smell.",
+"added": "2026-12-27"
 }
 ]
 }
