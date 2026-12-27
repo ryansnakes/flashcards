@@ -10112,6 +10112,251 @@
 "example": "The old library was redolent of polished wood and a century of exam nerves.",
 "origin": "From Latin 'redolere', to give off a smell.",
 "added": "2026-12-27"
+},
+{
+"id": "q20261227ea",
+"topic": "history",
+"type": "wow",
+"text": "Emperor Claudius added three new letters to the Latin alphabet. They were used on official inscriptions during his reign, then dropped after he died.",
+"why": "Claudius was a serious scholar of language and history before he became emperor.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227eb",
+"topic": "philosophy",
+"type": "wow",
+"text": "According to Diogenes Laertius, Heraclitus tried to cure his dropsy by burying himself in cow dung. It didn't work.",
+"why": "Diogenes Laertius wrote colourful lives of the philosophers centuries later, so treat it as an ancient story.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227ec",
+"topic": "psychology",
+"type": "pick",
+"q": "What does the 'Hawthorne effect' describe?",
+"opts": [
+"People changing behaviour because they know they're being watched",
+"Remembering the first item in a list best",
+"Liking things more the more you see them"
+],
+"a": 0,
+"why": "It's named after studies at the Hawthorne Works factory near Chicago in the 1920s and 1930s.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227ed",
+"topic": "politics",
+"type": "myth",
+"text": "The House of Lords can block most laws passed by the Commons forever.",
+"answer": false,
+"why": "Under the Parliament Acts of 1911 and 1949, the Lords can usually only delay most bills by about a year.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227ee",
+"topic": "politics",
+"type": "wow",
+"text": "Vatican City is an absolute monarchy, but not a hereditary one: its ruler, the Pope, is elected for life by the cardinals.",
+"why": "The Pope holds full legislative, executive and judicial power in the world's smallest state.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227ef",
+"topic": "politics",
+"type": "pick",
+"q": "In which city does the UN General Assembly meet?",
+"opts": [
+"New York",
+"Geneva",
+"Brussels"
+],
+"a": 0,
+"why": "The UN headquarters is in Manhattan, though Geneva hosts many other UN bodies.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227eg",
+"topic": "history",
+"type": "myth",
+"text": "Anne Boleyn had six fingers on one hand.",
+"answer": false,
+"why": "No one who knew her mentions it; the claim comes from a hostile Catholic writer decades after her death.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227eh",
+"topic": "history",
+"type": "myth",
+"text": "Two of Henry VIII's six wives were beheaded.",
+"answer": true,
+"why": "Anne Boleyn was executed in 1536 and Catherine Howard in 1542.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227ei",
+"topic": "history",
+"type": "pick",
+"q": "Legend says which Greek playwright was killed when an eagle dropped a tortoise on his bald head?",
+"opts": [
+"Aeschylus",
+"Sophocles",
+"Euripides"
+],
+"a": 0,
+"why": "The ancient story says the eagle mistook his head for a rock to crack the shell on.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227ej",
+"topic": "history",
+"type": "wow",
+"text": "Ancient Sparta always had two kings at the same time, one from each of two royal families.",
+"why": "The Agiad and Eurypontid houses ruled side by side, which made it harder for either to seize total power.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227ek",
+"topic": "psychology",
+"type": "myth",
+"text": "93% of communication is non-verbal.",
+"answer": false,
+"why": "Albert Mehrabian's 1960s studies were only about how people judge feelings when words and tone clash, and he has said the figure shouldn't be applied to all communication.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227el",
+"topic": "psychology",
+"type": "pick",
+"q": "Who wrote Man's Search for Meaning, about surviving Nazi concentration camps?",
+"opts": [
+"Viktor Frankl",
+"Carl Jung",
+"Sigmund Freud"
+],
+"a": 0,
+"why": "Frankl, an Austrian psychiatrist, argued that finding meaning helps people endure suffering.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227em",
+"topic": "politics",
+"type": "myth",
+"text": "The US President has the formal power to declare war.",
+"answer": false,
+"why": "The Constitution gives Congress the power to declare war, though presidents command the armed forces.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227en",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: roughly how long did the Ottoman Empire last?",
+"opts": [
+"About 200 years",
+"About 600 years",
+"About 1,000 years"
+],
+"a": 1,
+"why": "It ran from around 1299 to 1922.",
+"added": "2026-12-27"
+},
+{
+"id": "q20261227eo",
+"topic": "science",
+"type": "wow",
+"text": "Sound travels about four times faster through water than through air: roughly 1,500 metres a second compared with about 340.",
+"why": "Water molecules are packed more tightly, so vibrations pass between them faster.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227ea",
+"topic": "politics",
+"type": "word",
+"word": "Kakistocracy",
+"pos": "noun",
+"defn": "Government by the least qualified or least suitable people.",
+"wrong": [
+"Government by a small group of military officers.",
+"Government by priests in the name of a god."
+],
+"example": "Frustrated commentators sometimes throw around 'kakistocracy' when they think their rulers are hopeless.",
+"origin": "From Greek kakistos, 'worst', plus -kratia, 'rule'; first recorded in English in the 17th century.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227eb",
+"topic": "politics",
+"type": "word",
+"word": "Tyranny of the majority",
+"pos": "noun",
+"defn": "A situation where a majority uses its power to override the rights or interests of minorities.",
+"wrong": [
+"A situation where a small elite controls a nominally democratic state.",
+"A situation where an elected leader ignores the wishes of parliament."
+],
+"example": "Constitutional rights are often defended as a safeguard against the tyranny of the majority.",
+"origin": "Popularised by Alexis de Tocqueville in Democracy in America (1835) and by John Stuart Mill in On Liberty (1859).",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227ec",
+"topic": "politics",
+"type": "word",
+"word": "Casting vote",
+"pos": "noun",
+"defn": "An extra vote used by the person chairing a meeting to break a tie.",
+"wrong": [
+"A vote cast by post before election day.",
+"A vote that removes a member from a committee."
+],
+"example": "With the committee split six–six, the chair used her casting vote to keep the rule as it was.",
+"origin": "In the Commons, the Speaker by convention casts a tied vote to allow further debate or keep things as they are.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227ed",
+"topic": "words",
+"type": "word",
+"word": "Atavistic",
+"pos": "adjective",
+"defn": "Relating to a return of ancestral traits or primitive instincts.",
+"wrong": [
+"Relating to a fear of large open spaces.",
+"Relating to a habit of collecting rare objects."
+],
+"example": "The roar of the crowd seemed to stir something atavistic in the players.",
+"origin": "From Latin atavus, 'ancestor' or 'great-great-great-grandfather'.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227ee",
+"topic": "words",
+"type": "word",
+"word": "Saturnine",
+"pos": "adjective",
+"defn": "Gloomy, sombre and slow to show emotion.",
+"wrong": [
+"Cheerful, lively and quick to laugh.",
+"Restless, curious and always on the move."
+],
+"example": "Behind his saturnine expression was a surprisingly dry sense of humour.",
+"origin": "From the planet Saturn, which astrologers thought made people born under it gloomy.",
+"added": "2026-12-27"
+},
+{
+"id": "w20261227ef",
+"topic": "words",
+"type": "word",
+"word": "Mordant",
+"pos": "adjective",
+"defn": "Sharply sarcastic or biting, especially in humour.",
+"wrong": [
+"Gentle and comforting, especially in tone.",
+"Long-winded and full of needless detail."
+],
+"example": "Her mordant commentary on the debate had the whole seminar laughing.",
+"origin": "From Latin mordere, 'to bite'.",
+"added": "2026-12-27"
 }
 ]
 }

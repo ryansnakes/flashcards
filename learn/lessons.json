@@ -15944,6 +15944,372 @@
 }
 ],
 "added": "2026-12-27"
+},
+{
+"id": "x20261227ea",
+"topic": "news",
+"title": "Serbia picks a president after the Vučić era",
+"level": 1,
+"hook": "Serbia is choosing a new president today, and the party that ran the country for 14 years isn't even on the ballot.",
+"body": "Serbians vote on 27 December 2026 for a president to serve five years. The election came early: Aleksandar Vučić resigned as president in September to lead his Serbian Progressive Party (SNS) into a snap parliamentary election. In October a list backed by the student protest movement, which grew after the deadly 2024 canopy collapse at Novi Sad station, won a majority of seats.\n\nThe main candidates are Radomir Saičić, a Belgrade chemistry professor backed by the Student List, and Ivica Dačić of the Socialist Party. The SNS chose not to take part; Vučić called the vote a \"farce\" and told supporters to stay home.\n\nSupporters of the Student List say the country needs a clean break and respect for the constitution. Opponents accuse the movement of inexperience and immaturity, while Vučić's camp dismisses the election itself as a farce.",
+"example": "If nobody wins more than half the votes, the top two go to a run-off within about two weeks.",
+"fact": "Vučić couldn't have stood again anyway: Serbia's constitution limits presidents to two terms.",
+"quiz": {
+"q": "Why did Aleksandar Vučić step down as president early?",
+"opts": [
+"He lost a vote of no confidence",
+"He wanted to lead his party's list in a snap parliamentary election",
+"He reached the age limit",
+"He was removed by the courts"
+],
+"a": 1,
+"why": "He resigned in September 2026 to front the SNS campaign for parliament."
+},
+"followups": [
+{
+"q": "What happened at Novi Sad?",
+"a": "In November 2024 a concrete canopy at Novi Sad railway station collapsed, killing people waiting below. Anger over the disaster, and claims that corruption and poor oversight lay behind it, sparked student-led protests that grew into some of the largest demonstrations in Serbia's history."
+},
+{
+"q": "Why would a party boycott an election?",
+"a": "A boycott can signal that a party thinks the contest is unfair or pointless, or deny the winner the legitimacy of beating it head-on. The risk is that it leaves the field to rivals and can look like avoiding a defeat. Both arguments are being made about the SNS."
+},
+{
+"q": "How powerful is Serbia's president?",
+"a": "Serbia is a parliamentary republic, so the government is led by a prime minister who answers to parliament. The president is head of state, proposes the prime minister, represents the country abroad and can return laws to parliament, but under Vučić the role carried extra weight because he also led the biggest party."
+}
+],
+"added": "2026-12-27",
+"sources": [
+{
+"name": "Wikipedia: 2026 Serbian presidential election",
+"url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
+}
+]
+},
+{
+"id": "x20261227eb",
+"topic": "history",
+"title": "Pyrrhus: the victory that ruined him",
+"level": 1,
+"hook": "A king beat Rome twice in two years and still went home a loser, giving the world a phrase for winning badly.",
+"body": "In 280 BC Pyrrhus, king of Epirus in north-west Greece, sailed to Italy to help the Greek city of Tarentum against a rising Rome. He brought a professional army and war elephants, which the Romans had never faced. At Heraclea and then Asculum he won.\n\nBut each win cost him officers and veterans he couldn't replace, while Rome simply raised new legions. According to Plutarch, when congratulated he replied that one more such victory over the Romans would utterly ruin him.\n\nHe left Italy and kept fighting elsewhere. In 272 BC, during street fighting in the Greek city of Argos, an old woman watching from a rooftop threw a tile that stunned him, and an enemy soldier finished him off.",
+"example": "Today a 'Pyrrhic victory' is any win that costs so much it feels like a defeat, from a bruising court case to a bitter election.",
+"fact": "An ancient story says Hannibal ranked Pyrrhus as the second-greatest general ever, after Alexander the Great.",
+"quiz": {
+"q": "What was Pyrrhus's problem after beating Rome?",
+"opts": [
+"His elephants deserted him",
+"He couldn't replace his losses while Rome kept raising armies",
+"The Senate surrendered too quickly",
+"His navy had sunk"
+],
+"a": 1,
+"why": "Rome's huge reserves of citizen soldiers meant it could absorb defeats that drained Pyrrhus."
+},
+"followups": [
+{
+"q": "Why did elephants scare the Romans?",
+"a": "Roman soldiers and horses had never seen them. Horses panicked at their smell and size, and the beasts broke lines. Romans soon learned tricks, such as opening gaps for them to charge through and attacking them with fire and noise, and later beat Hannibal's elephants too."
+},
+{
+"q": "Who was Pyrrhus related to?",
+"a": "He was a second cousin of Alexander the Great: Alexander's mother Olympias came from the royal house of Epirus. Pyrrhus saw himself as Alexander's heir in spirit and dreamed of building a great western empire."
+},
+{
+"q": "Why did Rome keep fighting after losing?",
+"a": "Rome had a network of allied Italian cities obliged to send soldiers, and its leaders refused to negotiate while an enemy army stood in Italy. That stubbornness became a pattern, seen again when Rome refused to give in after Cannae."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227ec",
+"topic": "history",
+"title": "Bucephalus: the horse nobody could ride",
+"level": 1,
+"hook": "A boy noticed what grown men had missed, and won the horse that would carry him to India.",
+"body": "Plutarch tells how a Thessalian dealer brought a huge black horse to King Philip II of Macedon. It reared and kicked, and nobody could mount it. Philip told them to take it away.\n\nHis son Alexander, about 12 or 13, protested that they were losing a fine horse through clumsiness. He had spotted the reason: the horse was scared of its own shadow. Alexander turned it to face the sun, calmed it, and rode off as the court watched. Philip reportedly told him to find a kingdom worthy of himself, because Macedonia was too small.\n\nBucephalus, meaning 'ox-head', carried Alexander across Persia and into India. When the horse died around 326 BC, Alexander founded a city in its honour.",
+"example": "Leaders still love this story because the trick wasn't strength; it was paying attention to what was really going on.",
+"fact": "Bucephalus was probably around 30 years old when he died, a great age for a warhorse.",
+"quiz": {
+"q": "What was the secret to taming Bucephalus, according to Plutarch?",
+"opts": [
+"Feeding him honey",
+"Turning him to face the sun so he couldn't see his shadow",
+"Blindfolding him",
+"Riding him at night"
+],
+"a": 1,
+"why": "Alexander realised the horse was frightened by its own moving shadow."
+},
+"followups": [
+{
+"q": "What was the city named after Bucephalus?",
+"a": "Bucephala, founded near the Hydaspes river in what is now Pakistan, after the battle against King Porus in 326 BC. Its exact site is unknown, though historians have proposed several locations near the river."
+},
+{
+"q": "Was Alexander really that close to his horse?",
+"a": "Ancient writers say only Alexander could ride him and that the horse would kneel to let him mount. When Bucephalus was once stolen in Persia, Alexander reportedly threatened to devastate the region until he was returned, which he quickly was."
+},
+{
+"q": "Is Plutarch reliable?",
+"a": "Plutarch wrote about 400 years after Alexander, using earlier sources now lost. He was more interested in character than precise fact, so historians treat colourful anecdotes like this one as possible but not proven."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227ed",
+"topic": "history",
+"title": "The lost tomb of Genghis Khan",
+"level": 2,
+"hook": "The man who conquered more land than almost anyone wanted to vanish completely, and nearly 800 years later he still has.",
+"body": "Genghis Khan died in August 1227 during a campaign against the Western Xia kingdom in north-west China. His body was carried back to Mongolia and buried in secret. No grave marker was left.\n\nLater stories filled the gap. One claims the funeral escort killed everyone they met on the way; another says horses trampled the ground flat. These are legends, not proven history. Tradition links the burial to the area around Burkhan Khaldun, a sacred mountain in north-east Mongolia, and the surrounding region was closed off as a forbidden zone for centuries.\n\nModern expeditions with satellites and ground radar have searched without success. Many Mongolians are quite happy for him to stay hidden, seeing a dig as disrespectful.",
+"example": "It's a striking contrast with the pharaohs, who built pyramids so they'd be remembered, and were robbed for it.",
+"fact": "A grand Genghis Khan Mausoleum stands in Inner Mongolia in China, but it's a memorial: it doesn't hold his body.",
+"quiz": {
+"q": "Which mountain does tradition link to Genghis Khan's burial?",
+"opts": [
+"Mount Ararat",
+"Burkhan Khaldun",
+"Mount Everest",
+"Mount Olympus"
+],
+"a": 1,
+"why": "Burkhan Khaldun, in north-east Mongolia, was sacred to him and is traditionally associated with his grave."
+},
+"followups": [
+{
+"q": "Why did Mongol rulers hide their graves?",
+"a": "Secret burial seems to have been a Mongol royal custom, perhaps to protect the dead from grave robbers and enemies, and to keep the sacred spirit of the ruler undisturbed. Several later Mongol khans' tombs are also unknown."
+},
+{
+"q": "What was the Great Taboo?",
+"a": "The area around Burkhan Khaldun, known as Ikh Khorig or the Great Taboo, was reserved for the royal family and guarded. Under communist rule in the 20th century it stayed restricted, partly so it wouldn't become a focus for Mongolian nationalism."
+},
+{
+"q": "How did Genghis Khan die?",
+"a": "Sources disagree. The Secret History of the Mongols says he fell from his horse while hunting and became ill; others mention fever or a wound. The exact cause is unknown, and his death was reportedly kept quiet until the campaign was won."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227ee",
+"topic": "history",
+"title": "Caligula declares war on the sea",
+"level": 2,
+"hook": "Rome's strangest emperor marched his legions to the coast of Gaul, then, the story goes, ordered them to gather seashells.",
+"body": "In AD 40 Emperor Caligula gathered a big army on the Channel coast, apparently to invade Britain. According to the historian Suetonius, he then drew the troops up on the beach, set up war machines, and suddenly ordered the soldiers to collect shells, calling them plunder from the conquered Ocean to be sent to Rome.\n\nWas it madness? Some historians think so. Others suspect the story was twisted by writers who hated him, and that 'shells' may have been a misunderstanding of a Latin word for small boats or army huts. Or it may have been a deliberate humiliation of mutinous troops.\n\nWhat's clear is that Britain wasn't invaded. That fell to his uncle Claudius, three years later.",
+"example": "It's a reminder that what we 'know' about bad emperors often comes from enemies writing after they died.",
+"fact": "Caligula was murdered by officers of his own Praetorian Guard in AD 41, after less than four years in power.",
+"quiz": {
+"q": "Which emperor actually launched the Roman invasion of Britain in AD 43?",
+"opts": [
+"Caligula",
+"Nero",
+"Claudius",
+"Augustus"
+],
+"a": 2,
+"why": "Claudius, Caligula's uncle and successor, sent the invasion force in AD 43."
+},
+"followups": [
+{
+"q": "What does the name Caligula mean?",
+"a": "It means 'little boot'. As a child he travelled with his father Germanicus's army in a miniature soldier's uniform, including tiny army boots called caligae, and the soldiers' nickname stuck. His real name was Gaius."
+},
+{
+"q": "Why do historians doubt the stories about him?",
+"a": "Our main accounts, by Suetonius and Cassius Dio, were written decades or more after his death by men from the senatorial class he insulted and persecuted. Some tales, like making his horse a consul, may be exaggeration or jokes taken literally."
+},
+{
+"q": "How did Claudius become emperor?",
+"a": "After Caligula's murder in AD 41, the story goes, guards found Claudius hiding behind a curtain in the palace. Instead of killing him, they hailed him emperor, and the Senate had little choice but to agree."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227ef",
+"topic": "philosophy",
+"title": "Hypatia: the philosopher of Alexandria",
+"level": 1,
+"hook": "In a city tearing itself apart, one woman taught mathematics and philosophy to anyone who'd listen, until a mob decided she was the problem.",
+"body": "Hypatia lived in Alexandria in Egypt around AD 400. Daughter of the mathematician Theon, she became the city's leading philosopher, teaching Plato and Aristotle and working on astronomy and geometry. Pupils of different faiths came to hear her, and city leaders sought her advice.\n\nAlexandria was then torn by a power struggle between Orestes, the Roman prefect, and Cyril, the city's bishop. Hypatia was close to Orestes, and rumours spread that she was turning him against the bishop.\n\nIn March 415 a Christian mob seized her in the street and murdered her. Her death shocked people at the time and was condemned even by the Christian historian Socrates Scholasticus, who described her as surpassing all the philosophers of her day.",
+"example": "Her story shows how a thinker can be caught in politics they didn't start, simply for being influential.",
+"fact": "Much of what we know comes from letters written to her by a former student, Synesius, who later became a bishop and still called her his teacher.",
+"quiz": {
+"q": "What was the political feud Hypatia got caught up in?",
+"opts": [
+"Between two emperors",
+"Between the prefect Orestes and Bishop Cyril",
+"Between Rome and Persia",
+"Between rival schools of medicine"
+],
+"a": 1,
+"why": "She was seen as an ally of Orestes in his struggle with Cyril."
+},
+"followups": [
+{
+"q": "Did Hypatia's writings survive?",
+"a": "None survive under her name for certain. Ancient sources say she wrote commentaries on mathematical works by Diophantus and Apollonius, and some scholars think parts of surviving editions of Ptolemy's astronomy, credited to her father, contain her work."
+},
+{
+"q": "Was she killed for being a pagan?",
+"a": "Religion was part of it, but ancient sources stress politics: she was influential with Orestes and blamed for blocking a reconciliation with Cyril. Historians still argue over how much Cyril himself was responsible."
+},
+{
+"q": "Did her death end ancient philosophy?",
+"a": "No. Neoplatonist schools kept going in Alexandria and Athens for over a century; the Athenian school was cut off when Emperor Justinian restricted pagan teaching in 529. But Hypatia became a powerful symbol of reason under attack."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227eg",
+"topic": "philosophy",
+"title": "Nietzsche: 'God is dead'",
+"level": 2,
+"hook": "Nietzsche's most famous line isn't a victory cry; it's a madman warning a crowd that they don't understand what they've done.",
+"body": "In The Gay Science (1882), Nietzsche tells a parable. A madman lights a lantern in the bright morning, runs into the marketplace and cries, \"I seek God!\" The people, who don't believe anyway, laugh. He shouts that God is dead, and that we have killed him.\n\nNietzsche wasn't making a scientific claim. He meant that belief in God had stopped being the foundation of European life, but people hadn't noticed that their morals, ideas of truth and sense of meaning rested on it. Pull the foundation away and the house may fall.\n\nHis fear was nihilism: the feeling that nothing matters. His hope was that humans could create new values for themselves, the challenge behind his idea of the Übermensch.",
+"example": "The madman ends by saying he has come too early: news this big takes time to reach people.",
+"fact": "Nietzsche's father and both his grandfathers were Lutheran pastors.",
+"quiz": {
+"q": "What did Nietzsche fear would follow the 'death of God'?",
+"opts": [
+"A new religious war",
+"Nihilism, the sense that nothing has meaning",
+"The return of paganism",
+"A scientific golden age"
+],
+"a": 1,
+"why": "He worried that without the old foundation, values would collapse into meaninglessness."
+},
+"followups": [
+{
+"q": "Was Nietzsche happy God was 'dead'?",
+"a": "Not simply. He rejected Christianity, but he saw the loss as dangerous and frightening, a time when old values would crumble. He wanted people to face it honestly and find the strength to build new values, rather than drift."
+},
+{
+"q": "What is the Übermensch?",
+"a": "Introduced in Thus Spoke Zarathustra, the Übermensch ('overman') is Nietzsche's ideal of a person who creates their own values and affirms life fully, without relying on old religious or moral rules. It's a goal for humanity, not a master race."
+},
+{
+"q": "Why did Nazis claim Nietzsche?",
+"a": "His sister Elisabeth, an anti-Semite who controlled his papers after his collapse, edited his work to fit nationalist ideas. Nietzsche himself mocked German nationalism and anti-Semitism, and broke with his sister partly over her views."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227eh",
+"topic": "psychology",
+"title": "The Stanford Prison Experiment, retold",
+"level": 3,
+"hook": "The most famous experiment on how ordinary people turn cruel may say more about the man running it.",
+"body": "In August 1971 Philip Zimbardo turned a Stanford basement into a mock prison. Student volunteers were randomly made guards or prisoners. Within days some guards were abusive and some prisoners broke down. The study, planned for two weeks, stopped after six, and became the classic lesson that situations make people evil.\n\nLater evidence complicated that. Zimbardo acted as the prison 'superintendent' himself, and recordings examined by researcher Thibault Le Texier in 2018 show guards were encouraged to be tough. The harshest guard later said he'd consciously played a role, modelled on a film. A prisoner said his breakdown was partly put on.\n\nPsychologists now see it less as science and more as a vivid, staged demonstration.",
+"example": "The 2002 BBC Prison Study, a more careful rerun, found guards didn't automatically turn brutal; group identity and leadership mattered far more.",
+"fact": "It was Christina Maslach, a young psychologist Zimbardo was dating, who protested at what she saw and helped get it stopped.",
+"quiz": {
+"q": "What did later evidence reveal about the guards?",
+"opts": [
+"They were trained actors",
+"They were encouraged by the researchers to be tough",
+"They were all psychology professors",
+"They refused to take part"
+],
+"a": 1,
+"why": "Recordings showed the experimenters pushed guards towards harsh behaviour."
+},
+"followups": [
+{
+"q": "Why did the study become so famous?",
+"a": "It told a simple, dramatic story that seemed to explain real horrors, and Zimbardo promoted it widely. After the 2004 Abu Ghraib prison abuse scandal, he testified that the situation, not just 'bad apples', was to blame, which revived interest."
+},
+{
+"q": "Does the situation still matter?",
+"a": "Yes. Many studies show surroundings, roles and leadership shape behaviour. The criticism is that people don't slip into cruelty automatically; they tend to follow leaders they identify with, who make harsh behaviour seem right."
+},
+{
+"q": "What makes a psychology study trustworthy?",
+"a": "Clear methods, neutral instructions, control groups, enough participants and, ideally, independent replication. The Stanford study lacked most of these: one site, a small sample, no control group and experimenters deeply involved in the action."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227ei",
+"topic": "psychology",
+"title": "Moral licensing: doing good, then doing bad",
+"level": 2,
+"hook": "A good deed can quietly give you permission to behave worse straight afterwards.",
+"body": "Moral licensing is the tendency to feel that, having done something virtuous, you've earned the right to relax your standards. Psychologists Benoît Monin and Dale Miller showed a version of it in 2001: people who first had a chance to reject clearly sexist statements were then more willing to say a job suited a man.\n\nThe idea is that we keep a sort of inner moral scorecard. Collect enough points and a small lapse feels fine. It shows up in everyday life too: the gym session that 'justifies' a takeaway, or the volunteering that excuses being short with a friend.\n\nThe effect is real in some studies but smaller and less consistent than early work suggested, so it's a tendency, not a law.",
+"example": "Ever thought 'I revised all morning, so I deserve to scroll all afternoon'? That's licensing in action.",
+"fact": "One antidote researchers suggest is seeing good deeds as part of who you are rather than credit you've earned.",
+"quiz": {
+"q": "What is moral licensing?",
+"opts": [
+"Getting legal permission for something",
+"Feeling a past good deed permits a later lapse",
+"Copying the morals of a group",
+"Forgetting your own bad deeds"
+],
+"a": 1,
+"why": "Earlier virtue can make people feel entitled to behave less well afterwards."
+},
+"followups": [
+{
+"q": "Is there an opposite effect?",
+"a": "Yes, sometimes called moral consistency or moral cleansing. After feeling you've done wrong, you may act extra well to restore your self-image, and when you see a good act as part of your identity, you tend to keep behaving that way."
+},
+{
+"q": "How does this differ from the Ben Franklin effect?",
+"a": "The Ben Franklin effect is about liking someone more after you do them a favour, to justify the effort. Moral licensing is about how past good behaviour changes your sense of what you're allowed to do next."
+},
+{
+"q": "How can I avoid it?",
+"a": "Notice the thought 'I've earned it'. Framing goals as part of identity ('I'm someone who trains') rather than tasks to tick off seems to help, as does judging each choice on its own merits."
+}
+],
+"added": "2026-12-27"
+},
+{
+"id": "x20261227ej",
+"topic": "politics",
+"title": "The secret ballot: why your vote is private",
+"level": 1,
+"hook": "For most of history, voting was a public performance: everyone could see exactly whom you backed.",
+"body": "Before 1872, British voters usually announced their choice out loud at the hustings, and poll books recording who voted for whom were often published. That made voters easy to pressure: tenants could be evicted by landlords, workers threatened by employers, and crowds could turn violent.\n\nThe fix came from Australia. In 1856 the colonies of Victoria and South Australia introduced ballots printed by the state and marked in private, which became known as the 'Australian ballot'. Britain followed with the Ballot Act of 1872, and the first parliamentary election held under it was a by-election in Pontefract that August.\n\nSome opposed it, arguing that voting was a public duty and that a man should be willing to stand by his choice openly.",
+"example": "When you mark your ballot alone in a booth and fold it before posting it, you're using a system designed in the 1850s.",
+"fact": "US states adopted the Australian ballot in the late 1880s and 1890s; before that, parties often printed their own coloured ballots, making votes easy to spot.",
+"quiz": {
+"q": "Where was the modern secret ballot pioneered?",
+"opts": [
+"Ancient Athens",
+"The Australian colonies",
+"Revolutionary France",
+"The United States"
+],
+"a": 1,
+"why": "Victoria and South Australia introduced it in 1856, hence the name 'Australian ballot'."
+},
+"followups": [
+{
+"q": "Who argued against the secret ballot?",
+"a": "Thinkers including John Stuart Mill argued that voting was a public trust exercised on behalf of others, so it should be done openly, where people could be held to account. Others feared secrecy would encourage lying about how you voted."
+},
+{
+"q": "Is my UK ballot paper truly anonymous?",
+"a": "Each ballot paper has a unique number, recorded against the voter's number on a separate list, so in theory it can be traced, but only by court order in an election dispute. In practice, this is very rare and votes are treated as secret."
+},
+{
+"q": "Did ancient democracies vote secretly?",
+"a": "Athenian juries voted in secret using bronze discs or pebbles, and the Roman Republic introduced written secret ballots through laws in the 130s BC. But the Athenian Assembly usually voted openly by a show of hands."
+}
+],
+"added": "2026-12-27"
 }
 ]
 }
