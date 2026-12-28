@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "quick": [
 {
 "id": "qf1",
@@ -10357,6 +10357,255 @@
 "example": "Her mordant commentary on the debate had the whole seminar laughing.",
 "origin": "From Latin mordere, 'to bite'.",
 "added": "2026-12-27"
+},
+{
+"id": "q20261228ea",
+"topic": "history",
+"type": "wow",
+"text": "Oxford University is older than the Aztec Empire. Teaching was going on at Oxford by 1096; the Aztec capital Tenochtitlan wasn't founded until 1325.",
+"added": "2026-12-28",
+"why": "The Aztec Empire itself dates from an alliance formed in 1428."
+},
+{
+"id": "q20261228eb",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Genghis Khan proclaimed ruler of the Mongols",
+"Magna Carta sealed"
+],
+"a": 0,
+"why": "Temüjin was proclaimed Genghis Khan in 1206; Magna Carta came in 1215.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228ec",
+"topic": "psychology",
+"type": "myth",
+"text": "Schizophrenia means having a 'split' or multiple personality.",
+"answer": false,
+"why": "Schizophrenia mainly involves symptoms like hallucinations and delusions. Multiple identities are a different, rare condition called dissociative identity disorder.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228ed",
+"topic": "psychology",
+"type": "pick",
+"q": "Who devised the 'Strange Situation' test of how toddlers react when a parent leaves the room?",
+"opts": [
+"Mary Ainsworth",
+"Harry Harlow",
+"B. F. Skinner"
+],
+"a": 0,
+"why": "Mary Ainsworth's 1970s studies helped found attachment research, building on John Bowlby's theory.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228ee",
+"topic": "politics",
+"type": "wow",
+"text": "The US Senate filibuster was created almost by accident: in 1806 the Senate tidied up its rulebook and dropped the rule that let a majority cut off debate.",
+"added": "2026-12-28",
+"why": "Nobody used the loophole for decades; the first real filibusters came in the 1830s."
+},
+{
+"id": "q20261228ef",
+"topic": "politics",
+"type": "pick",
+"q": "What's the longest a UK Parliament can last before an election must be held?",
+"opts": [
+"4 years",
+"5 years",
+"7 years"
+],
+"a": 1,
+"why": "A Parliament automatically dissolves five years after it first meets, though elections are often called earlier.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228eg",
+"topic": "philosophy",
+"type": "myth",
+"text": "Nietzsche's sister edited and promoted his work to fit her own nationalist and antisemitic views.",
+"answer": true,
+"why": "Elisabeth Förster-Nietzsche controlled his archive after his breakdown and shaped his image; Nietzsche himself had mocked antisemites.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228eh",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote Being and Time (1927)?",
+"opts": [
+"Martin Heidegger",
+"Jean-Paul Sartre",
+"Edmund Husserl"
+],
+"a": 0,
+"why": "Heidegger's book, about existence and our relationship with death, deeply influenced Sartre's later Being and Nothingness.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228ei",
+"topic": "philosophy",
+"type": "wow",
+"text": "Thomas Hobbes, author of Leviathan, translated all of Homer's Iliad and Odyssey into English verse in his eighties.",
+"added": "2026-12-28",
+"why": "He lived to 91, an extraordinary age in the 17th century."
+},
+{
+"id": "q20261228ej",
+"topic": "history",
+"type": "myth",
+"text": "Many medieval European towns had public bathhouses.",
+"answer": true,
+"why": "Bathhouses were common in medieval towns; many closed in the 16th century, partly over fears they spread disease.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228ek",
+"topic": "history",
+"type": "pick",
+"q": "Who was the first emperor of a unified China?",
+"opts": [
+"Qin Shi Huang",
+"Kublai Khan",
+"Emperor Wu of Han"
+],
+"a": 0,
+"why": "Qin Shi Huang unified China in 221 BC; he is the emperor buried with the Terracotta Army.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228el",
+"topic": "history",
+"type": "wow",
+"text": "After Nelson was killed at Trafalgar in 1805, his body was preserved for the voyage home in a cask of brandy.",
+"added": "2026-12-28",
+"why": "Back in Britain he was given a state funeral at St Paul's Cathedral."
+},
+{
+"id": "q20261228em",
+"topic": "science",
+"type": "pick",
+"q": "Guess the number: how many bones are in a typical adult human skeleton?",
+"opts": [
+"186",
+"206",
+"256"
+],
+"a": 1,
+"why": "Babies are born with around 300 bony parts, many of which fuse as they grow.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228en",
+"topic": "science",
+"type": "myth",
+"text": "Bulls charge at matadors' capes because they hate the colour red.",
+"answer": false,
+"why": "Cattle can't distinguish red well. It's the cape's movement that provokes the charge.",
+"added": "2026-12-28"
+},
+{
+"id": "q20261228eo",
+"topic": "psychology",
+"type": "wow",
+"text": "'Placebo' is Latin for 'I shall please'.",
+"added": "2026-12-28",
+"why": "The word was used for comforting but inactive remedies long before modern drug trials made placebos standard."
+},
+{
+"id": "w20261228ea",
+"topic": "politics",
+"type": "word",
+"word": "Annexation",
+"pos": "noun",
+"defn": "The formal act of a state declaring another territory to be part of its own, usually without that territory's consent.",
+"wrong": [
+"A formal agreement between two states to share control of a disputed border region.",
+"The process of adding an extra clause to an existing treaty after it has been signed."
+],
+"example": "Most countries refused to recognise the annexation and continued to treat the region as occupied.",
+"origin": "From Latin 'annectere', to tie or bind to.",
+"added": "2026-12-28"
+},
+{
+"id": "w20261228eb",
+"topic": "politics",
+"type": "word",
+"word": "Casus foederis",
+"pos": "noun",
+"defn": "An event that triggers a country's duty to act under the terms of an alliance.",
+"wrong": [
+"An event that gives one country a justified reason to declare war on another.",
+"A clause allowing a country to leave an alliance without penalty."
+],
+"example": "An armed attack on a NATO member is the classic casus foederis under Article 5.",
+"origin": "Latin for 'case of the alliance'; compare casus belli, 'case of war'.",
+"added": "2026-12-28"
+},
+{
+"id": "w20261228ec",
+"topic": "politics",
+"type": "word",
+"word": "Extraterritoriality",
+"pos": "noun",
+"defn": "The application of a country's laws, or immunity from local laws, beyond its own borders.",
+"wrong": [
+"The claim that a country's borders extend further into the sea than international law allows.",
+"The practice of sending a country's citizens to live in a newly acquired territory."
+],
+"example": "Diplomats' extraterritoriality means they generally can't be prosecuted by their host country.",
+"origin": "From Latin 'extra', outside, plus 'territorium', territory.",
+"added": "2026-12-28"
+},
+{
+"id": "w20261228ed",
+"topic": "words",
+"type": "word",
+"word": "Peripeteia",
+"pos": "noun",
+"defn": "A sudden reversal of fortune or circumstances, especially in a story or drama.",
+"wrong": [
+"A long speech in which a character reveals their inner thoughts to the audience.",
+"The calm final scene of a tragedy after the main conflict has ended."
+],
+"example": "The play's peripeteia comes when the hero discovers that the man he killed was his own father.",
+"origin": "Greek for 'sudden change'; Aristotle used it in his Poetics to describe Oedipus.",
+"added": "2026-12-28"
+},
+{
+"id": "w20261228ee",
+"topic": "words",
+"type": "word",
+"word": "Bowdlerise",
+"pos": "verb",
+"defn": "To remove material considered improper from a text, often weakening it.",
+"wrong": [
+"To exaggerate the dramatic parts of a text to make it more exciting.",
+"To translate a text loosely so that it sounds more modern."
+],
+"example": "The school edition had been so bowdlerised that half the jokes no longer made sense.",
+"origin": "After Thomas Bowdler, whose 1818 Family Shakespeare cut lines he judged unfit for families.",
+"added": "2026-12-28"
+},
+{
+"id": "w20261228ef",
+"topic": "words",
+"type": "word",
+"word": "Sui generis",
+"pos": "adjective",
+"defn": "Unique; forming a class of its own that can't be compared with anything else.",
+"wrong": [
+"Ordinary and typical of its kind, with nothing unusual about it.",
+"Created or decided by oneself without any outside help."
+],
+"example": "Diogenes was sui generis: no other philosopher lived quite like him.",
+"origin": "Latin for 'of its own kind'.",
+"added": "2026-12-28"
 }
 ]
 }

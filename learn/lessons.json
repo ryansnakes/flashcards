@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -16310,6 +16310,376 @@
 }
 ],
 "added": "2026-12-27"
+},
+{
+"id": "x20261228ea",
+"topic": "news",
+"title": "Why the US just bombed Havana",
+"level": 1,
+"hook": "Overnight, American jets hit Cuba's capital, the most significant US military action against the island since the Bay of Pigs.",
+"body": "On 28 December, President Trump announced a 'precision strike' on Cuba. US F-35s hit military facilities and a naval shipyard at the port of Havana. The White House says Cuba was secretly building and testing attack drones that threatened the United States, and Trump warned of a 'much more powerful' attack if Cuba makes offensive moves.\n\nCuba's president, Miguel Díaz-Canel, called it an unjustified attack, denied seeking weapons to hit the US, and Cuba announced it was cutting diplomatic ties.\n\nThe argument splits two ways. Supporters, including several Florida Republicans, say it removed a real threat 145 km from the US coast. Critics, including Democrats and some Republicans such as Senator Mike Lee, ask why Congress wasn't consulted or asked to authorise force. Abroad, Russia, China and France condemned it; Argentina and Colombia welcomed it.",
+"example": "It follows a year of rising pressure: in January, US strikes in Venezuela removed Nicolás Maduro, Cuba's key ally.",
+"fact": "Trump said 32 precision-guided bombs were dropped; Cuba's president said one person was injured.",
+"quiz": {
+"q": "What reason did the White House give for the strike?",
+"opts": [
+"Cuba had closed the US embassy",
+"Cuba was building attack drones",
+"Cuba had fired at a US ship",
+"Cuba had invaded a neighbour"
+],
+"a": 1,
+"why": "Officials said Cuba was covertly assembling and testing air and sea attack drones."
+},
+"followups": [
+{
+"q": "Can a US president order strikes without Congress?",
+"a": "The US Constitution gives Congress the power to declare war, but presidents of both parties have ordered limited strikes on their own authority as commander-in-chief. The 1973 War Powers Resolution requires them to notify Congress and limits how long forces can stay engaged without approval. Critics say this strike stretched that power; supporters say it fits past practice."
+},
+{
+"q": "What was the Bay of Pigs?",
+"a": "In April 1961, about 1,400 CIA-trained Cuban exiles landed at the Bay of Pigs hoping to spark an uprising against Fidel Castro. They were defeated within three days. The fiasco embarrassed President Kennedy, pushed Cuba closer to the Soviet Union and helped set the stage for the Cuban Missile Crisis in 1962."
+},
+{
+"q": "What could happen next?",
+"a": "Trump has said there 'could be more' strikes but also called the action limited. Cuba has broken off diplomatic relations and says its military is combat-ready. In Washington, some Democrats are pushing a War Powers Resolution to restrict further action, and a new Congress is sworn in on 3 January."
+}
+],
+"added": "2026-12-28",
+"sources": [
+{
+"name": "ABC News",
+"url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+},
+{
+"name": "ABC (Australia) live coverage",
+"url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+}
+]
+},
+{
+"id": "x20261228eb",
+"topic": "history",
+"title": "Lepanto: the last great galley battle",
+"level": 1,
+"hook": "In 1571, more than 400 oared warships smashed into each other off Greece, and a young soldier named Cervantes lost the use of his hand.",
+"body": "By 1571 the Ottoman Empire seemed unstoppable at sea. It had just taken Cyprus from Venice. In response, the Pope, Spain and Venice formed a Holy League and put their fleet under Don John of Austria, the 24-year-old half-brother of Spain's king.\n\nOn 7 October the two fleets met in the Gulf of Patras. The League's secret weapon was six galleasses: huge, gun-packed galleys towed to the front that blasted holes in the Ottoman line. Then came a brutal boarding fight, ship against ship. The Ottoman admiral, Ali Pasha, was killed, and most of his fleet was captured or sunk. Thousands of Christian galley slaves were freed.\n\nIt was the last major battle fought mainly by oared galleys, and Europe celebrated it as a miracle.",
+"example": "An Ottoman minister reportedly told Venice: taking Cyprus cut off your arm; beating our fleet only shaved our beard. Within a year, the Ottomans had rebuilt their navy.",
+"fact": "Miguel de Cervantes, later author of Don Quixote, fought at Lepanto with a fever and was shot three times; his left hand was maimed for life.",
+"quiz": {
+"q": "What helped the Holy League break the Ottoman line?",
+"opts": [
+"Fire ships",
+"Six heavily armed galleasses",
+"A surprise night attack",
+"Submarines"
+],
+"a": 1,
+"why": "The galleasses carried far more cannon than normal galleys and shattered the Ottoman formation."
+},
+"followups": [
+{
+"q": "Who rowed the galleys?",
+"a": "Mostly prisoners, slaves and convicts chained to the oars, though some rowers were paid free men. Both fleets used enslaved rowers, which is why the Ottoman defeat freed thousands of Christian captives. A big war galley could need a few hundred rowers, packed several to a bench."
+},
+{
+"q": "Did Lepanto stop the Ottoman Empire?",
+"a": "Not really. The Ottomans kept Cyprus and rebuilt their fleet within a year, and Venice made a separate peace in 1573. But the battle ended the idea that Ottoman navies couldn't be beaten, and it was a huge morale boost in Christian Europe."
+},
+{
+"q": "Why was it the last great galley battle?",
+"a": "Sailing ships with broadside cannon were taking over. They could carry far more guns, sail the open ocean and didn't need hundreds of rowers who had to be fed. By the next century, decisive naval battles were fought by sailing warships, not oared galleys."
+}
+],
+"added": "2026-12-28"
+},
+{
+"id": "x20261228ec",
+"topic": "history",
+"title": "The Tennis Court Oath",
+"level": 2,
+"hook": "Locked out of their hall in June 1789, France's commoners crammed into an indoor tennis court and swore an oath that started a revolution.",
+"body": "In 1789 Louis XVI called the Estates-General: clergy, nobles and the 'Third Estate', which represented almost everyone else. The Third Estate's deputies were fed up with being outvoted, so on 17 June they declared themselves the National Assembly.\n\nThree days later they arrived at their meeting hall in Versailles to find the doors shut and guarded. Fearing the king was about to dissolve them, they moved to a nearby indoor tennis court, the Jeu de Paume. There, led by the astronomer Jean-Sylvain Bailly, they swore never to separate until France had a constitution.\n\nIt was a direct claim that sovereignty came from the nation, not the king. Within weeks Louis backed down, and the Bastille fell.",
+"example": "Of the hundreds of deputies present, only one, Joseph Martin-Dauch, refused to swear, and he signed his name with the word 'opposing'.",
+"fact": "Jacques-Louis David began a giant painting of the oath but never finished it: some of the heroes he was painting fell from favour or were executed during the Revolution.",
+"quiz": {
+"q": "Why did the deputies meet in a tennis court?",
+"opts": [
+"It was the only room big enough",
+"Their usual hall was locked and guarded",
+"The king invited them there",
+"They wanted to hide from the crowds"
+],
+"a": 1,
+"why": "Finding their hall shut, they feared the king would dissolve them and moved to the nearest large room."
+},
+"followups": [
+{
+"q": "Was it the kind of tennis we play today?",
+"a": "No. It was real tennis (jeu de paume), an older indoor game played on an enclosed court with sloping roofs along the sides. Originally players hit the ball with their palms, which is what 'paume' means. Rackets came later."
+},
+{
+"q": "What happened to Bailly?",
+"a": "He became mayor of Paris in July 1789. But in 1791 he was blamed for the Champ de Mars massacre, when National Guards fired on protesters. During the Terror he was put on trial and guillotined in November 1793, on the very field where the shooting had happened."
+},
+{
+"q": "Why did the Third Estate keep losing votes?",
+"a": "Each estate voted as a single bloc, so clergy and nobles could outvote the Third Estate two to one, even though it represented the vast majority of French people. The Third Estate demanded voting by head instead, and the deadlock pushed it to act alone."
+}
+],
+"added": "2026-12-28"
+},
+{
+"id": "x20261228ed",
+"topic": "history",
+"title": "Carrhae: the 'Parthian shot' that killed Crassus",
+"level": 2,
+"hook": "In 53 BC, one of Rome's three most powerful men marched east for glory and met an enemy his legions couldn't even touch.",
+"body": "Marcus Licinius Crassus shared power in Rome with Pompey and Julius Caesar. Craving military fame to match theirs, he invaded the Parthian Empire with around 40,000 men.\n\nNear Carrhae, in today's south-east Turkey, the Parthian general Surena met him with about 10,000 cavalry, most of them horse archers. The Romans formed a tight square, but the archers rode round them shooting, and a camel train kept bringing fresh arrows. Heavily armoured Parthian lancers charged whenever the square loosened.\n\nCrassus's son was killed, and Crassus himself died during a so-called truce meeting. Tens of thousands of Romans were killed or captured, and Rome lost its legionary eagles. With Crassus gone, nothing stood between Caesar and Pompey.",
+"example": "Parthian archers would pretend to retreat, then twist round in the saddle and fire backwards: the 'Parthian shot', which may be where 'parting shot' comes from.",
+"fact": "Rome didn't win the eagles back in battle: Augustus recovered them by diplomacy in 20 BC and had the moment carved on the breastplate of his famous Prima Porta statue.",
+"quiz": {
+"q": "What kept the Parthian archers from running out of arrows?",
+"opts": [
+"They picked up Roman arrows",
+"A camel train brought fresh supplies",
+"They carried 500 arrows each",
+"They used slings instead"
+],
+"a": 1,
+"why": "Surena organised camels loaded with arrows so his archers could keep shooting all day."
+},
+"followups": [
+{
+"q": "Who were the Parthians?",
+"a": "An Iranian people who ruled a large empire from about 247 BC to AD 224, stretching across modern Iran and Iraq. They were Rome's great eastern rival. They were eventually overthrown not by Rome but by the Sasanian Persians."
+},
+{
+"q": "What happened to Surena?",
+"a": "Very little reward. His victory made him dangerously popular, and the Parthian king Orodes II had him executed soon afterwards, apparently out of jealousy or fear. Rome's greatest eastern defeat was masterminded by a man who didn't outlive it by long."
+},
+{
+"q": "How did Carrhae lead to civil war?",
+"a": "The alliance of Caesar, Pompey and Crassus balanced three ambitions. Crassus's death, plus the death of Julia, Caesar's daughter and Pompey's wife, in 54 BC, left two rivals facing each other. In 49 BC Caesar crossed the Rubicon and civil war began."
+}
+],
+"added": "2026-12-28"
+},
+{
+"id": "x20261228ee",
+"topic": "history",
+"title": "Catherine the Great seizes the throne",
+"level": 1,
+"hook": "In 1762 a German princess with no claim to Russia's crown put on a guards officer's uniform, rode to the barracks and took the empire from her own husband.",
+"body": "Catherine was born Sophie, a minor German princess, and was married at 16 to the heir to the Russian throne, the future Peter III. The marriage was miserable. When Peter became emperor in 1762, he quickly angered the army and the Church, and he made peace with Prussia, which Russia had been on the verge of beating.\n\nRumours spread that Peter planned to cast Catherine aside. So she struck first. With her lover Grigory Orlov and his brothers, she won over the elite Guards regiments in St Petersburg and was proclaimed empress. Peter abdicated without a fight.\n\nA week later he was dead in custody, guarded by Alexei Orlov. The official cause was 'colic'. Catherine went on to rule for 34 years.",
+"example": "Catherine led troops towards Peter's palace in person, riding astride in the green uniform of the Preobrazhensky Guards.",
+"fact": "Catherine reigned longer than any other female ruler of Russia, from 1762 to 1796.",
+"quiz": {
+"q": "How did Peter III lose his throne?",
+"opts": [
+"He died in battle",
+"A coup led by his wife and the Guards",
+"He was voted out by nobles",
+"He gave it up to become a monk"
+],
+"a": 1,
+"why": "Catherine won over the Guards regiments, was proclaimed empress, and Peter abdicated."
+},
+"followups": [
+{
+"q": "Did Catherine order Peter's death?",
+"a": "Nobody knows for sure. Peter died at Ropsha while guarded by Alexei Orlov and others, and a letter supposedly from Orlov suggests a drunken brawl. Historians debate whether Catherine ordered it, approved it afterwards or simply benefited. She certainly never punished anyone."
+},
+{
+"q": "Why is she called 'the Great'?",
+"a": "She expanded Russia enormously, taking Crimea and much of Poland, and she corresponded with Voltaire and Diderot, styling herself an enlightened ruler. She founded schools, collected art that became the core of the Hermitage, and made Russia a major European power."
+},
+{
+"q": "Was the horse story true?",
+"a": "No. The famous rumour that she died in an encounter with a horse was a slander spread after her death. She actually collapsed from a stroke in 1796 and died the next day. Stories like this were often used to mock powerful women."
+}
+],
+"added": "2026-12-28"
+},
+{
+"id": "x20261228ef",
+"topic": "philosophy",
+"title": "Laozi: be like water",
+"level": 1,
+"hook": "The most translated Chinese book in history says the strongest thing in the world is also the softest.",
+"body": "Legend says Laozi, an archivist in ancient China, grew tired of a corrupt court and rode west on a water buffalo. At the border, a gatekeeper begged him to write down his wisdom first. The result was the Tao Te Ching, a book of about 5,000 Chinese characters.\n\nIts big idea is the Tao, or 'Way': the natural flow of things, which you can't fully capture in words. Its favourite image is water. Water is soft and yielding, flows round obstacles and settles in low places, yet over time it wears down rock.\n\nLaozi's advice is wu wei, often translated as 'effortless action'. Don't force things. Work with the grain of a situation, not against it, and you'll achieve more with less strain.",
+"example": "A surfer who fights the wave gets thrown; one who reads it and goes with its energy rides. That is wu wei in a wetsuit.",
+"fact": "The famous line 'a journey of a thousand miles begins with a single step' comes from the Tao Te Ching; a more literal translation is 'begins beneath your feet'.",
+"quiz": {
+"q": "What does 'wu wei' roughly mean?",
+"opts": [
+"Strict discipline",
+"Effortless action",
+"Total stillness",
+"Obedience to rulers"
+],
+"a": 1,
+"why": "Wu wei means acting in harmony with things rather than forcing them."
+},
+"followups": [
+{
+"q": "Was Laozi a real person?",
+"a": "Historians aren't sure. The earliest biography, by Sima Qian around 100 BC, already admits uncertainty. The Tao Te Ching may have been compiled by several authors over time. 'Laozi' simply means 'Old Master', which fits a legendary figure as much as a real one."
+},
+{
+"q": "Doesn't wu wei just mean being lazy?",
+"a": "Not quite. It's closer to skilled ease: the way an expert seems to act without effort because they're perfectly in tune with the task. A master carpenter or a great athlete practises hard, but in the moment they stop fighting and let skill flow."
+},
+{
+"q": "How is Laozi linked to Zhuangzi?",
+"a": "They're the two founding figures of Daoism. Laozi's text is short, poetic and partly advice for rulers. Zhuangzi, writing later, used funny stories and paradoxes, like his butterfly dream, to push the same ideas about naturalness and letting go of rigid categories."
+}
+],
+"added": "2026-12-28"
+},
+{
+"id": "x20261228eg",
+"topic": "philosophy",
+"title": "Kant's test: what if everyone did it?",
+"level": 3,
+"hook": "Kant thought you could check any action with one question, and that some acts fail it by destroying themselves.",
+"body": "In 1785 Immanuel Kant set out what he called the categorical imperative: 'Act only according to that maxim by which you can at the same time will that it should become a universal law.'\n\nIn plain English: before acting, state your rule ('I'll make a promise I don't intend to keep when it suits me'), then imagine everyone following it. Kant says some rules collapse into contradiction. If everyone made false promises, nobody would trust promises, so promising itself would vanish and your trick couldn't work.\n\nOther rules can exist universally but you couldn't rationally want them, such as 'never help anyone in need', since you will need help one day. For Kant, morality isn't about outcomes. It's about acting on rules you could sign up to for everyone.",
+"example": "Jumping a queue only works because others queue. Universalise it and there's no queue left to jump.",
+"fact": "Kant also offered a second version, treat people never merely as means but always also as ends, and claimed the two formulas were really the same law.",
+"quiz": {
+"q": "Why does Kant say a 'false promise' rule fails his test?",
+"opts": [
+"It makes people unhappy",
+"Universalised, nobody would trust promises",
+"It is illegal",
+"God forbids it"
+],
+"a": 1,
+"why": "If everyone made false promises, promising would lose its meaning, so the rule defeats itself."
+},
+"followups": [
+{
+"q": "What's a 'maxim'?",
+"a": "A maxim is the personal rule behind your action, including your reason. 'When I'm short of time, I'll cut corners on safety' is a maxim. Kant's test is applied to the maxim, not just the bare action, which is why describing it honestly matters so much."
+},
+{
+"q": "Can't you rig the test by describing your rule narrowly?",
+"a": "That's a classic objection. A maxim like 'lie only on Tuesdays to people called Sam' might universalise without collapse. Kantians reply that a maxim must state your real reason, and your real reason isn't about Tuesdays. Critics think this still leaves room for clever loopholes."
+},
+{
+"q": "Does this mean you can never lie, even to save a life?",
+"a": "Kant notoriously said yes, in a 1797 essay replying to Benjamin Constant about a murderer at the door. Many modern Kantians think he misapplied his own theory, arguing that a maxim about deceiving would-be murderers could be universalised without contradiction."
+}
+],
+"added": "2026-12-28"
+},
+{
+"id": "x20261228eh",
+"topic": "psychology",
+"title": "The Mandela effect: a shared false memory",
+"level": 1,
+"hook": "Thousands of people 'remember' things that never happened, and they all remember them the same way.",
+"body": "In 2009, writer Fiona Broome found that many people shared her vivid memory of Nelson Mandela dying in prison in the 1980s. In fact he was released in 1990, became president and died in 2013. She called it the Mandela effect.\n\nThe examples are everywhere. Many people swear Darth Vader says 'Luke, I am your father'. He actually says 'No, I am your father.' The Monopoly man is often remembered with a monocle; he has never worn one.\n\nPsychologists explain it through how memory works. We don't store recordings; we rebuild memories each time, filling gaps with what seems likely. A rich old man 'should' have a monocle. When lots of brains share the same expectations, they make the same mistake.",
+"example": "Pikachu's tail is often remembered with a black tip. It's actually yellow all the way, except for a brown patch at the base.",
+"fact": "A 2022 study in Psychological Science found that certain logos and characters trigger the same specific false memory in most people, even when they'd seen the real image many times.",
+"quiz": {
+"q": "What's the main psychological explanation for the Mandela effect?",
+"opts": [
+"Parallel universes",
+"Memory is rebuilt using expectations",
+"Deliberate misinformation",
+"Poor eyesight"
+],
+"a": 1,
+"why": "Memories are reconstructed, and shared expectations lead many people to fill gaps in the same wrong way."
+},
+"followups": [
+{
+"q": "Why do people blame parallel universes?",
+"a": "Some online communities argue that so many people sharing a memory must mean reality itself shifted. Psychologists see it as a striking example of how persuasive a false memory feels. Confidence and vividness don't prove accuracy, and similar minds make similar errors."
+},
+{
+"q": "Does repetition make it worse?",
+"a": "Yes. Once a misquote spreads, such as 'Play it again, Sam' from Casablanca, which is never said in the film, people hear it in parodies and conversation. Each repetition strengthens the wrong version, until it feels more familiar than the original."
+},
+{
+"q": "How can I check my own memories?",
+"a": "Go back to a primary source: the original clip, photo or document. Notice how sure you felt beforehand. The gap between confidence and accuracy is the lesson. It's humbling, but it makes you more careful with eyewitness claims, including your own."
+}
+],
+"added": "2026-12-28"
+},
+{
+"id": "x20261228ei",
+"topic": "psychology",
+"title": "Terror management: how fear of death shapes us",
+"level": 3,
+"hook": "A theory born from one existentialist-flavoured book claims that much of culture is a shield against knowing we will die.",
+"body": "In 1973 the anthropologist Ernest Becker published The Denial of Death, arguing that humans are uniquely aware they will die, and that this terror drives us to build meaning: religions, nations, achievements, legacies. It won a Pulitzer Prize.\n\nIn the 1980s three psychologists, Jeff Greenberg, Sheldon Solomon and Tom Pyszczynski, turned it into terror management theory. Their idea: reminders of death make people cling harder to their worldview and self-esteem. Many experiments found that after thinking about their own death, people judged outsiders more harshly and defended their own group's values more strongly.\n\nBut there's a twist. A large 2022 replication project, Many Labs 4, found little evidence for the classic effect. The theory is now debated rather than settled.",
+"example": "After writing a few sentences about their own death, participants in early studies were often harsher to someone who criticised their country.",
+"fact": "Becker died of cancer in 1974, two months before his book won the Pulitzer, and gave his last interview from a hospital bed.",
+"quiz": {
+"q": "What do 'mortality salience' studies try to do?",
+"opts": [
+"Make people forget death",
+"Remind people of their own death",
+"Measure lifespan",
+"Test fear of heights"
+],
+"a": 1,
+"why": "They prompt people to think about their own death, then measure changes in their attitudes."
+},
+"followups": [
+{
+"q": "How does this connect to existentialism?",
+"a": "Heidegger and Kierkegaard argued that facing death honestly is key to living authentically. Becker drew on Kierkegaard heavily. Terror management theory adds a psychological claim: most of the time we don't face death, we hide from it in culture and status."
+},
+{
+"q": "Why might the effect fail to replicate?",
+"a": "Possible reasons include small original samples, flexible analysis choices, or the effect being weaker than early studies suggested. Defenders argue Many Labs 4 changed key details, like having no delay after the death reminder. The debate is part of psychology's wider replication crisis."
+},
+{
+"q": "Is there anything solid in the theory?",
+"a": "Its core observation, that humans know they'll die and build meaning partly in response, is widely shared by philosophers and psychologists. What's contested is the specific experimental effect: whether a brief death reminder reliably shifts people's attitudes in the lab."
+}
+],
+"added": "2026-12-28"
+},
+{
+"id": "x20261228ej",
+"topic": "politics",
+"title": "Aristotle's six kinds of government",
+"level": 2,
+"hook": "Over 2,300 years ago, Aristotle sorted every government into six boxes using just two questions.",
+"body": "Aristotle asked: who rules, and in whose interest? Power can lie with one person, a few or the many. And it can be used for the common good or for the rulers' own benefit.\n\nThat gives six types. Rule by one for everyone is kingship; its corrupt form is tyranny. Rule by a few for everyone is aristocracy, the 'rule of the best'; its corrupt form is oligarchy. Rule by the many for everyone he called 'polity'; its corrupt form he called democracy, meaning rule by the majority for its own faction.\n\nAristotle thought the most stable choice for real cities was polity, a blend of oligarchy and democracy with a strong middle class. His big point: the label matters less than whether power serves everyone.",
+"example": "Under Aristotle's scheme, an elected government that ignored minorities to reward only its voters would count as a corrupt form, whatever it called itself.",
+"fact": "Aristotle and his students reportedly studied 158 constitutions of Greek cities; only one, the Constitution of the Athenians, survives, rediscovered on papyrus and published in 1891.",
+"quiz": {
+"q": "What, for Aristotle, makes a government 'correct' rather than corrupt?",
+"opts": [
+"How many people rule",
+"Whether it rules for the common good",
+"Whether it has a king",
+"How old it is"
+],
+"a": 1,
+"why": "His key question was whose interest the rulers serve, not just how many rule."
+},
+"followups": [
+{
+"q": "Why did Aristotle call democracy a corrupt form?",
+"a": "In his usage, 'democracy' meant the many ruling in their own interest, ignoring other groups. He wasn't against popular participation; his favoured 'polity' included it. The modern word 'democracy' covers much of what he meant by polity."
+},
+{
+"q": "How did this influence later thinkers?",
+"a": "The idea of mixing rule by one, few and many shaped Polybius's account of Rome, and later Montesquieu and the American founders. A president, a senate and an elected house can be read as a modern version of the mixed constitution."
+},
+{
+"q": "Did Plato have a similar scheme?",
+"a": "Yes. In the Republic, Plato ranked five regimes, from rule by philosopher-kings down to timocracy, oligarchy, democracy and finally tyranny, each decaying into the next. Aristotle, his student, was more practical, studying how real cities actually worked."
+}
+],
+"added": "2026-12-28"
 }
 ]
 }
