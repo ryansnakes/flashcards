@@ -17050,6 +17050,380 @@
 }
 ],
 "added": "2026-12-29"
+},
+{
+"id": "x20261229ea",
+"topic": "news",
+"title": "Spain's new PM-in-waiting needs the far right",
+"level": 1,
+"hook": "Spain's king has asked the conservative leader to form a government, but he can only win with the help of a far-right party.",
+"body": "Spain voted on 29 November. The centre-right Popular Party (PP), led by Alberto Núñez Feijóo, came first with 132 of 350 seats, short of the 176 needed for a majority. The far-right Vox came third with 52.\n\nOn 29 December, after meeting party leaders, King Felipe VI nominated Feijóo to try to form a government. Vox says it will vote for him, but hasn't decided whether to join a coalition with ministers or back a PP minority government from outside. Its plan for 'remigration', deporting irregular migrants and some foreign residents, is a sticking point.\n\nSupporters say voters wanted to end Pedro Sánchez's eight years in power and Spain needs a stable government. The Socialists, and other critics, warn against a government that depends on Vox. A vote is expected in mid-January.",
+"example": "If Vox takes ministries, it would be the first time the far right has been in Spain's national government since Franco died in 1975.",
+"fact": "Feijóo has tried this before: after the 2023 election his PP was the largest party with 137 seats, but he lost the investiture vote and Sánchez stayed on.",
+"quiz": {
+"q": "How many seats does a party or coalition need for a majority in Spain's Congress?",
+"opts": [
+"132",
+"150",
+"176",
+"200"
+],
+"a": 2,
+"why": "Congress has 350 seats, so 176 is an absolute majority; PP and Vox together have 184."
+},
+"followups": [
+{
+"q": "How does the investiture vote work?",
+"a": "Under Spain's constitution, the candidate needs an absolute majority (176) in a first vote. If that fails, a second vote 48 hours later needs only more yes votes than no votes. If nobody is confirmed within two months of the first vote, new elections are called."
+},
+{
+"q": "What has happened to Pedro Sánchez?",
+"a": "The Socialist leader, prime minister since 2018, conceded defeat and stepped down as party leader. He stays on as caretaker prime minister until a new government takes office. His party says it will vote against Feijóo."
+},
+{
+"q": "Why is Vox's role so debated?",
+"a": "Vox, founded in 2013, takes hard lines on immigration and Spanish national unity. Its supporters see it as voicing concerns other parties ignore; critics see some of its policies as extreme. PP has governed with Vox in some regions before, but never nationally."
+}
+],
+"sources": [
+{
+"name": "The Local Spain (AFP)",
+"url": "https://www.thelocal.es/20261229/spains-king-asks-conservative-leader-feijoo-to-form-government"
+},
+{
+"name": "The Times of Israel",
+"url": "https://www.timesofisrael.com/spains-king-nominates-conservative-feijoo-for-pm-hastening-end-to-sanchez-era/"
+},
+{
+"name": "EUalive",
+"url": "https://eualive.net/spains-king-nominates-feijoo-to-form-government-as-far-right-vox-holds-key-to-power/"
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229eb",
+"topic": "history",
+"title": "Sarajevo 1914: the wrong turn",
+"level": 1,
+"hook": "The assassination that set off the First World War only happened because a driver took a wrong turn.",
+"body": "On 28 June 1914, Archduke Franz Ferdinand, heir to Austria-Hungary's throne, toured Sarajevo with his wife Sophie. Six young conspirators lined the route. One threw a bomb; it bounced off the archduke's car and wounded people in the car behind. The plot seemed to have failed.\n\nAfter a reception at the town hall, Franz Ferdinand insisted on visiting the wounded in hospital. Nobody told his driver the route had changed. The car turned into the wrong street, was told to reverse, and stopped. Standing right there was 19-year-old Gavrilo Princip.\n\nPrincip fired twice, killing both the archduke and Sophie. Exactly a month later, Austria-Hungary declared war on Serbia, and Europe's alliances dragged the great powers in.",
+"example": "Historians use Sarajevo as the classic case of a tiny accident sparking a catastrophe that deeper tensions had already made possible.",
+"fact": "Princip escaped the death penalty because he was under 20; he was jailed for 20 years and died of tuberculosis in prison in 1918.",
+"quiz": {
+"q": "Why was the archduke's car in front of Princip?",
+"opts": [
+"Princip had been told the route",
+"The driver took a wrong turn after the plans changed",
+"The car broke down",
+"The archduke stopped to give a speech"
+],
+"a": 1,
+"why": "The visit to the hospital changed the route, but the driver wasn't told and turned into the wrong street."
+},
+"followups": [
+{
+"q": "Was Princip really eating a sandwich?",
+"a": "Almost certainly not. The story that he'd given up and gone for a sandwich at Schiller's delicatessen only appeared decades later. He was standing near the shop, but no contemporary source mentions a sandwich."
+},
+{
+"q": "Who were the conspirators?",
+"a": "Mostly Bosnian Serb students linked to Young Bosnia, who wanted Bosnia free of Austria-Hungary and joined with Serbia. They were armed and helped across the border by the Black Hand, a secret society run by Serbian army officers."
+},
+{
+"q": "Why did one murder lead to a world war?",
+"a": "Austria-Hungary blamed Serbia and, backed by Germany, issued a harsh ultimatum. Russia supported Serbia, Germany declared war on Russia and France, and invading Belgium brought in Britain. Alliances and war plans turned a regional crisis into a continental war within weeks."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229ec",
+"topic": "history",
+"title": "Mithridates: the king who poisoned himself",
+"level": 2,
+"hook": "Rome's most stubborn enemy supposedly took a little poison every day, and it backfired when he finally wanted to die.",
+"body": "Mithridates VI ruled Pontus, on the Black Sea coast of what is now Turkey, from around 120 BC. Ancient writers say he grew up terrified of being poisoned, so he swallowed small doses of poisons to build up immunity and experimented with antidotes.\n\nHe fought Rome in three wars over 25 years. In 88 BC he ordered the massacre of Romans and Italians across Asia Minor; ancient sources claim 80,000 died. Sulla, Lucullus and finally Pompey all fought him.\n\nIn 63 BC, beaten and betrayed by his son, he tried to kill himself with poison. According to the historian Appian, it didn't work, supposedly because of all those years of doses, so he ordered his bodyguard to finish him with a sword.",
+"example": "Building tolerance by taking small amounts of a poison is still called 'mithridatism' after him.",
+"fact": "Pliny the Elder claimed Mithridates could speak the 22 languages of the peoples he ruled without an interpreter.",
+"quiz": {
+"q": "Which Roman general finally defeated Mithridates?",
+"opts": [
+"Julius Caesar",
+"Pompey",
+"Scipio Africanus",
+"Mark Antony"
+],
+"a": 1,
+"why": "Pompey crushed him in the last of the three Mithridatic Wars, in the 60s BC."
+},
+"followups": [
+{
+"q": "Does mithridatism actually work?",
+"a": "Only for a few substances. The body can build tolerance to some toxins, like certain snake venoms in carefully controlled doses, but not to most poisons, such as arsenic or cyanide. For many poisons, repeated small doses simply cause cumulative damage."
+},
+{
+"q": "What was the 'mithridate'?",
+"a": "A legendary universal antidote said to contain dozens of ingredients. Versions of the recipe were copied and sold by apothecaries in Europe for well over a thousand years, though it almost certainly didn't work against real poisonings."
+},
+{
+"q": "Why was he so dangerous to Rome?",
+"a": "He was clever, ruthless and popular with many Greek cities that resented Roman rule. He kept rebuilding armies after defeats and allied with Armenia and pirates. Rome needed decades and three wars to get rid of him."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229ed",
+"topic": "history",
+"title": "Lenin's sealed train",
+"level": 2,
+"hook": "In 1917 Germany shipped its enemy's most dangerous revolutionary home on purpose, like a weapon.",
+"body": "In March 1917 Russia's tsar fell. Lenin, leader of the Bolsheviks, was stuck in exile in Switzerland, cut off by the war. Germany, fighting Russia, saw a chance: send a man who wanted Russia out of the war straight back to Petrograd.\n\nIn April, Lenin and about 30 other exiles crossed Germany by train. Their carriage was declared 'sealed': no one was meant to get on or off, so the revolutionaries could say they'd had no contact with the enemy. A chalk line on the floor reportedly marked off the Russians' part.\n\nLenin reached Petrograd's Finland Station on 16 April and immediately demanded a socialist revolution. Within seven months, the Bolsheviks had seized power, and in March 1918 they signed a peace that took Russia out of the war.",
+"example": "Winston Churchill later said the Germans had sent Lenin into Russia 'like a plague bacillus'.",
+"fact": "The steam locomotive that later smuggled Lenin into Finland in disguise, in August 1917, is preserved on display at Petrograd's Finland Station, now in St Petersburg.",
+"quiz": {
+"q": "Why did Germany help Lenin get home?",
+"opts": [
+"They wanted a German ally as tsar",
+"They hoped he'd destabilise Russia and end its war effort",
+"Switzerland demanded it",
+"Lenin was a German citizen"
+],
+"a": 1,
+"why": "Germany gambled that Lenin would weaken Russia; it worked, as the Bolsheviks made peace in 1918."
+},
+"followups": [
+{
+"q": "Was the train really sealed?",
+"a": "Not literally. The doors weren't locked shut, but the passengers agreed to stay in their carriage and avoid contact with Germans, apart from a few officials. 'Sealed' described the deal more than the locks."
+},
+{
+"q": "What did Lenin say when he arrived?",
+"a": "Within days he set out his April Theses: no support for the new Provisional Government, an end to the war, and 'All power to the soviets'. Even many Bolsheviks thought he'd gone too far at first."
+},
+{
+"q": "Did the gamble backfire on Germany?",
+"a": "In the short term it paid off: Russia left the war and Germany gained huge territory at Brest-Litovsk. But Germany lost the war in the west that November anyway, and the treaty was cancelled. The Bolshevik state Germany had helped became a major power."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229ee",
+"topic": "history",
+"title": "The Susa weddings: Alexander's mass marriage",
+"level": 3,
+"hook": "In 324 BC Alexander the Great tried to fuse two empires in one ceremony: a mass wedding of his officers to Persian noblewomen.",
+"body": "Back from India, Alexander held a five-day festival at Susa, one of Persia's royal capitals. He married two Persian royal women at once: Stateira, daughter of the defeated Darius III, and Parysatis, daughter of an earlier Persian king. About 80 of his Companions married Persian and Iranian noblewomen in Persian-style ceremonies.\n\nHis closest friend Hephaestion married Stateira's sister, so their children would be cousins. Alexander also recognised the unions of thousands of his soldiers with Asian women.\n\nMany Macedonians hated it: they saw their king becoming a Persian monarch. The same year, troops at Opis mutinied. After Alexander died in 323 BC, most of the officers abandoned their Persian wives.",
+"example": "The weddings are a key piece of evidence in the debate over whether Alexander dreamed of a mixed Greek–Persian ruling class or was just being practical.",
+"fact": "One marriage stuck: Seleucus kept his bride Apama, and their son founded a dynasty, the Seleucids, that ruled much of the Middle East for over two centuries.",
+"quiz": {
+"q": "Who was Stateira, Alexander's bride at Susa?",
+"opts": [
+"His Bactrian wife",
+"A daughter of Darius III",
+"Hephaestion's sister",
+"A Macedonian princess"
+],
+"a": 1,
+"why": "Marrying the defeated king's daughter tied Alexander to the Persian royal line."
+},
+"followups": [
+{
+"q": "Wasn't Alexander already married?",
+"a": "Yes, to Roxana, a Bactrian noblewoman he married in 327 BC. Macedonian kings often had several wives; his father Philip II had seven. Roxana bore his son, Alexander IV, after his death."
+},
+{
+"q": "What happened to Stateira?",
+"a": "According to Plutarch, after Alexander died Roxana had Stateira, and probably her sister, murdered, possibly to stop a rival heir. Roxana and her son were themselves later killed by Cassander, one of Alexander's successors."
+},
+{
+"q": "What was the Opis mutiny?",
+"a": "At Opis in 324 BC, Alexander announced he'd send veterans home. Furious at his favour for Persians, the army mutinied and jeered him. He shut himself away and began giving Persians Macedonian titles until the soldiers begged forgiveness and were reconciled at a huge feast."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229ef",
+"topic": "philosophy",
+"title": "Socrates' inner voice that only said no",
+"level": 2,
+"hook": "Socrates claimed a divine voice had guided him since childhood, but it never told him what to do, only what not to do.",
+"body": "In Plato's Apology, Socrates tells the jury about his daimonion, a 'divine sign' or voice. It had come to him since he was a boy, and it always held him back from something he was about to do. It never pushed him forward.\n\nHe said it stopped him from going into politics, which he thought would have got him killed long before. It even interrupted trivial things, like a conversation he was about to leave.\n\nThe voice may have helped get him killed anyway: one charge was introducing 'new divinities'. Yet at the trial, Socrates noted, the voice never once opposed him, not when he left home, nor while he spoke. He took that silence as a sign that death was nothing to fear.",
+"example": "Some modern readers compare the daimonion to intuition or conscience: that sudden gut feeling that makes you stop before doing something.",
+"fact": "The Greek word daimon didn't mean an evil spirit; it meant a lesser divine power. Our word 'demon' only took on its sinister sense later, through Christian usage.",
+"quiz": {
+"q": "What did Socrates' divine sign do?",
+"opts": [
+"Told him what to say",
+"Predicted the future",
+"Only ever warned him off doing things",
+"Told him to become a soldier"
+],
+"a": 2,
+"why": "In Plato's account, the sign only ever held him back, never urged him on."
+},
+"followups": [
+{
+"q": "Did Xenophon describe it the same way?",
+"a": "Not quite. Xenophon, another pupil, says the sign sometimes advised Socrates and his friends what to do, not only what to avoid. Plato's version, where it only forbids, is the one most philosophers discuss."
+},
+{
+"q": "Was Socrates religious, then?",
+"a": "He seems to have been sincerely pious in his own way: he obeyed the Delphic oracle and spoke of a divine mission to question people. But his god was moral and rational, which unsettled Athenians used to traditional worship."
+},
+{
+"q": "How does this connect to his trial?",
+"a": "He was charged with not recognising the city's gods, introducing new divine things, and corrupting the young. The daimonion made the 'new divinities' charge plausible. He was found guilty and executed by hemlock in 399 BC."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229eg",
+"topic": "philosophy",
+"title": "Confucius: call things by their right names",
+"level": 2,
+"hook": "Asked what he'd do first if he ran a state, Confucius gave a strange answer: fix the words.",
+"body": "In the Analects, a disciple asks Confucius what he'd do first if he governed. 'Rectify the names,' he replies. The disciple thinks he's joking. Confucius explains: if names aren't correct, speech doesn't match reality; then affairs fail, punishments miss their mark, and people don't know where to put hand or foot.\n\nThe idea is called zhengming. Asked by a duke about good government, Confucius said: let the ruler be a ruler, the minister a minister, the father a father, the son a son. A title should match how someone actually behaves.\n\nIt sounds abstract but bites hard: a 'ruler' who robs his people isn't really a ruler, and a society that lies with its words loses the ability to think straight.",
+"example": "When governments call civilian deaths 'collateral damage', critics invoke a similar worry: the label hides the reality.",
+"fact": "'Confucius' isn't a Chinese name: it's a Latinised form of Kong Fuzi, 'Master Kong', created by Jesuit missionaries in the 1500s and 1600s.",
+"quiz": {
+"q": "What did Confucius say he would do first in government?",
+"opts": [
+"Raise an army",
+"Rectify the names",
+"Build schools",
+"Write new laws"
+],
+"a": 1,
+"why": "For him, correct words were the foundation of order: if names are wrong, everything else goes wrong."
+},
+"followups": [
+{
+"q": "Did later thinkers take this further?",
+"a": "Mencius, a later Confucian, argued that a tyrant who abuses his people has stopped being a true king, so overthrowing him isn't killing a ruler but punishing a mere 'fellow'. It became a famous justification for removing bad rulers."
+},
+{
+"q": "Is this like Orwell's Newspeak?",
+"a": "There's a strong echo. In Nineteen Eighty-Four, the regime shrinks language so dangerous thoughts can't be expressed. Confucius and Orwell both saw that whoever controls words shapes what people can think and see."
+},
+{
+"q": "When did Confucius live?",
+"a": "Traditionally 551 to 479 BC, in the state of Lu in eastern China, during a time of rival states and civil disorder. He was a teacher and minor official; his followers collected his sayings in the Analects after his death."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229eh",
+"topic": "psychology",
+"title": "Little Albert: the baby taught to fear",
+"level": 2,
+"hook": "In 1920 two psychologists taught a baby to be terrified of a white rat, and never undid it.",
+"body": "John B. Watson believed fears weren't inborn but learned. At Johns Hopkins University, he and his student Rosalie Rayner tested an infant they called 'Albert B.', around nine months old. At first he happily reached for a white rat.\n\nThen, whenever Albert touched the rat, they struck a steel bar with a hammer behind his head. After a few pairings, the rat alone made him cry and crawl away. The fear spread to a rabbit, a dog, a fur coat and even a Santa Claus mask.\n\nAlbert left before they tried to remove the fear. The study became a textbook classic of classical conditioning, and a textbook example of research that would never pass an ethics committee today.",
+"example": "Exposure therapy for phobias uses the same learning principles in reverse: gradually pairing the feared thing with safety.",
+"fact": "Nobody is sure who Albert was. One team argued he was Douglas Merritte, who died aged six; a later team argued he was William Albert Barger, who lived into his 80s.",
+"quiz": {
+"q": "What made Albert afraid of the rat?",
+"opts": [
+"The rat bit him",
+"A loud noise every time he touched it",
+"He was shown scary pictures",
+"His mother was afraid of rats"
+],
+"a": 1,
+"why": "Pairing the rat with a frightening clang taught him to associate the two: classical conditioning."
+},
+"followups": [
+{
+"q": "Was the study scientifically solid?",
+"a": "Not very. It had one child, no proper controls, and vague measurements. Later attempts to repeat it gave mixed results. Its fame comes more from its vivid story than from its strength as evidence."
+},
+{
+"q": "Did anyone show fears could be unlearned?",
+"a": "Yes. In 1924 Mary Cover Jones, advised by Watson, treated a toddler called Peter who feared rabbits. She gradually brought a rabbit closer while he ate food he liked. His fear faded, an early version of modern exposure therapy."
+},
+{
+"q": "What happened to Watson?",
+"a": "In 1920 his affair with Rayner became a scandal and Johns Hopkins forced him out. He married her and left academic psychology, though his behaviourist ideas remained hugely influential for decades."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229ei",
+"topic": "psychology",
+"title": "Self-handicapping: the excuse you build in advance",
+"level": 2,
+"hook": "Why do people go out the night before a big exam? Sometimes it's to protect their ego from finding out how good they really are.",
+"body": "Self-handicapping means creating an obstacle to your own success before a test, so that failure has a ready excuse. If you fail, it was the hangover, not your ability. If you succeed anyway, you look extra talented.\n\nIn a 1978 study, Steven Berglas and Edward Jones gave students puzzles, then told everyone they'd done well. For some, the puzzles had been unsolvable, so their 'success' felt like luck. Before a second test, these students were more likely to choose a drug they were told would hurt their performance.\n\nIt protects self-esteem in the short term, but it's a bad trade: the handicap really does lower your results, and it can become a habit.",
+"example": "Leaving essay revision until 2am, then saying 'I barely tried', is a classic case.",
+"fact": "People don't only handicap with actions: simply claiming in advance that you're ill, tired or anxious, a 'claimed' handicap, works as a pre-made excuse too.",
+"quiz": {
+"q": "Why might someone self-handicap?",
+"opts": [
+"To perform better under pressure",
+"To have an excuse ready if they fail",
+"To impress the examiner",
+"Because it improves memory"
+],
+"a": 1,
+"why": "The handicap gives failure a cause other than lack of ability, protecting self-image."
+},
+"followups": [
+{
+"q": "Who does it most?",
+"a": "People who are unsure about their ability, especially when a result feels like a verdict on who they are. Those whose self-worth depends on looking naturally clever, rather than hardworking, tend to do it more."
+},
+{
+"q": "How do you stop doing it?",
+"a": "Researchers suggest focusing on improvement rather than proving talent, and separating your worth from one result. Treating ability as something you build, not something you have or lack, lowers the threat of trying fully."
+},
+{
+"q": "Is it the same as procrastination?",
+"a": "They overlap. Procrastination can have many causes, like boredom or poor planning. When you delay partly so you'll have an excuse if things go badly, the procrastination is working as a self-handicap."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229ej",
+"topic": "politics",
+"title": "Mill's harm principle: your life, your choice?",
+"level": 2,
+"hook": "When should the state stop you doing something? One Victorian philosopher gave an answer still argued over in every debate about freedom.",
+"body": "In On Liberty (1859), John Stuart Mill argued that the only reason to use power over someone against their will is 'to prevent harm to others'. Their own good, he said, 'is not a sufficient warrant'. You can warn, persuade or argue with someone, but not force them for their own sake.\n\nThat's the harm principle. It suggests the law should largely leave alone choices that mainly affect the person making them, from risky hobbies to unpopular opinions.\n\nSupporters see it as a strong defence of individual freedom against busybody governments and majorities. Critics ask what counts as 'harm': does offence count, or harm to the community's values? Others argue some paternalism, like seatbelt laws, saves lives at little cost to liberty.",
+"example": "Debates about helmet laws, drug policy or banning offensive speech often come down to how far you accept Mill's principle.",
+"fact": "Mill dedicated On Liberty to his late wife, Harriet Taylor Mill, saying much of it was as much hers as his.",
+"quiz": {
+"q": "According to Mill's harm principle, when may society restrict someone's freedom?",
+"opts": [
+"Whenever it's for their own good",
+"To prevent harm to others",
+"When most people disapprove",
+"Never"
+],
+"a": 1,
+"why": "Mill said preventing harm to others is the only justification; a person's own good is not enough."
+},
+"followups": [
+{
+"q": "What's the Hart–Devlin debate?",
+"a": "In 1959 the judge Patrick Devlin argued society may enforce shared morality to hold itself together. Legal philosopher H. L. A. Hart replied, in Mill's tradition, that private conduct harming no one shouldn't be criminalised. It became a classic exchange in legal philosophy."
+},
+{
+"q": "Did Mill have exceptions?",
+"a": "Yes. He said the principle applies only to adults with mature judgement, not children. He also accepted stopping someone crossing an unsafe bridge if there was no time to warn them, since they wouldn't want to fall."
+},
+{
+"q": "Was Mill a politician too?",
+"a": "He was elected MP for Westminster in 1865. In 1867 he proposed amending a reform bill to give women the vote on the same terms as men. It was defeated, but it was the first time the idea was put to a vote in Parliament."
+}
+],
+"added": "2026-12-29"
 }
 ]
 }

@@ -10855,6 +10855,240 @@
 "example": "The wristwatch on the Roman centurion was a glaring anachronism.",
 "origin": "From Greek 'ana' (against) and 'khronos' (time).",
 "added": "2026-12-29"
+},
+{
+"id": "q20261229ea",
+"topic": "history",
+"type": "wow",
+"text": "As the Roman emperor Vespasian lay dying in AD 79, he reportedly joked: 'Oh dear, I think I'm becoming a god.'",
+"why": "Dead emperors were often officially deified. The quip is recorded by the historian Suetonius."
+},
+{
+"id": "q20261229eb",
+"topic": "history",
+"type": "wow",
+"text": "In 1697–98 Tsar Peter the Great toured western Europe, working incognito as a shipyard carpenter in the Netherlands and studying shipbuilding in England.",
+"why": "He travelled under a false name, Pyotr Mikhailov, though almost everyone recognised the 2-metre-tall tsar."
+},
+{
+"id": "q20261229ec",
+"topic": "history",
+"type": "pick",
+"q": "Cusco, high in the Andes, was the capital of which empire?",
+"opts": [
+"The Inca",
+"The Aztec",
+"The Maya"
+],
+"a": 0,
+"why": "Cusco was the heart of the Inca Empire until the Spanish conquest in the 1530s."
+},
+{
+"id": "q20261229ed",
+"topic": "history",
+"type": "wow",
+"text": "Roman legionaries were nicknamed 'Marius' mules' because they carried their own kit, food and tools on a pole over the shoulder.",
+"why": "The general Gaius Marius cut down on baggage trains around 100 BC, making his armies faster but his soldiers heavily loaded."
+},
+{
+"id": "q20261229ee",
+"topic": "history",
+"type": "myth",
+"text": "Members of the Roman Republic's Senate were elected directly by the people.",
+"answer": false,
+"why": "Voters elected magistrates; the Senate was filled mainly by former magistrates, enrolled by officials called censors, and they usually sat for life."
+},
+{
+"id": "q20261229ef",
+"topic": "history",
+"type": "pick",
+"q": "Who was Roman emperor when Vesuvius buried Pompeii in AD 79?",
+"opts": [
+"Nero",
+"Titus",
+"Hadrian"
+],
+"a": 1,
+"why": "Titus had succeeded his father Vespasian only months before the eruption."
+},
+{
+"id": "q20261229eg",
+"topic": "politics",
+"type": "pick",
+"q": "Before Donald Trump, who was the only US president to serve two non-consecutive terms?",
+"opts": [
+"Grover Cleveland",
+"Theodore Roosevelt",
+"Andrew Jackson"
+],
+"a": 0,
+"why": "Cleveland served 1885–89 and 1893–97, so he counts as both the 22nd and 24th president."
+},
+{
+"id": "q20261229eh",
+"topic": "politics",
+"type": "pick",
+"q": "The Knesset is the parliament of which country?",
+"opts": [
+"Israel",
+"Iceland",
+"Norway"
+],
+"a": 0,
+"why": "Israel's single-chamber parliament has 120 members; its name comes from a Hebrew word for 'assembly'."
+},
+{
+"id": "q20261229ei",
+"topic": "politics",
+"type": "wow",
+"text": "In 1980 Iceland's Vigdís Finnbogadóttir became the world's first woman democratically elected as a head of state. She served as president for 16 years.",
+"why": "Earlier female leaders, like Sri Lanka's Sirimavo Bandaranaike, were heads of government, not directly elected heads of state."
+},
+{
+"id": "q20261229ej",
+"topic": "politics",
+"type": "myth",
+"text": "In Spain, the King formally nominates the candidate who tries to become prime minister.",
+"answer": true,
+"why": "Under the 1978 constitution the monarch consults party leaders and proposes a candidate, who then has to win a vote in Congress."
+},
+{
+"id": "q20261229ek",
+"topic": "psychology",
+"type": "wow",
+"text": "In a noisy room you automatically raise your voice, even when you try not to. It's called the Lombard effect, and birds do it too.",
+"why": "It's named after the French ear doctor Étienne Lombard, who described it in 1909."
+},
+{
+"id": "q20261229el",
+"topic": "psychology",
+"type": "myth",
+"text": "Look in a mirror and you can watch your own eyes flick from one eye to the other.",
+"answer": false,
+"why": "Your brain blanks out vision during these quick eye jumps (saccadic masking), so you never see your own eyes move. Someone watching you can."
+},
+{
+"id": "q20261229em",
+"topic": "psychology",
+"type": "pick",
+"q": "What do psychologists call knowing a word but being unable to get it out?",
+"opts": [
+"The tip-of-the-tongue state",
+"Jamais vu",
+"Cryptomnesia"
+],
+"a": 0,
+"why": "It's so common that researchers can trigger it in the lab by reading out definitions of rare words."
+},
+{
+"id": "q20261229en",
+"topic": "philosophy",
+"type": "myth",
+"text": "Jean-Paul Sartre and Simone de Beauvoir were married.",
+"answer": false,
+"why": "They were partners for over 50 years but never married or lived together, and kept an open relationship. They're buried side by side in Paris."
+},
+{
+"id": "q20261229eo",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The death of Alexander the Great",
+"The death of his tutor Aristotle"
+],
+"a": 0,
+"why": "Alexander died in Babylon in 323 BC; Aristotle died a year later, in 322 BC, after fleeing anti-Macedonian anger in Athens."
+},
+{
+"id": "w20261229ea",
+"topic": "politics",
+"type": "word",
+"word": "Investiture",
+"pos": "noun",
+"defn": "A formal vote or ceremony that confirms someone in an office of power.",
+"wrong": [
+"A formal inquiry into whether a minister has broken the rules.",
+"A period during which a new government cannot be removed."
+],
+"example": "Feijóo must win an investiture vote in Congress before he can become Spain's prime minister.",
+"origin": "From medieval Latin 'investire', 'to clothe', after the robes put on someone taking office.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229eb",
+"topic": "politics",
+"type": "word",
+"word": "Paternalism",
+"pos": "noun",
+"defn": "Limiting someone's freedom, supposedly for their own good.",
+"wrong": [
+"Passing political power from father to son within one family.",
+"Basing a country's laws on religious teaching."
+],
+"example": "Critics called compulsory cycle helmets paternalism; supporters said they would save lives.",
+"origin": "From Latin 'pater', 'father', as in a parent deciding what's best for a child.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229ec",
+"topic": "politics",
+"type": "word",
+"word": "Caudillo",
+"pos": "noun",
+"defn": "A military or political strongman holding personal power, especially in Spain or Latin America.",
+"wrong": [
+"An elected regional governor in Spain or Latin America.",
+"A rebel fighter who refuses to recognise any government."
+],
+"example": "Franco styled himself the Caudillo of Spain throughout his long dictatorship.",
+"origin": "Spanish, from Latin 'capitellum', 'little head'.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229ed",
+"topic": "words",
+"type": "word",
+"word": "Inscrutable",
+"pos": "adjective",
+"defn": "Impossible to understand or read, especially of a person's expression.",
+"wrong": [
+"Too dull or ordinary to deserve close attention.",
+"Carefully examined and found to be without fault."
+],
+"example": "The examiner's face stayed inscrutable all through my viva.",
+"origin": "From Latin 'in-' (not) and 'scrutari' (to search), the same root as 'scrutiny'.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229ee",
+"topic": "words",
+"type": "word",
+"word": "Fecund",
+"pos": "adjective",
+"defn": "Highly productive or fertile, especially of land or ideas.",
+"wrong": [
+"Giving off an unpleasant, rotting smell.",
+"Reluctant to share thoughts or feelings."
+],
+"example": "Fifth-century Athens was astonishingly fecund, producing Socrates, Sophocles and the Parthenon in a few decades.",
+"origin": "From Latin 'fecundus', 'fruitful'.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229ef",
+"topic": "words",
+"type": "word",
+"word": "Sanguinary",
+"pos": "adjective",
+"defn": "Involving or eager for a great deal of bloodshed.",
+"wrong": [
+"Cheerfully optimistic, even in a bad situation.",
+"Related to the study of family ancestry."
+],
+"example": "Cannae was one of the most sanguinary days in Rome's history.",
+"origin": "From Latin 'sanguis', 'blood'; don't confuse it with 'sanguine', which means optimistic.",
+"added": "2026-12-29"
 }
 ]
 }
