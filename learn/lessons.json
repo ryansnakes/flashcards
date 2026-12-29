@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -16680,6 +16680,376 @@
 }
 ],
 "added": "2026-12-28"
+},
+{
+"id": "x20261229a",
+"topic": "news",
+"title": "Congo's Ebola outbreak passes 7,000 deaths",
+"level": 1,
+"hook": "An Ebola strain with no approved vaccine is spreading through a war zone, and it's now the second-deadliest outbreak on record.",
+"body": "On 26 December, the Democratic Republic of Congo's health ministry said more than 7,000 people had died in the Ebola outbreak that began in Ituri province in May, out of nearly 14,000 confirmed cases. Only West Africa's 2014–16 epidemic, with over 11,000 deaths, was worse. The WHO declared an international health emergency in May.\n\nTwo things make it hard to stop. It's the Bundibugyo strain, which has no approved vaccine or specific treatment, though trials are under way. And much of eastern Congo is a battlefield, where rebel groups and government forces fight and more than 130 attacks on health facilities have been recorded.\n\nOpinions differ on what matters most. The WHO's chief has called for a ceasefire so responders can work. Congo's government blames rebels for blocking access, while aid groups warn the true toll is probably higher than reported.",
+"example": "A burial team trying to bury a victim safely may meet anger from relatives who want traditional rites, or find the road cut off by fighting.",
+"fact": "Bundibugyo is named after the district in western Uganda where this type of Ebola was first identified, in 2007.",
+"quiz": {
+"q": "Why can't health workers simply use the existing Ebola vaccine?",
+"opts": [
+"It's banned in Congo",
+"It was designed for a different strain, Zaire",
+"Supplies were destroyed in a fire",
+"It only works on children"
+],
+"a": 1,
+"why": "The approved vaccines target the Zaire strain, so Bundibugyo vaccines are still being tested in trials."
+},
+"followups": [
+{
+"q": "Is there any risk to people in the UK?",
+"a": "Very low. Europe's disease agency, the ECDC, rates the risk to the general European population as very low. Ebola spreads through close contact with the body fluids of a sick person, not through the air, and a handful of evacuated health workers have been treated safely in Europe."
+},
+{
+"q": "Has it spread to other countries?",
+"a": "Yes, briefly. Uganda, Kenya and Nigeria all had cases, but each has since been declared Ebola-free; Kenya was the latest, on 23 December. The outbreak itself remains concentrated in eastern and northern Congo, with Ituri and North Kivu provinces hit hardest."
+},
+{
+"q": "Why are some responders attacked?",
+"a": "Reasons vary: armed groups fighting over the region, distrust of outsiders and the government, and rumours that responders spread the disease. Surveys found many people in Ituri doubted Ebola was real. Safe burials can also clash with funeral traditions that involve touching the body."
+}
+],
+"added": "2026-12-29",
+"sources": [
+{
+"name": "PBS NewsHour / AP: Congo's Ebola outbreak tops 7,000 deaths",
+"url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
+},
+{
+"name": "ECDC: Ebola disease outbreak caused by Bundibugyo virus",
+"url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"
+}
+]
+},
+{
+"id": "x20261229b",
+"topic": "history",
+"title": "Otrar: the insult that brought Genghis Khan west",
+"level": 2,
+"hook": "One governor's decision to kill a Mongol caravan may be the most expensive mistake in history, paid for in cities.",
+"body": "In 1218 a large Mongol caravan reached Otrar, a frontier town of the Khwarazmian Empire in Central Asia. Its governor, Inalchuq, accused the travellers of spying and had them killed, apparently with the approval of his ruler, Shah Muhammad II.\n\nGenghis Khan sent envoys demanding the governor be handed over. The shah had one envoy executed and sent the others back humiliated, with their beards shaved off. To the Mongols, harming envoys was an unforgivable crime.\n\nIn 1219 Genghis invaded. Otrar held out for months before falling, and the great cities of Bukhara, Samarkand and Urgench followed. Within a few years the Khwarazmian Empire, one of the most powerful states in the Islamic world, had collapsed, and the Mongols had a road into the West.",
+"example": "It's why historians call Otrar a turning point: an act meant to show strength drew the world's most dangerous army straight to the shah's door.",
+"fact": "A later story claims the Mongols executed Inalchuq by pouring molten silver into his eyes and ears, though historians treat it as legend.",
+"quiz": {
+"q": "What did Shah Muhammad II do to Genghis Khan's envoys?",
+"opts": [
+"Paid them a ransom",
+"Executed one and humiliated the rest",
+"Imprisoned them for ten years",
+"Sent them to the caliph"
+],
+"a": 1,
+"why": "Killing an envoy broke a rule the Mongols held sacred, and Genghis answered with invasion."
+},
+"followups": [
+{
+"q": "Why did the Mongols care so much about envoys?",
+"a": "Their whole system of diplomacy relied on messengers moving safely between rulers. Genghis Khan treated the safety of envoys as sacred, and harming them was seen as a declaration of war. Several later Mongol campaigns were also launched after envoys were killed."
+},
+{
+"q": "What happened to the shah?",
+"a": "Muhammad II fled rather than face the Mongols in a pitched battle. Genghis sent his generals Jebe and Subutai to hunt him across Persia, and the shah died, exhausted and ill, on an island in the Caspian Sea around 1220–21."
+},
+{
+"q": "Did anyone in Khwarazm fight back?",
+"a": "Yes. The shah's son Jalal al-Din fought on, and even beat a Mongol army at Parwan in Afghanistan. Genghis caught him on the Indus River, where, legend says, Jalal al-Din leapt his horse off a cliff into the water and escaped, earning Genghis's admiration."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229c",
+"topic": "history",
+"title": "Napoleon crowns himself",
+"level": 2,
+"hook": "The Pope travelled all the way from Rome to crown Napoleon, then watched him do it himself.",
+"body": "On 2 December 1804, in Notre-Dame Cathedral in Paris, Napoleon became Emperor of the French. Pope Pius VII had come from Rome for the ceremony, echoing the way Pope Leo III had crowned Charlemagne in 800.\n\nBut at the key moment, Napoleon lifted the crown and placed it on his own head. Many historians think this was agreed in advance, yet the message was clear: his power came from himself, not the Church. He then crowned his wife, Josephine, as empress.\n\nJacques-Louis David painted the scene on a vast canvas. Wisely, he chose the moment Napoleon crowns Josephine rather than himself, and he added Napoleon's mother to the audience, even though she had refused to attend.",
+"example": "Imagine a modern prime minister inviting the monarch to an investiture, then taking the seal of office from the table themselves.",
+"fact": "Beethoven had planned to dedicate his Third Symphony to Napoleon, but scratched out the dedication when he heard Napoleon had made himself emperor.",
+"quiz": {
+"q": "Who placed the imperial crown on Napoleon's head?",
+"opts": [
+"Pope Pius VII",
+"Josephine",
+"Napoleon himself",
+"The Archbishop of Paris"
+],
+"a": 2,
+"why": "Napoleon crowned himself, signalling that his authority didn't depend on the Church."
+},
+"followups": [
+{
+"q": "Why did Napoleon want the Pope there at all?",
+"a": "The Pope's presence lent the new empire an ancient, sacred air and linked Napoleon to Charlemagne. It also helped win over French Catholics after the Revolution's attacks on the Church. He wanted the Pope's blessing without being seen to owe his crown to him."
+},
+{
+"q": "Why did Napoleon's mother stay away?",
+"a": "Letizia Bonaparte was angry about a family quarrel: Napoleon had fallen out with his brother Lucien, partly over Lucien's marriage, and she sided with Lucien. She was in Rome at the time. David painted her into a place of honour anyway, at Napoleon's wish."
+},
+{
+"q": "Where can you see David's painting?",
+"a": "The Coronation of Napoleon hangs in the Louvre in Paris. It's enormous, about 6 metres tall and nearly 10 metres wide, with over 100 figures. David also painted a second version, which is now at the Palace of Versailles."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229d",
+"topic": "history",
+"title": "Dunkirk: the miracle of the little ships",
+"level": 1,
+"hook": "Britain hoped to rescue 45,000 soldiers from the beaches of Dunkirk. It brought home more than 330,000.",
+"body": "By late May 1940, German forces had trapped the British army and many French troops against the coast at Dunkirk. On 24 May, Hitler's generals halted their tanks for several days, a pause historians still argue about. It gave the Allies time to dig in.\n\nOperation Dynamo began on 26 May. Navy destroyers took most men off the harbour's long sea wall, while hundreds of small civilian boats, from fishing smacks to pleasure cruisers, ferried soldiers from the shallow beaches to bigger ships.\n\nBy 4 June, about 338,000 troops had escaped, including over 100,000 French. That day Churchill told Parliament 'we shall fight on the beaches', but warned that 'wars are not won by evacuations'.",
+"example": "It's why Brits still talk about 'the Dunkirk spirit': ordinary people pulling together in a crisis.",
+"fact": "Most of the army's heavy equipment, including tens of thousands of vehicles, had to be left behind in France.",
+"quiz": {
+"q": "What did most of the rescued soldiers leave Dunkirk on?",
+"opts": [
+"Fishing boats",
+"Royal Navy destroyers and larger ships",
+"Aircraft",
+"Submarines"
+],
+"a": 1,
+"why": "The little ships mattered, but most men were taken off the sea wall by larger vessels."
+},
+"followups": [
+{
+"q": "Why did Hitler halt his tanks?",
+"a": "Historians still debate it. His commanders were worried about worn-out tanks and marshy ground, and wanted to save armour for the rest of France. Göring also boasted that the Luftwaffe could finish the job from the air. Whatever the reason, the pause gave the Allies vital time."
+},
+{
+"q": "What happened to the soldiers left behind?",
+"a": "Tens of thousands of troops, many of them French, were captured when Dunkirk fell on 4 June. The rearguard that held the perimeter made the evacuation possible. Fighting in France went on until it signed an armistice with Germany on 22 June."
+},
+{
+"q": "Do any of the little ships still exist?",
+"a": "Yes. Dozens survive, and the Association of Dunkirk Little Ships keeps their history alive. Many return to Dunkirk in a flotilla every few years for commemorations, flying a special flag of the Cross of St George defaced with the arms of Dunkirk."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229e",
+"topic": "history",
+"title": "Siwa: Alexander asks a god who he is",
+"level": 2,
+"hook": "In the middle of conquering an empire, Alexander took a detour of hundreds of miles into the desert to visit an oracle.",
+"body": "In 331 BC, after taking Egypt, Alexander the Great marched west across the desert to the oasis of Siwa. Its temple held the oracle of Ammon, an Egyptian god the Greeks identified with Zeus.\n\nThe trip nearly went wrong. Ancient writers say a sandstorm wiped out the route, and the army was saved by rain and by birds, or in another version two talking snakes, that led the way.\n\nAt the temple, the priest reportedly greeted Alexander as the son of Ammon. Alexander never revealed what he asked inside, but he started to hint that his true father was a god. Later portraits showed him with the ram's horns of Ammon, and some of his own men came to resent the claim.",
+"example": "It was a masterstroke of image-making: in Egypt, pharaohs were sons of gods, so Alexander became one too.",
+"fact": "Plutarch tells a story that the priest, trying to say 'my son' in Greek, slipped and said 'son of Zeus' instead.",
+"quiz": {
+"q": "Which Greek god did the Greeks link with Ammon?",
+"opts": [
+"Apollo",
+"Poseidon",
+"Zeus",
+"Hermes"
+],
+"a": 2,
+"why": "The Greeks saw Ammon as a form of Zeus, which is why 'son of Ammon' meant 'son of Zeus'."
+},
+"followups": [
+{
+"q": "What did Alexander ask the oracle?",
+"a": "Nobody knows for sure. He told his mother Olympias in a letter that he'd tell her in person, but he never saw her again. Ancient writers guessed he asked whether his father's murderers had all been punished and whether he would rule the world."
+},
+{
+"q": "Did his men believe he was divine?",
+"a": "Many Macedonians found it ridiculous or offensive. When he later asked them to bow before him in the Persian manner, some refused. His friend Cleitus mocked his claim to be Ammon's son during the drunken quarrel in which Alexander killed him."
+},
+{
+"q": "Can you visit Siwa today?",
+"a": "Yes. Siwa is a remote oasis town in western Egypt, near the Libyan border. The ruins of the Temple of the Oracle of Amun still stand on a rocky hill, and archaeologists have long hunted the area hoping, so far without success, to find Alexander's lost tomb."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229f",
+"topic": "philosophy",
+"title": "Pascal: why we can't sit alone in a room",
+"level": 2,
+"hook": "Given the choice, many people in one study preferred an electric shock to 15 minutes alone with their thoughts.",
+"body": "In the 1650s, the French mathematician Blaise Pascal wrote that all of humanity's unhappiness comes from one thing: not knowing how to sit quietly in a room.\n\nHis idea was 'diversion'. We chase games, hunts, gossip and busyness not because we want them, but because they stop us thinking about our fragile, mortal condition. A hunter, Pascal said, wouldn't want the hare as a gift. He wants the chase.\n\nIn 2014 psychologist Timothy Wilson put this to the test. Participants sat alone for up to 15 minutes with just a button that gave a mild electric shock. Two-thirds of the men and a quarter of the women shocked themselves at least once, rather than just sit and think.",
+"example": "Reaching for your phone the second a queue stalls is diversion in action: the scroll matters less than not being left alone with your head.",
+"fact": "Pascal's notes were found after his death, on scraps of paper, and published in 1670 as the Pensées ('Thoughts').",
+"quiz": {
+"q": "For Pascal, why does a hunter go hunting?",
+"opts": [
+"For the meat",
+"For the thrill of the chase that keeps him from thinking",
+"To impress the king",
+"Because God commands it"
+],
+"a": 1,
+"why": "Pascal thought we crave the distraction, not the prize."
+},
+"followups": [
+{
+"q": "What did Pascal think the cure was?",
+"a": "For Pascal, a devout Christian, diversion only hid the problem. The real answer was to face our condition honestly and turn to God. He thought the restless search for distraction showed a gap in us that nothing worldly could fill."
+},
+{
+"q": "Was the electric shock study replicated?",
+"a": "Wilson's team ran several versions, and the core finding that many people find being alone with their thoughts unpleasant has held up. Some critics argue that pressing the button partly reflects curiosity about the shock rather than pure boredom."
+},
+{
+"q": "Can you train yourself to enjoy it?",
+"a": "Many think so. Wilson found people enjoyed thinking more when they planned something pleasant to think about first. Meditation traditions also aim at exactly what Pascal described: sitting with your own mind without needing to flee into distraction."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229g",
+"topic": "philosophy",
+"title": "Seneca and Nero: a Stoic in a tyrant's court",
+"level": 3,
+"hook": "The Stoic who wrote beautifully about virtue spent years as the right-hand man of one of Rome's most notorious emperors.",
+"body": "In AD 49 Seneca was recalled from exile to tutor a 12-year-old boy, Nero. When Nero became emperor five years later, Seneca and the commander Burrus effectively guided the government, and the early years were remembered as good ones. Seneca even wrote Nero a treatise urging mercy.\n\nThen it soured. After Nero had his own mother, Agrippina, murdered in 59, Tacitus reports that Seneca drafted the letter justifying it to the Senate. Seneca withdrew from court in 62 and spent his last years writing.\n\nIn 65, accused of joining a plot, he was ordered to kill himself, and he died calmly, in Stoic style. Was he a hypocrite who served a monster, or a man trying to restrain one from the inside? Readers still argue.",
+"example": "It's the classic dilemma of the adviser: resign and lose all influence, or stay and share the blame.",
+"fact": "Seneca is usually credited with a satire mocking the emperor Claudius's deification, nicknamed the 'Pumpkinification'.",
+"quiz": {
+"q": "What role did Seneca first have in Nero's life?",
+"opts": [
+"Bodyguard",
+"Tutor",
+"Doctor",
+"Uncle"
+],
+"a": 1,
+"why": "Agrippina brought Seneca back from exile to teach her son."
+},
+"followups": [
+{
+"q": "How did Seneca die?",
+"a": "Tacitus describes a slow, grim death. Seneca opened his veins, but being old and thin the blood flowed slowly. He reportedly took poison, which also failed, and finally died in a hot bath or steam room, dictating thoughts to his secretaries until the end."
+},
+{
+"q": "Was Seneca really part of the plot?",
+"a": "It's uncertain. The Pisonian conspiracy of 65 aimed to replace Nero with Gaius Calpurnius Piso. Seneca's link may have been only slight, but Nero had wanted to be rid of his old tutor, and the plot gave him the excuse."
+},
+{
+"q": "How did his ideas survive?",
+"a": "His Letters to Lucilius and essays like On the Shortness of Life were copied through the Middle Ages and loved in the Renaissance. Montaigne adored him, and Seneca's practical, punchy style is a big reason Stoicism is popular again today."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229h",
+"topic": "psychology",
+"title": "Why you can't tickle yourself",
+"level": 1,
+"hook": "Your brain predicts your own touch so well that it cancels the tickle before you feel it.",
+"body": "Whenever you move, your brain sends a copy of the command to areas that predict what you'll feel, especially the cerebellum at the back of your head. If the sensation matches the prediction, the brain turns its volume down.\n\nThat's why your own fingers barely tickle. There's no surprise. Someone else's touch can't be predicted, so it lands at full strength.\n\nIn the late 1990s, neuroscientist Sarah-Jayne Blakemore and colleagues in London tested this with a robot. People moved a handle that made a soft foam piece stroke their palm. When the robot copied the movement instantly, it felt dull. When a delay of a fraction of a second was added, it suddenly felt much more ticklish.",
+"example": "It's also why you don't notice your tongue in your mouth or your clothes on your skin until something unexpected happens.",
+"fact": "The same system may explain why fights escalate: in one experiment, people asked to return a push exactly applied more force each time.",
+"quiz": {
+"q": "What made self-touch more ticklish in the robot study?",
+"opts": [
+"Using a feather",
+"Adding a short delay",
+"Closing the eyes",
+"Touching the feet"
+],
+"a": 1,
+"why": "A delay broke the brain's prediction, so the touch felt more surprising."
+},
+"followups": [
+{
+"q": "What was the force escalation experiment?",
+"a": "In a 2003 study, pairs took turns pressing on each other's fingers, told to match the force they'd just felt. Because people's own presses felt weaker to them, each round got harder. The paper was titled 'Two eyes for an eye'."
+},
+{
+"q": "Why do we have ticklishness at all?",
+"a": "Nobody is sure. Ideas include protecting vulnerable spots like the ribs and neck, or bonding: tickling and laughter play a big part in parent-child and sibling play. Rats even 'laugh' with ultrasonic squeaks when tickled."
+},
+{
+"q": "Can anyone tickle themselves?",
+"a": "Some people with conditions that disrupt the sense of authorship over their own actions find self-touch feels more ticklish than usual, which fits the theory. For most of us, though, it stays almost impossible."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229i",
+"topic": "psychology",
+"title": "The marshmallow test, retold",
+"level": 2,
+"hook": "The famous test of childhood willpower turned out to be about trust and background as much as self-control.",
+"body": "In the late 1960s, Walter Mischel offered children at Stanford's nursery one treat now, or two if they could wait alone for up to about 15 minutes. Follow-ups years later found that the longer waiters tended to do better at school, and the test became a symbol of willpower.\n\nRetellings have complicated it. In 2012, researchers in Rochester showed that children waited far longer if the adult had kept an earlier promise. Waiting is rational only if you trust the reward will come.\n\nIn 2018, a much larger and more varied study found the link to later achievement was about half as strong, and mostly vanished once family background and early abilities were taken into account.",
+"example": "A child from a home where promised things often don't arrive might sensibly eat the marshmallow now.",
+"fact": "Mischel found the best waiters used tricks: covering their eyes, singing, or imagining the marshmallow was just a picture or a fluffy cloud.",
+"quiz": {
+"q": "What did the 2012 Rochester study change before the test?",
+"opts": [
+"The type of treat",
+"Whether the adult kept an earlier promise",
+"The children's age",
+"The length of the wait"
+],
+"a": 1,
+"why": "Children who'd seen the adult break a promise waited much less, suggesting trust shapes waiting."
+},
+"followups": [
+{
+"q": "So is self-control unimportant?",
+"a": "Not at all. Larger studies still link self-control in childhood to later outcomes. The point is that one short test in a nursery is a weak predictor on its own, and that what looks like willpower is partly shaped by a child's environment and experience."
+},
+{
+"q": "Can you learn to delay gratification?",
+"a": "Mischel thought so. His children did best with strategies, not grit: distracting themselves or thinking of the treat in 'cool', abstract terms rather than 'hot', tasty ones. Planning techniques like if-then plans work on a similar idea for adults."
+},
+{
+"q": "Who were the original children?",
+"a": "Mostly the sons and daughters of Stanford staff and students at the Bing Nursery School, a narrow and fairly privileged group. That's one reason later researchers wanted a larger, more varied sample before trusting the famous result."
+}
+],
+"added": "2026-12-29"
+},
+{
+"id": "x20261229j",
+"topic": "politics",
+"title": "FDR's plan to pack the Supreme Court",
+"level": 2,
+"hook": "Nothing in the US Constitution says the Supreme Court has nine judges, and in 1937 a president tried to make it fifteen.",
+"body": "Congress sets the number of US Supreme Court justices by ordinary law. It has changed several times, from six in 1789 to as many as ten in 1863, before settling at nine in 1869.\n\nIn 1937, freshly re-elected in a landslide, Franklin D. Roosevelt was furious that the Court kept striking down his laws. He proposed adding a new justice for every one over 70 who didn't retire, up to six more.\n\nSupporters said Congress had every right to change the number. Opponents, including many in Roosevelt's own party, called it an attack on judicial independence. Then Justice Owen Roberts began voting to uphold similar laws, the 'switch in time that saved nine', and the plan quietly died in the Senate.",
+"example": "Today 'court packing' is a loaded phrase in US debates whenever someone suggests changing the number of justices.",
+"fact": "Roberts had actually cast his key vote in private before Roosevelt announced the plan, so the 'switch' may not have been a reaction to it.",
+"quiz": {
+"q": "Who decides how many justices sit on the US Supreme Court?",
+"opts": [
+"The Constitution fixes it at nine",
+"Congress, by law",
+"The Chief Justice",
+"The President alone"
+],
+"a": 1,
+"why": "The number is set by ordinary legislation, which is why it has changed over time."
+},
+"followups": [
+{
+"q": "Why do justices serve for life?",
+"a": "The Constitution says judges hold office 'during good behaviour', which in practice means for life unless impeached. The idea is to free them from political pressure. Critics argue life terms make each appointment a huge prize; defenders say they protect independence."
+},
+{
+"q": "Has anyone suggested term limits instead?",
+"a": "Yes. A common proposal is 18-year terms, with a vacancy every two years so each president gets two appointments a term. Supporters say it would lower the stakes; opponents raise questions about whether it would need a constitutional amendment."
+},
+{
+"q": "Does the UK have anything like this?",
+"a": "The UK Supreme Court, created in 2009, has 12 justices, set by law, and they must retire at 75. Because the UK has no single codified constitution and Parliament is sovereign, the court can't strike down Acts of Parliament the way the US court can strike down laws."
+}
+],
+"added": "2026-12-29"
 }
 ]
 }

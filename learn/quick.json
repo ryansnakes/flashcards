@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "quick": [
 {
 "id": "qf1",
@@ -10606,6 +10606,255 @@
 "example": "Diogenes was sui generis: no other philosopher lived quite like him.",
 "origin": "Latin for 'of its own kind'.",
 "added": "2026-12-28"
+},
+{
+"id": "q20261229a",
+"topic": "history",
+"type": "wow",
+"text": "Emperor Hadrian, who ruled from 117 to 138, was the first Roman emperor regularly shown with a full beard. Many emperors after him copied the look.",
+"why": "Earlier emperors were usually portrayed clean-shaven; Hadrian's beard is often linked to his love of Greek culture.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229b",
+"topic": "history",
+"type": "wow",
+"text": "When Mehmed III became Ottoman sultan in 1595, his 19 brothers were put to death so none could challenge him for the throne.",
+"why": "Royal fratricide was later replaced by confining princes inside the palace, in quarters known as the kafes or 'cage'.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229c",
+"topic": "history",
+"type": "pick",
+"q": "Which Roman emperor split rule of the empire among four men, the 'Tetrarchy'?",
+"opts": [
+"Diocletian",
+"Trajan",
+"Nero"
+],
+"a": 0,
+"why": "Diocletian set it up in the 290s, with two senior emperors and two junior ones, to manage a huge, threatened empire.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229d",
+"topic": "history",
+"type": "myth",
+"text": "Time magazine named Adolf Hitler its 'Man of the Year'.",
+"answer": true,
+"why": "It did, for 1938. The title marks whoever most shaped the news, for good or ill; Stalin was chosen twice, for 1939 and 1942.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229e",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: roughly how long did the Siege of Leningrad last?",
+"opts": [
+"About 90 days",
+"About 900 days",
+"About 9 years"
+],
+"a": 1,
+"why": "It ran from September 1941 to January 1944, about 872 days, and is often called the 900-day siege.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229f",
+"topic": "history",
+"type": "wow",
+"text": "Ancient Thebes had an elite unit, the Sacred Band, made of 150 pairs of male lovers. It was finally destroyed at Chaeronea in 338 BC by Philip II of Macedon, with a teenage Alexander fighting.",
+"why": "The idea was that no one would flee and shame himself in front of his partner.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229g",
+"topic": "politics",
+"type": "myth",
+"text": "David Rice Atchison was legally US President for one day in 1849.",
+"answer": false,
+"why": "Zachary Taylor delayed his swearing-in to Monday because 4 March fell on a Sunday, but his term had begun anyway and Atchison never took the presidential oath.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229h",
+"topic": "politics",
+"type": "wow",
+"text": "After its June 2010 election, Belgium went 541 days before a new government was formed, as its parties struggled to agree.",
+"why": "A caretaker government kept things running until Elio Di Rupo became Prime Minister in December 2011.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229i",
+"topic": "politics",
+"type": "pick",
+"q": "Guess the number: how many Prime Ministers served under Queen Elizabeth II?",
+"opts": [
+"12",
+"15",
+"20"
+],
+"a": 1,
+"why": "Fifteen, from Winston Churchill in 1952 to Liz Truss, appointed two days before the Queen died in 2022.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229j",
+"topic": "politics",
+"type": "pick",
+"q": "In the Roman Republic, which official could veto the actions of other magistrates?",
+"opts": [
+"Tribune of the plebs",
+"Censor",
+"Quaestor"
+],
+"a": 0,
+"why": "Tribunes protected ordinary citizens; their person was sacred, and their word 'veto' means 'I forbid'.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229k",
+"topic": "politics",
+"type": "wow",
+"text": "Swiss women only won the vote in national elections in 1971. The last canton, Appenzell Innerrhoden, had to be ordered by a court to let women vote locally in 1990.",
+"why": "Changing the rules needed a vote of male citizens, who rejected women's suffrage in 1959 before approving it in 1971.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229l",
+"topic": "philosophy",
+"type": "pick",
+"q": "Which thinker was tortured with the 'strappado', hoisted by his wrists tied behind his back, in 1513?",
+"opts": [
+"Niccolò Machiavelli",
+"Thomas Hobbes",
+"Erasmus"
+],
+"a": 0,
+"why": "Suspected of plotting against the returning Medici, he was jailed and tortured, then freed in an amnesty. He wrote The Prince soon after.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229m",
+"topic": "philosophy",
+"type": "pick",
+"q": "Aristotle is sometimes called 'the Stagirite'. Why?",
+"opts": [
+"He was born in Stagira",
+"He taught in a covered walkway",
+"He started out as a stage actor"
+],
+"a": 0,
+"why": "Stagira was a small town in northern Greece, near the kingdom of Macedonia.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229n",
+"topic": "psychology",
+"type": "wow",
+"text": "Your brain can grasp the gist of a picture, such as 'a picnic' or 'a smiling couple', from an image shown for just 13 milliseconds.",
+"why": "In a 2014 MIT study led by Mary Potter, people spotted target scenes in rapid streams of images at that speed better than chance.",
+"added": "2026-12-29"
+},
+{
+"id": "q20261229o",
+"topic": "psychology",
+"type": "myth",
+"text": "Dreams last only a split second, even when they feel long.",
+"answer": false,
+"why": "In 1950s studies by William Dement, people woken after longer stretches of REM sleep reported longer dreams, suggesting dream time roughly matches real time.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229a",
+"topic": "politics",
+"type": "word",
+"word": "Federalism",
+"pos": "noun",
+"defn": "A system in which power is divided between a central government and regional governments, each with its own protected powers.",
+"wrong": [
+"A system in which a country is run jointly by its army and its civil service.",
+"A policy of keeping a country out of every military alliance."
+],
+"example": "Federalism lets German states run their own schools while Berlin handles defence.",
+"origin": "From Latin 'foedus', meaning a treaty or league.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229b",
+"topic": "politics",
+"type": "word",
+"word": "Autocracy",
+"pos": "noun",
+"defn": "A system of government in which one person holds absolute power.",
+"wrong": [
+"A system in which decisions are made automatically by fixed rules rather than people.",
+"A system in which each region governs itself without a central authority."
+],
+"example": "Historians debate how quickly Rome slid from republic to autocracy under Augustus.",
+"origin": "From Greek 'autos' (self) and 'kratos' (power): rule by oneself.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229c",
+"topic": "politics",
+"type": "word",
+"word": "Proxy war",
+"pos": "noun",
+"defn": "A conflict in which rival powers back opposing sides rather than fighting each other directly.",
+"wrong": [
+"A war fought mainly through propaganda and spying rather than troops.",
+"A war declared by an ally on a country's behalf without its consent."
+],
+"example": "During the Cold War, many regional conflicts became proxy wars between the superpowers.",
+"origin": "'Proxy' is a shortened form of 'procuracy', the act of acting for someone else.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229d",
+"topic": "words",
+"type": "word",
+"word": "Excoriate",
+"pos": "verb",
+"defn": "To criticise someone or something very severely.",
+"wrong": [
+"To remove someone formally from an official post.",
+"To examine something in painstaking detail."
+],
+"example": "The reviewer excoriated the film for wasting a brilliant cast.",
+"origin": "From Latin 'excoriare', to strip off the skin, from 'corium' (hide).",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229e",
+"topic": "words",
+"type": "word",
+"word": "Propinquity",
+"pos": "noun",
+"defn": "Nearness in space, time or relationship.",
+"wrong": [
+"A natural tendency to act generously towards strangers.",
+"A strong preference for old customs and traditions."
+],
+"example": "Psychologists find that simple propinquity, like living on the same corridor, predicts who becomes friends.",
+"origin": "From Latin 'propinquus', meaning near.",
+"added": "2026-12-29"
+},
+{
+"id": "w20261229f",
+"topic": "words",
+"type": "word",
+"word": "Anachronism",
+"pos": "noun",
+"defn": "Something that seems to belong to a different time, especially an earlier one.",
+"wrong": [
+"A deliberate error hidden in a text to catch people who copy it.",
+"A word used to mean the opposite of its usual sense."
+],
+"example": "The wristwatch on the Roman centurion was a glaring anachronism.",
+"origin": "From Greek 'ana' (against) and 'khronos' (time).",
+"added": "2026-12-29"
 }
 ]
 }
