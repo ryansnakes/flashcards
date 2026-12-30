@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "quick": [
 {
 "id": "qf1",
@@ -11089,6 +11089,250 @@
 "example": "Cannae was one of the most sanguinary days in Rome's history.",
 "origin": "From Latin 'sanguis', 'blood'; don't confuse it with 'sanguine', which means optimistic.",
 "added": "2026-12-29"
+},
+{
+"id": "q20261230a",
+"topic": "history",
+"type": "myth",
+"text": "Julius Caesar's last words were 'Et tu, Brute?'",
+"answer": false,
+"why": "That line comes from Shakespeare. Suetonius says Caesar died silently, though some reported he said in Greek 'You too, child?' to Brutus.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230b",
+"topic": "history",
+"type": "pick",
+"q": "How long did the Anglo-Zanzibar War of 1896 last?",
+"opts": [
+"About 40 minutes",
+"About 4 days",
+"About 4 months"
+],
+"a": 0,
+"why": "British ships bombarded the sultan's palace and the fighting was over in well under an hour, making it the shortest war on record.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230c",
+"topic": "history",
+"type": "myth",
+"text": "Marie Antoinette said 'Let them eat cake' about starving peasants.",
+"answer": false,
+"why": "There's no evidence she said it. Rousseau told a similar story about 'a great princess' in his Confessions, written when Marie Antoinette was still a child in Austria.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230d",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: Lady Jane Grey is remembered as the Queen of how many days?",
+"opts": [
+"9",
+"90",
+"900"
+],
+"a": 0,
+"why": "Known as the 'Nine Days' Queen', she was deposed by Mary I in 1553 and executed the following year.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230e",
+"topic": "history",
+"type": "wow",
+"text": "Japanese soldier Hiroo Onoda kept fighting in the Philippine jungle until 1974, nearly 30 years after the Second World War ended.",
+"why": "He refused to believe the war was over until his former commanding officer flew out to formally relieve him of duty.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230f",
+"topic": "history",
+"type": "wow",
+"text": "Woolly mammoths were still alive on Wrangel Island, off Siberia, when the Great Pyramid of Giza was built.",
+"why": "The pyramid dates to around 2560 BC; the last mammoths died out roughly 4,000 years ago.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230g",
+"topic": "history",
+"type": "pick",
+"q": "Which came first: the first recorded Olympic Games or the traditional founding of Rome?",
+"opts": [
+"The Olympic Games",
+"The founding of Rome"
+],
+"a": 0,
+"why": "The first recorded Olympics are dated to 776 BC; Rome's legendary founding to 753 BC.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230h",
+"topic": "philosophy",
+"type": "wow",
+"text": "Pythagoras's followers were reportedly forbidden to eat beans.",
+"why": "Ancient writers gave many reasons, from beans holding souls to their resemblance to the body; one legend says Pythagoras was caught by enemies rather than flee across a bean field.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230i",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who said 'The unexamined life is not worth living'?",
+"opts": [
+"Socrates",
+"Aristotle",
+"Seneca"
+],
+"a": 0,
+"why": "Socrates says it at his trial in 399 BC, in Plato's 'Apology'.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230j",
+"topic": "psychology",
+"type": "myth",
+"text": "People only use 10% of their brains.",
+"answer": false,
+"why": "Brain scans show activity across virtually the whole brain over a day, and damage to almost any area causes problems.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230k",
+"topic": "psychology",
+"type": "wow",
+"text": "Simply seeing something more often makes you like it more, even if it's a meaningless squiggle.",
+"why": "In 1968 Robert Zajonc showed people unfamiliar Chinese characters and nonsense words; the more often they'd seen one, the more they liked it. It's called the mere exposure effect.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230l",
+"topic": "science",
+"type": "myth",
+"text": "Goldfish have a three-second memory.",
+"answer": false,
+"why": "Experiments show goldfish can learn to respond to sounds, colours or feeding times and remember them for months.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230m",
+"topic": "politics",
+"type": "pick",
+"q": "Who was Britain's youngest Prime Minister?",
+"opts": [
+"William Pitt the Younger",
+"Tony Blair",
+"David Cameron"
+],
+"a": 0,
+"why": "Pitt became Prime Minister in 1783 at the age of 24.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230n",
+"topic": "politics",
+"type": "myth",
+"text": "The UK has no constitution.",
+"answer": false,
+"why": "It has one, just not written down in a single document: it is made up of Acts of Parliament, court rulings and conventions.",
+"added": "2026-12-30"
+},
+{
+"id": "q20261230o",
+"topic": "politics",
+"type": "wow",
+"text": "In ancient Athens, citizens dawdling instead of attending the Assembly could be herded in with a rope dipped in red dye.",
+"why": "Anyone caught with red on their clothes had been marked as a shirker and was punished, as the playwright Aristophanes mentions.",
+"added": "2026-12-30"
+},
+{
+"id": "w20261230a",
+"topic": "politics",
+"type": "word",
+"word": "Primogeniture",
+"pos": "noun",
+"defn": "The rule that the eldest child, traditionally the eldest son, inherits a title or throne.",
+"wrong": [
+"The rule that a ruler may choose any relative as heir.",
+"The right of the first-elected member to chair a parliament."
+],
+"example": "The Succession to the Crown Act 2013 ended male-preference primogeniture for the British throne.",
+"origin": "From Latin 'primo', 'first', and 'genitura', 'birth'.",
+"added": "2026-12-30"
+},
+{
+"id": "w20261230b",
+"topic": "politics",
+"type": "word",
+"word": "Ancien régime",
+"pos": "noun",
+"defn": "The political and social system of France before the 1789 Revolution, or any old order that has been swept away.",
+"wrong": [
+"A government formed after a revolution to restore stability.",
+"A system in which elders choose the head of state."
+],
+"example": "The revolutionaries set out to destroy every trace of the ancien régime, even renaming the months.",
+"origin": "French for 'old regime'.",
+"added": "2026-12-30"
+},
+{
+"id": "w20261230c",
+"topic": "politics",
+"type": "word",
+"word": "Majoritarianism",
+"pos": "noun",
+"defn": "The belief that the majority of a population should be able to make decisions binding on everyone, with few limits.",
+"wrong": [
+"The belief that decisions should require the agreement of every group.",
+"The practice of choosing leaders by drawing lots."
+],
+"example": "Critics of majoritarianism argue that minority rights need protection from simple majority votes.",
+"origin": "From 'majority', ultimately Latin 'major', 'greater'.",
+"added": "2026-12-30"
+},
+{
+"id": "w20261230d",
+"topic": "words",
+"type": "word",
+"word": "Aporia",
+"pos": "noun",
+"defn": "A state of puzzlement in which an argument seems to lead nowhere and no answer can be found.",
+"wrong": [
+"A sudden flash of insight that solves a problem.",
+"A deliberate exaggeration used for dramatic effect."
+],
+"example": "Many of Plato's early dialogues end in aporia, with Socrates and his partners admitting they still don't know what justice is.",
+"origin": "From Greek 'aporia', 'without a passage', 'impasse'.",
+"added": "2026-12-30"
+},
+{
+"id": "w20261230e",
+"topic": "words",
+"type": "word",
+"word": "Hortatory",
+"pos": "adjective",
+"defn": "Strongly urging or encouraging someone to do something.",
+"wrong": [
+"Describing something with excessive, flowery detail.",
+"Expressing quiet regret about a past mistake."
+],
+"example": "The captain's hortatory speech at half-time got the team charging back onto the pitch.",
+"origin": "From Latin 'hortari', 'to encourage'.",
+"added": "2026-12-30"
+},
+{
+"id": "w20261230f",
+"topic": "words",
+"type": "word",
+"word": "Lucubration",
+"pos": "noun",
+"defn": "Long, laborious study, especially late at night, or a piece of writing produced by it.",
+"wrong": [
+"A sudden, careless burst of creativity.",
+"A cheerful conversation between old friends."
+],
+"example": "After weeks of lucubration in the library, her dissertation was finally finished.",
+"origin": "From Latin 'lucubrare', 'to work by lamplight'.",
+"added": "2026-12-30"
 }
 ]
 }

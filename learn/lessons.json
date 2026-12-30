@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -17424,6 +17424,366 @@
 }
 ],
 "added": "2026-12-29"
+},
+{
+"id": "x20261230a",
+"topic": "news",
+"title": "Putin admits Finland's 'drone' was a Russian missile",
+"level": 1,
+"hook": "The mystery object Finnish jets shot down before Christmas turned out to be a Russian cruise missile, and Putin has said so himself.",
+"body": "On 23 December Finnish fighter jets shot down an object over a forested part of central Finland. It was later identified as a Kh-101, a Russian cruise missile that can carry a 450 kg warhead. It was probably the first time Finland had fired on a hostile target at home since the Second World War.\n\nOn 28 December Vladimir Putin rang Finland's president, Alexander Stubb. Putin said the missile strayed in because of a 'technical malfunction', called it unintentional and promised it would not happen again. Stubb said Putin apologised.\n\nWhy it matters: Finland joined NATO in 2023, so this was a Russian weapon falling on alliance territory. Stubb says there is 'no reason to believe' it was deliberate, 'at least not so far', while Finnish police investigate and Finland weighs further measures with its EU and NATO allies.",
+"example": "Putin said Russia ordered the missile shot down but ran out of time; Stubb said Russian forces had tried and failed over Lake Ladoga.",
+"fact": "It is rare for the Kremlin to admit a military mistake publicly, which is why this call drew so much attention.",
+"quiz": {
+"q": "What did Putin blame for the missile entering Finland?",
+"opts": [
+"A technical malfunction",
+"A Ukrainian hacking attack",
+"Bad weather",
+"An order from a rogue commander"
+],
+"a": 0,
+"why": "In his call with Stubb, Putin said a technical malfunction sent the missile into Finnish airspace."
+},
+"followups": [
+{
+"q": "What is a Kh-101?",
+"a": "It is a Russian air-launched cruise missile, fired from strategic bombers. It flies low to avoid radar and carries a warhead of about 450 kg. Russia has used it widely in strikes on Ukraine, which is why one going astray near the Finnish border is plausible."
+},
+{
+"q": "Why does NATO membership change how serious this is?",
+"a": "NATO members promise to treat an armed attack on one as an attack on all. An accident is not an attack, so the treaty isn't triggered, but a Russian missile landing in a member state forces allies to consult and decide whether to strengthen air defences in the region."
+},
+{
+"q": "What happens next?",
+"a": "Experts expect a technical examination of the wreckage to take a long time. Finnish police are investigating, border officials from both countries were due to meet, and Stubb has said Finland will decide further steps with EU and NATO partners."
+}
+],
+"sources": [
+{
+"name": "Yle: Putin tells Stubb missile entered Finland due to technical fault",
+"url": "https://yle.fi/a/74-20264274"
+},
+{
+"name": "AP via ABC News: Putin confirms Russian missile crossed into Finland",
+"url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+}
+]
+},
+{
+"id": "x20261230b",
+"topic": "history",
+"title": "Caesar and the pirates",
+"level": 1,
+"hook": "As a young man, Julius Caesar was kidnapped by pirates, joked that he would crucify them, and then did.",
+"body": "Around 75 BC, a 25-year-old Caesar was sailing across the Aegean to study rhetoric on Rhodes when Cilician pirates seized his ship. According to Plutarch, he treated his captors with open contempt from the start.\n\nWhile his companions went off to arrange his release, Caesar spent about 38 days as a captive who behaved like the boss. He ordered the pirates to be quiet when he wanted to sleep, read them his poems and speeches, called them illiterate barbarians when they didn't clap, and told them cheerfully that he would come back and crucify them all. They thought it was a joke.\n\nOnce freed, he gathered ships, caught them and had them crucified, just as he had promised.",
+"example": "Suetonius adds a grim twist: because the pirates had treated him well, Caesar had their throats cut before they were crucified, to spare them a slow death.",
+"fact": "The whole story comes from ancient biographers writing over a century later, but both Plutarch and Suetonius tell it.",
+"quiz": {
+"q": "What did Caesar promise the pirates while he was their prisoner?",
+"opts": [
+"That he would crucify them",
+"That he would make them Roman citizens",
+"That he would never return",
+"That he would hire them for his navy"
+],
+"a": 0,
+"why": "He repeatedly told them he would crucify them, and after his release he did."
+},
+"followups": [
+{
+"q": "Where did this happen?",
+"a": "Plutarch places the capture near Pharmacusa, a small island in the Aegean off the coast of modern Turkey. The area was then a hunting ground for Cilician pirates, who were so bold that Rome later gave Pompey huge powers in 67 BC to clear them from the sea."
+},
+{
+"q": "Why were pirates such a problem for Rome?",
+"a": "After Rome destroyed rival naval powers, nobody policed the eastern Mediterranean. Pirates raided coasts, kidnapped travellers and even attacked Italy. Pompey's campaign in 67 BC swept them from the sea in about three months."
+},
+{
+"q": "What does the story say about Caesar?",
+"a": "Ancient writers used it to show his nerve and charm, and his habit of doing exactly what he said he would. The same traits, confidence bordering on arrogance and ruthless follow-through, showed later when he crossed the Rubicon."
+}
+]
+},
+{
+"id": "x20261230c",
+"topic": "history",
+"title": "Acre 1799: the siege that stopped Napoleon",
+"level": 2,
+"hook": "Napoleon later said that if Acre had fallen, he might have changed the face of the world.",
+"body": "In 1799 Napoleon marched from Egypt into Syria to strike at the Ottoman Empire. At the port of Acre, in what is now northern Israel, he met a stubborn garrison under Jezzar Pasha, helped by a British naval squadron led by Sir Sidney Smith.\n\nSmith's ships captured the French siege guns being sent by sea, and then used them to help defend the walls. A French émigré engineer, Antoine de Phélippeaux, who had been Napoleon's classmate at military school, organised the defences. For about two months the French attacked again and again and failed, while plague spread through their camp.\n\nIn May Napoleon gave up and retreated to Egypt. Within months he slipped back to France, leaving his army behind, and soon seized power.",
+"example": "Napoleon reportedly said of Sidney Smith: 'That man made me miss my destiny.'",
+"fact": "Phélippeaux, the engineer who outwitted his old classmate, died of fever during the siege.",
+"quiz": {
+"q": "Who helped defend Acre against Napoleon?",
+"opts": [
+"A British naval squadron under Sidney Smith",
+"A Russian army",
+"The Spanish fleet",
+"Austrian engineers"
+],
+"a": 0,
+"why": "Sir Sidney Smith's ships brought guns, men and supplies, and captured the French siege artillery."
+},
+"followups": [
+{
+"q": "Why was Napoleon in the Middle East at all?",
+"a": "In 1798 France sent him to conquer Egypt, partly to threaten Britain's route to India. Nelson destroyed his fleet at the Nile, trapping the army. Napoleon marched into Syria to beat the Ottomans before they could attack him in Egypt."
+},
+{
+"q": "What happened at Jaffa on the way?",
+"a": "Before Acre, the French stormed Jaffa. Afterwards Napoleon ordered the execution of thousands of prisoners, saying he could neither feed nor guard them. It remains one of the darkest episodes of his career."
+},
+{
+"q": "How did Napoleon spin the failure?",
+"a": "Back in France he presented the campaign as a string of victories and kept quiet about Acre. He arrived just as the government was weak and unpopular, and within weeks he led the Brumaire coup that made him First Consul."
+}
+]
+},
+{
+"id": "x20261230d",
+"topic": "history",
+"title": "The plague that killed Pericles",
+"level": 2,
+"hook": "At the height of its power, Athens was hit not by an army but by a disease nobody could name.",
+"body": "In 430 BC, early in the war with Sparta, Pericles crowded the people of Attica inside Athens' walls. Then plague arrived, probably by sea. In the packed city it spread fast, and it may have killed a quarter or more of the population.\n\nThe historian Thucydides caught it and survived, and he described it with chilling precision: burning fever, thirst so bad victims threw themselves into water tanks, and bodies piled in temples. He noticed that birds and animals avoided the corpses, and that survivors were rarely struck a second time, at least not fatally.\n\nWorse, he said, was what it did to people's minds. Facing death, many stopped fearing the gods or the law. Pericles himself died in 429 BC, and Athens lost the leader who had planned its war.",
+"example": "Thucydides wrote that people gave up on honour because they did not expect to live long enough to be judged for anything.",
+"fact": "More than 2,400 years later, scholars still argue about what the disease was, with typhus, smallpox and typhoid among the suspects.",
+"quiz": {
+"q": "Which famous Athenian died in the plague?",
+"opts": [
+"Pericles",
+"Socrates",
+"Alcibiades",
+"Themistocles"
+],
+"a": 0,
+"why": "Pericles died in 429 BC, about two years after the plague began."
+},
+"followups": [
+{
+"q": "Why was the city so crowded?",
+"a": "Pericles' strategy was to avoid fighting Sparta's strong army on land. Country people moved inside the long walls linking Athens to its port, while the navy raided the enemy. It was a clever plan, but it packed people into cramped, unsanitary conditions just as disease arrived."
+},
+{
+"q": "How do we know Thucydides saw it first-hand?",
+"a": "He tells us himself. In his History of the Peloponnesian War he says he caught the disease and saw others suffering, and that he describes the symptoms so that people could recognise it if it ever returned."
+},
+{
+"q": "Did Athens still lose the war?",
+"a": "Yes, but not until 404 BC, a quarter of a century later. The plague weakened Athens badly, and later disasters such as the Sicilian expedition and defeat at Aegospotami finished the job."
+}
+]
+},
+{
+"id": "x20261230e",
+"topic": "science",
+"title": "Why waves come in sets",
+"level": 1,
+"hook": "Surfers wait for 'the set' because swell arrives in groups, and the physics behind it is beautifully strange.",
+"body": "A distant storm doesn't send out one tidy line of swell. It sends many swells with slightly different wavelengths and speeds. Over thousands of kilometres they overlap: where their crests line up, waves add together and grow; where crests meet troughs, they cancel out. The result is groups of bigger waves separated by lulls.\n\nHere's the weird part. In deep water, the group travels at only half the speed of the individual waves inside it. Each wave is born at the back of the group, rides forward through it, and fades out at the front.\n\nSo the set is like a travelling bubble of energy, and the waves are just passing through it.",
+"example": "If you count waves for ten minutes and note when the biggest ones arrive, you can often spot the rhythm of the sets at your local break.",
+"fact": "The popular rule that every seventh wave is the biggest isn't reliable: the number of waves in a set varies with the swell.",
+"quiz": {
+"q": "In deep water, how fast does a group of waves travel compared with the waves inside it?",
+"opts": [
+"About half as fast",
+"About twice as fast",
+"Exactly the same speed",
+"About ten times faster"
+],
+"a": 0,
+"why": "Deep-water group velocity is half the speed of the individual waves, so waves pass through the group."
+},
+"followups": [
+{
+"q": "Why are sets clearer on some days?",
+"a": "Clean groundswell from a single distant storm has a narrow range of wave periods, which makes groups regular and well spaced. Messy local wind swell mixes many periods and directions, so the pattern is jumbled."
+},
+{
+"q": "Where does a set's energy actually go?",
+"a": "Energy moves at the group's speed, not the speed of individual crests. That's why a swell forecast's arrival time is based on group speed, and why long-period swell from far away still arrives quickly."
+},
+{
+"q": "How can surfers use this?",
+"a": "Sitting a little wider and counting gives you time to paddle into position before the set arrives. Lulls between sets are also the safest moments to paddle out through the impact zone."
+}
+]
+},
+{
+"id": "x20261230f",
+"topic": "philosophy",
+"title": "The dog and the cart: Stoic fate",
+"level": 2,
+"hook": "The Stoics compared every human life to a dog tied to a moving cart.",
+"body": "Imagine a dog tied to a cart. If it runs along willingly, it follows and enjoys the trip. If it digs its heels in, it is dragged anyway. The cart goes where it goes either way.\n\nThis image, reported by the Christian writer Hippolytus and credited to the early Stoics Zeno and Chrysippus, sums up their view of fate. The universe, they believed, unfolds by a rational order. What you control is not where the cart goes but how you go with it: freely or kicking.\n\nIt isn't surrender. Your judgements and effort are part of the cart's path too. The point is to stop wasting energy fighting what has already happened, and put it into what you can still do.",
+"example": "Seneca put it in one line: 'Fate leads the willing, and drags the unwilling.'",
+"fact": "Chrysippus was so central to Stoicism that an ancient saying went: 'If there had been no Chrysippus, there would be no Stoa.'",
+"quiz": {
+"q": "In the Stoic image, what happens to the dog that refuses to run?",
+"opts": [
+"It is dragged along anyway",
+"It stops the cart",
+"It is set free",
+"It takes the cart somewhere else"
+],
+"a": 0,
+"why": "Resisting changes nothing about the cart's direction; it only makes the journey painful."
+},
+"followups": [
+{
+"q": "If everything is fated, why try at all?",
+"a": "Chrysippus answered with 'co-fated' events: if you are fated to recover from illness, you are also fated to call the doctor. Your choices are links in the chain, not outside it, so effort still matters."
+},
+{
+"q": "How is this like the dichotomy of control?",
+"a": "Epictetus later said some things are up to us, like our judgements and choices, and some are not, like our bodies, reputations and events. The dog image is a picture of the same idea: accept the road, own your stride."
+},
+{
+"q": "Isn't this just being passive?",
+"a": "Stoics like Marcus Aurelius ran empires and fought wars. Acceptance applies to what has already happened or truly can't be changed. Everything else is a call to act well, with less fear and anger."
+}
+]
+},
+{
+"id": "x20261230g",
+"topic": "philosophy",
+"title": "Camus: 'I rebel, therefore we exist'",
+"level": 3,
+"hook": "After telling us life is absurd, Camus asked the next question: so why not do anything at all?",
+"body": "In 'The Myth of Sisyphus' (1942), Camus argued that the world doesn't answer our demand for meaning. Nine years later, in 'The Rebel', he faced the danger in that idea: if nothing means anything, why not murder? His century had seen revolutions justify mass killing in the name of history.\n\nHis answer starts with a slave who says 'no'. In refusing, the slave also says 'yes' to something: a line that must not be crossed, a dignity shared by everyone. Rebellion, Camus thought, reveals solidarity. Hence his twist on Descartes: 'I rebel, therefore we exist.'\n\nBut rebellion has limits. A rebel who kills in the name of the future betrays the very dignity that made him rebel.",
+"example": "Camus admired rebels who accepted responsibility for what they did, not those who claimed history had already absolved them.",
+"fact": "'The Rebel' sparked a public row with Sartre's circle that ended their friendship.",
+"quiz": {
+"q": "What does the rebel's 'no' reveal, according to Camus?",
+"opts": [
+"A shared human value worth defending",
+"That nothing matters",
+"That history justifies any means",
+"That only the individual exists"
+],
+"a": 0,
+"why": "Refusing oppression implies a dignity common to everyone, which is why Camus wrote 'we exist'."
+},
+"followups": [
+{
+"q": "How is rebellion different from revolution for Camus?",
+"a": "Rebellion is a limited protest that respects human dignity. Revolution, as he saw it, often aims at a perfect future and is willing to kill millions to get there. He thought that end-justifies-the-means logic turned rebels into tyrants."
+},
+{
+"q": "Why did Sartre's side attack the book?",
+"a": "Sartre's journal Les Temps Modernes published a harsh review, seeing Camus' critique of revolutionary violence as playing into the hands of the right. Camus felt misread, and the two men stopped speaking."
+},
+{
+"q": "How does this connect to Sisyphus?",
+"a": "Sisyphus faced the absurd alone. 'The Rebel' moves from the lonely individual to other people: once you refuse injustice, you discover you are defending something you share. It's Camus turning absurdism into an ethics."
+}
+]
+},
+{
+"id": "x20261230h",
+"topic": "psychology",
+"title": "Flashbulb memories: vivid, confident and wrong",
+"level": 2,
+"hook": "The memories you'd swear on your life are often the ones that have quietly changed the most.",
+"body": "On the morning after the Challenger space shuttle exploded in January 1986, psychologist Ulric Neisser asked students to write down how they had heard the news. About two and a half years later, he asked the same people again.\n\nMany of the later accounts were completely different: a student who had first written she heard it in class later remembered watching it on TV with her room-mates. Yet people were highly confident in their new versions. Some, shown their original notes, insisted the later memory was right.\n\nShocking events feel burned in, like a camera flash. But research suggests they fade and drift like ordinary memories. What stays strong is the feeling of certainty, not the accuracy.",
+"example": "Studies after 9/11 found the same pattern: memories of the day drifted, while confidence stayed high.",
+"fact": "The term 'flashbulb memory' was coined by Roger Brown and James Kulik in 1977, in research on memories of President Kennedy's assassination.",
+"quiz": {
+"q": "What did Neisser's Challenger study find stays strong in flashbulb memories?",
+"opts": [
+"Confidence",
+"Accuracy",
+"Detail about time",
+"Detail about place"
+],
+"a": 0,
+"why": "Accounts changed a lot over time, but people stayed very sure they were right."
+},
+"followups": [
+{
+"q": "Why would vivid memories change?",
+"a": "Each time you recall and retell a memory, your brain rebuilds it and may store an updated version. Big news is retold often, and details from later conversations or TV coverage can blend in without you noticing."
+},
+{
+"q": "Does this matter outside the lab?",
+"a": "Yes. Eyewitnesses who are very confident can still be wrong, and juries tend to trust confidence. Researchers argue that a witness's first, uncontaminated account is more useful than later certainty."
+},
+{
+"q": "Are any parts of these memories reliable?",
+"a": "The core fact, that the event happened and was shocking, is usually kept. Personal details, like where you were and who told you, are what tend to drift. That is why researchers treat vivid detail as a poor guide to whether a memory is accurate."
+}
+]
+},
+{
+"id": "x20261230i",
+"topic": "psychology",
+"title": "The Barnum effect: why horoscopes feel personal",
+"level": 1,
+"hook": "In 1948 a psychologist gave his whole class the same 'personal' profile, and they rated it as spot on.",
+"body": "Bertram Forer gave his students a personality test, then handed each one a sketch supposedly based on their answers. In fact everyone got the same text, mostly taken from a book of horoscopes: 'You have a great need for other people to like and admire you... At times you are extroverted, affable, sociable, while at other times you are introverted, wary, reserved.'\n\nAsked how well it described them on a scale of 0 to 5, the students gave an average of about 4.3.\n\nThe trick is vague, flattering statements that fit almost anyone, plus a two-sided 'sometimes this, sometimes that' structure. Our minds fill in the details from our own lives. It is now called the Barnum or Forer effect.",
+"example": "Online personality quizzes often work the same way, telling you that you are 'loyal but independent' and 'deep but fun'.",
+"fact": "The name comes from the showman P. T. Barnum, whose shows were said to have 'something for everyone'.",
+"quiz": {
+"q": "What was special about the profiles Forer handed out?",
+"opts": [
+"Everyone got the same one",
+"They were written by each student's friends",
+"They were based on handwriting",
+"They were randomly negative"
+],
+"a": 0,
+"why": "All the students received identical text, yet each felt it described them personally."
+},
+"followups": [
+{
+"q": "What makes a statement 'Barnum-like'?",
+"a": "It is general enough to fit nearly everyone, mildly flattering, and often hedged both ways, such as 'you can be confident but sometimes doubt yourself'. Because it can't be wrong, it feels right."
+},
+{
+"q": "Do people fall for it more in some situations?",
+"a": "Studies suggest the effect is stronger when people believe the description was made just for them, when it comes from an authority, and when it is mostly positive. Believers in astrology also tend to rate such profiles as more accurate."
+},
+{
+"q": "How can you guard against it?",
+"a": "Ask whether the description would fit your friends equally well. Try reading someone else's horoscope or quiz result and see if it 'fits' you too. Real insights usually make specific claims that could turn out wrong."
+}
+]
+},
+{
+"id": "x20261230j",
+"topic": "politics",
+"title": "Why the Speaker is dragged to the chair",
+"level": 1,
+"hook": "Every new Speaker of the House of Commons pretends to be hauled into the job against their will.",
+"body": "When the Commons elects a new Speaker, MPs take them by the arms and 'drag' them to the chair, while the new Speaker plays at resisting. It's theatre, but it remembers something real.\n\nThe Speaker's job was once to carry the Commons' views to the monarch. If the king didn't like what he heard, the messenger could pay for it. Several medieval and Tudor Speakers were executed, though usually after falling out with the Crown or getting caught up in political struggles.\n\nToday the Speaker is strictly impartial: they leave their party, keep order in debates, decide who gets to speak and rarely vote. By convention, the main parties don't usually stand candidates against the Speaker at a general election.",
+"example": "When Lindsay Hoyle was elected in 2019, MPs led him to the chair in the traditional mock struggle.",
+"fact": "If a vote in the Commons is tied, the Speaker casts the deciding vote, and by convention it is used to keep the question open for further debate where possible.",
+"quiz": {
+"q": "Why is the new Speaker 'dragged' to the chair?",
+"opts": [
+"Because the job was once dangerous",
+"Because the chair is very heavy",
+"Because Speakers must be over 70",
+"Because the monarch insists on it each time"
+],
+"a": 0,
+"why": "The mock reluctance recalls a time when carrying unwelcome messages to the Crown could get a Speaker killed."
+},
+"followups": [
+{
+"q": "What does the Speaker actually do day to day?",
+"a": "They chair debates, call MPs to speak, keep order and can order an MP to leave the chamber. They also decide which urgent questions are allowed, which lets backbenchers drag ministers to the Commons to answer."
+},
+{
+"q": "How is the Speaker chosen now?",
+"a": "Since 2009 MPs elect the Speaker by secret ballot, with rounds of voting until one candidate wins a majority. Before that the process was more informal and often settled by party managers."
+},
+{
+"q": "Was there ever a famous stand-off with a king?",
+"a": "Yes. In 1642 Charles I burst into the Commons to arrest five MPs. Speaker William Lenthall knelt and said he had 'neither eyes to see nor tongue to speak' except as the House directed, a defining moment for the Speaker's independence."
+}
+]
 }
 ]
 }
