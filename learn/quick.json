@@ -11333,6 +11333,248 @@
 "example": "After weeks of lucubration in the library, her dissertation was finally finished.",
 "origin": "From Latin 'lucubrare', 'to work by lamplight'.",
 "added": "2026-12-30"
+},
+{
+"id": "q20261230p",
+"topic": "psychology",
+"type": "wow",
+"added": "2026-12-30",
+"text": "Your recorded voice sounds strange to you because normally you also hear yourself through vibrations in your skull, which make your voice sound deeper.",
+"why": "A recording only captures the sound travelling through the air, which is how everyone else hears you."
+},
+{
+"id": "q20261230q",
+"topic": "history",
+"type": "pick",
+"added": "2026-12-30",
+"q": "Which lasted longer?",
+"opts": [
+"The Roman Republic",
+"The Western Roman Empire"
+],
+"a": 1,
+"why": "By the traditional dates, the Republic ran from 509 to 27 BC, about 480 years; the Western Empire lasted from 27 BC to AD 476, just over 500."
+},
+{
+"id": "q20261230r",
+"topic": "politics",
+"type": "myth",
+"added": "2026-12-30",
+"text": "At the State Opening of Parliament, the Commons slams its door in the face of the monarch's messenger, Black Rod.",
+"answer": true,
+"why": "Black Rod has to knock three times to be let in, a reminder of the Commons' independence from the Crown since Charles I burst in to arrest MPs in 1642."
+},
+{
+"id": "q20261230s",
+"topic": "history",
+"type": "pick",
+"added": "2026-12-30",
+"q": "Who was older when they died?",
+"opts": [
+"Alexander the Great",
+"Julius Caesar"
+],
+"a": 1,
+"why": "Alexander died at 32 in 323 BC; Caesar was 55 when he was assassinated in 44 BC."
+},
+{
+"id": "q20261230t",
+"topic": "politics",
+"type": "myth",
+"added": "2026-12-30",
+"text": "US voters elect the president directly by a nationwide popular vote.",
+"answer": false,
+"why": "They vote for electors state by state, and a candidate needs a majority of the 538 Electoral College votes, so it's possible to win while losing the national popular vote, as in 2000 and 2016."
+},
+{
+"id": "q20261230u",
+"topic": "philosophy",
+"type": "wow",
+"added": "2026-12-30",
+"text": "Heraclitus wrote so cryptically that ancient Greeks nicknamed him 'the Obscure'.",
+"why": "His surviving sayings, like 'the road up and the road down are one and the same', read like short, paradoxical riddles."
+},
+{
+"id": "q20261230v",
+"topic": "history",
+"type": "wow",
+"added": "2026-12-30",
+"text": "Napoleon's surgeon Dominique-Jean Larrey invented 'flying ambulances': light, fast carriages that collected wounded soldiers during a battle instead of after it.",
+"why": "Before this, the wounded were often left on the field until the fighting was over."
+},
+{
+"id": "q20261230w",
+"topic": "history",
+"type": "myth",
+"added": "2026-12-30",
+"text": "'Decimation' originally meant a Roman punishment in which one in every ten soldiers of a disgraced unit was killed.",
+"answer": true,
+"why": "Victims were chosen by lot and often beaten to death by their own comrades. It was rare, but the threat was terrifying."
+},
+{
+"id": "q20261230x",
+"topic": "politics",
+"type": "wow",
+"added": "2026-12-30",
+"text": "The word 'senate' comes from the Latin senex, meaning 'old man'.",
+"why": "Rome's Senate began as a council of elders advising the early kings."
+},
+{
+"id": "q20261230y",
+"topic": "psychology",
+"type": "wow",
+"added": "2026-12-30",
+"text": "Faces tend to look more attractive in a group photo than on their own. Psychologists call it the cheerleader effect.",
+"why": "A 2014 study suggested the brain averages faces seen together, smoothing out individual quirks."
+},
+{
+"id": "q20261230z",
+"topic": "psychology",
+"type": "pick",
+"added": "2026-12-30",
+"q": "Which sense has the most direct line to the brain's emotion and memory centres?",
+"opts": [
+"Sight",
+"Smell",
+"Hearing"
+],
+"a": 1,
+"why": "Smell signals reach the amygdala and memory areas without first passing through the thalamus, as the other senses do, which may be why smells trigger such vivid memories."
+},
+{
+"id": "q20261230za",
+"topic": "history",
+"type": "myth",
+"added": "2026-12-30",
+"text": "Champions at the ancient Olympic Games were crowned with an olive wreath, not given medals.",
+"answer": true,
+"why": "The wreath was cut from a sacred olive tree at Olympia; medals for winners are a modern invention."
+},
+{
+"id": "q20261230zb",
+"topic": "history",
+"type": "pick",
+"added": "2026-12-30",
+"q": "Which came first?",
+"opts": [
+"The death of Socrates",
+"The birth of Alexander the Great"
+],
+"a": 0,
+"why": "Socrates was executed in 399 BC; Alexander was born in 356 BC."
+},
+{
+"id": "q20261230zc",
+"topic": "philosophy",
+"type": "pick",
+"added": "2026-12-30",
+"q": "Guess the number: how old was Marcus Aurelius when he became emperor?",
+"opts": [
+"19",
+"39",
+"59"
+],
+"a": 1,
+"why": "Born in AD 121, he became emperor in 161 after years of training as Antoninus Pius' chosen heir."
+},
+{
+"id": "q20261230zd",
+"topic": "psychology",
+"type": "myth",
+"added": "2026-12-30",
+"text": "People can hear whether someone is smiling as they talk, even without seeing them.",
+"answer": true,
+"why": "Smiling changes the shape of the mouth and so the sound of the voice, and in experiments listeners can pick out smiled speech."
+},
+{
+"id": "w20261230g",
+"topic": "politics",
+"type": "word",
+"added": "2026-12-30",
+"word": "lustration",
+"pos": "noun",
+"defn": "the official process of removing or barring people linked to a former regime, especially a communist one, from public office.",
+"wrong": [
+"the formal ceremony in which a newly elected parliament is opened and its members sworn in.",
+"the practice of holding a fresh election after a previous result has been overturned by the courts."
+],
+"example": "After 1989, several Central European countries passed lustration laws to screen officials for links to the old secret police.",
+"origin": "From Latin lustratio, a Roman purification ritual."
+},
+{
+"id": "w20261230h",
+"topic": "politics",
+"type": "word",
+"added": "2026-12-30",
+"word": "concordat",
+"pos": "noun",
+"defn": "a formal agreement between the Pope, on behalf of the Catholic Church, and a state, setting out the Church's rights there.",
+"wrong": [
+"a treaty in which two rival states agree to share control of a disputed border region.",
+"a joint statement issued by all the parties in a coalition government when it is formed."
+],
+"example": "Napoleon's Concordat of 1801 restored the Catholic Church in France while keeping it firmly under state control.",
+"origin": "From Latin concordatum, 'something agreed'."
+},
+{
+"id": "w20261230i",
+"topic": "politics",
+"type": "word",
+"added": "2026-12-30",
+"word": "Hansard",
+"pos": "noun",
+"defn": "the official, near-verbatim record of debates in the UK Parliament.",
+"wrong": [
+"the formal list of bills the government plans to introduce in a parliamentary session.",
+"the register of MPs who have been suspended from the House of Commons."
+],
+"example": "She checked Hansard to see exactly what the minister had said in the debate.",
+"origin": "Named after Thomas Curson Hansard, a 19th-century printer who published the debates."
+},
+{
+"id": "w20261230j",
+"topic": "words",
+"type": "word",
+"added": "2026-12-30",
+"word": "phlegmatic",
+"pos": "adjective",
+"defn": "having a calm, unexcitable temperament, even in stressful situations.",
+"wrong": [
+"prone to sudden bursts of anger that pass quickly.",
+"constantly anxious about things that might go wrong."
+],
+"example": "Even when the boat capsized, our phlegmatic instructor just asked who wanted to try again.",
+"origin": "From phlegm, one of the four bodily humours of ancient medicine, thought to make people calm and sluggish."
+},
+{
+"id": "w20261230k",
+"topic": "words",
+"type": "word",
+"added": "2026-12-30",
+"word": "bellicose",
+"pos": "adjective",
+"defn": "aggressively eager to fight or start a conflict.",
+"wrong": [
+"beautiful in a showy, attention-seeking way.",
+"loud and cheerful, especially at a celebration."
+],
+"example": "His bellicose speech left the other delegates wondering whether talks were even possible.",
+"origin": "From Latin bellicosus, from bellum, 'war'."
+},
+{
+"id": "w20261230l",
+"topic": "words",
+"type": "word",
+"added": "2026-12-30",
+"word": "maudlin",
+"pos": "adjective",
+"defn": "tearfully or self-pityingly sentimental, often in an exaggerated way.",
+"wrong": [
+"fussy and hard to please about small details.",
+"dull and grey, lacking any colour or energy."
+],
+"example": "By the end of the night the leaving speeches had turned maudlin, with everyone promising to stay in touch forever.",
+"origin": "From Maudelen, the old English form of Mary Magdalene, who was often painted weeping."
 }
 ]
 }

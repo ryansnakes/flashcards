@@ -17784,6 +17784,376 @@
 "a": "Yes. In 1642 Charles I burst into the Commons to arrest five MPs. Speaker William Lenthall knelt and said he had 'neither eyes to see nor tongue to speak' except as the House directed, a defining moment for the Speaker's independence."
 }
 ]
+},
+{
+"id": "x20261230k",
+"topic": "news",
+"title": "Hackers stole Google's Gemini code at Christmas",
+"level": 1,
+"hook": "While most people were opening presents, someone walked off with the code behind two of Google's AI models.",
+"body": "On 29 December Google revealed that an attacker had broken into a standalone cloud testing system on 24 and 25 December. Using a weakness involving an employee's login credentials, they took code for two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon, before Google's security team shut them out.\n\nGoogle says it has seen no sign that customer, user or training data was touched, that models were tampered with, or that its unreleased models were reached. It hasn't said who did it or how much code was taken, and is working with law enforcement.\n\nSome argue AI companies need tougher, compulsory security rules and faster disclosure, because stolen models could be copied or misused. Others say firms are already sharing threat intelligence, and that heavy regulation could slow progress without stopping determined attackers.",
+"example": "Google says it has seen repeated attempts across the industry to steal AI models or copy them through 'distillation', training a model on another model's answers.",
+"fact": "Gemini has reached around a billion users, which is why a breach at the company behind it draws so much attention.",
+"quiz": {
+"q": "What did the attacker steal?",
+"opts": [
+"Code for two Gemini AI models",
+"Gemini users' emails",
+"Google's training data",
+"Passwords for Gmail accounts"
+],
+"a": 0,
+"why": "Google says the attacker took model code from a testing system, with no sign of access to user, customer or training data."
+},
+"followups": [
+{
+"q": "What is model distillation?",
+"a": "Distillation means training a new, usually smaller AI model on the answers of a bigger one, so it learns to imitate it. Google says attackers have tried this, alongside outright code theft, against it and other AI companies, and it uses defences it calls anti-distillation sampling."
+},
+{
+"q": "Why steal code for models that are already public?",
+"a": "Public means people can use the models, not that the code behind them is published. Code could reveal how a model is built and run, helping a rival or a hostile state copy it. Google hasn't said how much was taken or what it could be used for."
+},
+{
+"q": "Who could be behind it?",
+"a": "Nobody has been named. Google says it is working with law enforcement to identify the attacker. US officials warned earlier this month about a surge in AI-powered hacking tools used against governments and infrastructure, but there's no public evidence linking them to this breach."
+}
+],
+"added": "2026-12-30",
+"sources": [
+{
+"name": "PBS NewsHour (AP)",
+"url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+},
+{
+"name": "BleepingComputer",
+"url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+}
+]
+},
+{
+"id": "x20261230l",
+"topic": "history",
+"title": "Philip II: the father who built Alexander's army",
+"level": 2,
+"hook": "Alexander conquered the known world with an army his one-eyed father had already built.",
+"body": "As a teenager, Philip of Macedon was held hostage in Thebes, then the strongest city in Greece. He watched its great general Epaminondas closely. When he became king in 359 BC, Macedon was a backwater under attack from all sides.\n\nPhilip rebuilt everything. He turned farmers into a professional phalanx armed with the sarissa, a pike about five or six metres long, and paired it with heavy cavalry, the Companions. In 338 BC at Chaeronea he crushed Athens and Thebes, with 18-year-old Alexander leading the cavalry.\n\nTwo years later, at his daughter's wedding in Aegae, Philip walked into the theatre without his guards around him and was stabbed by one of his own bodyguards, Pausanias. Alexander, aged 20, became king.",
+"example": "When Alexander charged at Gaugamela, the phalanx holding the line behind him was his father's creation.",
+"fact": "Philip lost an eye to an arrow at the siege of Methone in 354 BC, and kept on campaigning.",
+"quiz": {
+"q": "What was the sarissa?",
+"opts": [
+"A very long pike",
+"A war elephant",
+"A type of warship",
+"A royal crown"
+],
+"a": 0,
+"why": "At around five or six metres, the sarissa let the Macedonian phalanx outreach enemy spearmen."
+},
+"followups": [
+{
+"q": "Why did Pausanias kill Philip?",
+"a": "Ancient writers say Pausanias had been humiliated by a powerful noble, Attalus, and blamed Philip for refusing him justice. Rumours also pointed at Alexander's mother Olympias, whom Philip had sidelined, and even at Alexander himself, but nothing was ever proven."
+},
+{
+"q": "Who taught Alexander?",
+"a": "Philip hired Aristotle, around 343 BC, to tutor the teenage Alexander at Mieza in Macedon. Plutarch says Alexander loved Homer's Iliad and kept a copy corrected by Aristotle under his pillow on campaign, alongside a dagger."
+},
+{
+"q": "How did the phalanx actually fight?",
+"a": "Men stood in deep blocks, often 16 ranks, with the pikes of the first several rows sticking out beyond the front. Enemies faced a hedge of points before they could reach anyone, while the cavalry hunted for a gap to smash into: the hammer and the anvil."
+}
+],
+"added": "2026-12-30"
+},
+{
+"id": "x20261230m",
+"topic": "history",
+"title": "Caesar's swim for his life in Alexandria",
+"level": 2,
+"hook": "At 52, the most powerful man in Rome dived into a harbour and swam through a battle, holding his papers above the water.",
+"body": "In 48 BC Caesar chased his rival Pompey to Egypt, found him already murdered, and stayed to settle a royal feud between Cleopatra and her brother Ptolemy XIII. Alexandria turned on him. With only a few thousand men, Caesar was besieged in the palace quarter for months.\n\nTo stop the Egyptian fleet being used against him, he set ships in the harbour alight. Later, fighting near the Pharos lighthouse, his boat became overloaded and began to sink. Caesar dived in and swam to safety. Suetonius says he held documents above the waves with one hand and dragged his general's cloak in his teeth, so the enemy couldn't take it as a trophy.\n\nReinforcements arrived in 47 BC. Ptolemy drowned in the Nile after his defeat, and Cleopatra was left in charge of Egypt.",
+"example": "Picture a general in his fifties swimming through a sea battle with his paperwork held high, refusing to let his enemies have his cloak.",
+"fact": "Ancient writers say the fire Caesar started spread and burned books, a story that became tangled up with legends about the loss of the Library of Alexandria.",
+"quiz": {
+"q": "Why did Caesar set fire to ships in Alexandria's harbour?",
+"opts": [
+"To stop the Egyptian fleet being used against him",
+"To signal to Rome for help",
+"As a sacrifice to the gods",
+"To celebrate Cleopatra's coronation"
+],
+"a": 0,
+"why": "Besieged and outnumbered, he couldn't let the enemy take the fleet and cut him off by sea."
+},
+"followups": [
+{
+"q": "Who killed Pompey?",
+"a": "Advisers of the boy-king Ptolemy XIII, hoping to win Caesar's favour, had Pompey stabbed as he stepped ashore in 48 BC. When they presented Caesar with his rival's head, he reportedly wept and turned away. The murder won them nothing but his anger."
+},
+{
+"q": "Did Caesar really burn the Library of Alexandria?",
+"a": "Probably not the whole thing. Plutarch and others say the fire spread from the docks and burned books, perhaps ones stored near the harbour. Most historians think the Library declined gradually over centuries, through neglect, purges of scholars and later wars, rather than in one blaze."
+},
+{
+"q": "Who rescued Caesar?",
+"a": "An allied army led by Mithridates of Pergamum marched overland to Egypt in 47 BC. Caesar slipped out to join it, and together they beat Ptolemy's forces near the Nile. Ptolemy drowned trying to escape, and Caesar returned to Alexandria in triumph."
+}
+],
+"added": "2026-12-30"
+},
+{
+"id": "x20261230n",
+"topic": "history",
+"title": "Mohi 1241: the Mongols' bridge trap",
+"level": 2,
+"hook": "Hungary's king thought a river and a ring of wagons would keep the Mongols out. He was wrong on both counts.",
+"body": "In spring 1241 Mongol armies under Batu and the veteran general Subutai swept into Hungary. King Béla IV met them by the River Sajó and camped behind a circle of wagons chained together, guarding the bridge.\n\nAround dawn on 11 April the Mongols cleared the bridge with stone-throwing catapults, one of the earliest uses of artillery on a European battlefield. Meanwhile Subutai's men crossed further downstream and closed in from behind. Trapped in their wagon fort, the Hungarians were showered with arrows and fire.\n\nThen the Mongols left a gap open. Exhausted soldiers poured through it, believing they had escaped, and were hunted down along the road. Béla barely survived, fleeing all the way to the Adriatic coast.",
+"example": "Leaving a gap was the trick: a cornered army fights to the death, but one that thinks it has a way out breaks and runs.",
+"fact": "Béla IV ended up sheltering on an island off the Dalmatian coast, near Trogir, while Mongol riders searched for him.",
+"quiz": {
+"q": "How did the Mongols clear the bridge over the Sajó?",
+"opts": [
+"With stone-throwing catapults",
+"By flooding the river",
+"With war elephants",
+"By sending spies disguised as monks"
+],
+"a": 0,
+"why": "Catapults drove the defenders off the bridge, while a second force crossed downstream."
+},
+"followups": [
+{
+"q": "Why did the Mongols leave Europe in 1242?",
+"a": "Great Khan Ögedei died in December 1241, and the news reached the army in 1242. Many historians think Batu wanted to be close to the choice of successor. Others point to worn-out horses, poor grazing after a hard winter, or that the raid had already done what it set out to do."
+},
+{
+"q": "Who was Subutai?",
+"a": "Subutai was one of Genghis Khan's greatest generals and kept serving his successors. He fought from China to Hungary, planned campaigns across thousands of miles and coordinated armies that moved separately and struck together. He is often ranked among history's finest commanders."
+},
+{
+"q": "Was Western Europe in danger?",
+"a": "Two days before Mohi, another Mongol force beat a Polish and German army at Legnica, and raiders later pushed into Austria. Nobody knows whether they planned to go further west, but news of the defeats terrified Europe's rulers."
+}
+],
+"added": "2026-12-30"
+},
+{
+"id": "x20261230o",
+"topic": "history",
+"title": "Gallipoli: the gamble to knock Turkey out of the war",
+"level": 1,
+"hook": "In 1915 Britain tried to shorten the First World War with one bold stroke, and Winston Churchill staked his career on it.",
+"body": "Churchill, running the Royal Navy, wanted warships to force the Dardanelles strait, reach Constantinople and knock the Ottoman Empire out of the war. On 18 March 1915 the British and French fleet went in. Hidden mines sank three battleships in a single afternoon, and the fleet turned back.\n\nSo armies landed instead. On 25 April British, French, Australian and New Zealand troops stormed the beaches of the Gallipoli peninsula and ran into fierce Ottoman resistance. An officer called Mustafa Kemal held the heights. For eight months both sides were pinned in trenches amid heat, flies and disease.\n\nThe best-run part was the ending: in December and January the Allies slipped away almost without losses.",
+"example": "Australians and New Zealanders still mark 25 April as Anzac Day, the anniversary of the landings.",
+"fact": "To hide the evacuation, soldiers rigged 'drip rifles': water dripping from one tin into another pulled the trigger, firing shots after the men had gone.",
+"quiz": {
+"q": "What sank three Allied battleships on 18 March 1915?",
+"opts": [
+"Mines",
+"Submarines",
+"Aircraft",
+"A storm"
+],
+"a": 0,
+"why": "A line of mines the Allies hadn't spotted did the damage in a single afternoon."
+},
+"followups": [
+{
+"q": "What happened to Mustafa Kemal?",
+"a": "His defence at Gallipoli made him a national hero. After the Ottoman Empire collapsed he led the Turkish War of Independence, and in 1923 he became the first president of the Republic of Turkey. He later took the surname Atatürk, 'father of the Turks'."
+},
+{
+"q": "Did Gallipoli end Churchill's career?",
+"a": "Nearly. He was moved out of the Admiralty in 1915, then resigned and went to fight on the Western Front as a battalion commander. He was back in government by 1917, but critics brought up Gallipoli against him for decades."
+},
+{
+"q": "How many people died?",
+"a": "Estimates vary, but well over 100,000 soldiers died on both sides combined, with many more wounded or sick. The Ottoman army suffered the heaviest losses. Disease, especially dysentery, laid low huge numbers of men in the cramped, sweltering trenches."
+}
+],
+"added": "2026-12-30"
+},
+{
+"id": "x20261230p",
+"topic": "philosophy",
+"title": "Stockdale: Epictetus in a prison camp",
+"level": 2,
+"hook": "Shot down over Vietnam, a US pilot told himself he was leaving the world of technology and entering the world of Epictetus.",
+"body": "In 1965 James Stockdale's jet was hit over North Vietnam. As he parachuted down, he later said, he told himself he was entering Epictetus' world. At Stanford a professor had given him the Enchiridion, the Stoic's handbook, and he had studied it closely.\n\nHe spent seven and a half years as a prisoner, about four of them in solitary confinement, and was tortured repeatedly. Epictetus told him what still mattered: his captors controlled his body, but not his judgements, attitudes or choices.\n\nAs the senior officer, he drew up secret rules so fellow prisoners could resist without breaking, and forgive themselves when they did break. Once, to avoid being paraded on film for propaganda, he deliberately disfigured his own face.",
+"example": "When guards demanded a confession, Stockdale focused only on what Epictetus called 'up to us': how he chose to respond.",
+"fact": "In 1992 Stockdale was independent candidate Ross Perot's running mate, and opened his TV debate with: 'Who am I? Why am I here?'",
+"quiz": {
+"q": "Which Stoic's handbook did Stockdale rely on?",
+"opts": [
+"Epictetus",
+"Seneca",
+"Zeno",
+"Cicero"
+],
+"a": 0,
+"why": "The Enchiridion, Epictetus' handbook, taught him to separate what he controlled from what he didn't."
+},
+"followups": [
+{
+"q": "What is the 'Stockdale paradox'?",
+"a": "Stockdale said the prisoners who coped worst were the optimists who kept expecting release by Christmas, then broke when it didn't come. Those who survived combined unshakeable faith that they would get home eventually with brutal honesty about how bad things were now."
+},
+{
+"q": "What was the Enchiridion?",
+"a": "The name means 'handbook': a short summary of Epictetus' teaching, compiled by his student Arrian in the 2nd century AD. It opens by dividing the world into what is up to us, like our opinions and choices, and what isn't, like our bodies and reputation."
+},
+{
+"q": "How did the prisoners talk to each other?",
+"a": "They used a tap code: the alphabet in a five-by-five grid, with C standing in for K, so each letter was two sets of taps for row and column. Through walls, men in solitary passed on news, orders and encouragement, sometimes for years without seeing each other."
+}
+],
+"added": "2026-12-30"
+},
+{
+"id": "x20261230q",
+"topic": "philosophy",
+"title": "Jim and the twenty prisoners",
+"level": 2,
+"hook": "Shoot one innocent man and nineteen go free. Refuse, and all twenty die. What should Jim do?",
+"body": "In 1973 the English philosopher Bernard Williams invented this scenario. Jim, a botanist on an expedition, wanders into a South American town where an army captain is about to execute twenty captured protesters. As an honoured guest, Jim is offered a choice: shoot one himself and the rest will be released. If he refuses, all twenty die.\n\nA utilitarian says the answer is obvious: one death is better than twenty. Williams' point wasn't that Jim must refuse. It was that utilitarianism makes the answer far too easy.\n\nIt treats Jim as a machine for producing outcomes and ignores his integrity: the difference between what he does himself and what others do through him. Being made to kill, Williams argued, is a moral fact in its own right.",
+"example": "Compare the trolley problem: pulling a lever feels different from pulling a trigger, and Williams thinks that feeling is tracking something real.",
+"fact": "Williams actually thought Jim should probably shoot; his complaint was how lightly utilitarianism reaches that answer.",
+"quiz": {
+"q": "What was Williams' main criticism of utilitarianism here?",
+"opts": [
+"It ignores a person's integrity",
+"It always tells Jim to refuse",
+"It forgets about the twenty prisoners",
+"It gives no answer at all"
+],
+"a": 0,
+"why": "Williams argued that counting only outcomes erases the moral weight of what a person does with their own hands."
+},
+"followups": [
+{
+"q": "What's Williams' other case, George?",
+"a": "George is a chemist who needs work and opposes chemical and biological weapons. He's offered a job in a lab researching them; if he refuses, a keener researcher will take it and push the work harder. Utilitarianism says take the job. Williams asks whether George's own convictions count for nothing."
+},
+{
+"q": "Isn't 'integrity' just squeamishness?",
+"a": "The utilitarian J.J.C. Smart, who shared the book with Williams, said something like that: keeping your hands clean is self-indulgent when lives are at stake. Williams replied that our deepest commitments are what make us who we are, so a theory that simply overrides them can't be the whole truth."
+},
+{
+"q": "How does this connect to the trolley problem?",
+"a": "Both test whether only outcomes matter. Most people will pull a lever to save five but won't push a man off a bridge. Jim's case adds a twist: someone else has set up the killing, so is the guilt Jim's, the captain's, or both?"
+}
+],
+"added": "2026-12-30"
+},
+{
+"id": "x20261230r",
+"topic": "psychology",
+"title": "Wason's four cards: the test most people fail",
+"level": 2,
+"hook": "Four cards, one simple rule, and only about one person in ten gets the answer right.",
+"body": "In 1966 psychologist Peter Wason showed people four cards: E, K, 4 and 7. Each has a letter on one side and a number on the other. The rule: if a card has a vowel on one side, it has an even number on the other. Which cards must you turn over to test it?\n\nMost people pick E and 4. The right answer is E and 7. Whatever is behind the 4, it can't break the rule, but a vowel behind the 7 would. We instinctively look for confirmation, not for what could prove us wrong.\n\nNow change the story: in a bar, anyone drinking beer must be over 18. The cards say 'beer', 'cola', '16' and '25'. Suddenly most people see that you check the beer and the 16.",
+"example": "If you think 'people who revise late do worse', checking only late revisers who failed is turning the 4; you need to look for late revisers who did well.",
+"fact": "Psychologists Leda Cosmides and John Tooby argued we solve the bar version easily because our minds evolved to catch cheaters on social rules.",
+"quiz": {
+"q": "With cards E, K, 4 and 7, which must you turn to test 'a vowel means an even number on the back'?",
+"opts": [
+"E and 7",
+"E and 4",
+"Only E",
+"All four"
+],
+"a": 0,
+"why": "Only E and 7 could reveal a vowel paired with an odd number, the one combination that breaks the rule."
+},
+"followups": [
+{
+"q": "Why is turning the 4 pointless?",
+"a": "The rule only says what must be behind a vowel. It says nothing about what's behind an even number, so the 4 could hide a vowel or a consonant and the rule would still hold. Turning it can only confirm, never refute, which is exactly the trap."
+},
+{
+"q": "Do scientists fall for this too?",
+"a": "Yes. Research inspired by Wason shows that people, experts included, tend to test ideas by hunting for supporting cases. The philosopher Karl Popper argued good science should do the opposite: look for the observation that could prove a theory false."
+},
+{
+"q": "Is cheater detection the only explanation?",
+"a": "No. Critics say familiar rules are simply easier, or that the bar version is about permission and duty rather than truth, which changes how people reason. The debate is still open, but everyone agrees that context changes how well we reason."
+}
+],
+"added": "2026-12-30"
+},
+{
+"id": "x20261230s",
+"topic": "psychology",
+"title": "Why you dream about the game you just played",
+"level": 2,
+"hook": "After hours of Tetris, people with amnesia saw falling blocks as they drifted off, without remembering they had ever played.",
+"body": "In 2000 Harvard sleep researcher Robert Stickgold had volunteers play Tetris for hours over three days, then asked what they saw as they fell asleep. Many described falling, rotating blocks. Remarkably, so did some patients with severe amnesia, who couldn't remember playing the game at all.\n\nThat suggested the brain was replaying recent learning below conscious memory. It fits earlier work on rats: researchers found that the same sequences of hippocampal neurons that fired as a rat ran a maze fired again while it slept.\n\nSleep, it seems, isn't the brain switching off. It's when the day's experiences are replayed, sorted and stored, which is why a good night's sleep after revision really helps.",
+"example": "It's the same reason you might 'feel' the waves rocking you in bed after a long surf: your brain is still running the day's input.",
+"fact": "The hazy images you get as you fall asleep have a name: hypnagogia, from Greek words meaning 'leading into sleep'.",
+"quiz": {
+"q": "What was surprising about the amnesic patients in the Tetris study?",
+"opts": [
+"They saw blocks despite not remembering playing",
+"They played better than everyone else",
+"They never fell asleep",
+"They dreamed about different games"
+],
+"a": 0,
+"why": "Their brains replayed the game even though they had no conscious memory of it."
+},
+"followups": [
+{
+"q": "Does sleep really help learning?",
+"a": "Yes. Lots of evidence shows that sleep after learning strengthens memories of facts and skills practised that day. Deep slow-wave sleep seems to help move memories into longer-term storage, so an all-nighter before an exam undercuts the very process you need."
+},
+{
+"q": "Is the 'Tetris effect' only about sleep?",
+"a": "No. Heavy players report seeing shapes slot together while awake too, like imagining how buildings or boxes would fit. The term is now used for any repeated activity that starts colouring your thoughts and perceptions."
+},
+{
+"q": "How can someone with amnesia still learn?",
+"a": "Memory isn't one system. Patients like Henry Molaison, who couldn't form new conscious memories, still improved at skills such as drawing while looking in a mirror. Skills and habits rely on brain systems that are separate from the memory for events."
+}
+],
+"added": "2026-12-30"
+},
+{
+"id": "x20261230t",
+"topic": "politics",
+"title": "Arrow's theorem: no perfect voting system",
+"level": 3,
+"hook": "In 1951 a young American proved, mathematically, that no ranked voting system can be perfectly fair.",
+"body": "Kenneth Arrow asked a simple question: if voters rank several options, is there a fair way to turn their rankings into a group ranking? He set out a few reasonable conditions. If every voter prefers A to B, so should the group. The group's choice between A and B shouldn't flip just because a third option, C, enters or leaves. And no single voter should be a dictator whose ranking always wins.\n\nArrow proved that with three or more options, no ranked system can meet all of these at once.\n\nThat's why every real system involves trade-offs. First past the post can be swung by a 'spoiler' candidate; other systems break different conditions. Debates about voting reform are partly arguments over which flaw to accept.",
+"example": "If A would beat B head to head, but C enters, draws votes away from A and B wins, the group's choice between A and B has flipped because of C.",
+"fact": "Arrow's result extends the 18th-century Marquis de Condorcet's discovery that group preferences can go round in circles even when every voter is consistent.",
+"quiz": {
+"q": "Arrow's theorem applies to systems where voters…",
+"opts": [
+"Rank three or more options",
+"Choose between exactly two options",
+"Are picked by lottery",
+"Vote in secret"
+],
+"a": 0,
+"why": "With only two options, simple majority rule meets all of Arrow's conditions."
+},
+"followups": [
+{
+"q": "Does this mean democracy is doomed?",
+"a": "No. It means no ranked method is flawless, not that all methods are equally bad, and some rarely hit the problem cases in practice. Ballots that score options rather than just rank them sit outside Arrow's framework, though they face criticisms of their own."
+},
+{
+"q": "What is the Gibbard–Satterthwaite theorem?",
+"a": "Proved in the 1970s, it shows that with three or more options, every voting system that picks a single winner, apart from a dictatorship, sometimes rewards tactical voting: a ballot that hides your true preferences can get you a result you like better."
+},
+{
+"q": "Which conditions do real systems break?",
+"a": "First past the post and the alternative vote can both be changed by adding or removing a candidate who doesn't win, breaking Arrow's independence condition. Borda counts, which give points for rankings, break it too. Supporters of each system argue that their trade-off is the least bad."
+}
+],
+"added": "2026-12-30"
 }
 ]
 }
