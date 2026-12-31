@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "quick": [
 {
 "id": "qf1",
@@ -11575,6 +11575,255 @@
 ],
 "example": "By the end of the night the leaving speeches had turned maudlin, with everyone promising to stay in touch forever.",
 "origin": "From Maudelen, the old English form of Mary Magdalene, who was often painted weeping."
+},
+{
+"id": "q20261231a",
+"topic": "history",
+"type": "myth",
+"text": "Only 300 Greeks fought at Thermopylae.",
+"answer": false,
+"why": "Leonidas had 300 Spartans, but several thousand other Greeks fought alongside them for most of the battle.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231b",
+"topic": "history",
+"type": "wow",
+"text": "Lord Byron kept a tame bear at Trinity College, Cambridge. The rules banned dogs, and he said bears weren't mentioned.",
+"added": "2026-12-31",
+"why": "He joked that the bear should sit for a college fellowship."
+},
+{
+"id": "q20261231c",
+"topic": "politics",
+"type": "wow",
+"text": "Ancient Athens picked jurors with a stone randomising machine, the kleroterion: citizens' name tokens went into slots, and black and white balls dropped down a tube decided which rows served.",
+"added": "2026-12-31",
+"why": "Athenians saw lottery as more democratic than elections, which favoured the rich and famous."
+},
+{
+"id": "q20261231d",
+"topic": "politics",
+"type": "pick",
+"q": "Who said: 'Politics is the art of the possible'?",
+"opts": [
+"Niccolò Machiavelli",
+"Winston Churchill",
+"Otto von Bismarck"
+],
+"a": 2,
+"why": "The German statesman Bismarck said it in an 1867 interview.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231e",
+"topic": "politics",
+"type": "wow",
+"text": "At the State Opening of Parliament, a government whip, the Vice-Chamberlain of the Household, is held 'hostage' at Buckingham Palace until the monarch returns safely.",
+"added": "2026-12-31",
+"why": "The custom dates from the days when kings and Parliament distrusted each other."
+},
+{
+"id": "q20261231f",
+"topic": "psychology",
+"type": "pick",
+"q": "Broca's area, the brain region linked to speech, was named after a patient who could say only one word. Which?",
+"opts": [
+"No",
+"Mama",
+"Tan"
+],
+"a": 2,
+"why": "Louis Leborgne, nicknamed 'Tan', helped Paul Broca link speech production to the left frontal lobe in 1861.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231g",
+"topic": "history",
+"type": "pick",
+"q": "Guess the number: how old was Alexander the Great when he crushed Darius at Gaugamela?",
+"opts": [
+"33",
+"41",
+"25"
+],
+"a": 2,
+"why": "Alexander was born in 356 BC and won Gaugamela in 331 BC.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231h",
+"topic": "history",
+"type": "wow",
+"text": "Roman laundries cleaned clothes with stale urine: the ammonia in it helped lift dirt and grease from wool.",
+"added": "2026-12-31",
+"why": "Workers called fullers trod the cloth in tubs of it."
+},
+{
+"id": "q20261231i",
+"topic": "politics",
+"type": "myth",
+"text": "Political 'left' and 'right' come from where people sat in France's revolutionary assembly.",
+"answer": true,
+"why": "In 1789, supporters of the king's power sat to the president's right and his opponents to the left.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231j",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The eruption of Vesuvius",
+"The opening of the Colosseum"
+],
+"a": 0,
+"why": "Vesuvius erupted in AD 79; Emperor Titus opened the Colosseum the following year, in AD 80.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231k",
+"topic": "history",
+"type": "wow",
+"text": "The Ottoman Janissaries treated their great cooking pots as sacred symbols. Turning them upside down was the signal for mutiny.",
+"added": "2026-12-31",
+"why": "Their officers even had kitchen-themed ranks, such as 'chief soup cook'."
+},
+{
+"id": "q20261231l",
+"topic": "politics",
+"type": "myth",
+"text": "Winston Churchill was first elected to Parliament as a Conservative.",
+"answer": true,
+"why": "He won Oldham for the Conservatives in 1900, crossed to the Liberals in 1904, and returned to the Conservatives in the 1920s.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231m",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote that life can only be understood backwards but must be lived forwards?",
+"opts": [
+"Søren Kierkegaard",
+"Jean-Paul Sartre",
+"Friedrich Nietzsche"
+],
+"a": 0,
+"why": "Kierkegaard wrote it in his journals in 1843.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231n",
+"topic": "psychology",
+"type": "myth",
+"text": "In disasters like fires, crowds usually panic and trample each other.",
+"answer": false,
+"why": "Studies of real emergencies find mass panic is rare: people mostly stay calm, help one another and often move too slowly, not too wildly.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231o",
+"topic": "philosophy",
+"type": "pick",
+"q": "Guess the number: roughly how many citizens sat on the jury that convicted Socrates?",
+"opts": [
+"About 500",
+"About 5,000",
+"12"
+],
+"a": 0,
+"why": "Athenian juries were huge; Socrates' trial is traditionally put at 500 or 501 jurors.",
+"added": "2026-12-31"
+},
+{
+"id": "w20261231a",
+"topic": "politics",
+"type": "word",
+"word": "bellwether",
+"pos": "noun",
+"defn": "A constituency or group whose choices tend to predict the overall result or trend.",
+"wrong": [
+"A politician who changes sides whenever the polls shift against them.",
+"A formal warning issued by the Speaker to an unruly member."
+],
+"example": "Pundits watched the bellwether seat closely, since it had backed the winning party for decades.",
+"added": "2026-12-31",
+"origin": "From the castrated ram ('wether') wearing a bell, which led the flock."
+},
+{
+"id": "w20261231b",
+"topic": "politics",
+"type": "word",
+"word": "polemic",
+"pos": "noun",
+"defn": "A strongly worded written or spoken attack on someone's opinions or policies.",
+"wrong": [
+"A balanced report that sets out every side of a debate.",
+"A private agreement between rival parties to avoid criticism."
+],
+"example": "Her pamphlet was a fierce polemic against the new surveillance law.",
+"added": "2026-12-31",
+"origin": "From Greek polemikos, 'warlike', from polemos, 'war'."
+},
+{
+"id": "w20261231c",
+"topic": "politics",
+"type": "word",
+"word": "plenary",
+"pos": "adjective",
+"defn": "Attended by all members of a body, or unlimited and absolute in scope.",
+"wrong": [
+"Restricted to a small committee meeting in private.",
+"Temporary and due to expire after a fixed period."
+],
+"example": "The proposal went to a plenary session of the assembly for a final vote.",
+"added": "2026-12-31",
+"origin": "From Latin plenus, 'full'."
+},
+{
+"id": "w20261231d",
+"topic": "words",
+"type": "word",
+"word": "fatuous",
+"pos": "adjective",
+"defn": "Silly and pointless in a smug or self-satisfied way.",
+"wrong": [
+"Cautious and careful to avoid any risk.",
+"Deeply learned but hard to understand."
+],
+"example": "He made a fatuous remark about the essay being easy, then failed it.",
+"added": "2026-12-31",
+"origin": "From Latin fatuus, 'foolish'."
+},
+{
+"id": "w20261231e",
+"topic": "words",
+"type": "word",
+"word": "quiescent",
+"pos": "adjective",
+"defn": "In a state of inactivity or dormancy, though able to become active again.",
+"wrong": [
+"Loudly and persistently complaining about something.",
+"Completely destroyed and beyond repair."
+],
+"example": "The volcano had been quiescent for centuries before it rumbled back to life.",
+"added": "2026-12-31",
+"origin": "From Latin quiescere, 'to rest'."
+},
+{
+"id": "w20261231f",
+"topic": "words",
+"type": "word",
+"word": "abnegation",
+"pos": "noun",
+"defn": "The act of giving up or denying oneself something, often for a higher cause.",
+"wrong": [
+"The act of officially recording a promise in writing.",
+"A sudden burst of anger after a long silence."
+],
+"example": "The monks' life of abnegation meant rising before dawn and owning almost nothing.",
+"added": "2026-12-31",
+"origin": "From Latin abnegare, 'to refuse or deny'."
 }
 ]
 }

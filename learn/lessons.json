@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -18154,6 +18154,376 @@
 }
 ],
 "added": "2026-12-30"
+},
+{
+"id": "x20261231a",
+"topic": "news",
+"title": "Mongolia's boy lama, and why China objects",
+"level": 1,
+"hook": "An 11-year-old born in America has just become Mongolia's highest Buddhist leader, and Beijing is not happy.",
+"body": "On 29 December, at Gandantegchenling Monastery in Ulaanbaatar, an 11-year-old boy known as A. Altannar was enthroned as the 10th Jebtsundamba Khutuktu, or Bogd: the head of Tibetan Buddhism in Mongolia. Born in the US to Mongolian parents, he was identified by the Dalai Lama, who first presented him publicly in 2023. No Mongolian government official attended.\n\nChina's foreign ministry urged Mongolia to oppose \"interference from external forces, especially the Dalai Lama clique\". Beijing says it has the authority to approve senior reincarnations.\n\nSupporters of the Dalai Lama see a Bogd outside Beijing's control as a precedent that could one day lend weight to a Dalai Lama successor chosen in freedom. China calls it foreign meddling in its religious affairs. Mongolia, squeezed between China and Russia, kept its distance.",
+"example": "Think of it as a rehearsal: whoever gets to name a reincarnation shapes who leads the faith for decades.",
+"fact": "The Bogd line began in 1639 with Zanabazar, a descendant of Genghis Khan, and the 8th Bogd became ruler of independent Mongolia in 1911.",
+"quiz": {
+"q": "Who identified the boy as the new Bogd?",
+"opts": [
+"A vote of Mongolian monks",
+"The Dalai Lama",
+"Mongolia's president",
+"China's government"
+],
+"a": 1,
+"why": "The Dalai Lama recognised him and introduced him to the world in Dharamshala, India, in March 2023."
+},
+"followups": [
+{
+"q": "Why does China care who leads Buddhism in Mongolia?",
+"a": "Beijing claims the final say over senior Tibetan Buddhist reincarnations. A Bogd chosen by the Dalai Lama and enthroned outside China shows the system can work without Beijing's approval, which matters for the much bigger question of who will succeed the Dalai Lama himself."
+},
+{
+"q": "What is the Dalai Lama succession fight about?",
+"a": "The 14th Dalai Lama was born in 1935. In 2025 he said the institution will continue and that only his own office can recognise his successor. China insists any successor needs its approval. Many expect two rival Dalai Lamas one day, as happened with the Panchen Lama in 1995."
+},
+{
+"q": "What happened to the Bogds after 1911?",
+"a": "The 8th Bogd ruled Mongolia as the Bogd Khan until he died in 1924. The communist government that followed banned the search for a successor, and in the 1930s Buddhism was brutally suppressed. The 9th Bogd lived in exile in India and was enthroned in Ulaanbaatar only in 2011, months before he died."
+}
+],
+"added": "2026-12-31",
+"sources": [
+{
+"name": "PBS NewsHour (AP)",
+"url": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism"
+},
+{
+"name": "Euronews",
+"url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+}
+]
+},
+{
+"id": "x20261231b",
+"topic": "history",
+"title": "Pliny sails into Vesuvius",
+"level": 1,
+"hook": "When Vesuvius erupted, Rome's top naval commander pointed his warships straight at it.",
+"body": "In AD 79, Pliny the Elder was admiral of the Roman fleet at Misenum, across the Bay of Naples, and the author of a vast encyclopedia, the Natural History. When a huge cloud rose over Vesuvius, shaped, his nephew said, like an umbrella pine, he ordered a boat to go and look.\n\nThen a message arrived from a woman named Rectina begging to be rescued. Pliny turned the trip into a rescue mission with warships. As ash and stones fell on deck, he refused to turn back: \"Fortune favours the brave.\"\n\nHe landed at Stabiae, calmly ate and slept, snoring loudly, while ash piled up outside. Next day, on the beach, he collapsed and died. His body was found intact.",
+"example": "It's a bit like a scientist and a lifeboat captain in one person, racing towards a disaster everyone else was fleeing.",
+"fact": "Volcanologists still call violent, towering eruptions like this one 'Plinian', after the Plinys.",
+"quiz": {
+"q": "Who wrote the famous eyewitness account of Pliny's death?",
+"opts": [
+"Emperor Titus",
+"His nephew, Pliny the Younger",
+"The historian Tacitus",
+"Rectina, the woman he tried to save"
+],
+"a": 1,
+"why": "Pliny the Younger described it in two letters to Tacitus, written years later."
+},
+"followups": [
+{
+"q": "Where was Pliny the Younger during all this?",
+"a": "He was 17 and stayed behind at Misenum. By his own account he chose to keep studying, reading Livy, rather than go with his uncle. The next day he and his mother fled as the eruption reached Misenum, and he described the panic in a second letter."
+},
+{
+"q": "How did Pliny the Elder actually die?",
+"a": "Nobody knows for sure. His nephew says he lay down on a sail, asked for water, and collapsed when fumes swept the beach. Some modern historians think he had a heart attack or a breathing condition made fatal by ash and gases, since others with him survived."
+},
+{
+"q": "Did his rescue mission work?",
+"a": "We don't know if Rectina was saved. The wind that carried Pliny to Stabiae also stopped him leaving, so he sheltered with his friend Pomponianus. The others there escaped once the ash fell less heavily, which suggests his calm may have kept people steady."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231c",
+"topic": "history",
+"title": "Issus: Darius runs, his family stays",
+"level": 2,
+"hook": "At Issus the Persian king fled so fast that he left behind his mother, his wife, his daughters and his cloak.",
+"body": "In 333 BC, Darius III of Persia outmanoeuvred Alexander, slipping behind his army to cut it off. But the battle came at Issus, on a narrow plain between mountains and the sea, where Persia's huge numbers counted for little.\n\nAlexander led his Companion cavalry straight at the king. Darius turned his chariot and fled, abandoning his bow, his shield and his royal cloak, and also his mother, Sisygambis, his wife and his daughters, who were captured in the camp.\n\nAlexander treated them with famous courtesy. When Sisygambis knelt to his friend Hephaestion, mistaking the taller man for the king, she was horrified. Alexander reportedly told her not to worry: \"He too is Alexander.\"",
+"example": "Issus showed Alexander's signature move: ignore the crowd, and go for the one man everyone else depends on.",
+"fact": "The famous Alexander Mosaic from Pompeii, showing Darius fleeing in his chariot, is usually thought to show Issus or Gaugamela.",
+"quiz": {
+"q": "Why did Persia's bigger army struggle at Issus?",
+"opts": [
+"Darius had no cavalry",
+"Alexander had elephants",
+"The battlefield was a narrow coastal plain",
+"It was fought at night"
+],
+"a": 2,
+"why": "The cramped ground between hills and sea stopped the Persians using their numbers to surround Alexander."
+},
+"followups": [
+{
+"q": "Why didn't Alexander chase Darius straight into Persia?",
+"a": "He turned south instead to capture the ports along the coast, including Tyre and then Egypt. That stopped the Persian navy causing trouble behind him. Only after that did he march east and finally beat Darius at Gaugamela in 331 BC."
+},
+{
+"q": "What happened to Sisygambis?",
+"a": "She stayed with Alexander's court for years and became close to him; ancient writers say he called her mother. When she heard Alexander had died in 323 BC, she is said to have refused food and died a few days later."
+},
+{
+"q": "Did Darius try to make peace?",
+"a": "Yes. Ancient writers say he sent letters offering Alexander a huge swathe of land and his daughter in marriage. The general Parmenion reportedly said, 'I would accept if I were Alexander.' Alexander replied, 'So would I, if I were Parmenion,' and fought on."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231d",
+"topic": "history",
+"title": "Caesar invades Britain, twice",
+"level": 2,
+"hook": "Julius Caesar's first invasion of Britain nearly fell apart in the surf.",
+"body": "In 55 BC, Caesar crossed the Channel with two legions. Britons lined the cliffs at Dover, so he sailed along the coast and landed on an open beach, probably near Deal. The heavily loaded legionaries hesitated in deep water until the eagle-bearer of the Tenth Legion leapt in, shouting at them to follow unless they wanted to lose the eagle.\n\nThe ships carrying his cavalry were blown back, and a storm wrecked much of his fleet. He went home within weeks.\n\nIn 54 BC he returned with five legions and hundreds of ships, crossed the Thames and fought the British leader Cassivellaunus, whose war chariots and hit-and-run raids exhausted the Romans. Caesar took hostages and left. Rome didn't conquer Britain for almost a century.",
+"example": "Caesar sold both trips at home as triumphs, though neither left a single Roman soldier behind in Britain.",
+"fact": "After the first, barely successful landing, the Senate in Rome voted 20 days of public thanksgiving.",
+"quiz": {
+"q": "Who led British resistance against Caesar in 54 BC?",
+"opts": [
+"Caratacus",
+"Boudica",
+"Vercingetorix",
+"Cassivellaunus"
+],
+"a": 3,
+"why": "Cassivellaunus commanded the tribes north of the Thames; Boudica and Caratacus came later, Vercingetorix was a Gaul."
+},
+"followups": [
+{
+"q": "Why did Caesar invade Britain at all?",
+"a": "Caesar said the Britons had been helping the Gauls he was fighting. Historians add that it was spectacular publicity: crossing the Ocean to a mysterious island made him look like an explorer as well as a conqueror, which helped him in his rivalry with politicians back in Rome."
+},
+{
+"q": "How do we know what happened?",
+"a": "Mostly from Caesar himself, in his Commentaries on the Gallic War. That makes it a brilliant but self-serving source. He wrote in the third person and, unsurprisingly, presents setbacks like the storm as bad luck rather than poor planning."
+},
+{
+"q": "When did Rome finally conquer Britain?",
+"a": "In AD 43, under Emperor Claudius, nearly 100 years after Caesar. Claudius came in person for a few days, reportedly bringing elephants, to take credit for capturing Camulodunum, now Colchester. Conquering the rest took decades."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231e",
+"topic": "history",
+"title": "Churchill at Omdurman",
+"level": 2,
+"hook": "At 23, Winston Churchill rode in one of the last great British cavalry charges, holding a pistol instead of a sword.",
+"body": "On 2 September 1898, a British and Egyptian army under General Kitchener met the forces of the Khalifa Abdullahi near Omdurman in Sudan. Churchill had pulled every string to get there, though Kitchener disliked him, and he was also writing for a London newspaper.\n\nHis regiment, the 21st Lancers, charged what looked like a few hundred enemy fighters. Hidden in a dry riverbed were about 2,000 more. In a couple of minutes of chaos around 70 of the Lancers were killed or wounded. Churchill, whose shoulder was weak from an old injury, fired his Mauser pistol rather than risk a sword.\n\nThe battle itself was a massacre: machine guns and rifles killed more than 10,000 of the Khalifa's men, against fewer than 50 on Kitchener's side.",
+"example": "Churchill later wrote it all up in The River War, and even criticised Kitchener, his own commander.",
+"fact": "Churchill had dislocated his shoulder stepping off a boat in Bombay in 1896, and it troubled him for the rest of his life.",
+"quiz": {
+"q": "Why did Churchill use a pistol in the charge?",
+"opts": [
+"Officers were banned from swords",
+"An old shoulder injury made a sword risky",
+"Pistols were standard for lancers",
+"He had lost his sword"
+],
+"a": 1,
+"why": "His weak shoulder could dislocate, so he chose the Mauser pistol he'd bought in London."
+},
+"followups": [
+{
+"q": "What was the battle about?",
+"a": "Sudan had been ruled since 1885 by the Mahdist state, founded by the religious leader known as the Mahdi, who defeated General Gordon at Khartoum. Britain, ruling Egypt, sent Kitchener to reconquer Sudan. Omdurman, across the river from Khartoum, was the Mahdist capital."
+},
+{
+"q": "Why was Churchill critical of Kitchener?",
+"a": "In The River War he condemned the killing of wounded enemy soldiers and Kitchener's destruction of the Mahdi's tomb, whose remains were dug up. Kitchener reportedly kept the skull for a time. The book made Churchill famous and his superiors furious."
+},
+{
+"q": "Did the charge make any military difference?",
+"a": "Very little. Many historians see it as brave but pointless: the battle was already won by firepower. Three men won the Victoria Cross in it, though, and the charge became a legend, partly because a future prime minister wrote such a vivid account."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231f",
+"topic": "philosophy",
+"title": "Gorgias: is it worse to do wrong or suffer it?",
+"level": 2,
+"hook": "Socrates made a claim that sounds crazy: the tyrant who gets away with murder is worse off than his victim.",
+"body": "In Plato's dialogue Gorgias, Socrates argues with three teachers of persuasion. He insists that doing injustice is worse than suffering it, and that a wrongdoer who escapes punishment is worse off than one who is punished, because punishment cures the soul, the way medicine cures a body.\n\nHis toughest opponent, Callicles, finds this ridiculous. Conventional morality, he says, is a trick invented by the weak to hold back the strong. By nature, the stronger should have more. Philosophy is charming in a teenager but laughable in a grown man.\n\nCallicles warns Socrates that if he were ever dragged into court, he couldn't defend himself. Plato's readers knew the ending: Athens tried and executed Socrates.",
+"example": "It's the original showdown between 'be good' and 'be powerful', and Nietzsche is often compared with Callicles.",
+"fact": "Callicles is a mystery: he appears nowhere outside this dialogue, so some scholars wonder whether Plato invented him.",
+"quiz": {
+"q": "What does Callicles say morality is?",
+"opts": [
+"A gift from the gods",
+"A trick of the weak to restrain the strong",
+"The same thing as happiness",
+"A form of medicine for the soul"
+],
+"a": 1,
+"why": "For Callicles, 'natural justice' means the strong taking more, and conventional rules are the weak's defence."
+},
+"followups": [
+{
+"q": "How can being punished be good for you?",
+"a": "Socrates treats injustice as a disease of the soul. Escaping punishment is like a sick child running from the doctor: you keep the disease. Accepting just punishment, painful as it is, makes you better. It's an odd idea, but it shapes how we talk about rehabilitation."
+},
+{
+"q": "Who wins the argument?",
+"a": "Callicles never really concedes. He gets annoyed, answers grudgingly, and at one point Socrates has to argue both sides himself. Plato seems to admit that logic alone can't convert someone who rejects its starting points, so he ends with a myth about the judgement of souls after death."
+},
+{
+"q": "Is Callicles the same as Thrasymachus?",
+"a": "They're cousins. In the Republic, Thrasymachus says justice is whatever benefits the stronger. Callicles goes further: the strong ought by nature to rule and take more. Both are Plato's way of facing the toughest challenge to morality head-on."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231g",
+"topic": "philosophy",
+"title": "Kierkegaard's three ways to live",
+"level": 3,
+"hook": "Kierkegaard thought most people drift between three ways of life without noticing they have to choose.",
+"body": "In Either/Or (1843), Søren Kierkegaard sketched the aesthetic life: chasing pleasure, novelty and interest, and above all avoiding boredom. One essay advises 'rotating' your experiences like crops. Underneath, he argued, the aesthete is quietly in despair, because nothing he does really adds up to a self.\n\nThe ethical life answers with commitment: choosing yourself, taking duties seriously, and keeping promises, symbolised by marriage. Its spokesman is a steady judge writing long letters to the young aesthete.\n\nLater Kierkegaard added a third stage, the religious, where a person stands alone before God in a leap of faith that no rule can justify. You can't argue someone up the stages; each is a choice.",
+"example": "Spending a weekend scrolling for the next thrill versus deciding who you'll be when it's boring: that's aesthetic against ethical.",
+"fact": "Either/Or was published under a pseudonym, whose 'editor' claimed he'd found the papers hidden in a second-hand writing desk.",
+"quiz": {
+"q": "In Kierkegaard's scheme, what is the aesthete's hidden problem?",
+"opts": [
+"He believes too strongly in God",
+"He is too boring",
+"Despair: his life never forms a real self",
+"He has too many duties"
+],
+"a": 2,
+"why": "Kierkegaard argued that chasing interesting moments leaves you scattered, without a committed self."
+},
+"followups": [
+{
+"q": "Why did Kierkegaard use pseudonyms?",
+"a": "He wanted readers to meet each way of life from the inside, voiced by its own author, rather than be told the answer. It's 'indirect communication': you have to judge for yourself. He did publish religious works under his own name alongside them."
+},
+{
+"q": "Is the religious stage just about going to church?",
+"a": "No. Kierkegaard was a fierce critic of comfortable, official Christianity in Denmark. For him faith was a lonely, passionate commitment, full of risk. His story of Abraham ready to sacrifice Isaac shows faith even clashing with ordinary ethics."
+},
+{
+"q": "Did Kierkegaard live the ethical life himself?",
+"a": "Not in the way his judge recommends. He broke off his engagement to Regine Olsen in 1841 and never married. Many readers see Either/Or, written soon after, as partly him wrestling with that choice."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231h",
+"topic": "psychology",
+"title": "The curse of knowledge",
+"level": 1,
+"hook": "Once you know something, you can't imagine not knowing it, and that makes you a worse explainer.",
+"body": "In 1990, a Stanford student named Elizabeth Newton asked people to tap out the rhythm of well-known songs, like Happy Birthday, on a table. Listeners had to guess the song.\n\nBefore starting, tappers predicted listeners would get about half right. In fact listeners named just 3 of 120 songs, about 2.5%. The tappers could hear the tune in their heads; the listeners heard only knocking.\n\nThat gap is the curse of knowledge: we assume others share the background we have. It's why experts skip steps, lecturers use jargon, and your essay feels clear to you but baffles a reader. The fix is to test your explanation on someone fresh, or imagine explaining it to a friend who has never heard of the topic.",
+"example": "Giving directions as 'turn left where the old pub used to be' is the curse of knowledge in action.",
+"fact": "Tappers were often visibly frustrated, sure the listeners were being slow, even though the task was nearly impossible.",
+"quiz": {
+"q": "In Newton's study, roughly what share of songs did listeners identify?",
+"opts": [
+"About 75%",
+"About 50%",
+"About 2.5%",
+"About 25%"
+],
+"a": 2,
+"why": "Listeners got 3 of 120 songs, while tappers had predicted around 50%."
+},
+"followups": [
+{
+"q": "Can you ever fully escape it?",
+"a": "Not by trying harder to imagine. Studies suggest even people warned about the bias still overestimate how clear they are. What works is outside feedback: ask someone to explain your point back to you, or check where they get lost."
+},
+{
+"q": "Why does it affect teachers so much?",
+"a": "Experts group knowledge into big chunks and forget the small steps they once had to learn. So a professor sees a proof as obvious, while a student needs every move spelled out. Good teachers deliberately unpack the chunks."
+},
+{
+"q": "How can I use this in essays?",
+"a": "After drafting, leave it a day, then reread as a newcomer. Define terms the first time you use them, give examples, and ask a friend outside your course to read a paragraph. Wherever they frown is where your knowledge was hiding a gap."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231i",
+"topic": "psychology",
+"title": "Stockholm syndrome: the story behind the label",
+"level": 2,
+"hook": "The world's most famous hostage 'syndrome' rests on a single six-day siege, and the hostage at its centre disputes the label.",
+"body": "In August 1973, an armed man, Jan-Erik Olsson, took four office workers hostage in central Stockholm. He demanded that a jailed friend, Clark Olofsson, be brought to him, and the police agreed. For six days the hostages were held in a vault.\n\nStrangely, the hostages seemed to fear the police more than their captors. One, Kristin Enmark, phoned Prime Minister Olof Palme and asked to be allowed to leave with them. Police finally ended it with tear gas.\n\nA psychiatrist advising police, Nils Bejerot, coined the term that became 'Stockholm syndrome'. Yet it isn't in the main psychiatric manuals, research on it is thin, and Enmark later said her behaviour made sense: she felt the police were putting her life at risk.",
+"example": "Labelling a victim's survival strategy as a 'syndrome' can quietly shift blame from captors and authorities onto the victim.",
+"fact": "Bejerot reportedly never interviewed Enmark before attaching the label to her, after she had criticised the police.",
+"quiz": {
+"q": "What did hostage Kristin Enmark do during the siege?",
+"opts": [
+"Escaped through a window",
+"Negotiated a ransom",
+"Phoned the Prime Minister",
+"Testified against the police in court"
+],
+"a": 2,
+"why": "She called Olof Palme and asked to be allowed to leave with the captors."
+},
+"followups": [
+{
+"q": "Is Stockholm syndrome real, then?",
+"a": "Bonding with a captor does happen, and it can be a way to survive when someone controls your life. But it has no agreed definition or diagnostic test, and studies are mostly case reports. Many researchers see it as a natural response, not a disorder."
+},
+{
+"q": "Why did the hostages fear the police?",
+"a": "They could hear police planning risky moves, including drilling into the vault and threats of gas, while their captors were the people in front of them who could keep them alive. From inside, the police looked like the bigger danger."
+},
+{
+"q": "What is 'Lima syndrome'?",
+"a": "The reverse: captors coming to sympathise with hostages. It's named after a 1996 siege at the Japanese ambassador's residence in Lima, Peru, where rebels released many hostages early. Like Stockholm syndrome, it's a popular label rather than a clinical diagnosis."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231j",
+"topic": "politics",
+"title": "Pride's Purge: soldiers edit Parliament",
+"level": 2,
+"hook": "In 1648 an army colonel stood at the door of the House of Commons with a list of MPs to keep out.",
+"body": "By late 1648, England's civil wars had been won by Parliament's army, but Parliament itself was still negotiating with the defeated King Charles I. Many soldiers saw the king as untrustworthy and the talks as betrayal.\n\nOn 6 December, Colonel Thomas Pride stood at the Commons entrance, with a lord helping to identify faces. Soldiers turned away or arrested well over a hundred MPs who supported a deal with the king.\n\nThe MPs left, nicknamed the Rump Parliament, set up a court that tried Charles. He was executed in January 1649. Supporters said the army saved the revolution from a king who'd broken his word. Critics said armed soldiers had overruled elected representatives, and it's often called the only military coup in English history.",
+"example": "It's a classic dilemma: can you defend a parliament's cause by overriding the parliament?",
+"fact": "Oliver Cromwell, away in the north, arrived the evening after the purge, said he hadn't known about it, but was glad it was done.",
+"quiz": {
+"q": "What did the Rump Parliament go on to do?",
+"opts": [
+"Put Charles I on trial",
+"Call a new election",
+"Restore Charles I to full power",
+"Abolish the army"
+],
+"a": 0,
+"why": "The purged Commons created the High Court of Justice that tried and condemned Charles I."
+},
+"followups": [
+{
+"q": "Who chose which MPs to exclude?",
+"a": "The army's leaders, including Henry Ireton, planned it. Pride had a list, and Lord Grey of Groby, who knew the members by sight, stood beside him pointing them out. Some MPs stayed away rather than face the soldiers."
+},
+{
+"q": "What happened to the Rump?",
+"a": "It ruled England as a republic for four years, until 1653, when Cromwell himself marched in with soldiers and dissolved it, reportedly telling MPs they had sat too long. He later became Lord Protector."
+},
+{
+"q": "Were the purged MPs ever allowed back?",
+"a": "Yes, briefly, in February 1660. As the republic collapsed, General Monck let the surviving excluded members return. That restored Parliament voted to dissolve itself, paving the way for Charles II's restoration that May."
+}
+],
+"added": "2026-12-31"
 }
 ]
 }
