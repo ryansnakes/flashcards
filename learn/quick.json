@@ -11824,6 +11824,251 @@
 "example": "The monks' life of abnegation meant rising before dawn and owning almost nothing.",
 "added": "2026-12-31",
 "origin": "From Latin abnegare, 'to refuse or deny'."
+},
+{
+"id": "q20261231p",
+"topic": "psychology",
+"type": "wow",
+"text": "Look into an even, featureless field of view, like halved ping-pong balls over your eyes, while listening to steady static, and within minutes many people start seeing things that aren't there. It's called the Ganzfeld effect.",
+"why": "Starved of changing input, the brain seems to turn its own background noise into images.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231q",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"King John seals Magna Carta",
+"Genghis Khan dies"
+],
+"a": 0,
+"why": "Magna Carta was sealed in 1215; Genghis Khan died in 1227.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231r",
+"topic": "history",
+"type": "wow",
+"text": "Joachim Murat, an innkeeper's son, became one of Napoleon's most dashing cavalry commanders, married Napoleon's sister Caroline and was made King of Naples in 1808.",
+"why": "He was famous for leading charges in extravagant uniforms, often armed with little more than a riding whip.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231s",
+"topic": "history",
+"type": "pick",
+"q": "Which lasted longer?",
+"opts": [
+"The Western Roman Empire, from Augustus to 476",
+"The Eastern Roman Empire, from 476 to 1453"
+],
+"a": 1,
+"why": "The West lasted about 500 years; the East carried on for almost another thousand, until the Ottomans took Constantinople.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231t",
+"topic": "politics",
+"type": "wow",
+"text": "The walls of Pompeii were covered in painted election slogans urging neighbours to vote for candidates for local office. Hundreds survive, preserved by the eruption of AD 79.",
+"why": "Some were signed by groups, from fruit sellers to neighbours, saying who backed which candidate.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231u",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote: 'He who has a why to live can bear almost any how'?",
+"opts": [
+"Friedrich Nietzsche",
+"Seneca",
+"Immanuel Kant"
+],
+"a": 0,
+"why": "It's from Nietzsche's Twilight of the Idols (1889). Psychiatrist Viktor Frankl later quoted it in Man's Search for Meaning.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231v",
+"topic": "history",
+"type": "wow",
+"text": "After Cicero was killed in 43 BC on Mark Antony's orders, his head and hands were nailed up on the Rostra, the speakers' platform in the Forum where he had made his great speeches.",
+"why": "Plutarch says the hands were included because Cicero had written his Philippics, fierce attacks on Antony.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231w",
+"topic": "history",
+"type": "wow",
+"text": "When Napoleon was exiled to Elba in 1814, he kept the title of Emperor and ruled the little island, reorganising its roads and mines. Less than a year later he escaped.",
+"why": "He landed in France in March 1815, starting the Hundred Days that ended at Waterloo.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231x",
+"topic": "history",
+"type": "pick",
+"q": "Who reigned longer?",
+"opts": [
+"Queen Victoria",
+"Louis XIV of France"
+],
+"a": 1,
+"why": "Louis XIV became king aged four and reigned 72 years, from 1643 to 1715. Victoria reigned almost 64.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231y",
+"topic": "history",
+"type": "myth",
+"text": "Archaeologists have found the bones of babies that Spartans threw into the pit at Kaiadas.",
+"answer": false,
+"why": "When researchers studied remains from the Kaiadas gorge in 2007, they found adolescents and adults, probably prisoners or criminals, and no infants.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231z",
+"topic": "politics",
+"type": "myth",
+"text": "In House of Commons debates, MPs aren't supposed to address each other by name.",
+"answer": true,
+"why": "They speak through the Speaker and refer to 'the honourable member for' a constituency, a convention meant to keep debate impersonal.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231za",
+"topic": "psychology",
+"type": "wow",
+"text": "In virtual reality experiments, people given taller avatars negotiated more aggressively than people given shorter ones. It's called the Proteus effect.",
+"why": "Named after the shape-shifting Greek sea god, it describes how our digital self-image changes how we behave.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231zb",
+"topic": "politics",
+"type": "pick",
+"q": "How many signatures does a UK Parliament petition need to be considered for a debate?",
+"opts": [
+"10,000",
+"100,000",
+"1 million"
+],
+"a": 1,
+"why": "At 10,000 signatures the government responds; at 100,000 the Petitions Committee considers it for a debate.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231zc",
+"topic": "philosophy",
+"type": "myth",
+"text": "Aristotle's 'golden mean' means always picking the exact midpoint between two extremes.",
+"answer": false,
+"why": "Aristotle said the mean is 'relative to us': courage lies between cowardice and recklessness, but the right action depends on the person and the situation.",
+"added": "2026-12-31"
+},
+{
+"id": "q20261231zd",
+"topic": "psychology",
+"type": "pick",
+"q": "In the Stroop test, what slows people down?",
+"opts": [
+"Naming the ink colour of a word that spells a different colour",
+"Reading a colour word printed in a matching colour"
+],
+"a": 0,
+"why": "Reading is so automatic that the word 'RED' in blue ink interferes with saying 'blue'.",
+"added": "2026-12-31"
+},
+{
+"id": "w20261231g",
+"topic": "politics",
+"type": "word",
+"word": "impeachment",
+"pos": "noun",
+"defn": "A formal process in which a legislature charges a public official with serious misconduct, which can lead to their removal from office.",
+"wrong": [
+"A formal vote in which a parliament confirms a new minister in office for a fixed term.",
+"A court order that suspends an election until disputed results are recounted."
+],
+"example": "The opposition began impeachment proceedings, accusing the president of abusing the powers of his office.",
+"origin": "From Old French empeechier, 'to hinder', from Latin impedicare, 'to entangle or fetter'.",
+"added": "2026-12-31"
+},
+{
+"id": "w20261231h",
+"topic": "politics",
+"type": "word",
+"word": "veto",
+"pos": "noun",
+"defn": "The constitutional right of a person or body to reject or block a decision or law made by another.",
+"wrong": [
+"The official list of bills a government plans to introduce during a session.",
+"The right of a minority party to choose the chair of a parliamentary committee."
+],
+"example": "The president used his veto to block the bill, sending it back to Congress.",
+"origin": "Latin for 'I forbid', the word Roman tribunes used to block the acts of other officials.",
+"added": "2026-12-31"
+},
+{
+"id": "w20261231i",
+"topic": "politics",
+"type": "word",
+"word": "condominium",
+"pos": "noun",
+"defn": "Joint rule over a territory by two or more states that share sovereignty over it.",
+"wrong": [
+"A treaty in which one state agrees to defend another in exchange for military bases.",
+"A temporary government formed by rival parties during a national emergency."
+],
+"example": "From 1906 to 1980, Britain and France ran the New Hebrides, now Vanuatu, as a condominium.",
+"origin": "Modern Latin, from con, 'together', and dominium, 'rule' or 'ownership'.",
+"added": "2026-12-31"
+},
+{
+"id": "w20261231j",
+"topic": "words",
+"type": "word",
+"word": "solecism",
+"pos": "noun",
+"defn": "A grammatical mistake in speech or writing, or a breach of good manners.",
+"wrong": [
+"A long speech delivered alone on stage, revealing a character's thoughts.",
+"A deliberate exaggeration used for dramatic or comic effect."
+],
+"example": "Splitting an infinitive was once treated as a solecism, though most style guides now allow it.",
+"origin": "From Greek soloikismos, after Soloi, a colony whose settlers were said to speak poor Greek.",
+"added": "2026-12-31"
+},
+{
+"id": "w20261231k",
+"topic": "words",
+"type": "word",
+"word": "redoubtable",
+"pos": "adjective",
+"defn": "Formidable, especially as an opponent, and worthy of respect or fear.",
+"wrong": [
+"Easily persuaded to change one's mind, especially under pressure.",
+"Repeated so often that it has lost its original force or meaning."
+],
+"example": "The young debater faced a redoubtable opponent who had won the competition twice.",
+"origin": "From Old French redoutable, from redouter, 'to fear'.",
+"added": "2026-12-31"
+},
+{
+"id": "w20261231l",
+"topic": "words",
+"type": "word",
+"word": "anomie",
+"pos": "noun",
+"defn": "A state of instability and personal disconnection that arises when a society's shared norms and values break down.",
+"wrong": [
+"A feeling of intense nostalgia for a place one has never actually visited.",
+"A deliberate refusal to take sides in a public argument or dispute."
+],
+"example": "The sociologist argued that rapid change had left many young people in a state of anomie, unsure what rules still applied.",
+"origin": "From Greek anomia, 'lawlessness'; made famous by the French sociologist Émile Durkheim.",
+"added": "2026-12-31"
 }
 ]
 }

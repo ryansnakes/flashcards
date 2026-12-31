@@ -18524,6 +18524,380 @@
 }
 ],
 "added": "2026-12-31"
+},
+{
+"id": "x20261231k",
+"topic": "news",
+"title": "Ukraine's New Year truce begins, with talks to follow",
+"level": 1,
+"hook": "As 2026 ends, Russia and Ukraine have paused the shooting for 48 hours and swapped hundreds of prisoners.",
+"body": "A 48-hour truce between Russia and Ukraine took effect on 31 December and is meant to last until just after midnight on 2 January. It came with one of the war's biggest prisoner swaps: Donald Trump said 1,404 prisoners, 702 from each side, would be exchanged, and the transfers took place over 30 and 31 December.\n\nThe day before, Trump and Vladimir Putin spoke by phone for about 40 minutes. The Kremlin said they agreed to restart US-led peace talks in Abu Dhabi in January, with US envoys Steve Witkoff and Jared Kushner. Whether Ukraine will take part hasn't been confirmed.\n\nSupporters say small steps like truces and swaps build trust and bring soldiers home. Sceptics note that both sides launched heavy missile and drone attacks just before the pause, that earlier holiday truces were broken, and that the hardest questions remain unsolved.",
+"example": "Russia's Defence Ministry said it would respect the ceasefire but respond 'appropriately' to any violations, while Ukraine's military told people not to ignore air-raid alerts.",
+"fact": "Another two-day pause is planned around Orthodox Christmas on 7 January, making this the second of three holiday truces.",
+"quiz": {
+"q": "Where did the Kremlin say new US-led peace talks would take place in January?",
+"opts": [
+"Abu Dhabi",
+"Geneva",
+"Istanbul",
+"Warsaw"
+],
+"a": 0,
+"why": "The Kremlin aide Yuri Ushakov said talks involving Witkoff and Kushner would be held in Abu Dhabi during January."
+},
+"followups": [
+{
+"q": "Has this truce held so far?",
+"a": "It only began on 31 December, so it's too early to judge. Both sides accused each other of breaking earlier holiday ceasefires, and fighting was intense right up to the start, with Russian strikes knocking out power in much of Kyiv and a deadly Ukrainian drone strike reported in Russia's Kursk region."
+},
+{
+"q": "Who are Witkoff and Kushner?",
+"a": "Steve Witkoff is Trump's special envoy, who has led much of the US contact with Moscow. Jared Kushner is Trump's son-in-law, who worked on Middle East diplomacy in Trump's first term. Both have been part of the US team in earlier Abu Dhabi talks."
+},
+{
+"q": "Why do prisoner swaps happen even without a peace deal?",
+"a": "They're one of the few things both sides can agree on, because each wants its own soldiers back. Swaps are often arranged through go-betweens and can build a little trust. Ukrainian officials said another exchange could follow soon, though Moscow hasn't confirmed it."
+}
+],
+"sources": [
+{
+"name": "CBS News",
+"url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+},
+{
+"name": "SBS News: Trump and Putin agree to resume talks",
+"url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917368"
+},
+{
+"name": "SBS News: clashes before the truce",
+"url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917417"
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231l",
+"topic": "history",
+"title": "Caesar's calendar: why the year starts in January",
+"level": 2,
+"hook": "Tonight's New Year exists partly because Julius Caesar once made a year last 445 days.",
+"body": "Rome's old calendar had just 355 days. Priests were meant to slot in an extra month now and then to keep it in line with the seasons, but they did it erratically, sometimes to stretch or shorten an official's time in office. By Caesar's day the calendar was months out of step with the Sun.\n\nAs chief priest, and advised by the astronomer Sosigenes of Alexandria, Caesar made 46 BC last 445 days to catch up. From 45 BC the year had 365 days, with a leap day every fourth year, and it began on 1 January, the day Rome's consuls took office.\n\nAfter his murder, his birth month Quintilis was renamed Julius: July. His calendar ran slightly too long, which is why it was later corrected.",
+"example": "When Britain finally swapped Caesar's calendar for the corrected Gregorian one in 1752, it had to skip 11 days to catch up.",
+"fact": "Cicero, told that a constellation would rise the next day, reportedly quipped: 'Yes, by decree.'",
+"quiz": {
+"q": "Why did 46 BC last 445 days?",
+"opts": [
+"To realign Rome's calendar with the seasons",
+"To extend Caesar's dictatorship",
+"To celebrate his victory over Pompey",
+"Because of a scribe's error"
+],
+"a": 0,
+"why": "The extra days caught up the drift from years of erratic extra months, so the new 365-day calendar could start in step with the Sun."
+},
+"followups": [
+{
+"q": "What was wrong with Caesar's calendar?",
+"a": "It assumed a year of exactly 365.25 days, but the real solar year is about 11 minutes shorter. Over centuries that added up, so by 1582 the calendar was about ten days out. Pope Gregory XIII fixed it by dropping those days and skipping three leap years every four centuries."
+},
+{
+"q": "Did England always start the year on 1 January?",
+"a": "No. For centuries England's official year began on 25 March, Lady Day. The Calendar Act of 1750 moved the start to 1 January from 1752, the same year Britain adopted the Gregorian calendar and skipped from 2 to 14 September."
+},
+{
+"q": "Why is January named after Janus?",
+"a": "Janus was Rome's two-faced god of doorways and beginnings, looking back and forward at once. That made him a fitting patron for the start of the year. The doors of his temple in the Forum were kept open in wartime and closed only in rare moments of peace."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231m",
+"topic": "history",
+"title": "Thebes: the city Alexander wiped out",
+"level": 2,
+"hook": "Rumour said Alexander was dead. Thebes believed it, and paid with its existence.",
+"body": "In 335 BC, a year after his father Philip was murdered, 21-year-old Alexander was fighting tribes far to the north. A rumour reached Greece that he'd been killed, and Thebes rose up, trapping the Macedonian garrison in its citadel.\n\nAlexander wasn't dead. He marched south so fast that he was outside Thebes in about two weeks. He offered terms; the Thebans refused and called on Greeks to join them against him. His army stormed the city, killing thousands.\n\nThebes, home of heroes like Heracles and Oedipus in myth, was razed to the ground and its surviving people enslaved. Alexander spared only the temples and the house of the poet Pindar. The message to the rest of Greece was unmistakable, and Athens hurried to make peace.",
+"example": "Thebes shows how Alexander mixed terror and theatre: destroy one city completely, spare one famous poet's house, and every other city gets the point.",
+"fact": "Plutarch says Alexander later regretted Thebes' fate and blamed some of his own misfortunes on the anger of Dionysus, a god said to have been born there.",
+"quiz": {
+"q": "Why did Thebes revolt against Alexander in 335 BC?",
+"opts": [
+"A false rumour said he had been killed",
+"He had raised their taxes",
+"He had insulted their gods",
+"Persia had invaded them"
+],
+"a": 0,
+"why": "Believing Alexander was dead in the north, the Thebans rose against their Macedonian garrison."
+},
+"followups": [
+{
+"q": "Why spare Pindar's house?",
+"a": "Pindar, who had died over a century earlier, was one of Greece's most admired poets, and he had written verses praising an earlier Macedonian king, Alexander I. Sparing his home let Alexander pose as a lover of Greek culture even while destroying a Greek city."
+},
+{
+"q": "Who decided to destroy the city?",
+"a": "Ancient writers say Alexander left the decision to his Greek allies, including neighbours like Plataea and Phocis who had long hated Thebes. Either way, it was Alexander's army and his choice to let it happen, and historians generally treat it as his decision."
+},
+{
+"q": "Was Thebes ever rebuilt?",
+"a": "Yes. About 20 years later, in 316 BC, Cassander, one of the generals who fought over Alexander's empire, rebuilt Thebes, partly to win Greek goodwill. It never regained its old power, though."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231n",
+"topic": "history",
+"title": "Arcole: Napoleon's charge that ended in a ditch",
+"level": 2,
+"hook": "The famous painting shows Napoleon heroically leading a charge across a bridge. It leaves out the swamp.",
+"body": "In November 1796, 27-year-old Napoleon was fighting the Austrians in northern Italy. At the village of Arcole, he needed to cross a narrow bridge over the Alpone river, reached by causeways through marshes. Austrian fire kept driving his men back.\n\nOn 15 November he grabbed a flag and led the charge himself. It failed. In the chaos he was swept off the causeway into a muddy ditch and had to be pulled out. His aide Jean-Baptiste Muiron was killed, said to have shielded him with his body.\n\nAfter three days of fighting, Napoleon won, helped by a trick: a handful of horsemen and trumpeters sent behind Austrian lines to sound a charge. Then the painter Antoine-Jean Gros turned the moment into an iconic image of a fearless young hero.",
+"example": "Arcole is an early sign of Napoleon's genius for propaganda: a failed charge became the picture that sold him to France.",
+"fact": "Napoleon later named a ship after Muiron, and it was on the frigate La Muiron that he slipped out of Egypt and back to France in 1799.",
+"quiz": {
+"q": "What actually happened to Napoleon's flag-waving charge at Arcole?",
+"opts": [
+"It failed and he ended up in a ditch",
+"It captured the bridge immediately",
+"It was called off before it began",
+"It was led by his brother instead"
+],
+"a": 0,
+"why": "The charge was beaten back and Napoleon fell into the marshy ground beside the causeway; the battle was won days later."
+},
+"followups": [
+{
+"q": "What was Napoleon trying to achieve in Italy?",
+"a": "He commanded France's Army of Italy against Austria. The Austrians were sending armies to relieve Mantua, a fortress he was besieging. Arcole was one of a series of battles to stop them, and victory helped force Austria to make peace in 1797."
+},
+{
+"q": "Who pulled him out of the ditch?",
+"a": "Accounts vary, but they agree his own officers and soldiers dragged him out under fire. His brother Louis and his officer Auguste Marmont are among those said to have helped. It was one of the closest calls of his career."
+},
+{
+"q": "How did the painting come about?",
+"a": "Gros, a young artist in Italy, met Napoleon and his wife Josephine in Milan and painted him with a flag, looking back at his troops. Napoleon liked it, and prints spread the image across France. It helped build the legend of the daring young general."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231o",
+"topic": "philosophy",
+"title": "Seneca's nightly review: what did I fix today?",
+"level": 2,
+"hook": "Every night, once the lamp was out, Seneca put himself on trial.",
+"body": "In his essay On Anger, Seneca describes a habit he borrowed from the philosopher Sextius. At the end of each day, Sextius asked himself: what bad habit have I cured today? What fault have I resisted? In what way am I better?\n\nSeneca did the same. When the light was taken away and his wife, used to the routine, fell silent, he went over his whole day, hiding nothing from himself. Then he passed a gentle verdict: 'See that you don't do that again. This time I forgive you.'\n\nThe point wasn't guilt. It was that you can't improve what you never look at, and a judge who knows you'll review the day tomorrow behaves better today.",
+"example": "Seneca admits snapping at people in an argument, then tells himself: next time, don't argue with the ignorant; people who have never learned don't want to.",
+"fact": "The Pythagoreans had a similar evening ritual centuries earlier, and the Stoic teacher Epictetus quotes their verses on reviewing each day before sleep.",
+"quiz": {
+"q": "How did Seneca end his nightly self-examination?",
+"opts": [
+"By forgiving himself and resolving to do better",
+"By punishing himself with a fast",
+"By writing a confession to a friend",
+"By praying to the gods for pardon"
+],
+"a": 0,
+"why": "His verdict was 'See that you don't do that again. This time I forgive you': honest review, without self-punishment."
+},
+"followups": [
+{
+"q": "Who was Sextius?",
+"a": "Quintus Sextius was a Roman philosopher of the generation before Seneca who founded a short-lived school mixing Stoic and Pythagorean ideas. Seneca admired him greatly and said reading him made you feel brave, writing that he was a Stoic in all but name."
+},
+{
+"q": "How could I try this?",
+"a": "Before sleep, ask three questions: where did I slip today, what did I do well, and what will I do differently tomorrow? Keep it short and kind, like a coach, not a prosecutor. Some people write the answers down, which makes patterns easier to spot."
+},
+{
+"q": "Didn't Marcus Aurelius do something similar?",
+"a": "In a way, but at the other end of the day. His Meditations opens Book 2 with a morning rehearsal: today I'll meet meddling, ungrateful and arrogant people, so let me prepare. Seneca reviewed the day after it happened; Marcus braced for it beforehand."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231p",
+"topic": "philosophy",
+"title": "Simone Weil: attention is a kind of love",
+"level": 2,
+"hook": "A French philosopher argued that the real point of failing at maths homework is learning how to love people.",
+"body": "Simone Weil (1909–1943) was a brilliant, restless thinker who took a year off teaching to work on a factory line, and briefly joined the fighting in the Spanish Civil War. Her most practical idea is about attention.\n\nIn an essay on school studies, she argued that the true value of schoolwork isn't the answers. Even struggling for an hour on a geometry problem and failing trains something precious: the ability to hold your mind open and wait. Real attention, she said, isn't frowning effort; it's a quiet, receptive emptiness.\n\nWhy does it matter? Because the same skill lets you truly notice another person. She wrote that the love of our neighbour comes down to being able to ask, 'What are you going through?' and really listen.",
+"example": "Next time a friend is struggling, try Weil's test: put your phone away and hear them out without planning your reply.",
+"fact": "In a 1942 letter, Weil wrote that 'attention is the rarest and purest form of generosity'.",
+"quiz": {
+"q": "According to Weil, what is the deepest value of schoolwork?",
+"opts": [
+"Training the power of attention",
+"Getting the right answers",
+"Preparing for a career",
+"Learning obedience"
+],
+"a": 0,
+"why": "She thought even a failed effort on a problem trained attention, the capacity that also lets us care for others."
+},
+"followups": [
+{
+"q": "Why did she work in a factory?",
+"a": "In 1934–35 she took leave from teaching to work at factories in Paris, including Renault. She wanted to understand, from the inside, what repetitive industrial work does to people. She found it exhausting and humbling, and wrote that it left her feeling like a slave."
+},
+{
+"q": "How did her work become known?",
+"a": "Almost none of it was published as books in her lifetime. After her death, friends and editors gathered her notebooks and essays. Albert Camus championed her, publishing The Need for Roots in a series he edited, and called her the only great spirit of their time."
+},
+{
+"q": "Is 'attention' the same as concentration?",
+"a": "Not for Weil. Concentration as gritted-teeth effort, she thought, tires you out and achieves little. Attention is more like patient openness: suspending your own assumptions so the problem, or the person, can show itself. Modern writers on focus and listening often echo her."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231q",
+"topic": "psychology",
+"title": "The fresh start effect: why 1 January feels magic",
+"level": 1,
+"hook": "Your brain treats tomorrow morning as the border between an old you and a new one.",
+"body": "In 2014, psychologists Hengchen Dai, Katherine Milkman and Jason Riis looked at when people try to change. Google searches for 'diet' jumped at the start of each week, month and year, and after public holidays. Gym visits at a university rose at the start of weeks, months and terms, and after birthdays.\n\nThey called it the fresh start effect. Dates that feel like landmarks draw a line under the past: past failures belong to 'the old me', which makes the new goal feel achievable.\n\nThe catch is that motivation from a landmark fades unless you turn it into a routine. The smart move is to use the boost to set up a specific plan while the urge is strong.",
+"example": "Starting revision 'next Monday' or a habit 'in the new term' taps the same effect as a New Year's resolution.",
+"fact": "The effect isn't just about 1 January: in the gym data, a birthday or the first day of a new term gave a similar nudge.",
+"quiz": {
+"q": "What makes a date trigger the fresh start effect?",
+"opts": [
+"It feels like a landmark separating past from future",
+"It falls on a weekend",
+"It's a day off work",
+"It has good weather"
+],
+"a": 0,
+"why": "Temporal landmarks, like a new week, year or birthday, let people distance themselves from past failures."
+},
+"followups": [
+{
+"q": "Can I create my own fresh start?",
+"a": "Research suggests so. In later studies, simply describing a date as meaningful, such as 'the first day of spring', made people more likely to want to start a goal then. Any day you can frame as a new chapter, like moving house or a new term, can work."
+},
+{
+"q": "Why do most resolutions still fail?",
+"a": "The landmark gives a burst of motivation, but habits run on routine, not mood. Vague goals like 'get fit' give the brain nothing to do. Specific if-then plans, such as 'after my 9am lecture I go to the gym', last much better."
+},
+{
+"q": "Is there a downside to fresh starts?",
+"a": "Waiting for the perfect landmark can become an excuse to delay: 'I'll start on Monday' repeated every week. The best use of the effect is when a landmark is already near; otherwise starting today usually beats waiting."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231r",
+"topic": "psychology",
+"title": "The planning fallacy: why everything takes longer",
+"level": 2,
+"hook": "Even when students were asked for their worst-case deadline, most of them missed it.",
+"body": "In 1979 Daniel Kahneman and Amos Tversky named the planning fallacy: our habit of underestimating how long our own tasks will take, even when we know similar tasks ran late before.\n\nIn a 1994 study, Roger Buehler and colleagues asked final-year students when they'd finish their theses. They predicted about 34 days on average; it took about 56. Fewer than a third finished by their own estimate, and most even missed their 'worst-case' guess.\n\nThe trap is that we picture the plan going smoothly, the 'inside view'. The fix is the 'outside view': ask how long tasks like this usually take, then plan from that.",
+"example": "Sydney Opera House was meant to open in 1963. It opened in 1973.",
+"fact": "Kahneman admitted falling for it himself: his team guessed a textbook project would take about two years, and it took eight.",
+"quiz": {
+"q": "What's the 'outside view' fix for the planning fallacy?",
+"opts": [
+"Base estimates on how long similar tasks actually took",
+"Imagine every step going smoothly",
+"Set a deadline and work harder",
+"Ask a friend to set your deadline"
+],
+"a": 0,
+"why": "Looking at a reference class of similar past tasks corrects our optimistic picture of our own plan."
+},
+"followups": [
+{
+"q": "Why don't we learn from past delays?",
+"a": "We tend to explain old delays as one-off bad luck, like illness or a surprise problem, rather than a pattern. Each new plan then feels like it'll be the exception. Ironically, we're better at predicting other people's lateness than our own."
+},
+{
+"q": "Does breaking a task into steps help?",
+"a": "Often, yes. Listing every sub-task reminds you of jobs you'd otherwise forget, like checking references or formatting. Some studies find 'unpacking' a task leads to longer, more realistic estimates. Adding a buffer on top still helps."
+},
+{
+"q": "What is Hofstadter's law?",
+"a": "A joke rule from the writer Douglas Hofstadter: 'It always takes longer than you expect, even when you take into account Hofstadter's Law.' It neatly captures how stubborn the planning fallacy is, even for people who know about it."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231s",
+"topic": "politics",
+"title": "Venice's doge: the election built to beat cheating",
+"level": 2,
+"hook": "For over 500 years, Venice chose its leader through ten rounds of lottery and voting, starting with a random boy from the street.",
+"body": "The Republic of Venice was ruled by a doge, elected for life. Powerful families were always tempted to rig the choice, so in 1268 Venice adopted a famously complicated system.\n\nFrom the Great Council, 30 members were drawn by lot. Lot cut them to 9, who elected 40. Lot cut those to 12, who elected 25, and so on, alternating chance and choice, until 41 electors chose the doge, who needed at least 25 of their votes. The lots were little balls, drawn by a boy picked at random.\n\nThe idea was to make bribery or bloc-building almost impossible, while still requiring broad support. Supporters see it as a brilliant safeguard; critics note only a narrow class of nobles could ever take part.",
+"example": "Mixing lottery and election means no faction can predict who the electors will be far enough ahead to pressure them.",
+"fact": "Our word 'ballot' comes from the Italian ballotta, a little ball, like those used in Venetian voting.",
+"quiz": {
+"q": "Why did Venice alternate lotteries with votes?",
+"opts": [
+"To make it hard for any faction to rig the result",
+"To save time",
+"To let ordinary citizens vote",
+"To choose a doge every year"
+],
+"a": 0,
+"why": "Random draws between rounds stopped families from knowing and lobbying the final electors in advance."
+},
+"followups": [
+{
+"q": "How powerful was the doge?",
+"a": "Less than the title suggests. On taking office he swore an oath, the promissione, limiting his powers, and councils watched him closely. He couldn't, for example, deal privately with foreign rulers. Venice wanted a dignified figurehead, not a king."
+},
+{
+"q": "When did the system end?",
+"a": "In 1797, when Napoleon's armies threatened Venice. The Great Council voted the republic out of existence and the last doge, Ludovico Manin, stepped down, reportedly handing over his ducal cap. Venice soon passed to Austria."
+},
+{
+"q": "Did any doge try to seize real power?",
+"a": "Marino Faliero, doge in 1355, plotted a coup against the nobility. He was discovered and beheaded. In the Doges' Palace, where portraits of the doges line the walls, his place is painted over with a black shroud."
+}
+],
+"added": "2026-12-31"
+},
+{
+"id": "x20261231t",
+"topic": "skills",
+"title": "Float to live: surviving cold water shock",
+"level": 1,
+"hook": "The first minute in cold water is the most dangerous, and the instinct to thrash makes it worse.",
+"body": "Fall suddenly into water below about 15°C, colder than UK seas for most of the year, and your body reacts with cold water shock. You gasp uncontrollably and your breathing races for around a minute or more. Gasp underwater and you can inhale water, which is why it's dangerous even for strong swimmers.\n\nThe RNLI's advice is to float to live. Lean back, ears in the water, and spread your arms and legs to stay up. Fight the urge to swim hard. After about 60 to 90 seconds the gasping eases and you can think, call for help or swim to safety.\n\nThe physiologist Gordon Giesbrecht sums it up as 1-10-1: about 1 minute to get your breathing under control, roughly 10 minutes of useful movement before your muscles weaken, and about an hour before hypothermia makes you lose consciousness.",
+"example": "Knocked off your board in winter without a leash? Float on your back first, then make for the board or shore once your breathing settles.",
+"fact": "Hypothermia usually takes much longer to kill than people expect; it's the first minutes of shock and panic that catch most people out.",
+"quiz": {
+"q": "What should you do first if you fall into cold water?",
+"opts": [
+"Lean back and float until your breathing settles",
+"Swim hard for the shore straight away",
+"Take off your clothes to swim faster",
+"Dive under to escape the cold air"
+],
+"a": 0,
+"why": "Floating gets you through the gasping phase of cold water shock without inhaling water or exhausting yourself."
+},
+"followups": [
+{
+"q": "Can you train your body to handle cold shock?",
+"a": "Studies suggest repeated short, controlled cold-water dips can reduce the gasp and breathing response, sometimes noticeably after a handful of sessions. Cold-water swimmers build this up gradually and with others around; it reduces the shock but doesn't make anyone immune."
+},
+{
+"q": "What if I see someone else in trouble?",
+"a": "Call 999 and ask for the Coastguard if you're at the coast. Don't go in after them unless you're trained. Throw something that floats, and shout to them to float on their back. Many drownings involve would-be rescuers."
+},
+{
+"q": "Does a wetsuit help?",
+"a": "A lot. It slows how fast cold water reaches your skin, which blunts the shock, and its buoyancy helps you float. That's one reason surfers rarely suffer severe cold shock, though a wetsuit doesn't remove the risk in very cold water or after a long time in it."
+}
+],
+"added": "2026-12-31"
 }
 ]
 }
