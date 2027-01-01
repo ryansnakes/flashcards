@@ -19268,6 +19268,380 @@
 }
 ],
 "added": "2027-01-01"
+},
+{
+"id": "x20270101k",
+"topic": "news",
+"title": "Iran: Trump weighs new strikes as neighbours step in",
+"level": 1,
+"hook": "Ten months into a war with Iran, the US president says he hasn't decided whether to start bombing again.",
+"body": "The war began with US and Israeli strikes on Iran in late February 2026. A ceasefire agreed in June fell apart within weeks, and shipping in the Strait of Hormuz is still being attacked. On 31 December President Trump said of renewed strikes: 'No decisions yet', adding that 'nothing' was 'imminent' but that Iran was 'misbehaving'.\n\nIran's foreign minister, Abbas Araqchi, replied: 'Do not threaten us. We are ready for war.' Meanwhile Qatar and Oman are mediating, and on 1 January Iran said it would host the foreign ministers of Saudi Arabia, Egypt, Türkiye, Qatar and Pakistan.\n\nSupporters of keeping military pressure on argue Iran must make verifiable nuclear commitments and stop threatening shipping. Critics, including Democrats who take control of Congress on 3 January, call new strikes reckless and want to limit the president's war powers.",
+"example": "On 31 December Iran's military claimed nine tankers had caught fire after hitting mines in Hormuz, a claim Reuters could not verify.",
+"fact": "The war's opening strike killed Supreme Leader Ali Khamenei after 37 years in power; his son Mojtaba succeeded him.",
+"quiz": {
+"q": "Which country is NOT among the five whose foreign ministers Iran says it will host?",
+"opts": [
+"Saudi Arabia",
+"Pakistan",
+"Israel",
+"Egypt"
+],
+"a": 2,
+"why": "Iran named Saudi Arabia, Egypt, Türkiye, Qatar and Pakistan, all of which also have close ties with Washington."
+},
+"followups": [
+{
+"q": "Why does the Strait of Hormuz matter so much?",
+"a": "It is a narrow channel linking the Gulf to the open ocean, so almost every ship leaving Gulf ports has to pass through it. Whoever can threaten it can disrupt a huge share of world shipping, which is why both the US and Iran treat control of it as a major lever."
+},
+{
+"q": "Can Congress stop a president from launching strikes?",
+"a": "The Constitution gives Congress the power to declare war, but presidents command the armed forces. The 1973 War Powers Resolution requires them to notify Congress and withdraw forces within 60 days without approval, though presidents dispute parts of it. Congress can also pass laws restricting particular operations."
+},
+{
+"q": "Why would these five countries act as go-betweens?",
+"a": "All five have working relations with both Washington and Tehran, and most would suffer if the war spread further. Qatar and Oman have long carried messages between the US and Iran, so a group like this can pass on proposals that neither side would make to the other directly."
+}
+],
+"sources": [
+{
+"name": "Reuters via The Spokesman-Review",
+"url": "https://www.spokesman.com/stories/2026/dec/31/iran-says-it-is-ready-for-renewed-war-as-trump-wei/"
+},
+{
+"name": "The Express Gazette",
+"url": "https://www.express-gazette.com/world/iran-to-host-five-regional-foreign-ministers-as-washington-signals-mixed-intent-on-new-strikes-350478"
+},
+{
+"name": "SBS News",
+"url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919156"
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101l",
+"topic": "history",
+"title": "Fabius: the general Rome called a coward",
+"level": 2,
+"hook": "Rome's answer to Hannibal was a man who refused to fight him, and the Romans hated him for it.",
+"body": "After Hannibal destroyed a Roman army at Lake Trasimene in 217 BC, Rome made Quintus Fabius Maximus dictator. His plan looked shameful: never give Hannibal the big battle he wanted. Fabius shadowed him through the hills, picked off foraging parties and let the invaders tire far from home.\n\nRomans mocked him as 'Cunctator', the Delayer, and gave his impatient deputy Minucius an equal command. Minucius promptly charged into a trap and had to be rescued by Fabius.\n\nThe next year Rome tried the opposite: a huge head-on battle at Cannae. It was a catastrophe. Afterwards Rome largely went back to delaying, and Hannibal, unbeatable on the battlefield, spent about fifteen years in Italy without ever taking Rome. 'Fabian strategy' still means winning by refusing the fight your enemy wants.",
+"example": "When Fabius trapped Hannibal in a valley, Hannibal escaped at night by tying burning torches to the horns of cattle and driving them up a hillside, fooling the Romans into guarding the wrong pass.",
+"fact": "The insult became a compliment: the poet Ennius wrote that 'one man, by delaying, restored the state for us'.",
+"quiz": {
+"q": "What did Fabius's nickname 'Cunctator' mean?",
+"opts": [
+"The Butcher",
+"The Delayer",
+"The Fox",
+"The Shield"
+],
+"a": 1,
+"why": "It mocked his refusal to fight, until the disaster at Cannae showed he had a point."
+},
+"followups": [
+{
+"q": "Why didn't Hannibal just march on Rome?",
+"a": "Rome had strong walls and he lacked the siege equipment and supplies for a long siege so far from home. His real plan was to win battles until Rome's Italian allies deserted it. Some did after Cannae, but most stayed loyal, so Rome could keep raising new armies."
+},
+{
+"q": "Did Fabius ever win anything himself?",
+"a": "Yes. He served as consul five times and in 209 BC, by then an old man, he recaptured the important southern city of Tarentum, which had gone over to Hannibal. His strength was patience and steadiness rather than dazzling victories."
+},
+{
+"q": "What did Fabius think of Scipio's plan to invade Africa?",
+"a": "He opposed it, arguing Rome should finish Hannibal in Italy first. Scipio went anyway, forcing Carthage to call Hannibal home, and beat him at Zama in 202 BC. Fabius died in 203 BC, just before the war he had helped save was won."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101m",
+"topic": "history",
+"title": "Gedrosia: Alexander's deadliest march",
+"level": 3,
+"hook": "Alexander led his army into a desert that legend said had nearly destroyed two great rulers, partly to prove he could do better.",
+"body": "In 325 BC, heading home from India, Alexander took part of his army west through the Gedrosian desert, along the coast of today's southern Pakistan and Iran. The historian Arrian says he knew the stories that Queen Semiramis and Cyrus the Great had barely escaped it alive, and wanted to outdo them. He also hoped to dig wells and leave supplies for his fleet, sailing alongside under his admiral Nearchus.\n\nIt went horribly wrong. Scorching heat forced marches by night, guides lost the way, and soldiers secretly killed pack animals to eat. One night a flash flood tore through a dry riverbed where they had camped, sweeping away many of the women and children travelling with the army.\n\nAncient writers describe huge losses, though modern historians think some figures are exaggerated.",
+"example": "Arrian tells how scouts brought Alexander a little water in a helmet. He thanked them, then poured it into the sand, refusing to drink when his men could not.",
+"fact": "Plutarch says the crossing took about sixty days before the army reached food and water in Carmania.",
+"quiz": {
+"q": "What did Alexander do with the helmet of water his scouts found?",
+"opts": [
+"Shared it with his horse",
+"Gave it to Nearchus",
+"Poured it into the sand",
+"Drank it in secret"
+],
+"a": 2,
+"why": "By refusing it, he showed he would suffer exactly as his soldiers did, and Arrian says it refreshed the whole army's spirits."
+},
+"followups": [
+{
+"q": "Did the fleet survive?",
+"a": "Yes. Nearchus sailed along the coast, facing hunger and hostile shores, and eventually met Alexander inland in Carmania. Nearchus later wrote an account of the voyage, and Arrian used it. The reunion was celebrated with games and sacrifices before the fleet carried on to the Persian Gulf."
+},
+{
+"q": "How many people died?",
+"a": "Nobody knows. Plutarch claims that barely a quarter of the fighting force that entered India made it back, but many historians think this is exaggerated, and much of the army had taken other routes. The worst losses seem to have fallen on camp followers and animals."
+},
+{
+"q": "Why not go back the way he came?",
+"a": "Part of the army, under Craterus, did take an easier inland route. Alexander chose the coast to support the fleet and, if Arrian is right, for glory. It fits his habit of attempting what others said was impossible, like the siege of Tyre or the Rock of Aornos."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101n",
+"topic": "history",
+"title": "Themistocles: from Salamis hero to Persian governor",
+"level": 2,
+"hook": "The man who saved Greece from Persia ended his life living comfortably as a servant of the Persian king.",
+"body": "In 480 BC Themistocles was the genius of Greece. He had pushed Athens to build a great navy, then tricked Xerxes into fighting in the narrow straits of Salamis, where the Persian fleet was wrecked.\n\nAthenians soon tired of his arrogance. Around 471 BC they voted to ostracise him, sending him into exile for ten years. Then Sparta accused him of plotting with Persia, and Athens condemned him. Hunted, he fled from city to city until he reached the Persian Empire itself.\n\nThere he wrote to the new king, Artaxerxes, son of the very Xerxes he had beaten, and asked for a year to learn Persian before they met. Artaxerxes was delighted with him and made him governor of Magnesia, a Greek city in Asia Minor, where he died years later.",
+"example": "Archaeologists found about 190 pottery ballots against Themistocles, scratched by only a handful of people: pre-written votes, probably handed out by his enemies.",
+"fact": "Thucydides says his relatives later smuggled his bones back to Athenian soil and buried them in secret, because a traitor could not lawfully be buried there.",
+"quiz": {
+"q": "Which Persian king welcomed the exiled Themistocles?",
+"opts": [
+"Darius I",
+"Xerxes",
+"Artaxerxes I",
+"Cyrus the Great"
+],
+"a": 2,
+"why": "Artaxerxes, Xerxes' son, was happy to have Greece's cleverest general on his side."
+},
+"followups": [
+{
+"q": "Was Themistocles really a traitor?",
+"a": "We can't be sure. Before Salamis he secretly sent Xerxes a message, a trick that lured the Persians into the straits, and he later claimed credit with the king for it. His enemies said he was always playing both sides. Others see a brilliant man driven out by jealousy."
+},
+{
+"q": "How did ostracism work?",
+"a": "Each year Athenians could vote to hold an ostracism. If they did, citizens scratched a name on a piece of broken pottery, an ostrakon. If enough votes were cast, the person with the most had to leave Athens for ten years, though they kept their citizenship."
+},
+{
+"q": "How did Themistocles die?",
+"a": "Around 459 BC, in Magnesia. Thucydides says it was illness, but adds that some claimed he took poison rather than help the king attack Greece. Plutarch tells a dramatic version involving bull's blood, but it is almost certainly legend."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101o",
+"topic": "history",
+"title": "Pompey's pirate war: a sea cleared in three months",
+"level": 2,
+"hook": "Pirates had kidnapped Roman officials and raided Italy, so Rome handed one man the whole Mediterranean.",
+"body": "By the 60s BC, pirate fleets based in Cilicia, in southern Turkey, ruled the Mediterranean. They raided Italian coasts, kidnapped travellers and even snatched two Roman officials. Rome's food shipments were at risk.\n\nIn 67 BC a tribune named Gabinius proposed something unheard of: give Pompey command over the entire sea and the coasts up to 50 miles inland, with hundreds of ships. Many senators were horrified at giving one man such power, but the people voted it through.\n\nPompey split the sea into thirteen zones, each with its own commander, and swept them at once. The west was clear in about forty days, and the whole campaign took under three months. Instead of crucifying the pirates, he resettled many as farmers in half-empty towns.",
+"example": "One resettled town, Soli in Cilicia, was renamed Pompeiopolis in his honour.",
+"fact": "A few years earlier these same Cilician pirates had kidnapped a young Julius Caesar, who later came back and crucified them.",
+"quiz": {
+"q": "How did Pompey organise his campaign against the pirates?",
+"opts": [
+"One giant fleet chasing them",
+"A long siege of Cilicia only",
+"The sea divided into thirteen zones swept at once",
+"Paying other pirates to fight them"
+],
+"a": 2,
+"why": "Attacking everywhere at once meant the pirates had nowhere to flee."
+},
+"followups": [
+{
+"q": "Why were senators so worried?",
+"a": "The Republic was built to stop any one man holding too much power: magistrates served in pairs for a year. A huge command across the whole sea set a precedent. Critics feared a general with that much loyalty and force could turn on Rome, as Sulla had done."
+},
+{
+"q": "Why not just execute the pirates?",
+"a": "Pompey reasoned that many had turned to piracy because they had no other way to live. Give them land and they would stop. Mass surrenders also ended the war faster, since pirates knew giving up meant survival rather than death."
+},
+{
+"q": "What did Pompey do next?",
+"a": "In 66 BC another law gave him command of the war against Mithridates in the east. He defeated Mithridates, reorganised much of the eastern Mediterranean and returned the most powerful man in Rome, soon allying with Caesar and Crassus."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101p",
+"topic": "philosophy",
+"title": "Hipparchia: the Cynic who chose the street",
+"level": 2,
+"hook": "When a respectable young woman fell for a homeless philosopher, he undressed in front of her to change her mind.",
+"body": "Hipparchia of Maroneia lived in the late 300s BC and fell in love with Crates, a Cynic who had given away everything he owned to live simply on the streets of Athens. Her parents were appalled and asked Crates to talk her out of it.\n\nAccording to Diogenes Laërtius, Crates stood before her, took off his cloak and said: 'Here is the bridegroom, and these are his possessions. Choose.' She chose him.\n\nShe wore the same rough cloak, lived outdoors and went to dinners where she debated men as an equal, something almost unheard of for a Greek woman. When one man sneered that she had abandoned her weaving, she replied that she had spent the time on her education instead, and asked if he thought she had chosen badly.",
+"example": "She once argued that if it isn't wrong for Theodorus to hit himself, it isn't wrong for Hipparchia to hit Theodorus, a joke parody of clever philosophical reasoning.",
+"fact": "She gets her own short biography in Diogenes Laërtius' Lives of the Eminent Philosophers, a rare honour for a woman in ancient writing.",
+"quiz": {
+"q": "What did Crates do when asked to put Hipparchia off?",
+"opts": [
+"Wrote her a poem",
+"Showed her all he had: himself and a cloak",
+"Moved to Sparta",
+"Challenged her to a debate"
+],
+"a": 1,
+"why": "He laid bare exactly what a Cynic life meant, and she chose it anyway."
+},
+"followups": [
+{
+"q": "What did the Cynics actually believe?",
+"a": "That a good life means living according to nature with as few needs as possible. Possessions, status and convention were seen as traps. Cynics mocked polite customs publicly to show how arbitrary they were. The name comes from the Greek for 'dog-like'."
+},
+{
+"q": "How was Crates different from Diogenes?",
+"a": "Diogenes was famously rude and abrasive. Crates was gentler and so well liked that Athenians called him the 'Door-opener': people welcomed him into their homes to give advice and settle quarrels. He later taught Zeno, who founded Stoicism."
+},
+{
+"q": "Did Hipparchia write anything?",
+"a": "An ancient encyclopedia, the Suda, says she wrote philosophical arguments, jokes and letters, but none of them survive. Almost everything we know comes from the short account in Diogenes Laërtius, written roughly 500 years after her life."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101q",
+"topic": "philosophy",
+"title": "Plato's Meno: the boy who 'remembered' geometry",
+"level": 2,
+"hook": "Socrates claimed he could prove you were born knowing things, using a boy, some sand and a square.",
+"body": "In Plato's dialogue Meno, Socrates faces a puzzle: how can you search for something you don't know? If you don't know it, you won't recognise it when you find it.\n\nHis answer is a demonstration. He calls over an enslaved boy with no training in geometry, draws a square with sides of two feet and asks how to make a square with double the area. The boy confidently says: double the sides. Socrates shows that makes it four times bigger. The boy tries three feet; still wrong. Now he is stuck, and admits he doesn't know.\n\nUsing only questions, Socrates guides him to the answer: build the new square on the diagonal. Plato's conclusion is that learning is really recollection: the soul knew truths before birth and questions help it remember.",
+"example": "Modern teachers call this 'Socratic questioning', though critics point out that Socrates' questions were very leading.",
+"fact": "Meno was a real man. Xenophon later portrayed him as a scheming traitor, and he was put to death by the Persians.",
+"quiz": {
+"q": "How do you build a square with double the area of a given square?",
+"opts": [
+"Double each side",
+"Add half to each side",
+"Use the diagonal as a side",
+"Use three times each side"
+],
+"a": 2,
+"why": "The square on the diagonal has exactly twice the area of the original."
+},
+"followups": [
+{
+"q": "Why does Socrates think getting stuck is good?",
+"a": "Before, the boy was wrongly confident. Once he admits he doesn't know, he actually wants to find out. Socrates compares his effect to the numbing sting of a torpedo fish: being numbed by confusion is the first step to real learning."
+},
+{
+"q": "Do philosophers still believe in recollection?",
+"a": "Few accept that souls remember past lives. But the underlying question lives on: do we have knowledge not learned from experience? Rationalists like Descartes said yes, empiricists like Locke said the mind starts blank, and debates about innate grammar or instincts continue it."
+},
+{
+"q": "How does this connect to Plato's cave?",
+"a": "Both say the truest knowledge isn't gathered from the senses. In the cave, prisoners mistake shadows for reality; in the Meno, the boy's senses didn't teach him geometry. For Plato, education means turning the mind towards truths it can grasp by reasoning."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101r",
+"topic": "psychology",
+"title": "Yerkes–Dodson: why a little pressure helps",
+"level": 2,
+"hook": "A 1908 experiment with spinning mice gave us the idea that there's a 'sweet spot' of stress.",
+"body": "In 1908 Robert Yerkes and John Dodson trained mice to choose a white box rather than a black one, giving small electric shocks for wrong choices. When the task was easy, stronger shocks made the mice learn faster. When the boxes were hard to tell apart, medium shocks worked best, and strong ones made learning worse.\n\nLater psychologists turned this into the famous 'inverted U': too little arousal and you're bored and sloppy; too much and you panic and choke; somewhere in the middle, you perform best.\n\nThe key twist is often forgotten: the sweet spot depends on the task. Simple, practised tasks can handle lots of adrenaline. Complex tasks needing careful thought go better when you're calmer. Researchers also warn the neat curve is a simplification of messier evidence.",
+"example": "A sprinter can use pre-race nerves, but the same surge can wreck your thinking in a tricky exam question.",
+"fact": "The mice were 'dancing mice', a Japanese breed with a genetic quirk that made them spin in circles.",
+"quiz": {
+"q": "According to Yerkes and Dodson, when is high arousal most harmful?",
+"opts": [
+"During easy tasks",
+"During difficult tasks",
+"Only in the morning",
+"It never is"
+],
+"a": 1,
+"why": "Harder tasks had a lower sweet spot, so strong pressure hurt performance most."
+},
+"followups": [
+{
+"q": "Can I move myself back to the sweet spot?",
+"a": "Often, yes. Slow breathing with long exhales can calm an over-aroused body. Some studies suggest reframing nerves as excitement, saying 'I'm excited', helps performance more than trying to force calm. If you're flat and bored, a short burst of movement or a deadline can raise arousal."
+},
+{
+"q": "Why was the paper ignored for decades?",
+"a": "It appeared in 1908 and was rarely cited for years. Only from the 1950s, when psychologists became interested in 'arousal', was it rediscovered and attached to the inverted-U idea, which goes well beyond what the mice experiment showed."
+},
+{
+"q": "Is 'choking' the same thing?",
+"a": "Related but specific. Choking often happens when pressure makes skilled people start consciously monitoring movements they normally do automatically, like a footballer thinking about each step of a penalty. Over-thinking disrupts skills that run best on autopilot."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101s",
+"topic": "psychology",
+"title": "Weapon focus: see the gun, miss the face",
+"level": 2,
+"hook": "Witnesses to a crime can describe the knife in detail and still have no idea what the person holding it looked like.",
+"body": "In a 1987 study, Elizabeth Loftus and colleagues showed people slides of a man at a restaurant counter. For some, he held a gun; for others, a harmless object. Eye-tracking showed the gun group's eyes kept returning to the weapon. Afterwards they were worse at picking the man out of a line-up.\n\nThis is 'weapon focus'. Attention is limited, and a threatening object acts like a magnet, leaving less for the face. Later research found that an unusual object, such as a raw chicken in a hair salon, can have a similar effect, so surprise matters as well as fear.\n\nThis matters in court. A witness may feel certain, yet their memory of the face was never properly recorded in the first place.",
+"example": "After a street robbery, a victim might describe the blade's colour and length perfectly but give only a vague 'medium height, dark jacket' for the robber.",
+"fact": "According to the Innocence Project, mistaken eyewitness identification played a part in around seven in ten US wrongful convictions later overturned by DNA evidence.",
+"quiz": {
+"q": "Why does weapon focus happen?",
+"opts": [
+"Fear erases memories afterwards",
+"Attention is drawn to the weapon, leaving less for the face",
+"People deliberately avoid looking at faces",
+"Weapons are brightly coloured"
+],
+"a": 1,
+"why": "The face is never encoded well because attention was pulled elsewhere."
+},
+"followups": [
+{
+"q": "Does confidence mean a witness is right?",
+"a": "Research suggests confidence at the very first identification, in a fair line-up, does carry useful information. But confidence often grows later, through repetition, feedback from police or seeing the suspect in the news, and by the trial a certain-sounding witness may be no more accurate."
+},
+{
+"q": "How have police line-ups changed because of this?",
+"a": "Many forces now use 'double-blind' procedures, where the officer running the line-up doesn't know who the suspect is, so they can't give hints. Witnesses' confidence is recorded immediately, and they're told the culprit may not be present at all."
+},
+{
+"q": "Does stress always make memory worse?",
+"a": "Not always. Stress can make the central gist of an event memorable while peripheral details fade. That's why people may recall that they were threatened very vividly but forget surrounding details like faces, clothes or what else was happening nearby."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101t",
+"topic": "politics",
+"title": "The Secession of the Plebs: Rome's great walkout",
+"level": 2,
+"hook": "Rome's ordinary citizens won real political power without fighting: they simply left.",
+"body": "In early Rome, power belonged to the patricians, a small hereditary elite. Ordinary citizens, the plebeians, fought in the army but had little protection against abuse by magistrates. In 494 BC, according to Roman tradition, the plebeian soldiers had enough. With enemies threatening, they marched out of the city to a hill, the Sacred Mount, and refused to return.\n\nThe patricians sent Menenius Agrippa, who told a fable: the limbs of a body refused to feed the lazy belly, then all wasted away together. Every part needs the others. The plebs returned, but only after winning new officials of their own: the tribunes of the plebs, whose persons were sacred and who could step in to protect plebeians.\n\nAdmirers see an early model of peaceful pressure; sceptics note the story reached us centuries later and is partly legend.",
+"example": "Shakespeare opens his play Coriolanus with Menenius telling the belly fable to an angry crowd.",
+"fact": "There were several more walkouts; after the last, in 287 BC, a law made decisions of the plebeian assembly binding on all Romans.",
+"quiz": {
+"q": "What did the plebeians win after the first secession?",
+"opts": [
+"Their own king",
+"Tribunes of the plebs",
+"The abolition of the Senate",
+"The right to elect dictators"
+],
+"a": 1,
+"why": "Tribunes were sacrosanct officials who could protect plebeians, and later veto other magistrates."
+},
+"followups": [
+{
+"q": "What made tribunes so powerful?",
+"a": "Their persons were sacrosanct: harming one was a grave offence. They could intervene to block actions by other magistrates, the origin of the veto, Latin for 'I forbid'. In the late Republic, ambitious politicians like the Gracchi used the office to push through major reforms."
+},
+{
+"q": "Could patricians become tribunes?",
+"a": "No, the office was only for plebeians. That's why the aristocrat Clodius, Cicero's bitter enemy, had himself adopted into a plebeian family in 59 BC so he could become tribune and use its powers."
+},
+{
+"q": "How reliable is the story?",
+"a": "Livy wrote about it more than 450 years later, drawing on older traditions. Historians broadly accept that plebeians won tribunes through collective pressure early in the Republic, but details like Menenius' speech are probably later embellishments."
+}
+],
+"added": "2027-01-01"
 }
 ]
 }

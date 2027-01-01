@@ -12307,6 +12307,225 @@
 "example": "His sententious lecture about hard work went down badly with the exhausted team.",
 "origin": "From Latin sententia, 'opinion' or 'maxim'.",
 "added": "2027-01-01"
+},
+{
+"id": "q20270101p",
+"topic": "history",
+"type": "wow",
+"text": "At least six ravens are kept at the Tower of London, because legend says that if they ever leave, the kingdom will fall.",
+"why": "They are looked after by a Yeoman Warder called the Ravenmaster. The legend is often linked to Charles II, though it may be much more recent."
+},
+{
+"id": "q20270101q",
+"topic": "science",
+"type": "wow",
+"text": "Pluto was named by an 11-year-old: Venetia Burney, a schoolgirl from Oxford, suggested the name in 1930.",
+"why": "Her grandfather passed the idea on to astronomers, and the team at Lowell Observatory chose it."
+},
+{
+"id": "q20270101r",
+"topic": "politics",
+"type": "myth",
+"text": "A sitting US Vice-President once shot and killed one of America's Founding Fathers in a duel.",
+"answer": true,
+"why": "In July 1804 Vice-President Aaron Burr fatally wounded Alexander Hamilton in a duel at Weehawken, New Jersey."
+},
+{
+"id": "q20270101s",
+"topic": "history",
+"type": "myth",
+"text": "Cleopatra's Needle, the obelisk on London's Embankment, was made for Cleopatra.",
+"answer": false,
+"why": "It was carved for the pharaoh Thutmose III around 1450 BC, more than 1,400 years before Cleopatra was born."
+},
+{
+"id": "q20270101t",
+"topic": "philosophy",
+"type": "pick",
+"q": "Legend says which philosopher caught a fatal chill after stuffing a chicken with snow to test whether cold preserves meat?",
+"opts": [
+"Francis Bacon",
+"Thomas Hobbes",
+"John Locke"
+],
+"a": 0,
+"why": "The story, told by John Aubrey, says Bacon fell ill near Highgate in 1626 and died soon after."
+},
+{
+"id": "q20270101u",
+"topic": "science",
+"type": "wow",
+"text": "The Eiffel Tower gets taller on hot days, growing by several centimetres as its iron expands.",
+"why": "Heat makes metal expand, and the sun-facing side expands most, so the top also tilts slightly away from the sun."
+},
+{
+"id": "q20270101v",
+"topic": "psychology",
+"type": "myth",
+"text": "People are more likely to believe a statement when it is printed in easy-to-read colours.",
+"answer": true,
+"why": "In a classic 1999 study, statements in high-contrast colours were judged true more often. Ease of processing feels like truth."
+},
+{
+"id": "q20270101w",
+"topic": "history",
+"type": "pick",
+"q": "Who was the first Roman emperor born outside Italy?",
+"opts": [
+"Trajan",
+"Nero",
+"Augustus"
+],
+"a": 0,
+"why": "Trajan was born in AD 53 at Italica, near modern Seville in Spain."
+},
+{
+"id": "q20270101x",
+"topic": "psychology",
+"type": "pick",
+"q": "Which helps you remember a list of words better?",
+"opts": [
+"Reading it silently",
+"Reading it aloud"
+],
+"a": 1,
+"why": "This is the 'production effect': saying words aloud makes them more distinctive in memory."
+},
+{
+"id": "q20270101y",
+"topic": "history",
+"type": "wow",
+"text": "Peter the Great was an enthusiastic amateur dentist who pulled teeth from his courtiers and servants.",
+"why": "A collection of teeth he extracted survives in the Kunstkamera museum in St Petersburg."
+},
+{
+"id": "q20270101z",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The founding of the Royal Society",
+"The Great Fire of London"
+],
+"a": 0,
+"why": "The Royal Society was founded in 1660; the Great Fire broke out in 1666."
+},
+{
+"id": "q20270101za",
+"topic": "politics",
+"type": "myth",
+"text": "10 Downing Street began as a king's gift to Britain's first Prime Minister.",
+"answer": true,
+"why": "George II offered it to Robert Walpole, who accepted it only as a home for his office, not for himself. He moved in in 1735."
+},
+{
+"id": "q20270101zb",
+"topic": "history",
+"type": "wow",
+"text": "The Turk, an 18th-century 'chess-playing machine', beat opponents across Europe, but it was a hoax: a human chess master hid inside the cabinet.",
+"why": "Built by Wolfgang von Kempelen in 1770, it reportedly played both Napoleon and Benjamin Franklin."
+},
+{
+"id": "q20270101zc",
+"topic": "psychology",
+"type": "wow",
+"text": "You remember a word better if you generate it yourself, even just by filling in missing letters, than if you simply read it.",
+"why": "Psychologists call this the generation effect; the extra effort makes the memory stronger."
+},
+{
+"id": "q20270101zd",
+"topic": "philosophy",
+"type": "wow",
+"text": "Jean-Paul Sartre and Simone de Beauvoir never married, yet they are buried in the same grave in Montparnasse Cemetery, Paris.",
+"why": "Sartre died in 1980 and Beauvoir in 1986, six years later almost to the day."
+},
+{
+"id": "w20270101g",
+"topic": "politics",
+"type": "word",
+"word": "Nullification",
+"pos": "noun",
+"defn": "The claim that a state can declare a national law invalid within its own borders.",
+"wrong": [
+"The process of cancelling an election result because of voting irregularities.",
+"The formal removal of a member of parliament for misconduct in office."
+],
+"example": "In 1832 South Carolina tried nullification, declaring a federal law void inside the state.",
+"origin": "From Latin 'nullus', meaning 'none'.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101h",
+"topic": "politics",
+"type": "word",
+"word": "Confidence and supply",
+"pos": "noun",
+"defn": "An arrangement where a party backs a minority government on key votes without joining it.",
+"wrong": [
+"A formal coalition in which two parties share ministerial posts in government.",
+"A cross-party agreement to suspend normal debate during a national emergency."
+],
+"example": "After the 2017 election the DUP propped up Theresa May's government through a confidence-and-supply deal.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101i",
+"topic": "politics",
+"type": "word",
+"word": "Unitary state",
+"pos": "noun",
+"defn": "A country governed as one unit, where the central government holds supreme authority.",
+"wrong": [
+"A country run by a single party that bans all political opposition.",
+"A country whose regions share power equally with the centre under the constitution."
+],
+"example": "The UK is a unitary state: devolved parliaments exist, but Westminster could legally change their powers.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101j",
+"topic": "words",
+"type": "word",
+"word": "Tergiversate",
+"pos": "verb",
+"defn": "To keep changing your position or make evasive, conflicting statements.",
+"wrong": [
+"To speak at great length without coming to a clear point.",
+"To criticise someone harshly and publicly for their mistakes."
+],
+"example": "Pressed on the question, the minister tergiversated for ten minutes without giving an answer.",
+"origin": "From Latin 'tergiversari', to turn one's back.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101k",
+"topic": "words",
+"type": "word",
+"word": "Diffident",
+"pos": "adjective",
+"defn": "Modest or shy because of a lack of self-confidence.",
+"wrong": [
+"Stubbornly refusing to change your mind or accept advice.",
+"Calm and unbothered, even in stressful situations."
+],
+"example": "She was diffident in seminars, but her essays were the sharpest in the group.",
+"origin": "From Latin 'diffidere', to mistrust.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101l",
+"topic": "words",
+"type": "word",
+"word": "Numinous",
+"pos": "adjective",
+"defn": "Having a strong spiritual or mysterious quality that inspires awe.",
+"wrong": [
+"Extremely numerous, too many to count easily.",
+"Dull and lifeless, lacking any sense of excitement."
+],
+"example": "Paddling out alone at dawn, with mist over the water, felt almost numinous.",
+"origin": "From Latin 'numen', a divine presence.",
+"added": "2027-01-01"
 }
 ]
 }
