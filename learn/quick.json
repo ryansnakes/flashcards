@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "quick": [
 {
 "id": "qf1",
@@ -12069,6 +12069,244 @@
 "example": "The sociologist argued that rapid change had left many young people in a state of anomie, unsure what rules still applied.",
 "origin": "From Greek anomia, 'lawlessness'; made famous by the French sociologist Émile Durkheim.",
 "added": "2026-12-31"
+},
+{
+"id": "q20270101a",
+"topic": "history",
+"type": "myth",
+"text": "Suffragette Emily Davison died after stepping in front of the King's horse at the 1913 Derby.",
+"answer": true,
+"why": "She ran onto the track at Epsom and was struck by Anmer, George V's horse, dying four days later.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101b",
+"topic": "history",
+"type": "wow",
+"text": "According to a 1724 account, Blackbeard went into battle with lit fuses tucked under his hat, wreathing his face in smoke.",
+"why": "The story comes from 'A General History of the Pyrates', which helped build his terrifying image.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101c",
+"topic": "history",
+"type": "wow",
+"text": "The last stand of the samurai, at Shiroyama in 1877, happened the same year as the first Wimbledon.",
+"why": "Saigō Takamori's rebels were crushed by Japan's new conscript army in September 1877.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101d",
+"topic": "psychology",
+"type": "pick",
+"q": "Guess the number: how many inkblot cards are in the standard Rorschach test?",
+"opts": [
+"10",
+"25",
+"50"
+],
+"a": 0,
+"why": "Hermann Rorschach published his ten inkblots in 1921.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101e",
+"topic": "politics",
+"type": "wow",
+"text": "In 451 BC Pericles backed a law limiting Athenian citizenship to people with two Athenian parents. Years later his own son by Aspasia, who wasn't Athenian, needed a special exception.",
+"why": "After Pericles' legitimate sons died in the plague, the Athenians granted his son citizenship.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101f",
+"topic": "politics",
+"type": "myth",
+"text": "The first woman elected to the House of Commons never took her seat.",
+"answer": true,
+"why": "Constance Markievicz won in 1918 for Sinn Féin, which refused to sit at Westminster. Nancy Astor became the first woman to sit, in 1919.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101g",
+"topic": "politics",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The Great Reform Act",
+"Queen Victoria's coronation"
+],
+"a": 0,
+"why": "The Reform Act passed in 1832; Victoria was crowned in 1838.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101h",
+"topic": "history",
+"type": "wow",
+"text": "King Pyrrhus, of 'Pyrrhic victory' fame, was killed after an old woman threw a roof tile at him during street fighting in Argos.",
+"why": "Plutarch says the tile stunned him and a soldier then finished him off, in 272 BC.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101i",
+"topic": "history",
+"type": "myth",
+"text": "Dr Joseph-Ignace Guillotin invented the guillotine.",
+"answer": false,
+"why": "He proposed a quick, equal method of execution; the machine was designed by surgeon Antoine Louis. Guillotin actually opposed the death penalty.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101j",
+"topic": "history",
+"type": "wow",
+"text": "In 1661, over two years after his death, Oliver Cromwell's body was dug up and 'executed', and his head was stuck on a pole above Westminster Hall.",
+"why": "It stayed there for decades and was finally buried at Sidney Sussex College, Cambridge, in 1960.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101k",
+"topic": "history",
+"type": "myth",
+"text": "Charles I wore two shirts to his execution so the crowd wouldn't mistake his shivering for fear.",
+"answer": true,
+"why": "It was a freezing January day in 1649, and he wanted to die with dignity.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101l",
+"topic": "psychology",
+"type": "wow",
+"text": "After H.M., the famous amnesia patient, died in 2008, his brain was cut into 2,401 thin slices and digitised.",
+"why": "The map lets researchers study the brain that taught us memory has several separate systems.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101m",
+"topic": "psychology",
+"type": "pick",
+"q": "What did Daniel Wegner call the way couples and teams split up the job of remembering?",
+"opts": [
+"Transactive memory",
+"Collective recall",
+"Memory pooling"
+],
+"a": 0,
+"why": "Each person remembers some things and knows who remembers the rest.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101n",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who coined the phrase 'survival of the fittest'?",
+"opts": [
+"Charles Darwin",
+"Herbert Spencer",
+"Thomas Huxley"
+],
+"a": 1,
+"why": "The philosopher Herbert Spencer coined it in 1864; Darwin later adopted it.",
+"added": "2027-01-01"
+},
+{
+"id": "q20270101o",
+"topic": "philosophy",
+"type": "myth",
+"text": "In Greek myth, Sisyphus was punished partly for cheating death.",
+"answer": true,
+"why": "In one version he chained up Death itself; in another he tricked his way back from the underworld. Camus made his punishment famous.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101a",
+"topic": "politics",
+"type": "word",
+"word": "fait accompli",
+"pos": "noun",
+"defn": "Something already done or decided before those affected could object, leaving them little choice but to accept it.",
+"wrong": [
+"A formal agreement signed by all parties after long negotiation, which takes effect at once.",
+"A public promise by a leader that they are legally bound to carry out."
+],
+"example": "By moving troops in overnight, the government presented its neighbours with a fait accompli.",
+"origin": "French for 'accomplished fact'.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101b",
+"topic": "politics",
+"type": "word",
+"word": "agent provocateur",
+"pos": "noun",
+"defn": "A person employed to encourage others to break the law or act rashly, so that they can be exposed or arrested.",
+"wrong": [
+"A diplomat sent abroad to negotiate for a government without full official status.",
+"A campaigner who stirs up public debate to draw attention to a neglected cause."
+],
+"example": "Protest leaders suspected that the man urging everyone to smash windows was an agent provocateur.",
+"origin": "French for 'provoking agent', first used of police informers in 19th-century France.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101c",
+"topic": "politics",
+"type": "word",
+"word": "dissolution",
+"pos": "noun",
+"defn": "The formal ending of a parliament, which triggers a general election for a new one.",
+"wrong": [
+"The temporary suspension of a parliament's sittings without ending it, usually for a few weeks.",
+"A vote in which parliament removes the government and appoints a new prime minister."
+],
+"example": "On the dissolution of Parliament, MPs stop being MPs and campaign simply as candidates.",
+"origin": "From Latin dissolvere, 'to loosen apart'.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101d",
+"topic": "words",
+"type": "word",
+"word": "apotropaic",
+"pos": "adjective",
+"defn": "Intended to ward off evil or bad luck.",
+"wrong": [
+"Relating to the belief that the world will soon come to an end.",
+"Describing a remark that deliberately avoids answering the question."
+],
+"example": "Romans hung apotropaic charms by their doors to keep misfortune out.",
+"origin": "From Greek apotropaios, 'turning away'.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101e",
+"topic": "words",
+"type": "word",
+"word": "bromide",
+"pos": "noun",
+"defn": "A trite, unoriginal remark meant to soothe or placate.",
+"wrong": [
+"A sharp, witty insult delivered with a completely straight face.",
+"A long, rambling speech that wanders far from its point."
+],
+"example": "Instead of answers, the spokesperson offered bromides about lessons being learned.",
+"origin": "Potassium bromide was a popular sedative in the 19th century, so a dull, calming remark became a 'bromide'.",
+"added": "2027-01-01"
+},
+{
+"id": "w20270101f",
+"topic": "words",
+"type": "word",
+"word": "sententious",
+"pos": "adjective",
+"defn": "Given to moralising in a pompous or self-righteous way.",
+"wrong": [
+"Highly sensitive to the feelings and moods of other people.",
+"Written in long, complicated sentences that are hard to follow."
+],
+"example": "His sententious lecture about hard work went down badly with the exhausted team.",
+"origin": "From Latin sententia, 'opinion' or 'maxim'.",
+"added": "2027-01-01"
 }
 ]
 }

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -18898,6 +18898,376 @@
 }
 ],
 "added": "2026-12-31"
+},
+{
+"id": "x20270101a",
+"topic": "news",
+"title": "Lithuania takes the EU's chair",
+"level": 1,
+"hook": "From today, a Baltic country of under three million people runs the meetings where EU laws are agreed.",
+"body": "Today Lithuania takes over the rotating presidency of the Council of the European Union from Ireland, holding it until the end of June. The Council is where ministers from the 27 member states meet to agree EU laws. The presidency chairs those meetings, sets the agenda and tries to broker compromises.\n\nLithuania's slogan is \"Union in Action, Action in Union\". Its priorities include security and defence, support for Ukraine and enlargement, with Ukraine, Moldova, Albania and Montenegro hoping to join. Prime Minister Mindaugas Sinkevičius says he will judge success mainly on security and Ukraine's progress.\n\nSupporters say a country bordering Russia and Belarus brings urgency. Sceptics point out that about half of member states aren't yet ready to open the next stages of Ukraine's talks, and that the presidency is meant to be an impartial broker, not a champion of its own causes.",
+"example": "If ministers disagree on a new defence rule, Lithuania's minister chairs the meeting and drafts the compromise text everyone votes on.",
+"fact": "Lithuania's last turn in the chair was in 2013, the year Croatia joined the EU.",
+"quiz": {
+"q": "How long does each country hold the rotating EU Council presidency?",
+"opts": [
+"Three months",
+"Six months",
+"One year",
+"Two years"
+],
+"a": 1,
+"why": "It rotates every six months, with countries grouped in threes to keep plans consistent."
+},
+"followups": [
+{
+"q": "Is this the same as the President of the European Commission?",
+"a": "No. The Commission president, Ursula von der Leyen, runs the EU's executive and proposes laws. António Costa, President of the European Council, chairs summits of national leaders. The rotating presidency is a country, not a person, and it chairs the ministers' meetings that amend and pass laws."
+},
+{
+"q": "Who takes over after Lithuania?",
+"a": "Greece, from July 2027. Lithuania sits in a 'trio' with Ireland, which went before it, and Greece. Trios agree a shared 18-month programme so that the EU's work doesn't lurch in a new direction every six months when the chair changes hands."
+},
+{
+"q": "Why does joining the EU take so long?",
+"a": "A candidate must bring its laws into line with EU rules, area by area, in negotiating 'clusters' covering things like justice and the rule of law. Each key step needs every member state to agree, so a single government's objection can hold things up for years."
+}
+],
+"added": "2027-01-01",
+"sources": [
+{
+"name": "LRT English",
+"url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+},
+{
+"name": "European Pravda",
+"url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251867/"
+}
+]
+},
+{
+"id": "x20270101b",
+"topic": "history",
+"title": "Cortés sinks his own ships",
+"level": 1,
+"hook": "The famous 'burning of the boats' wasn't a fire at all, and it was aimed at his own men as much as the Aztecs.",
+"body": "In 1519 Hernán Cortés landed on the Mexican coast with about 500 men. He was already on thin ice: the governor of Cuba, Diego Velázquez, had tried to cancel his expedition, and Cortés had sailed anyway.\n\nSome of his men were loyal to Velázquez and wanted to go home. So Cortés had his ships stripped of anchors, sails and rigging and deliberately run aground and wrecked. Now there was no way back to Cuba, and no way for anyone to report him.\n\nThe legend later turned the scuttling into a blaze, and 'burning your boats' became a phrase for total commitment. The reality was craftier: a mutiny prevented, his sailors added to his army and his own rebellion made impossible to undo.",
+"example": "Today a founder who quits a safe job with no fallback is said to have 'burned their boats', echoing Cortés.",
+"fact": "Cortés was technically defying his own superior: Velázquez had revoked his command before the fleet left Cuba.",
+"quiz": {
+"q": "What did Cortés actually do to his ships in 1519?",
+"opts": [
+"Burned them on the beach",
+"Had them stripped and run aground",
+"Sent them back to Spain",
+"Sold them to local rulers"
+],
+"a": 1,
+"why": "Accounts describe the ships being stripped and scuttled, not set alight."
+},
+"followups": [
+{
+"q": "Who told the story of what happened?",
+"a": "The best-known account comes from Bernal Díaz del Castillo, a soldier on the expedition who wrote his 'True History' decades later as an old man. Cortés also described events in letters to Emperor Charles V, naturally presenting himself in the best possible light."
+},
+{
+"q": "How did so few Spaniards topple the Aztec Empire?",
+"a": "They weren't really few. Cortés allied with tens of thousands of Indigenous warriors, above all from Tlaxcala, who hated Aztec rule. Smallpox, arriving in 1520, then killed huge numbers in Tenochtitlan. Steel, horses and guns mattered, but allies and disease mattered more."
+},
+{
+"q": "What happened to Velázquez's attempt to stop him?",
+"a": "In 1520 Velázquez sent a larger force under Pánfilo de Narváez to arrest Cortés. Cortés marched back to the coast, launched a night attack, captured Narváez and then persuaded most of his soldiers to join him, doubling his army."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101c",
+"topic": "history",
+"title": "Granicus: Alexander's first big gamble",
+"level": 2,
+"hook": "In his first battle against Persia, Alexander charged across a river and came within one sword stroke of dying.",
+"body": "In 334 BC, a 22-year-old Alexander reached the River Granicus in what is now Turkey. Persian cavalry lined the steep far bank. His veteran general Parmenion urged him to wait and cross at dawn. Alexander refused and attacked that afternoon.\n\nHe led the charge himself, easy to spot in a helmet with white plumes. In the scrum on the riverbank, a Persian noble smashed his helmet with a blow, and another, Spithridates, raised his sword behind him. Cleitus the Black cut off the attacker's arm just in time.\n\nAlexander won, and the road into Asia opened. But the story has a dark sequel: years later, in a drunken quarrel, Alexander killed the very friend who saved him.",
+"example": "Arrian's account sets Parmenion's caution against Alexander's daring, a pattern that repeats across the whole campaign.",
+"fact": "Alexander sent 300 sets of captured Persian armour to Athens, dedicated 'from Alexander son of Philip and the Greeks, except the Spartans'.",
+"quiz": {
+"q": "Who saved Alexander's life at the Granicus?",
+"opts": [
+"Parmenion",
+"Hephaestion",
+"Cleitus the Black",
+"Ptolemy"
+],
+"a": 2,
+"why": "Cleitus severed Spithridates' arm as he was about to strike."
+},
+"followups": [
+{
+"q": "Why the jab at the Spartans?",
+"a": "Sparta had refused to join the league of Greek states that Philip II created and Alexander led. By naming them in the dedication, Alexander publicly reminded every Greek who had fought alongside him and who had sat it out."
+},
+{
+"q": "Why didn't the Persian king fight himself?",
+"a": "Darius III left the first defence to his western governors, the satraps. They rejected advice from Memnon, a Greek commander in Persian service, to burn the land and starve Alexander out, partly because they didn't want their own estates ruined."
+},
+{
+"q": "What happened to the Greek mercenaries on the Persian side?",
+"a": "Thousands of Greek mercenaries fought for Persia. After the battle Alexander surrounded them, refused their surrender and cut most of them down, treating them as traitors to Greece. About 2,000 survivors were sent to hard labour in Macedonia."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101d",
+"topic": "history",
+"title": "Pharsalus: Caesar's hidden fourth line",
+"level": 2,
+"hook": "Outnumbered two to one, Caesar won the Roman civil war with a secret line of infantry and an order to aim at faces.",
+"body": "In August 48 BC, Caesar and Pompey finally met on the plain of Pharsalus in Greece. Pompey had roughly twice as many men and far more cavalry, and he planned to use it to sweep round Caesar's flank.\n\nCaesar guessed the plan. He quietly pulled a few cohorts from his third line and hid them as a fourth line behind his right. When Pompey's cavalry charged, these veterans rushed out and, according to Plutarch, stabbed their javelins upward at the riders' faces. The cavalry broke and fled.\n\nCaesar's men then rolled up Pompey's army. Pompey rode off, later sailing for Egypt, where he was murdered the moment he stepped ashore.",
+"example": "Plutarch claims the aristocratic young cavalrymen feared scars more than death, so blows at the face were especially effective.",
+"fact": "Looking over the Roman dead, Caesar is reported to have said: 'They would have it so.'",
+"quiz": {
+"q": "What surprised Pompey's cavalry at Pharsalus?",
+"opts": [
+"War elephants",
+"A hidden line of infantry",
+"A flooded river",
+"Archers on a hill"
+],
+"a": 1,
+"why": "Caesar hid a fourth line of cohorts behind his right wing to meet the charge."
+},
+"followups": [
+{
+"q": "Why did Pompey fight at all if he was winning the long game?",
+"a": "Pompey preferred to starve Caesar out, but the senators in his camp were impatient and mocked his caution, some already arguing over jobs they'd take in Rome. Under that pressure he accepted battle on ground that suited Caesar."
+},
+{
+"q": "Who commanded Pompey's cavalry?",
+"a": "Titus Labienus, who had been Caesar's most trusted general in Gaul for years before switching sides at the Rubicon. He knew Caesar's methods better than anyone, which made his defeat at Pharsalus all the more striking. He fought on until he died at Munda in 45 BC."
+},
+{
+"q": "What did Caesar do with the defeated Romans?",
+"a": "He made a point of clemency, pardoning many enemies, including the young Marcus Brutus, who had fought for Pompey. Caesar's mercy became a political brand. Four years later, Brutus was among the men who stabbed him."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101e",
+"topic": "history",
+"title": "Becket: murder in the cathedral",
+"level": 1,
+"hook": "A king's angry outburst at dinner sent four knights riding to kill his oldest friend.",
+"body": "Thomas Becket was Henry II's best friend and chancellor, so Henry made him Archbishop of Canterbury in 1162, expecting an ally. Instead Becket turned into a fierce defender of the Church's independence, and the two fell out bitterly.\n\nAt Christmas 1170, hearing that Becket had excommunicated royal supporters, Henry raged at his court. Four knights took his words as a command. On 29 December they cornered Becket in Canterbury Cathedral and hacked him to death near the altar.\n\nThe murder backfired spectacularly. Becket was declared a saint within three years, Canterbury became one of Europe's great pilgrim sites, and in 1174 Henry walked barefoot through the city and let monks flog him in penance.",
+"example": "Chaucer's Canterbury Tales follows a group of pilgrims travelling to Becket's shrine, two centuries after the murder.",
+"fact": "A monk, Edward Grim, was badly wounded in the arm trying to shield Becket, and then wrote an eyewitness account of the killing.",
+"quiz": {
+"q": "What did Henry II do in 1174 after Becket's murder?",
+"opts": [
+"Had the knights executed",
+"Did public penance and was flogged",
+"Moved the archbishop to London",
+"Banned pilgrims from Canterbury"
+],
+"a": 1,
+"why": "He walked barefoot into Canterbury and was whipped by monks at Becket's tomb."
+},
+"followups": [
+{
+"q": "Did Henry really say 'Will no one rid me of this turbulent priest?'",
+"a": "Probably not in those words. That version became popular centuries later. A contemporary writer, Edward Grim, records him complaining about the 'miserable drones and traitors' in his household who let him be mocked by 'a low-born clerk'. The meaning was similar."
+},
+{
+"q": "What were they actually arguing about?",
+"a": "Chiefly about who judged clergy who committed crimes. Henry wanted them tried in royal courts; Becket insisted Church courts alone could try them, and those courts couldn't impose death or mutilation. It was a struggle over where the king's power stopped."
+},
+{
+"q": "What happened to the four knights?",
+"a": "They weren't tried by the king. The Pope excommunicated them and, according to tradition, ordered them to serve for years in the Holy Land as penance. Little is known for certain about how each of them ended up."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101f",
+"topic": "philosophy",
+"title": "Hierocles' circles: pull the world closer",
+"level": 2,
+"hook": "A Stoic drew your loves as rings around you, then told you to drag the outer ones inwards.",
+"body": "Hierocles, a Stoic of the 2nd century AD, pictured each person at the centre of a set of circles. The first holds your own mind and body. Next come parents, siblings, partner and children, then wider relatives, neighbours, fellow citizens and, in the outermost ring, all of humanity.\n\nHis advice was to keep drawing the circles towards the centre: treat cousins like siblings, neighbours like cousins, strangers like neighbours. Even calling people 'brother' or 'uncle', he said, helps.\n\nIt's the Stoic idea of oikeiōsis, 'making something your own'. We start out caring only for ourselves; growing up morally means widening what counts as ours, until the whole world feels a little like family.",
+"example": "Thinking of a new flatmate as 'basically family' rather than 'some bloke I live with' is Hierocles' method in miniature.",
+"fact": "Hierocles' 'Elements of Ethics' was long lost until a papyrus copy was found in Egypt and published in 1906.",
+"quiz": {
+"q": "What did Hierocles tell us to do with the circles of concern?",
+"opts": [
+"Keep them strictly separate",
+"Draw the outer ones towards the centre",
+"Abandon the inner ones",
+"Treat only the centre as real"
+],
+"a": 1,
+"why": "He urged treating people in outer circles more like those in the inner ones."
+},
+"followups": [
+{
+"q": "Isn't it natural to care more about family?",
+"a": "Hierocles agreed: the circles aren't flattened, and you still stand at the centre. The aim is to reduce the gap, not pretend a stranger matters exactly as much as your mum. Moral progress, for him, is gradual: each ring nudged a little closer, a little warmer."
+},
+{
+"q": "How does this fit with Stoic 'cosmopolitanism'?",
+"a": "Stoics called themselves citizens of the cosmos. Diogenes the Cynic, their inspiration, reportedly said 'I am a citizen of the world'. Marcus Aurelius wrote that he belonged to Rome as Antoninus, but to the world as a human being. Hierocles gave this a practical exercise."
+},
+{
+"q": "Is there a psychological version today?",
+"a": "Yes, researchers measure 'moral expansiveness': how far people extend concern, from family to strangers, animals and nature. People differ a lot in how wide their circle reaches, and researchers study what widens or narrows it, much as Hierocles hoped to train it."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101g",
+"topic": "philosophy",
+"title": "'Hell is other people' isn't what you think",
+"level": 2,
+"hook": "Sartre's most quoted line is usually read as misanthropy. He said it meant something much more unsettling.",
+"body": "In Sartre's play No Exit, first staged in occupied Paris in 1944, three dead strangers are shown into a drawing room in hell. No torturers arrive. There are no mirrors, the lights never go off and their eyelids can't close. Slowly they realise the torture is each other.\n\nEach needs the others to see them as they wish to be seen: brave, loved, innocent. Each refuses. Garcin finally cries: 'Hell is other people!'\n\nSartre later said people misunderstood. He didn't mean our relationships are always poisoned. He meant that we judge ourselves largely through others' eyes, so if our relationships are twisted, others become our hell. The characters are trapped because they've stopped acting and only argue over their past.",
+"example": "Obsessing over how one group chat sees you, instead of doing anything new, is a small-scale No Exit.",
+"fact": "The French title, Huis clos, is a legal term for a hearing held behind closed doors.",
+"quiz": {
+"q": "Why are there no mirrors in the room in No Exit?",
+"opts": [
+"Sartre disliked vanity",
+"The characters must see themselves through each other",
+"Mirrors were banned in wartime",
+"It saved money on the set"
+],
+"a": 1,
+"why": "Without mirrors, each character depends on the others' view of them."
+},
+"followups": [
+{
+"q": "How does this link to Sartre's idea of 'the Look'?",
+"a": "In Being and Nothingness (1943), Sartre argued that being seen by someone else turns you into an object in their world, one you can't control. No Exit dramatises this: three people locked under each other's gaze forever, each trying to control how they're seen."
+},
+{
+"q": "Who are the three characters?",
+"a": "Garcin, a journalist who wants to be thought a hero but fled; Inès, a sharp, cruel post office clerk; and Estelle, a socialite desperate to be desired. Each holds a power over another that can't be escaped, a deliberate triangle of need and refusal."
+},
+{
+"q": "Can they leave?",
+"a": "In one of the play's best moments, the door swings open. Nobody walks out. Sartre's point is that they're held not by locks but by their need for each other's verdict. The final line is Garcin's shrug: 'Well, let's get on with it.'"
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101h",
+"topic": "psychology",
+"title": "H.M.: the man who lived in the present",
+"level": 2,
+"hook": "One operation in 1953 took away a man's ability to form new memories and transformed what we know about the brain.",
+"body": "Henry Molaison had severe epilepsy. In 1953, aged 27, he let the surgeon William Scoville remove parts of both his medial temporal lobes, including most of the hippocampus. The seizures eased. But from then on, Henry couldn't form lasting new memories. He met people again as strangers and reread magazines as new.\n\nPsychologist Brenda Milner tested him for years. She asked him to trace a star seen only in a mirror. Day by day he got better, yet each day he insisted he'd never tried it before.\n\nThat proved there isn't one memory system but several. Knowing facts and events needs the hippocampus; learning skills does not.",
+"example": "You can forget learning to ride a bike but still ride one; Henry was an extreme version of that split.",
+"fact": "To protect his privacy he was known only as 'H.M.' until his death in 2008.",
+"quiz": {
+"q": "What did Henry Molaison's mirror-drawing improvement show?",
+"opts": [
+"Memory is in one place",
+"Skill learning can work without conscious memory",
+"Surgery improves intelligence",
+"Epilepsy boosts memory"
+],
+"a": 1,
+"why": "He improved with practice while remembering none of the sessions."
+},
+"followups": [
+{
+"q": "Could he remember anything from before the surgery?",
+"a": "Much of his childhood, yes, though he lost memories from the years just before the operation. That pattern suggested the hippocampus helps store memories for a while before they're fully settled elsewhere in the brain, an idea called consolidation."
+},
+{
+"q": "Was he unhappy?",
+"a": "By most accounts he was gentle and good-humoured, enjoyed crosswords and wasn't constantly distressed. But he was often unsure of his own age or what year it was. He lived in a care home in Connecticut for his final decades."
+},
+{
+"q": "What happened to his brain?",
+"a": "He consented to donating it. After his death in 2008, a team led by Jacopo Annese sliced it into 2,401 thin sections and digitised them, creating a detailed map that researchers can still explore online."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101i",
+"topic": "psychology",
+"title": "The Google effect: memory outsourced",
+"level": 2,
+"hook": "When you know you can look it up, your brain may decide not to bother remembering it.",
+"body": "In 2011, Betsy Sparrow and colleagues ran a set of experiments. People typed trivia facts into a computer. Some were told the facts would be saved; others that they'd be deleted. Those who expected them saved remembered noticeably less. In another test, people were better at remembering which folder held a fact than the fact itself.\n\nThis fits an older idea from psychologist Daniel Wegner: 'transactive memory'. Couples and teams divide up remembering. One person knows birthdays, the other knows where the passports are. The internet, the researchers argued, had become everyone's partner.\n\nA caution: a 2018 attempt to replicate one of the experiments failed, so the effect may be weaker than the headlines suggested.",
+"example": "You might not know your best mate's phone number, but you know exactly where it is in your contacts.",
+"fact": "Wegner first developed transactive memory by studying how long-term couples share the job of remembering.",
+"quiz": {
+"q": "In Sparrow's study, who remembered the trivia facts less well?",
+"opts": [
+"People told the facts would be deleted",
+"People told the facts would be saved",
+"People who read the facts aloud",
+"People tested the next morning"
+],
+"a": 1,
+"why": "Expecting the computer to keep the facts seemed to make people remember them less."
+},
+"followups": [
+{
+"q": "Is relying on the internet making us stupider?",
+"a": "Not clearly. Offloading memory frees attention for other tasks, and people have always relied on books, notes and each other. The risk is that you can't think with knowledge you don't hold: connecting ideas needs facts in your own head."
+},
+{
+"q": "How should students deal with it?",
+"a": "Use the testing effect. Close the tab and try to recall the idea from memory before checking. Retrieval practice makes the knowledge yours, rather than merely knowing where to find it, and is one of the most reliable findings in learning research."
+},
+{
+"q": "Does the same thing happen with photos?",
+"a": "A 2014 study by Linda Henkel found museum visitors remembered objects they photographed less well than ones they just looked at, a 'photo-taking impairment'. Zooming in on a detail of an object reduced the effect, suggesting attention is the key."
+}
+],
+"added": "2027-01-01"
+},
+{
+"id": "x20270101j",
+"topic": "politics",
+"title": "Jefferson's 'wall of separation'",
+"level": 1,
+"hook": "On New Year's Day 1802, a polite reply to a letter coined one of America's most fought-over phrases.",
+"body": "The Baptists of Danbury, Connecticut, were a religious minority in a state with an official church. They wrote to President Thomas Jefferson about their worries. On 1 January 1802 he replied that the First Amendment had built 'a wall of separation between Church & State'.\n\nThe Constitution itself never uses that phrase. But the US Supreme Court quoted it in 1879 and again in 1947, and it became central to arguments over school prayer and religious symbols in public places.\n\nSome read the wall strictly: government should stay entirely out of religion. Others argue Jefferson meant only that there be no official national church, and that public life can still accommodate faith. Britain, by contrast, still has an established church, with bishops in the House of Lords.",
+"example": "Debates over whether a US public school can hold an official prayer at graduation turn on how high the 'wall' should be.",
+"fact": "Jefferson wasn't first: the Puritan dissenter Roger Williams wrote of a 'hedge or wall of separation' in 1644.",
+"quiz": {
+"q": "Where does the phrase 'wall of separation between Church & State' come from?",
+"opts": [
+"The US Constitution",
+"The Declaration of Independence",
+"A letter by Thomas Jefferson",
+"A Supreme Court ruling of 1947"
+],
+"a": 2,
+"why": "Jefferson wrote it to the Danbury Baptists in 1802; courts later quoted it."
+},
+"followups": [
+{
+"q": "What does the First Amendment actually say?",
+"a": "Its opening clauses say Congress 'shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof'. So it contains two promises: no official religion, and freedom to practise. Many disputes arise when those two seem to pull in different directions."
+},
+{
+"q": "How many bishops sit in the House of Lords?",
+"a": "Twenty-six Church of England bishops sit as the Lords Spiritual, including the Archbishops of Canterbury and York. Supporters see it as a link to tradition and a voice for faith; critics argue it gives one church a privileged role in making laws."
+},
+{
+"q": "Did any US states have official churches?",
+"a": "Yes. The First Amendment originally bound only the federal government, so states could keep established churches. Connecticut's lasted until 1818 and Massachusetts was the last to end its arrangement, in 1833."
+}
+],
+"added": "2027-01-01"
 }
 ]
 }
