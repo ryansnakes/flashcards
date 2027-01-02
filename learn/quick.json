@@ -12768,6 +12768,247 @@
 "example": "Rabbits are crepuscular, which is why you see them at the edges of fields at dusk.",
 "origin": "From Latin crepusculum, twilight.",
 "added": "2027-01-02"
+},
+{
+"id": "q20270102ea",
+"topic": "psychology",
+"type": "myth",
+"text": "Memory works like a video recording that you simply play back.",
+"answer": false,
+"why": "Memories are rebuilt each time you recall them, so they can shift, fill gaps with guesses and even include things that never happened.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102eb",
+"topic": "history",
+"type": "myth",
+"text": "Theodore Roosevelt gave a speech for over an hour after being shot in the chest.",
+"answer": true,
+"why": "In Milwaukee in 1912 the bullet was slowed by his folded speech and glasses case. He spoke for about 90 minutes before going to hospital.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102ec",
+"topic": "politics",
+"type": "myth",
+"text": "The monarch writes the King's Speech at the State Opening of Parliament.",
+"answer": false,
+"why": "The government writes it. The King reads out its plans for the new session of Parliament.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102ed",
+"topic": "history",
+"type": "myth",
+"text": "Most people in medieval Europe died before they turned 30.",
+"answer": false,
+"why": "Average life expectancy was low mainly because so many children died young. People who survived childhood often lived into their 50s, 60s or beyond.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102ee",
+"topic": "history",
+"type": "myth",
+"text": "Churchill's 'We shall fight on the beaches' speech was broadcast live on the radio in 1940.",
+"answer": false,
+"why": "He delivered it in the House of Commons, and a newsreader read out parts of it that evening. Churchill only recorded it himself in 1949.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102ef",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Luther's 95 Theses",
+"The fall of the Aztec capital Tenochtitlan"
+],
+"a": 0,
+"why": "Luther's theses date to 1517. Cortés and his allies took Tenochtitlan in 1521.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102eg",
+"topic": "psychology",
+"type": "pick",
+"q": "In Freud's model of the mind, which part runs on the 'pleasure principle'?",
+"opts": [
+"The id",
+"The ego",
+"The superego"
+],
+"a": 0,
+"why": "Freud described the id as the part that demands instant satisfaction, while the ego deals with reality and the superego acts as conscience.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102eh",
+"topic": "politics",
+"type": "pick",
+"q": "Which country's parliament is called the Storting?",
+"opts": [
+"Norway",
+"Sweden",
+"Denmark"
+],
+"a": 0,
+"why": "Norway's parliament is the Storting. Sweden's is the Riksdag and Denmark's is the Folketing.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102ei",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who called religion 'the opium of the people'?",
+"opts": [
+"Karl Marx",
+"Friedrich Nietzsche",
+"Voltaire"
+],
+"a": 0,
+"why": "Marx wrote it in 1843, describing religion as a comfort that dulls the pain of hard lives.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102ej",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"Napoleon crowning himself Emperor",
+"Britain abolishing the slave trade"
+],
+"a": 0,
+"why": "Napoleon's coronation was in December 1804. Britain's Parliament abolished the slave trade in 1807.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102ek",
+"topic": "history",
+"type": "wow",
+"text": "Pope Urban VII reigned for just 13 days in 1590, the shortest papacy ever, and died of malaria before he could be crowned.",
+"why": "In that time he issued what is often called the first public smoking ban, forbidding tobacco in or near churches.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102el",
+"topic": "psychology",
+"type": "wow",
+"text": "A few dozen people worldwide have 'highly superior autobiographical memory': give them almost any date from their adult life and they can say what day of the week it was and what they did.",
+"why": "The first case, Jill Price, was described by scientists in California in 2006.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102em",
+"topic": "politics",
+"type": "wow",
+"text": "In 1920 Eugene Debs ran for US president from a prison cell and won over 900,000 votes.",
+"why": "The Socialist candidate was serving a sentence for an anti-war speech. His campaign badges showed him as 'Convict No. 9653'.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102en",
+"topic": "history",
+"type": "wow",
+"text": "After defeating the Bulgarians in 1014, Byzantine emperor Basil II reportedly blinded around 15,000 prisoners, leaving one in every hundred with one eye to lead the rest home.",
+"why": "The chronicler John Skylitzes says the Bulgarian ruler Samuel collapsed at the sight and died soon after. Basil became known as 'the Bulgar-slayer'.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102eo",
+"topic": "history",
+"type": "wow",
+"text": "In 1835, in the first known attempt to kill a sitting US president, both of the attacker's pistols misfired, and Andrew Jackson went after him with his walking cane.",
+"why": "The attacker, Richard Lawrence, was found not guilty by reason of insanity.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102ea",
+"topic": "politics",
+"type": "word",
+"word": "Sine die",
+"pos": "adverb",
+"defn": "Without fixing a date to meet again, used when a parliament or court adjourns.",
+"wrong": [
+"With a firm date set for a final vote on a bill.",
+"Without allowing any members of the public to attend."
+],
+"example": "With no agreement in sight, the talks were adjourned sine die.",
+"origin": "Latin for 'without a day'.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102eb",
+"topic": "politics",
+"type": "word",
+"word": "Obstructionism",
+"pos": "noun",
+"defn": "The deliberate use of delays and procedural tactics to block or slow down decisions.",
+"wrong": [
+"The practice of letting a government pass laws without any debate.",
+"The formal refusal of a head of state to sign a treaty."
+],
+"example": "Each side accused the other of obstructionism as the bill stalled for a third month.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102ec",
+"topic": "politics",
+"type": "word",
+"word": "Ideologue",
+"pos": "noun",
+"defn": "A person who follows a political belief system rigidly, often refusing to compromise.",
+"wrong": [
+"A person who writes speeches for political leaders.",
+"An official who counts the votes in an election."
+],
+"example": "Critics called him an ideologue, while his supporters saw a man of principle.",
+"origin": "From French idéologue, coined around the French Revolution.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102ed",
+"topic": "words",
+"type": "word",
+"word": "Fulsome",
+"pos": "adjective",
+"defn": "Excessively flattering or over the top, though now often used simply to mean generous or abundant.",
+"wrong": [
+"Deeply sad and full of regret.",
+"Short and to the point, with no wasted words."
+],
+"example": "Her fulsome praise of the new manager made the rest of the team cringe.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102ee",
+"topic": "words",
+"type": "word",
+"word": "Vicarious",
+"pos": "adjective",
+"defn": "Experienced through the actions or feelings of someone else rather than directly.",
+"wrong": [
+"Done in secret to avoid being noticed.",
+"Changing constantly and without warning."
+],
+"example": "Watching surf films in the library gave him a vicarious thrill until the summer.",
+"origin": "From Latin vicarius, 'substitute', which also gives us 'vicar'.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102ef",
+"topic": "words",
+"type": "word",
+"word": "Sibylline",
+"pos": "adjective",
+"defn": "Mysterious and prophetic, with a meaning that is hard to pin down.",
+"wrong": [
+"Smooth, gentle and pleasant to listen to.",
+"Strictly logical and proven step by step."
+],
+"example": "The lecturer's sibylline hints about the exam kept everyone guessing.",
+"origin": "From the Sibyls, prophetesses of the ancient world whose pronouncements were famously cryptic.",
+"added": "2027-01-02"
 }
 ]
 }
