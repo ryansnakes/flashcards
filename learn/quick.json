@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "quick": [
 {
 "id": "qf1",
@@ -12526,6 +12526,248 @@
 "example": "Paddling out alone at dawn, with mist over the water, felt almost numinous.",
 "origin": "From Latin 'numen', a divine presence.",
 "added": "2027-01-01"
+},
+{
+"id": "q20270102a",
+"topic": "science",
+"type": "myth",
+"text": "Pythagoras was the first person to know about Pythagoras' theorem.",
+"answer": false,
+"why": "A Babylonian clay tablet known as Plimpton 322, from around 1800 BC, lists sets of numbers that fit the rule, more than a thousand years before Pythagoras.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102b",
+"topic": "science",
+"type": "wow",
+"text": "In 1859 a huge solar storm, the Carrington Event, sent auroras as far south as the Caribbean and made telegraph lines spark.",
+"why": "Some telegraph operators reportedly kept sending messages with their batteries disconnected, powered by currents the storm induced in the wires.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102c",
+"topic": "history",
+"type": "wow",
+"text": "According to the Roman writer Cornelius Nepos, Hannibal once won a sea battle by having pots full of venomous snakes hurled onto enemy ships.",
+"why": "It happened during his exile, when he commanded a fleet for King Prusias of Bithynia against Eumenes II of Pergamon.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102d",
+"topic": "philosophy",
+"type": "pick",
+"q": "Who wrote 'Build your cities on the slopes of Vesuvius!'?",
+"opts": [
+"Friedrich Nietzsche",
+"Søren Kierkegaard",
+"Albert Camus"
+],
+"a": 0,
+"why": "It's from Nietzsche's The Gay Science (1882), urging readers to live dangerously rather than comfortably.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102e",
+"topic": "psychology",
+"type": "wow",
+"text": "Hermann Rorschach, inventor of the inkblot test, was reportedly nicknamed 'Klecks', German for 'inkblot', as a schoolboy.",
+"why": "He loved drawing, and a popular game of the time involved making pictures from blots of ink.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102f",
+"topic": "history",
+"type": "myth",
+"text": "When the First World War broke out, the monarchs of Britain, Germany and Russia were all cousins.",
+"answer": true,
+"why": "George V and Kaiser Wilhelm II were both grandsons of Queen Victoria, and Tsar Nicholas II was George's first cousin: their mothers were sisters.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102g",
+"topic": "history",
+"type": "pick",
+"q": "Who was the last person executed at the Tower of London?",
+"opts": [
+"A German spy, in 1941",
+"Guy Fawkes, in 1606",
+"Anne Boleyn, in 1536"
+],
+"a": 0,
+"why": "Josef Jakobs, who parachuted into England, was shot by firing squad at the Tower in August 1941. Guy Fawkes was executed at Westminster.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102h",
+"topic": "politics",
+"type": "wow",
+"text": "In 1934 Rush Holt was elected to the US Senate aged 29, too young to serve. He waited until his 30th birthday in 1935 to take his seat.",
+"why": "The US Constitution requires senators to be at least 30.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102i",
+"topic": "philosophy",
+"type": "myth",
+"text": "Machiavelli wrote 'The end justifies the means' in The Prince.",
+"answer": false,
+"why": "The phrase never appears in it. The closest line says that in judging rulers, people look at the outcome.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102j",
+"topic": "history",
+"type": "pick",
+"q": "Which city was the capital of the Mongol Empire under Genghis Khan's son Ögedei?",
+"opts": [
+"Karakorum",
+"Samarkand",
+"Baghdad"
+],
+"a": 0,
+"why": "Ögedei walled Karakorum, in central Mongolia, and built a palace there in the 1230s.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102k",
+"topic": "history",
+"type": "pick",
+"q": "Which came first?",
+"opts": [
+"The founding of the Roman Republic",
+"The death of Alexander the Great"
+],
+"a": 0,
+"why": "The Republic traditionally began in 509 BC; Alexander died in 323 BC, nearly two centuries later.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102l",
+"topic": "psychology",
+"type": "wow",
+"text": "For James Wannerton, a Briton with a rare form of synaesthesia, words have tastes, and he has mapped the flavours of London Underground station names.",
+"why": "In lexical-gustatory synaesthesia, hearing or reading words triggers real taste sensations.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102m",
+"topic": "philosophy",
+"type": "wow",
+"text": "The Stoics were named after a building: the Stoa Poikile, or 'Painted Porch', a colonnade in Athens where Zeno of Citium taught.",
+"why": "Zeno's followers were first called Zenonians, but 'Stoics', the porch people, stuck.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102n",
+"topic": "politics",
+"type": "pick",
+"q": "Guess the number: how many British prime ministers went to Eton College?",
+"opts": [
+"6",
+"20",
+"35"
+],
+"a": 1,
+"why": "Boris Johnson became the 20th Old Etonian prime minister in 2019.",
+"added": "2027-01-02"
+},
+{
+"id": "q20270102o",
+"topic": "history",
+"type": "wow",
+"text": "In 1386, in Falaise in Normandy, a sow that had killed a child was put on trial and publicly hanged, reportedly dressed in human clothes.",
+"why": "Animal trials were surprisingly common in medieval Europe; pigs, rats and even insects were sometimes formally charged.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102a",
+"topic": "politics",
+"type": "word",
+"word": "psephology",
+"pos": "noun",
+"defn": "The statistical study of elections, voting patterns and polls.",
+"wrong": [
+"The study of how political speeches are written and delivered.",
+"The practice of redrawing constituency boundaries to help one party."
+],
+"example": "Election night turns every pundit into an amateur expert in psephology.",
+"origin": "Coined in Britain around 1950 from Greek psēphos, a pebble, because ancient Greeks voted with pebbles.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102b",
+"topic": "politics",
+"type": "word",
+"word": "mandarin",
+"pos": "noun",
+"defn": "A powerful senior civil servant, especially one seen as influential behind the scenes.",
+"wrong": [
+"An elected minister who speaks for the government in the upper house.",
+"A diplomat sent abroad with full powers to sign a treaty."
+],
+"example": "Ministers come and go, but the Treasury mandarins stay.",
+"origin": "From Portuguese mandarim, the name Europeans gave to officials of imperial China.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102c",
+"topic": "politics",
+"type": "word",
+"word": "éminence grise",
+"pos": "noun",
+"defn": "A powerful adviser who exercises influence behind the scenes without holding an official title.",
+"wrong": [
+"A retired politician given an honorary title for long service.",
+"An official who keeps order and enforces the rules in a debating chamber."
+],
+"example": "Some commentators saw the party chairman as the real éminence grise behind the leader.",
+"origin": "French for 'grey eminence', the nickname of Father Joseph, the grey-robed friar who advised Cardinal Richelieu, the red-robed 'Eminence'.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102d",
+"topic": "words",
+"type": "word",
+"word": "procrustean",
+"pos": "adjective",
+"defn": "Forcing things to fit a rigid standard without regard to individual differences.",
+"wrong": [
+"Changing one's opinions constantly to suit whoever is listening.",
+"Cautious and slow to make decisions until every detail is known."
+],
+"example": "The exam board's procrustean marking scheme punished any answer that didn't follow the template.",
+"origin": "From Procrustes, a mythical Greek bandit who stretched or cut off his guests' legs to make them fit his bed.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102e",
+"topic": "words",
+"type": "word",
+"word": "stentorian",
+"pos": "adjective",
+"defn": "Extremely loud and powerful, especially of a voice.",
+"wrong": [
+"Gloomy and mournful, especially of music.",
+"Stiffly formal and old-fashioned, especially of manners."
+],
+"example": "The lecturer's stentorian voice reached the back row without a microphone.",
+"origin": "From Stentor, a Greek herald in Homer's Iliad whose voice was as loud as fifty men's.",
+"added": "2027-01-02"
+},
+{
+"id": "w20270102f",
+"topic": "words",
+"type": "word",
+"word": "crepuscular",
+"pos": "adjective",
+"defn": "Relating to twilight, or active mainly at dawn and dusk.",
+"wrong": [
+"Relating to caves, or living mainly underground.",
+"Crumbling with age, or falling slowly into ruin."
+],
+"example": "Rabbits are crepuscular, which is why you see them at the edges of fields at dusk.",
+"origin": "From Latin crepusculum, twilight.",
+"added": "2027-01-02"
 }
 ]
 }

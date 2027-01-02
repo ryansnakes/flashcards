@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "topics": {
 "finance": "Money & finance",
 "markets": "Markets & trading",
@@ -19642,6 +19642,380 @@
 }
 ],
 "added": "2027-01-01"
+},
+{
+"id": "x20270102a",
+"topic": "news",
+"title": "The smoke-free generation law begins",
+"level": 1,
+"hook": "Since 1 January, some young Britons can never legally be sold a cigarette, however old they get.",
+"body": "From 1 January 2027 it is illegal across the UK to sell tobacco to anyone born on or after 1 January 2009. The date is fixed, so the age of sale effectively rises by a year every year. Smoking itself isn't banned, anyone born before 2009 can still buy, and adults who buy tobacco for the protected generation commit an offence. Trading Standards can hand out on-the-spot fines to shops.\n\nSupporters, including the government and health charities such as Cancer Research UK, say it stops addiction before it starts: the government says smoking kills about 75,000 people in the UK a year, and three in four smokers wish they'd never started.\n\nCritics say adults should be free to choose. Reform UK's Nigel Farage has compared it to Cromwell's puritanism and promised repeal, while others fear black markets and stretched local enforcement.",
+"example": "Two friends born a day apart, on 31 December 2008 and 1 January 2009, will be on opposite sides of the law for the rest of their lives.",
+"fact": "New Zealand passed a similar generational ban but scrapped it before it took effect, leaving the UK's as the toughest in force.",
+"quiz": {
+"q": "Who can no longer legally be sold tobacco in the UK?",
+"opts": [
+"Anyone born on or after 1 January 2009",
+"Anyone under 21",
+"Anyone under 25 without ID",
+"Everyone, from 2027"
+],
+"a": 0,
+"why": "The law fixes a birth date, not an age, so the protected group grows every year."
+},
+"followups": [
+{
+"q": "Is it now illegal for young people to smoke?",
+"a": "No. The law bans selling tobacco to them, not smoking or possessing it. It also makes it an offence for an adult to buy tobacco on their behalf. The aim is to cut off supply so that, over time, fewer people ever start."
+},
+{
+"q": "What about vapes?",
+"a": "Vapes follow different rules. Since October 2026 all vaping and nicotine products have an age limit of 18, and the Act lets ministers restrict flavours, packaging and displays. Vapes aren't covered by the birth-date ban, because the government sees them as a less harmful way for smokers to quit."
+},
+{
+"q": "How did MPs vote on it?",
+"a": "It had large cross-party support. At its Commons second reading in November 2024 it passed by 415 votes to 47. Some Conservatives and Reform UK opposed it on personal-freedom grounds. It received Royal Assent on 29 April 2026."
+}
+],
+"sources": [
+{
+"name": "Department of Health and Social Care blog",
+"url": "https://healthmedia.blog.gov.uk/2026/12/31/landmark-smoking-law-comes-into-effect-what-you-need-to-know/"
+},
+{
+"name": "Local Government Association: Tobacco and Vapes Act FAQs",
+"url": "https://www.local.gov.uk/parliament/briefings-and-responses/tobacco-and-vapes-act-faqs"
+},
+{
+"name": "Wikipedia: Tobacco and Vapes Act 2026",
+"url": "https://en.wikipedia.org/wiki/Tobacco_and_Vapes_Act_2026"
+}
+],
+"added": "2027-01-02"
+},
+{
+"id": "x20270102b",
+"topic": "history",
+"title": "The Sicilian Vespers: a riot at evening prayers",
+"level": 1,
+"hook": "One insult outside a church in Palermo started a massacre, and a war that lasted twenty years.",
+"body": "In 1282 Sicily was ruled by Charles of Anjou, a French prince whose officials and soldiers were loathed by the islanders. On Easter Monday, as bells rang for vespers, the evening service, at a church outside Palermo, a French soldier harassed a married Sicilian woman. Her husband and the crowd killed him on the spot.\n\nWithin hours Palermo was in revolt. Mobs hunted down the French across the island, and thousands were killed. Legend says suspects were made to say 'ciciri', the Sicilian word for chickpeas, which French tongues couldn't pronounce properly.\n\nThe Sicilians offered their crown to Peter III of Aragon instead. The result was the War of the Sicilian Vespers, which dragged on until 1302 and broke Charles's dream of a Mediterranean empire.",
+"example": "Verdi turned the uprising into an opera, I vespri siciliani, in 1855, when Italians were again chafing under foreign rule.",
+"fact": "Peter III had a claim to Sicily through his wife, Constance, the daughter of the island's previous king, Manfred, whom Charles had defeated and killed.",
+"quiz": {
+"q": "Who ruled Sicily when the Vespers broke out?",
+"opts": [
+"Charles of Anjou",
+"Frederick Barbarossa",
+"Peter III of Aragon",
+"The Pope directly"
+],
+"a": 0,
+"why": "Charles of Anjou, brother of the French king Louis IX, had taken Sicily in 1266."
+},
+"followups": [
+{
+"q": "Is the chickpea test really true?",
+"a": "It's a famous story but hard to prove. It works like the biblical 'shibboleth' test, where a word's pronunciation gave away outsiders. Tales like this cluster around massacres, so historians treat it as a legend that may contain some truth rather than a documented fact."
+},
+{
+"q": "Why did Sicilians hate French rule so much?",
+"a": "Charles taxed the island heavily to fund his ambitions, moved his capital to Naples and gave lands and offices to French followers. His soldiers had a reputation for arrogance. Sicilians felt ruled by foreigners who despised them, so one incident was enough to set off years of resentment."
+},
+{
+"q": "How did the war end?",
+"a": "After two decades of fighting, the Peace of Caltabellotta in 1302 split the old kingdom. Sicily stayed under an Aragonese king, Frederick III, while the Angevins kept the mainland around Naples. Both sides went on calling themselves 'King of Sicily' for centuries."
+}
+],
+"added": "2027-01-02"
+},
+{
+"id": "x20270102c",
+"topic": "history",
+"title": "The Pyramids: 'forty centuries look down on you'",
+"level": 2,
+"hook": "Napoleon's first great battle in Egypt was won by soldiers standing in giant boxes.",
+"body": "In July 1798 Napoleon's army marched across the desert towards Cairo, hot, thirsty and miserable. Waiting for them were the Mamluks, a warrior elite of superb horsemen who had dominated Egypt for centuries.\n\nOn 21 July, near the village of Embabeh, the Mamluk cavalry charged. Napoleon had formed his divisions into huge hollow squares, bristling with muskets and cannon on every side. Charge after charge broke against them. Mamluks who fled were driven into the Nile, and French losses were tiny by comparison.\n\nThe pyramids of Giza were visible on the horizon, miles away, but Napoleon gave the fight its grand name. He is said to have told his troops: 'Soldiers, forty centuries look down on you.' Cairo fell days later. Then, on 1 August, Nelson destroyed his fleet at the Nile.",
+"example": "Napoleon was also a master of branding: 'the Battle of Embabeh' would never have sounded as good in Paris.",
+"fact": "Napoleon brought more than 150 scholars and scientists to Egypt, and the expedition's finds included the Rosetta Stone.",
+"quiz": {
+"q": "What formation beat the Mamluk cavalry?",
+"opts": [
+"Huge hollow infantry squares",
+"A long thin line",
+"A cavalry wedge",
+"Troops hidden in the pyramids"
+],
+"a": 0,
+"why": "Squares could fire in every direction, so horsemen had no flank to ride around."
+},
+"followups": [
+{
+"q": "Who were the Mamluks?",
+"a": "Originally enslaved boys, mostly from the Caucasus and Central Asia, trained from childhood as elite cavalry. In 1250 they seized power in Egypt themselves. Even under Ottoman rule they remained the real masters of Egypt, famous for their armour, horses and swordsmanship."
+},
+{
+"q": "Did Napoleon really say the 'forty centuries' line?",
+"a": "The quote comes from later accounts, including his own memoirs, so its exact wording is uncertain. It fits his style, though: he loved dramatic proclamations, and he knew the pyramids would make the victory sound legendary back in France."
+},
+{
+"q": "What happened to the French army in Egypt?",
+"a": "Cut off by Nelson's victory, it fought on for three years. Napoleon himself slipped back to France in 1799 and seized power. The army he left behind surrendered to British and Ottoman forces in 1801."
+}
+],
+"added": "2027-01-02"
+},
+{
+"id": "x20270102d",
+"topic": "history",
+"title": "Zela: 'I came, I saw, I conquered'",
+"level": 2,
+"hook": "Caesar's most famous boast was about a battle most people have never heard of.",
+"body": "In 48 BC, while Rome tore itself apart in civil war, Pharnaces II, son of Rome's old enemy Mithridates, seized the chance to rebuild his father's kingdom in Asia Minor. He beat a Roman army and took revenge on Roman settlers.\n\nCaesar was busy in Egypt with Cleopatra. When he finally came, he moved fast. In August 47 BC, near Zela in modern Turkey, Pharnaces made the odd choice of attacking uphill while Caesar's men were still building their camp. The veterans dropped their tools, formed up and routed him within hours.\n\nCaesar summed it up in a letter in three Latin words: 'Veni, vidi, vici.' At his triumph in Rome, the slogan was carried on a placard, a not very subtle dig at generals who took years to win.",
+"example": "Caesar reportedly joked that Pompey was lucky to have earned the title 'Great' by beating such feeble enemies.",
+"fact": "Zela was unlucky ground for Rome before Caesar: about twenty years earlier, Pharnaces' father Mithridates had crushed a Roman army there.",
+"quiz": {
+"q": "Whom did Caesar defeat at Zela?",
+"opts": [
+"Pharnaces II of Pontus",
+"Vercingetorix",
+"Pompey",
+"Mark Antony"
+],
+"a": 0,
+"why": "Pharnaces, son of Mithridates VI, tried to exploit Rome's civil war and lost in a single afternoon."
+},
+"followups": [
+{
+"q": "Why did Pharnaces attack uphill?",
+"a": "Ancient writers suggest he was overconfident after his earlier victory and may have trusted good omens. He hoped to catch the Romans disorganised while they dug. But Caesar's veterans were used to switching from spade to sword, and the slope worked against the attackers."
+},
+{
+"q": "What happened to Pharnaces afterwards?",
+"a": "He escaped from the battle and fled north to his lands around the Crimea. There he was soon killed fighting Asander, a former governor who had rebelled against him. His dream of reviving his father's empire died within months of Zela."
+},
+{
+"q": "Who received the famous letter?",
+"a": "According to Plutarch, Caesar wrote the three words to a friend in Rome called Amantius. The phrase is powerful because of its rhythm in Latin: three short verbs, each with the same first-person ending, making victory sound effortless and inevitable."
+}
+],
+"added": "2027-01-02"
+},
+{
+"id": "x20270102e",
+"topic": "philosophy",
+"title": "Plato's noble lie: the myth of metals",
+"level": 2,
+"hook": "Plato's perfect city rests on a story its rulers know is false.",
+"body": "In the Republic, after designing his ideal state, Plato has Socrates propose one awkward extra ingredient: a founding myth. Citizens are to be told they were born from the earth, and that a god mixed gold into the souls of rulers, silver into their soldier helpers, and bronze and iron into farmers and craftsmen.\n\nThe story does two jobs. It makes everyone feel like siblings, children of the same land, and it makes the class system feel natural. But it's flexible: a gold child born to bronze parents must be promoted, and a bronze child of rulers demoted.\n\nSocrates admits, almost embarrassed, that it's a 'noble lie'. Ever since, readers have argued about whether Plato was being wise about how societies hold together, or handing tyrants a script.",
+"example": "Whenever people debate whether nations need flattering founding myths to stay united, they're replaying Plato's argument.",
+"fact": "In his 1945 book The Open Society and Its Enemies, Karl Popper attacked Plato as an enemy of freedom, partly because of the noble lie.",
+"quiz": {
+"q": "In the myth, what is mixed into the souls of rulers?",
+"opts": [
+"Gold",
+"Silver",
+"Bronze",
+"Iron"
+],
+"a": 0,
+"why": "Gold marks the rulers, silver the auxiliaries and bronze or iron the producers."
+},
+"followups": [
+{
+"q": "Is 'noble lie' a fair translation?",
+"a": "The Greek is 'gennaion pseudos'. 'Gennaion' can mean noble, but also well-bred or grand, and 'pseudos' covers lies, fictions and myths. Some scholars prefer 'magnificent myth', which sounds gentler. The translation you choose shapes whether Plato seems cynical or simply aware of storytelling's power."
+},
+{
+"q": "Would the rulers believe it too?",
+"a": "Socrates hopes that, over generations, even the rulers would come to believe it. That's one of the most unsettling details: the lie isn't only a tool of the powerful. Plato seems to think a shared story matters more than whether anyone remembers who invented it."
+},
+{
+"q": "How does this connect to the cave?",
+"a": "Both come from the Republic and both are about illusion. In the cave, most people mistake shadows for reality, and only philosophers see the truth. The noble lie suggests that philosopher-rulers might deliberately give ordinary citizens a comforting shadow for the city's good."
+}
+],
+"added": "2027-01-02"
+},
+{
+"id": "x20270102f",
+"topic": "philosophy",
+"title": "Camus's The Stranger: condemned for not crying",
+"level": 2,
+"hook": "A man kills someone, but what really dooms him at his trial is his behaviour at his mother's funeral.",
+"body": "Albert Camus's 1942 novel opens with one of literature's coldest lines: 'Mother died today. Or maybe yesterday, I don't know.' Its narrator, Meursault, lives in French Algeria and says exactly what he feels, which is usually not much.\n\nOn a blazing beach he shoots an Arab man, later saying it was because of the sun. At his trial, though, the prosecution barely focuses on the killing. It dwells on the fact that he didn't cry at his mother's funeral, smoked beside her coffin and went swimming with a girlfriend the next day. He's sentenced to death for being a stranger to society's rules of feeling.\n\nIn his cell Meursault finally finds a kind of peace, opening himself to 'the gentle indifference of the world'. It's Camus's absurd philosophy, told as a story.",
+"example": "Camus later summed up the book: in our society, anyone who doesn't weep at his mother's funeral risks being sentenced to death.",
+"fact": "Camus was only 28 when The Stranger was published, and he won the Nobel Prize in Literature 15 years later.",
+"quiz": {
+"q": "What does the prosecution focus on at Meursault's trial?",
+"opts": [
+"His lack of grief at his mother's funeral",
+"His debts",
+"His politics",
+"His religious beliefs"
+],
+"a": 0,
+"why": "The trial becomes a judgement on his character, not just his crime."
+},
+"followups": [
+{
+"q": "Is Meursault meant to be a hero?",
+"a": "Not simply. He's honest to a fault and refuses to fake emotions, which Camus admired. But he also kills a man with little thought. Camus presents him as someone who won't play society's games, and lets readers feel uneasy about both him and the people judging him."
+},
+{
+"q": "Why is the victim never named?",
+"a": "Camus calls him only 'the Arab', which many later readers, including Algerian writer Kamel Daoud, found telling about colonial Algeria. Daoud's 2013 novel The Meursault Investigation retells the story from the point of view of the dead man's brother, giving the victim a name."
+},
+{
+"q": "How does it connect to Sisyphus?",
+"a": "The Myth of Sisyphus, published the same year, is Camus's essay on the absurd: life has no built-in meaning, yet we can live fully anyway. The Stranger dramatises that idea. Meursault's final acceptance of a meaningless universe mirrors Sisyphus, whom Camus says we must imagine happy."
+}
+],
+"added": "2027-01-02"
+},
+{
+"id": "x20270102g",
+"topic": "psychology",
+"title": "Aphantasia: the people with no mind's eye",
+"level": 1,
+"hook": "Picture a red apple. Some people see one clearly, and others see absolutely nothing.",
+"body": "Close your eyes and imagine a sunset over the sea. For most people an image appears, faint or vivid. But some people get only darkness: they know what a sunset looks like, yet can't conjure a picture of it at all.\n\nThis was noticed back in 1880, when Francis Galton asked people to picture their breakfast table and found a few couldn't. But it had no name until 2015, when neurologist Adam Zeman at the University of Exeter called it aphantasia, from Greek for 'without imagination'. After his paper, thousands of people contacted him, many shocked to learn that 'picture it' wasn't just a figure of speech.\n\nIt isn't a disorder. People with aphantasia often reason, remember facts and work creatively perfectly well. At the other extreme, people with hyperphantasia imagine in almost photographic detail.",
+"example": "Someone with aphantasia might count sheep at night by thinking 'sheep, sheep, sheep' without ever seeing one.",
+"fact": "Many people with aphantasia still dream in pictures, even though they can't summon images while awake.",
+"quiz": {
+"q": "Who named aphantasia in 2015?",
+"opts": [
+"Adam Zeman",
+"Francis Galton",
+"Oliver Sacks",
+"Sigmund Freud"
+],
+"a": 0,
+"why": "Zeman's team at Exeter coined the term; Galton had noticed the phenomenon 135 years earlier."
+},
+"followups": [
+{
+"q": "How common is it?",
+"a": "Estimates suggest roughly 1 to 4 per cent of people have little or no visual imagery, depending on how strictly it's defined. Because nobody can see inside anyone else's head, many people go decades assuming everyone's inner experience works like their own."
+},
+{
+"q": "Does it affect memory?",
+"a": "Often it changes the flavour of memory rather than its accuracy. Many people with aphantasia report weaker 'reliving' of personal memories, remembering facts about a holiday rather than replaying it. But they usually do fine on everyday memory and knowledge tests."
+},
+{
+"q": "Is it just about seeing?",
+"a": "Not always. Some people also lack imagined sounds, smells or tastes, so they can't 'hear' a song in their head. Others have no pictures but vivid inner music. Research suggests the mind's senses vary far more between people than anyone assumed."
+}
+],
+"added": "2027-01-02"
+},
+{
+"id": "x20270102h",
+"topic": "psychology",
+"title": "The von Restorff effect: the odd one out sticks",
+"level": 2,
+"hook": "In a list of fruits, the one bicycle is the word you'll still remember tomorrow.",
+"body": "In 1933 German psychologist Hedwig von Restorff gave people lists of similar items, with one that didn't fit, such as a number among syllables. People remembered the odd one out far better than the rest. It's now called the von Restorff or isolation effect.\n\nThe reason seems to be attention and surprise: anything that breaks a pattern gets extra processing, which helps it stick. It works with colour, size, sound or meaning.\n\nThere's a catch for revision. Highlighting a key line helps because it stands out. Highlight half the page and nothing stands out any more, so the effect vanishes. The trick is to make the really important few things weird, not everything. It pairs well with memory palaces, which work partly by making images bizarre.",
+"example": "In a presentation, the one slide with a single word on a black background is often the only one people remember.",
+"fact": "Von Restorff worked in Berlin alongside Wolfgang Köhler, one of the founders of Gestalt psychology.",
+"quiz": {
+"q": "Why does highlighting a whole page stop helping?",
+"opts": [
+"Nothing stands out any more",
+"Colours damage memory",
+"Highlighters slow reading",
+"The brain ignores yellow"
+],
+"a": 0,
+"why": "The effect depends on contrast: distinctiveness only works when most things aren't distinctive."
+},
+"followups": [
+{
+"q": "How can I use this when revising?",
+"a": "Pick the few facts you keep forgetting and make them unusual: a different colour, a silly drawing, a rhyme or a mnemonic that's deliberately absurd. Keep everything else plain. The contrast is what helps, so save the special treatment for what really matters."
+},
+{
+"q": "Does it have a downside?",
+"a": "Yes. A striking item can pull memory away from the ordinary items around it, and vivid but unimportant details can crowd out the point. Eyewitnesses can focus on something shocking and miss faces, rather like weapon focus. Distinctiveness helps memory, but it doesn't choose what's important."
+},
+{
+"q": "How does it relate to the serial position effect?",
+"a": "Both describe which items in a list we remember. The serial position effect says the first and last items do best. The von Restorff effect shows that an item in the forgettable middle can still be rescued if it's made different enough."
+}
+],
+"added": "2027-01-02"
+},
+{
+"id": "x20270102i",
+"topic": "politics",
+"title": "The filibuster: talking a law to death",
+"level": 2,
+"hook": "One of politics' oldest tactics is simply refusing to stop talking.",
+"body": "In 60 BC Julius Caesar wanted to run for consul while waiting outside Rome for a military triumph, which needed the Senate's permission. The Senate had to finish business by sunset, so Cato the Younger stood up and talked until the sun went down. Caesar had to choose, gave up his triumph and entered the city to stand.\n\nThe tactic is now called filibustering, from a Dutch word for a freebooter or pirate. Its most famous home is the US Senate, where ending debate usually needs 60 of 100 votes. In 1957 Senator Strom Thurmond spoke against a civil rights bill for 24 hours and 18 minutes, still the record.\n\nSupporters say it protects minorities and forces compromise. Critics say it lets a minority block what most elected representatives want.",
+"example": "In the House of Commons, MPs can 'talk out' a backbench bill on a Friday, running out the clock before a vote.",
+"fact": "Thurmond reportedly took a steam bath beforehand to dehydrate himself, so he wouldn't need the toilet during his speech.",
+"quiz": {
+"q": "Why did Cato talk until sunset?",
+"opts": [
+"The Senate had to stop at sunset",
+"Caesar was asleep",
+"Night votes were secret",
+"It was a religious festival"
+],
+"a": 0,
+"why": "By running out the clock, he stopped the Senate granting Caesar's request that day."
+},
+"followups": [
+{
+"q": "Does a US filibuster still mean talking for hours?",
+"a": "Usually not. Today senators can simply signal a filibuster, and without 60 votes to end debate, a bill stalls. So the marathon speech is now rare. Some propose bringing back the 'talking filibuster' so that blocking a bill costs real effort; others prefer the current system."
+},
+{
+"q": "Has the filibuster been changed?",
+"a": "Yes. In 2013 Democrats removed it for most presidential nominations, and in 2017 Republicans extended that to Supreme Court nominees. Each side criticised the other at the time. Filibusters on most ordinary bills still stand, and whether to scrap them is a long-running US debate."
+},
+{
+"q": "Was Cato's tactic unusual in Rome?",
+"a": "Not entirely. Roman politics had many blocking tools, including tribunes' vetoes and declaring bad omens to halt public business. Cato was famous for using such tactics against Caesar and his allies, which made him a hero to some and an obstructive nuisance to others."
+}
+],
+"added": "2027-01-02"
+},
+{
+"id": "x20270102j",
+"topic": "skills",
+"title": "Count the daylight left with your hand",
+"level": 1,
+"hook": "Your outstretched hand can tell you roughly how long until sunset.",
+"body": "Hold your arm straight out, palm facing you, fingers together and horizontal. Line up your little finger's bottom edge with the horizon and stack fingers, or whole hands, up to the bottom of the sun. Each finger is roughly 15 minutes of daylight, and a four-finger hand about an hour.\n\nIt works because the sun sinks towards the horizon at a fairly steady rate, and a finger at arm's length covers a roughly constant slice of sky for most adults, since people with longer arms tend to have wider fingers.\n\nIt's an estimate, not a clock. In the tropics the sun drops steeply, so allow less time per finger; in a British summer it slides down at a shallow angle and takes longer. Never stare at the sun: squint, glance, or use the edge of your hand.",
+"example": "Three fingers between sun and sea at the end of an evening surf means about 45 minutes before dark: time for a few more waves, then paddle in.",
+"fact": "The sun and the full Moon look almost exactly the same size in the sky: each is about half a degree across.",
+"quiz": {
+"q": "Roughly how much daylight does each finger represent?",
+"opts": [
+"About 15 minutes",
+"About 1 minute",
+"About 5 minutes",
+"About an hour"
+],
+"a": 0,
+"why": "Four fingers, about a hand's width, make roughly an hour."
+},
+"followups": [
+{
+"q": "Does the time after sunset count?",
+"a": "Yes, and it's useful. After sunset there's usually a spell of civil twilight, roughly 35 minutes to an hour in Britain depending on the season, when there's still enough light to see outdoors. But light fades fast near the end, so don't plan to finish anything difficult then."
+},
+{
+"q": "Why does latitude change it?",
+"a": "Near the equator the sun's path plunges almost straight down, so it covers more sky per minute and each finger means less time. Far from the equator it sets at a slant, moving sideways as well as down, so each finger takes longer. Britain sits in the middle-to-slow range."
+},
+{
+"q": "Can I use it in the morning?",
+"a": "Yes, in reverse. Measuring from the horizon to the rising sun tells you roughly how long it's been up. For dawn surfs it's handier to check sunrise times, but the finger trick helps when you're somewhere without signal and want a rough sense of time."
+}
+],
+"added": "2027-01-02"
 }
 ]
 }
